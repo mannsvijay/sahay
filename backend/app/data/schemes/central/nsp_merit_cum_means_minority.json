@@ -1,0 +1,75 @@
+{
+  "id": "nsp_merit_cum_means_minority",
+  "name": {
+    "en": "Merit-cum-Means Scholarship for Minorities",
+    "hi": "अल्पसंख्यकों के लिए मेरिट-कम-मीन्स छात्रवृत्ति"
+  },
+  "aliases": [
+    "merit cum means"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Minority Affairs",
+  "category": [
+    "education",
+    "scholarship"
+  ],
+  "benefit": {
+    "en": "Scholarship for professional and technical courses",
+    "hi": "व्यावसायिक और तकनीकी पाठ्यक्रमों के लिए छात्रवृत्ति"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "is_minority",
+        "op": "is_true"
+      },
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "higher_secondary",
+          "graduate"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 250000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "minority_declaration",
+    "marksheet",
+    "school_enrollment",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) with your OTR number",
+      "Fill the application and upload documents",
+      "Your institute verifies it, then the district/state"
+    ],
+    "hi": [
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर OTR नंबर से पंजीकरण करें",
+      "आवेदन भरें और दस्तावेज़ अपलोड करें",
+      "संस्थान, फिर ज़िला/राज्य सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "For minority students in professional and technical UG/PG courses with family income up to ₹2.5 lakh.",
+    "hi": "व्यावसायिक और तकनीकी UG/PG पाठ्यक्रमों के अल्पसंख्यक छात्रों के लिए जिनकी पारिवारिक आय ₹2.5 लाख तक है।"
+  },
+  "apply_url": "https://scholarships.gov.in",
+  "source_url": "https://scholarships.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
