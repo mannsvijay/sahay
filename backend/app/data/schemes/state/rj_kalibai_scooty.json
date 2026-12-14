@@ -1,0 +1,83 @@
+{
+  "id": "rj_kalibai_scooty",
+  "name": {
+    "en": "Kalibai Bheel Meritorious Girl Student Scooty Yojana (Rajasthan)",
+    "hi": "कालीबाई भील मेधावी छात्रा स्कूटी योजना (राजस्थान)"
+  },
+  "aliases": [
+    "kalibai",
+    "kalibai bheel",
+    "medhavi chhatra scooty",
+    "कालीबाई"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "College Education Department, Rajasthan",
+  "category": [
+    "education",
+    "women"
+  ],
+  "benefit": {
+    "en": "Free scooty for meritorious girl students who pass class 12 and join college",
+    "hi": "12वीं में अच्छे अंक लाकर कॉलेज में प्रवेश लेने वाली मेधावी छात्राओं को मुफ़्त स्कूटी"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "higher_secondary",
+          "graduate"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 250000
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "marksheet",
+    "income_certificate",
+    "school_enrollment",
+    "domicile_certificate"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the College Education Department scholarship portal via SSO after college admission",
+      "Upload the class 12 marksheet and income certificate",
+      "Merit list is published; scooty is distributed at the district"
+    ],
+    "hi": [
+      "कॉलेज प्रवेश के बाद SSO से कॉलेज शिक्षा विभाग पोर्टल पर आवेदन करें",
+      "12वीं की अंकतालिका और आय प्रमाण पत्र अपलोड करें",
+      "मेरिट सूची जारी होती है; ज़िले में स्कूटी वितरित होती है"
+    ]
+  },
+  "description": {
+    "en": "Scooty for girl students of Rajasthan who pass class 12 with high marks (merit cut-off by board) and take regular admission in a college; family income limit applies.",
+    "hi": "12वीं में ऊँचे अंक (बोर्ड अनुसार मेरिट कट-ऑफ़) लाकर कॉलेज में नियमित प्रवेश लेने वाली राजस्थान की छात्राओं के लिए स्कूटी; पारिवारिक आय सीमा लागू।"
+  },
+  "apply_url": "https://hte.rajasthan.gov.in",
+  "source_url": "https://hte.rajasthan.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
