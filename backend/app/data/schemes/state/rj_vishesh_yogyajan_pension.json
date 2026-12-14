@@ -1,0 +1,76 @@
+{
+  "id": "rj_vishesh_yogyajan_pension",
+  "name": {
+    "en": "Mukhyamantri Vishesh Yogyajan Samman Pension (Rajasthan)",
+    "hi": "मुख्यमंत्री विशेष योग्यजन सम्मान पेंशन योजना (राजस्थान)"
+  },
+  "aliases": [
+    "vishesh yogyajan",
+    "viklang pension rajasthan",
+    "divyang pension",
+    "विशेष योग्यजन",
+    "दिव्यांग पेंशन"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Social Justice & Empowerment Department, Rajasthan",
+  "category": [
+    "pension",
+    "disability"
+  ],
+  "benefit": {
+    "en": "Monthly pension for persons with disabilities",
+    "hi": "दिव्यांगजनों के लिए मासिक पेंशन"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "has_disability",
+        "op": "is_true"
+      },
+      {
+        "field": "disability_percent",
+        "op": "gte",
+        "value": 40
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 60000
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "disability_certificate",
+    "income_certificate",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the Rajasthan SSO portal (sso.rajasthan.gov.in) or at an e-Mitra kiosk (RajSSP pension module)",
+      "Attach the disability certificate (40% or more)",
+      "Pension is paid by DBT after verification"
+    ],
+    "hi": [
+      "राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) या ई-मित्र केंद्र पर आवेदन करें (RajSSP पेंशन मॉड्यूल)",
+      "दिव्यांगता प्रमाण पत्र (40% या अधिक) लगाएँ",
+      "सत्यापन के बाद पेंशन DBT से मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Pension for Rajasthan residents of any age with 40% or more certified disability (also covers dwarfism, leprosy-cured and transgender persons), within the income limit.",
+    "hi": "40% या अधिक प्रमाणित दिव्यांगता वाले किसी भी आयु के राजस्थान निवासियों के लिए पेंशन (बौनापन, कुष्ठ रोग मुक्त और ट्रांसजेंडर व्यक्ति भी), आय सीमा के भीतर।"
+  },
+  "apply_url": "https://ssp.rajasthan.gov.in",
+  "source_url": "https://www.myscheme.gov.in/schemes/mvyspy",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
