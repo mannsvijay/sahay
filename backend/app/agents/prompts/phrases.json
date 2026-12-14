@@ -1,0 +1,1331 @@
+{
+ "fields": {
+  "age": {
+   "en": "Age",
+   "hi": "आयु",
+   "hinglish": "Umar"
+  },
+  "gender": {
+   "en": "Gender",
+   "hi": "लिंग",
+   "hinglish": "Ling"
+  },
+  "state": {
+   "en": "State",
+   "hi": "राज्य",
+   "hinglish": "Rajya"
+  },
+  "residence": {
+   "en": "Area",
+   "hi": "क्षेत्र",
+   "hinglish": "Kshetra"
+  },
+  "annual_income": {
+   "en": "Annual family income",
+   "hi": "परिवार की सालाना आय",
+   "hinglish": "Parivar ki saalana aay"
+  },
+  "category": {
+   "en": "Category",
+   "hi": "वर्ग",
+   "hinglish": "Varg"
+  },
+  "is_minority": {
+   "en": "Minority community",
+   "hi": "अल्पसंख्यक समुदाय",
+   "hinglish": "Alpsankhyak samuday"
+  },
+  "marital_status": {
+   "en": "Marital status",
+   "hi": "वैवाहिक स्थिति",
+   "hinglish": "Vaivahik sthiti"
+  },
+  "occupation": {
+   "en": "Occupation",
+   "hi": "काम / पेशा",
+   "hinglish": "Kaam"
+  },
+  "land_owned_acres": {
+   "en": "Land owned",
+   "hi": "अपनी ज़मीन",
+   "hinglish": "Apni zameen"
+  },
+  "is_income_tax_payer": {
+   "en": "Pays income tax",
+   "hi": "आयकर देते हैं",
+   "hinglish": "Income tax bharte hain"
+  },
+  "is_govt_employee": {
+   "en": "Government employee",
+   "hi": "सरकारी कर्मचारी",
+   "hinglish": "Sarkari naukri"
+  },
+  "has_bpl_card": {
+   "en": "BPL / ration card",
+   "hi": "बीपीएल / राशन कार्ड",
+   "hinglish": "BPL / ration card"
+  },
+  "has_disability": {
+   "en": "Disability",
+   "hi": "दिव्यांगता",
+   "hinglish": "Divyangta"
+  },
+  "disability_percent": {
+   "en": "Disability percentage",
+   "hi": "दिव्यांगता प्रतिशत",
+   "hinglish": "Divyangta pratishat"
+  },
+  "education_level": {
+   "en": "Education",
+   "hi": "शिक्षा",
+   "hinglish": "Padhai"
+  },
+  "is_student": {
+   "en": "Currently studying",
+   "hi": "अभी पढ़ाई कर रहे हैं",
+   "hinglish": "Abhi padhai kar rahe hain"
+  },
+  "is_pregnant_or_lactating": {
+   "en": "Pregnant or breastfeeding",
+   "hi": "गर्भवती या स्तनपान करा रही हैं",
+   "hinglish": "Garbhvati ya doodh pilati hain"
+  },
+  "num_children": {
+   "en": "Number of children",
+   "hi": "बच्चों की संख्या",
+   "hinglish": "Bachchon ki sankhya"
+  },
+  "has_girl_child_under_10": {
+   "en": "Daughter under 10",
+   "hi": "10 साल से छोटी बेटी",
+   "hinglish": "10 saal se chhoti beti"
+  },
+  "owns_pucca_house": {
+   "en": "Owns a pucca house",
+   "hi": "अपना पक्का घर",
+   "hinglish": "Apna pakka ghar"
+  },
+  "has_bank_account": {
+   "en": "Has a bank account",
+   "hi": "बैंक खाता है",
+   "hinglish": "Bank khata hai"
+  }
+ },
+ "values": {
+  "gender": {
+   "male": {
+    "en": "man",
+    "hi": "पुरुष",
+    "hinglish": "purush"
+   },
+   "female": {
+    "en": "woman",
+    "hi": "महिला",
+    "hinglish": "mahila"
+   },
+   "transgender": {
+    "en": "transgender person",
+    "hi": "ट्रांसजेंडर",
+    "hinglish": "transgender"
+   }
+  },
+  "residence": {
+   "rural": {
+    "en": "rural (village)",
+    "hi": "ग्रामीण (गाँव)",
+    "hinglish": "gaon"
+   },
+   "urban": {
+    "en": "urban (town/city)",
+    "hi": "शहरी",
+    "hinglish": "shahar"
+   }
+  },
+  "category": {
+   "general": {
+    "en": "General",
+    "hi": "सामान्य",
+    "hinglish": "General"
+   },
+   "obc": {
+    "en": "OBC",
+    "hi": "अन्य पिछड़ा वर्ग (OBC)",
+    "hinglish": "OBC"
+   },
+   "sc": {
+    "en": "SC",
+    "hi": "अनुसूचित जाति (SC)",
+    "hinglish": "SC"
+   },
+   "st": {
+    "en": "ST",
+    "hi": "अनुसूचित जनजाति (ST)",
+    "hinglish": "ST"
+   },
+   "ews": {
+    "en": "EWS",
+    "hi": "आर्थिक रूप से कमज़ोर (EWS)",
+    "hinglish": "EWS"
+   }
+  },
+  "marital_status": {
+   "single": {
+    "en": "unmarried",
+    "hi": "अविवाहित",
+    "hinglish": "avivahit"
+   },
+   "married": {
+    "en": "married",
+    "hi": "विवाहित",
+    "hinglish": "shaadishuda"
+   },
+   "widowed": {
+    "en": "widowed",
+    "hi": "विधवा/विधुर",
+    "hinglish": "vidhwa/vidhur"
+   },
+   "divorced": {
+    "en": "divorced",
+    "hi": "तलाकशुदा",
+    "hinglish": "talaakshuda"
+   }
+  },
+  "occupation": {
+   "farmer": {
+    "en": "farmer",
+    "hi": "किसान",
+    "hinglish": "kisan"
+   },
+   "student": {
+    "en": "student",
+    "hi": "छात्र/छात्रा",
+    "hinglish": "student"
+   },
+   "salaried": {
+    "en": "salaried employee",
+    "hi": "नौकरीपेशा",
+    "hinglish": "naukripesha"
+   },
+   "self_employed": {
+    "en": "self-employed / small business",
+    "hi": "स्वरोज़गार / छोटा व्यापार",
+    "hinglish": "apna kaam / dukaan"
+   },
+   "daily_wage": {
+    "en": "daily wage worker",
+    "hi": "दिहाड़ी मज़दूर",
+    "hinglish": "dihadi mazdoor"
+   },
+   "street_vendor": {
+    "en": "street vendor",
+    "hi": "रेहड़ी-पटरी विक्रेता",
+    "hinglish": "rehdi/thela wale"
+   },
+   "artisan": {
+    "en": "artisan / craftsperson",
+    "hi": "कारीगर",
+    "hinglish": "karigar"
+   },
+   "unemployed": {
+    "en": "not working",
+    "hi": "बेरोज़गार",
+    "hinglish": "berozgar"
+   },
+   "homemaker": {
+    "en": "homemaker",
+    "hi": "गृहिणी",
+    "hinglish": "grihini"
+   },
+   "retired": {
+    "en": "retired",
+    "hi": "सेवानिवृत्त",
+    "hinglish": "retired"
+   }
+  },
+  "education_level": {
+   "none": {
+    "en": "no formal schooling",
+    "hi": "कोई स्कूली शिक्षा नहीं",
+    "hinglish": "padhai nahi"
+   },
+   "primary": {
+    "en": "up to class 8",
+    "hi": "कक्षा 8 तक",
+    "hinglish": "8vi tak"
+   },
+   "secondary": {
+    "en": "class 10 pass",
+    "hi": "10वीं पास",
+    "hinglish": "10vi pass"
+   },
+   "higher_secondary": {
+    "en": "class 12 pass",
+    "hi": "12वीं पास",
+    "hinglish": "12vi pass"
+   },
+   "graduate": {
+    "en": "graduate",
+    "hi": "स्नातक",
+    "hinglish": "graduate"
+   },
+   "postgraduate": {
+    "en": "postgraduate",
+    "hi": "स्नातकोत्तर",
+    "hinglish": "post graduate"
+   }
+  }
+ },
+ "facts": {
+  "age": {
+   "en": "you are {v} years old",
+   "hi": "आपकी आयु {v} वर्ष है",
+   "hinglish": "aapki umar {v} saal hai"
+  },
+  "annual_income": {
+   "en": "your family income is {v} a year",
+   "hi": "आपके परिवार की सालाना आय {v} है",
+   "hinglish": "aapke parivar ki saalana aay {v} hai"
+  },
+  "land_owned_acres": {
+   "en": "you own {v} acres of land",
+   "hi": "आपके पास {v} एकड़ ज़मीन है",
+   "hinglish": "aapke paas {v} acre zameen hai"
+  },
+  "disability_percent": {
+   "en": "your disability is {v}%",
+   "hi": "आपकी दिव्यांगता {v}% है",
+   "hinglish": "aapki divyangta {v}% hai"
+  },
+  "num_children": {
+   "en": "you have {v} children",
+   "hi": "आपके {v} बच्चे हैं",
+   "hinglish": "aapke {v} bachche hain"
+  },
+  "gender": {
+   "en": "you are a {v}",
+   "hi": "आप {v} हैं",
+   "hinglish": "aap {v} hain"
+  },
+  "residence": {
+   "en": "you live in a {v} area",
+   "hi": "आप {v} क्षेत्र में रहते हैं",
+   "hinglish": "aap {v} mein rehte hain"
+  },
+  "state": {
+   "en": "you live in {v}",
+   "hi": "आप {v} में रहते हैं",
+   "hinglish": "aap {v} mein rehte hain"
+  },
+  "category": {
+   "en": "you belong to the {v} category",
+   "hi": "आप {v} वर्ग से हैं",
+   "hinglish": "aap {v} varg se hain"
+  },
+  "marital_status": {
+   "en": "you are {v}",
+   "hi": "आप {v} हैं",
+   "hinglish": "aap {v} hain"
+  },
+  "occupation": {
+   "en": "you are a {v}",
+   "hi": "आप {v} हैं",
+   "hinglish": "aap {v} hain"
+  },
+  "education_level": {
+   "en": "your education is {v}",
+   "hi": "आपकी शिक्षा {v} है",
+   "hinglish": "aapki padhai {v} hai"
+  }
+ },
+ "bool_facts": {
+  "is_minority": {
+   "true": {
+    "en": "you belong to a minority community",
+    "hi": "आप अल्पसंख्यक समुदाय से हैं",
+    "hinglish": "aap alpsankhyak samuday se hain"
+   },
+   "false": {
+    "en": "you are not from a minority community",
+    "hi": "आप अल्पसंख्यक समुदाय से नहीं हैं",
+    "hinglish": "aap alpsankhyak samuday se nahi hain"
+   }
+  },
+  "is_income_tax_payer": {
+   "true": {
+    "en": "you pay income tax",
+    "hi": "आप आयकर देते हैं",
+    "hinglish": "aap income tax bharte hain"
+   },
+   "false": {
+    "en": "you do not pay income tax",
+    "hi": "आप आयकर नहीं देते",
+    "hinglish": "aap income tax nahi bharte"
+   }
+  },
+  "is_govt_employee": {
+   "true": {
+    "en": "you are a government employee",
+    "hi": "आप सरकारी कर्मचारी हैं",
+    "hinglish": "aap sarkari karmchari hain"
+   },
+   "false": {
+    "en": "you are not a government employee",
+    "hi": "आप सरकारी कर्मचारी नहीं हैं",
+    "hinglish": "aap sarkari karmchari nahi hain"
+   }
+  },
+  "has_bpl_card": {
+   "true": {
+    "en": "you have a BPL/ration card",
+    "hi": "आपके पास बीपीएल/राशन कार्ड है",
+    "hinglish": "aapke paas BPL/ration card hai"
+   },
+   "false": {
+    "en": "you do not have a BPL/ration card",
+    "hi": "आपके पास बीपीएल/राशन कार्ड नहीं है",
+    "hinglish": "aapke paas BPL/ration card nahi hai"
+   }
+  },
+  "has_disability": {
+   "true": {
+    "en": "you have a disability",
+    "hi": "आप दिव्यांग हैं",
+    "hinglish": "aap divyang hain"
+   },
+   "false": {
+    "en": "you do not have a disability",
+    "hi": "आप दिव्यांग नहीं हैं",
+    "hinglish": "aap divyang nahi hain"
+   }
+  },
+  "is_student": {
+   "true": {
+    "en": "you are studying",
+    "hi": "आप पढ़ाई कर रहे हैं",
+    "hinglish": "aap padhai kar rahe hain"
+   },
+   "false": {
+    "en": "you are not in full-time study",
+    "hi": "आप पूर्णकालिक पढ़ाई नहीं कर रहे",
+    "hinglish": "aap full-time padhai nahi kar rahe"
+   }
+  },
+  "is_pregnant_or_lactating": {
+   "true": {
+    "en": "you are pregnant or breastfeeding",
+    "hi": "आप गर्भवती हैं या स्तनपान करा रही हैं",
+    "hinglish": "aap garbhvati hain ya doodh pila rahi hain"
+   },
+   "false": {
+    "en": "you are not pregnant or breastfeeding",
+    "hi": "आप गर्भवती या धात्री नहीं हैं",
+    "hinglish": "aap garbhvati nahi hain"
+   }
+  },
+  "has_girl_child_under_10": {
+   "true": {
+    "en": "you have a daughter under 10",
+    "hi": "आपकी 10 साल से छोटी बेटी है",
+    "hinglish": "aapki 10 saal se chhoti beti hai"
+   },
+   "false": {
+    "en": "you do not have a daughter under 10",
+    "hi": "आपकी 10 साल से छोटी बेटी नहीं है",
+    "hinglish": "aapki 10 saal se chhoti beti nahi hai"
+   }
+  },
+  "owns_pucca_house": {
+   "true": {
+    "en": "you own a pucca house",
+    "hi": "आपका अपना पक्का घर है",
+    "hinglish": "aapka apna pakka ghar hai"
+   },
+   "false": {
+    "en": "you do not own a pucca house",
+    "hi": "आपका अपना पक्का घर नहीं है",
+    "hinglish": "aapka apna pakka ghar nahi hai"
+   }
+  },
+  "has_bank_account": {
+   "true": {
+    "en": "you have a bank account",
+    "hi": "आपका बैंक खाता है",
+    "hinglish": "aapka bank khata hai"
+   },
+   "false": {
+    "en": "you do not have a bank account yet",
+    "hi": "आपका अभी बैंक खाता नहीं है",
+    "hinglish": "aapka abhi bank khata nahi hai"
+   }
+  }
+ },
+ "req_ops": {
+  "eq": {
+   "en": "{label} must be {v}",
+   "hi": "{label} {v} होना चाहिए",
+   "hinglish": "{label} {v} hona chahiye"
+  },
+  "neq": {
+   "en": "{label} must not be {v}",
+   "hi": "{label} {v} नहीं होना चाहिए",
+   "hinglish": "{label} {v} nahi hona chahiye"
+  },
+  "in": {
+   "en": "{label} must be one of: {v}",
+   "hi": "{label} इनमें से एक होना चाहिए: {v}",
+   "hinglish": "{label} inmein se ek hona chahiye: {v}"
+  },
+  "not_in": {
+   "en": "{label} must not be: {v}",
+   "hi": "{label} इनमें से नहीं होना चाहिए: {v}",
+   "hinglish": "{label} inmein se nahi hona chahiye: {v}"
+  },
+  "gt": {
+   "en": "{label} must be more than {v}",
+   "hi": "{label} {v} से अधिक होनी चाहिए",
+   "hinglish": "{label} {v} se zyada honi chahiye"
+  },
+  "gte": {
+   "en": "{label} must be at least {v}",
+   "hi": "{label} कम से कम {v} होनी चाहिए",
+   "hinglish": "{label} kam se kam {v} honi chahiye"
+  },
+  "lt": {
+   "en": "{label} must be less than {v}",
+   "hi": "{label} {v} से कम होनी चाहिए",
+   "hinglish": "{label} {v} se kam honi chahiye"
+  },
+  "lte": {
+   "en": "{label} must be at most {v}",
+   "hi": "{label} अधिकतम {v} होनी चाहिए",
+   "hinglish": "{label} zyada se zyada {v} honi chahiye"
+  }
+ },
+ "req_bool": {
+  "is_minority": {
+   "true": {
+    "en": "Must belong to a notified minority community",
+    "hi": "अधिसूचित अल्पसंख्यक समुदाय से होना चाहिए",
+    "hinglish": "Alpsankhyak samuday se hona chahiye"
+   },
+   "false": {
+    "en": "Must not be from a minority community",
+    "hi": "अल्पसंख्यक समुदाय से नहीं होना चाहिए",
+    "hinglish": "Alpsankhyak samuday se nahi hona chahiye"
+   }
+  },
+  "is_income_tax_payer": {
+   "true": {
+    "en": "Must be an income tax payer",
+    "hi": "आयकरदाता होना चाहिए",
+    "hinglish": "Income tax payer hona chahiye"
+   },
+   "false": {
+    "en": "Must not pay income tax",
+    "hi": "आयकरदाता नहीं होना चाहिए",
+    "hinglish": "Income tax nahi bharna chahiye"
+   }
+  },
+  "is_govt_employee": {
+   "true": {
+    "en": "Must be a government employee",
+    "hi": "सरकारी कर्मचारी होना चाहिए",
+    "hinglish": "Sarkari karmchari hona chahiye"
+   },
+   "false": {
+    "en": "Must not be a government employee",
+    "hi": "सरकारी कर्मचारी नहीं होना चाहिए",
+    "hinglish": "Sarkari karmchari nahi hona chahiye"
+   }
+  },
+  "has_bpl_card": {
+   "true": {
+    "en": "Must have a BPL/ration card (be from a poor household)",
+    "hi": "बीपीएल/राशन कार्ड होना चाहिए (गरीब परिवार)",
+    "hinglish": "BPL/ration card hona chahiye"
+   },
+   "false": {
+    "en": "Must not have a BPL card",
+    "hi": "बीपीएल कार्ड नहीं होना चाहिए",
+    "hinglish": "BPL card nahi hona chahiye"
+   }
+  },
+  "has_disability": {
+   "true": {
+    "en": "Must have a certified disability",
+    "hi": "प्रमाणित दिव्यांगता होनी चाहिए",
+    "hinglish": "Pramanit divyangta honi chahiye"
+   },
+   "false": {
+    "en": "Must not have a disability",
+    "hi": "दिव्यांगता नहीं होनी चाहिए",
+    "hinglish": "Divyangta nahi honi chahiye"
+   }
+  },
+  "is_student": {
+   "true": {
+    "en": "Must be currently studying",
+    "hi": "अभी पढ़ाई कर रहे होने चाहिए",
+    "hinglish": "Abhi padhai kar rahe hone chahiye"
+   },
+   "false": {
+    "en": "Must not be in full-time education",
+    "hi": "पूर्णकालिक पढ़ाई में नहीं होने चाहिए",
+    "hinglish": "Full-time padhai mein nahi hone chahiye"
+   }
+  },
+  "is_pregnant_or_lactating": {
+   "true": {
+    "en": "Must be pregnant or breastfeeding",
+    "hi": "गर्भवती या स्तनपान कराने वाली होनी चाहिए",
+    "hinglish": "Garbhvati ya doodh pilane wali honi chahiye"
+   },
+   "false": {
+    "en": "Must not be pregnant",
+    "hi": "गर्भवती नहीं होनी चाहिए",
+    "hinglish": "Garbhvati nahi honi chahiye"
+   }
+  },
+  "has_girl_child_under_10": {
+   "true": {
+    "en": "Must have a daughter below 10 years",
+    "hi": "10 साल से छोटी बेटी होनी चाहिए",
+    "hinglish": "10 saal se chhoti beti honi chahiye"
+   },
+   "false": {
+    "en": "Must not have a daughter under 10",
+    "hi": "10 साल से छोटी बेटी नहीं होनी चाहिए",
+    "hinglish": "10 saal se chhoti beti nahi honi chahiye"
+   }
+  },
+  "owns_pucca_house": {
+   "true": {
+    "en": "Must own a house with a suitable roof",
+    "hi": "उपयुक्त छत वाला अपना घर होना चाहिए",
+    "hinglish": "Apna ghar (achhi chhat ke saath) hona chahiye"
+   },
+   "false": {
+    "en": "Must not already own a pucca house",
+    "hi": "पहले से पक्का घर नहीं होना चाहिए",
+    "hinglish": "Pehle se pakka ghar nahi hona chahiye"
+   }
+  },
+  "has_bank_account": {
+   "true": {
+    "en": "Must have a bank account",
+    "hi": "बैंक खाता होना चाहिए",
+    "hinglish": "Bank khata hona chahiye"
+   },
+   "false": {
+    "en": "Must not already have a bank account",
+    "hi": "पहले से बैंक खाता नहीं होना चाहिए",
+    "hinglish": "Pehle se bank khata nahi hona chahiye"
+   }
+  }
+ },
+ "any_group": {
+  "en": "At least one of these must be true: {v}",
+  "hi": "इनमें से कम से कम एक सही होना चाहिए: {v}",
+  "hinglish": "Inmein se kam se kam ek sahi hona chahiye: {v}"
+ },
+ "or": {
+  "en": " OR ",
+  "hi": " या ",
+  "hinglish": " ya "
+ },
+ "and": {
+  "en": " and ",
+  "hi": " और ",
+  "hinglish": " aur "
+ },
+ "questions": {
+  "state": {
+   "en": "Which state do you live in?",
+   "hi": "आप किस राज्य में रहते हैं?",
+   "hinglish": "Aap kis rajya mein rehte hain?",
+   "chips": [
+    [
+     "RJ",
+     "Rajasthan",
+     "राजस्थान",
+     "Rajasthan"
+    ],
+    [
+     "UP",
+     "Uttar Pradesh",
+     "उत्तर प्रदेश",
+     "Uttar Pradesh"
+    ],
+    [
+     "MP",
+     "Madhya Pradesh",
+     "मध्य प्रदेश",
+     "Madhya Pradesh"
+    ],
+    [
+     "HR",
+     "Haryana",
+     "हरियाणा",
+     "Haryana"
+    ],
+    [
+     "GJ",
+     "Gujarat",
+     "गुजरात",
+     "Gujarat"
+    ]
+   ]
+  },
+  "age": {
+   "en": "How old are you?",
+   "hi": "आपकी उम्र कितनी है?",
+   "hinglish": "Aapki umar kitni hai?",
+   "chips": []
+  },
+  "annual_income": {
+   "en": "What is your family's total income in a year? (for example: 80,000 or 1.5 lakh)",
+   "hi": "आपके परिवार की कुल सालाना आय कितनी है? (जैसे: 80,000 या 1.5 लाख)",
+   "hinglish": "Aapke parivar ki saal bhar ki kul kamai kitni hai? (jaise: 80 hazar ya 1.5 lakh)",
+   "chips": []
+  },
+  "occupation": {
+   "en": "What work do you do?",
+   "hi": "आप क्या काम करते हैं?",
+   "hinglish": "Aap kya kaam karte hain?",
+   "chips": [
+    [
+     "farmer",
+     "Farmer",
+     "किसान",
+     "Kisan"
+    ],
+    [
+     "daily_wage",
+     "Daily wage",
+     "मज़दूरी",
+     "Mazdoori"
+    ],
+    [
+     "student",
+     "Student",
+     "छात्र",
+     "Student"
+    ],
+    [
+     "homemaker",
+     "Homemaker",
+     "गृहिणी",
+     "Grihini"
+    ],
+    [
+     "self_employed",
+     "Own business",
+     "अपना काम",
+     "Apna kaam"
+    ],
+    [
+     "street_vendor",
+     "Street vendor",
+     "रेहड़ी/ठेला",
+     "Rehdi/Thela"
+    ],
+    [
+     "artisan",
+     "Artisan",
+     "कारीगर",
+     "Karigar"
+    ],
+    [
+     "salaried",
+     "Salaried job",
+     "नौकरी",
+     "Naukri"
+    ],
+    [
+     "unemployed",
+     "No work",
+     "बेरोज़गार",
+     "Berozgar"
+    ],
+    [
+     "retired",
+     "Retired",
+     "सेवानिवृत्त",
+     "Retired"
+    ]
+   ]
+  },
+  "residence": {
+   "en": "Do you live in a village or a town/city?",
+   "hi": "आप गाँव में रहते हैं या शहर में?",
+   "hinglish": "Aap gaon mein rehte hain ya shahar mein?",
+   "chips": [
+    [
+     "rural",
+     "Village",
+     "गाँव",
+     "Gaon"
+    ],
+    [
+     "urban",
+     "Town / City",
+     "शहर",
+     "Shahar"
+    ]
+   ]
+  },
+  "gender": {
+   "en": "Are you a woman or a man?",
+   "hi": "आप महिला हैं या पुरुष?",
+   "hinglish": "Aap mahila hain ya purush?",
+   "chips": [
+    [
+     "female",
+     "Woman",
+     "महिला",
+     "Mahila"
+    ],
+    [
+     "male",
+     "Man",
+     "पुरुष",
+     "Purush"
+    ],
+    [
+     "transgender",
+     "Transgender",
+     "ट्रांसजेंडर",
+     "Transgender"
+    ]
+   ]
+  },
+  "category": {
+   "en": "Which category do you belong to?",
+   "hi": "आप किस वर्ग से हैं?",
+   "hinglish": "Aap kis varg se hain?",
+   "chips": [
+    [
+     "general",
+     "General",
+     "सामान्य",
+     "General"
+    ],
+    [
+     "obc",
+     "OBC",
+     "OBC",
+     "OBC"
+    ],
+    [
+     "sc",
+     "SC",
+     "SC",
+     "SC"
+    ],
+    [
+     "st",
+     "ST",
+     "ST",
+     "ST"
+    ],
+    [
+     "ews",
+     "EWS",
+     "EWS",
+     "EWS"
+    ]
+   ]
+  },
+  "is_minority": {
+   "en": "Do you belong to a minority community (Muslim, Christian, Sikh, Buddhist, Jain or Parsi)?",
+   "hi": "क्या आप अल्पसंख्यक समुदाय (मुस्लिम, ईसाई, सिख, बौद्ध, जैन या पारसी) से हैं?",
+   "hinglish": "Kya aap alpsankhyak samuday (Muslim, Christian, Sikh, Buddhist, Jain ya Parsi) se hain?",
+   "chips": "yesno"
+  },
+  "marital_status": {
+   "en": "What is your marital status?",
+   "hi": "आपकी वैवाहिक स्थिति क्या है?",
+   "hinglish": "Aap shaadishuda hain?",
+   "chips": [
+    [
+     "married",
+     "Married",
+     "विवाहित",
+     "Shaadishuda"
+    ],
+    [
+     "single",
+     "Unmarried",
+     "अविवाहित",
+     "Avivahit"
+    ],
+    [
+     "widowed",
+     "Widowed",
+     "विधवा/विधुर",
+     "Vidhwa/Vidhur"
+    ],
+    [
+     "divorced",
+     "Divorced",
+     "तलाकशुदा",
+     "Talaakshuda"
+    ]
+   ]
+  },
+  "land_owned_acres": {
+   "en": "How much land do you own? (acre, bigha or hectare)",
+   "hi": "आपके पास कितनी ज़मीन है? (एकड़, बीघा या हेक्टेयर)",
+   "hinglish": "Aapke paas kitni zameen hai? (acre, bigha ya hectare)",
+   "chips": [
+    [
+     "0",
+     "No land",
+     "ज़मीन नहीं",
+     "Zameen nahi"
+    ]
+   ]
+  },
+  "is_income_tax_payer": {
+   "en": "Does anyone in your family pay income tax?",
+   "hi": "क्या आपके परिवार में कोई आयकर देता है?",
+   "hinglish": "Kya aapke parivar mein koi income tax bharta hai?",
+   "chips": "yesno"
+  },
+  "is_govt_employee": {
+   "en": "Is anyone in your family a government employee?",
+   "hi": "क्या आपके परिवार में कोई सरकारी कर्मचारी है?",
+   "hinglish": "Kya aapke parivar mein koi sarkari naukri mein hai?",
+   "chips": "yesno"
+  },
+  "has_bpl_card": {
+   "en": "Do you have a BPL or ration card?",
+   "hi": "क्या आपके पास बीपीएल या राशन कार्ड है?",
+   "hinglish": "Kya aapke paas BPL ya ration card hai?",
+   "chips": "yesno"
+  },
+  "has_disability": {
+   "en": "Do you have any disability?",
+   "hi": "क्या आपको कोई दिव्यांगता है?",
+   "hinglish": "Kya aapko koi divyangta (viklangta) hai?",
+   "chips": "yesno"
+  },
+  "disability_percent": {
+   "en": "What percentage of disability is written on your certificate?",
+   "hi": "आपके प्रमाण पत्र पर कितने प्रतिशत दिव्यांगता लिखी है?",
+   "hinglish": "Aapke certificate par kitne percent divyangta likhi hai?",
+   "chips": []
+  },
+  "education_level": {
+   "en": "How far have you studied?",
+   "hi": "आपने कहाँ तक पढ़ाई की है?",
+   "hinglish": "Aapne kahan tak padhai ki hai?",
+   "chips": [
+    [
+     "none",
+     "No schooling",
+     "पढ़ाई नहीं",
+     "Padhai nahi"
+    ],
+    [
+     "primary",
+     "Up to class 8",
+     "8वीं तक",
+     "8vi tak"
+    ],
+    [
+     "secondary",
+     "10th pass",
+     "10वीं पास",
+     "10vi pass"
+    ],
+    [
+     "higher_secondary",
+     "12th pass",
+     "12वीं पास",
+     "12vi pass"
+    ],
+    [
+     "graduate",
+     "Graduate",
+     "स्नातक",
+     "Graduate"
+    ],
+    [
+     "postgraduate",
+     "Postgraduate",
+     "स्नातकोत्तर",
+     "Post graduate"
+    ]
+   ]
+  },
+  "is_student": {
+   "en": "Are you studying right now?",
+   "hi": "क्या आप अभी पढ़ाई कर रहे हैं?",
+   "hinglish": "Kya aap abhi padhai kar rahe hain?",
+   "chips": "yesno"
+  },
+  "is_pregnant_or_lactating": {
+   "en": "Are you pregnant or breastfeeding a baby?",
+   "hi": "क्या आप गर्भवती हैं या शिशु को दूध पिलाती हैं?",
+   "hinglish": "Kya aap garbhvati hain ya bachche ko doodh pilati hain?",
+   "chips": "yesno"
+  },
+  "num_children": {
+   "en": "How many children do you have?",
+   "hi": "आपके कितने बच्चे हैं?",
+   "hinglish": "Aapke kitne bachche hain?",
+   "chips": [
+    [
+     "0",
+     "None",
+     "कोई नहीं",
+     "Koi nahi"
+    ],
+    [
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "2",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "3",
+     "3 or more",
+     "3 या अधिक",
+     "3 ya zyada"
+    ]
+   ]
+  },
+  "has_girl_child_under_10": {
+   "en": "Do you have a daughter younger than 10 years?",
+   "hi": "क्या आपकी 10 साल से छोटी बेटी है?",
+   "hinglish": "Kya aapki 10 saal se chhoti beti hai?",
+   "chips": "yesno"
+  },
+  "owns_pucca_house": {
+   "en": "Do you own a pucca (brick/concrete) house?",
+   "hi": "क्या आपका अपना पक्का घर है?",
+   "hinglish": "Kya aapka apna pakka ghar hai?",
+   "chips": "yesno"
+  },
+  "has_bank_account": {
+   "en": "Do you have a bank account?",
+   "hi": "क्या आपका बैंक खाता है?",
+   "hinglish": "Kya aapka bank khata hai?",
+   "chips": "yesno"
+  }
+ },
+ "yesno": [
+  [
+   "yes",
+   "Yes",
+   "हाँ",
+   "Haan"
+  ],
+  [
+   "no",
+   "No",
+   "नहीं",
+   "Nahi"
+  ]
+ ],
+ "replies": {
+  "greeting": {
+   "en": "Namaste! I am Sahay. Tell me a little about yourself — your age, work, state and family income — and I will find government schemes you can get. For example: \"I am a 45-year-old farmer in Rajasthan with 5 bigha of land.\"",
+   "hi": "नमस्ते! मैं सहाय हूँ। अपने बारे में थोड़ा बताइए — उम्र, काम, राज्य और परिवार की आय — और मैं आपके लिए सरकारी योजनाएँ ढूँढूँगा। जैसे: \"मैं राजस्थान का 45 साल का किसान हूँ, मेरे पास 5 बीघा ज़मीन है।\"",
+   "hinglish": "Namaste! Main Sahay hoon. Apne baare mein thoda bataiye — umar, kaam, rajya aur parivar ki kamai — aur main aapke liye sarkari yojanayein dhoondhunga. Jaise: \"Main Rajasthan ka 45 saal ka kisan hoon, 5 bigha zameen hai.\""
+  },
+  "out_of_scope": {
+   "en": "Sorry, I can only help with government schemes — which ones you can get, the documents needed and how to apply. Tell me about yourself to begin.",
+   "hi": "माफ़ कीजिए, मैं सिर्फ़ सरकारी योजनाओं में मदद कर सकता हूँ — कौन-सी योजना मिल सकती है, कौन-से कागज़ चाहिए और आवेदन कैसे करें। शुरू करने के लिए अपने बारे में बताइए।",
+   "hinglish": "Maaf kijiye, main sirf sarkari yojanaon mein madad kar sakta hoon — kaunsi yojana mil sakti hai, kaunse kagaz chahiye aur apply kaise karein. Shuru karne ke liye apne baare mein bataiye."
+  },
+  "results_intro": {
+   "en": "Good news! You can get {n} schemes.",
+   "hi": "अच्छी ख़बर! आपको {n} योजनाएँ मिल सकती हैं।",
+   "hinglish": "Achhi khabar! Aapko {n} yojanayein mil sakti hain."
+  },
+  "results_intro_one": {
+   "en": "Good news! You can get 1 scheme.",
+   "hi": "अच्छी ख़बर! आपको 1 योजना मिल सकती है।",
+   "hinglish": "Achhi khabar! Aapko 1 yojana mil sakti hai."
+  },
+  "results_top": {
+   "en": "The biggest ones: {v}.",
+   "hi": "सबसे बड़ी: {v}।",
+   "hinglish": "Sabse badi: {v}."
+  },
+  "results_none": {
+   "en": "Based on what you told me, I could not find a scheme you fully qualify for yet.",
+   "hi": "आपकी दी गई जानकारी के अनुसार अभी कोई योजना पूरी तरह नहीं मिली।",
+   "hinglish": "Aapki jaankari ke hisaab se abhi koi yojana poori tarah nahi mili."
+  },
+  "almost_line": {
+   "en": "{n} more are almost a match — see what is missing below.",
+   "hi": "{n} और योजनाएँ लगभग मिलती हैं — नीचे देखें क्या कमी है।",
+   "hinglish": "{n} aur yojanayein lagbhag milti hain — neeche dekhein kya kami hai."
+  },
+  "unknown_line": {
+   "en": "I can check {n} more if you answer a few questions.",
+   "hi": "कुछ सवालों के जवाब दें तो मैं {n} और योजनाएँ जाँच सकता हूँ।",
+   "hinglish": "Kuch sawaalon ke jawab dein to main {n} aur yojanayein check kar sakta hoon."
+  },
+  "cards_hint": {
+   "en": "Tap a card to see why you qualify, the documents and how to apply.",
+   "hi": "किसी कार्ड पर टैप करें — पात्रता का कारण, कागज़ और आवेदन का तरीका देखें।",
+   "hinglish": "Card par tap karein — kyun milegi, kaunse kagaz aur kaise apply karein."
+  },
+  "followup_more": {
+   "en": "To check more schemes: {q}",
+   "hi": "और योजनाएँ जाँचने के लिए: {q}",
+   "hinglish": "Aur yojanayein check karne ke liye: {q}"
+  },
+  "followup_ack": {
+   "en": "Thank you.",
+   "hi": "धन्यवाद।",
+   "hinglish": "Dhanyavaad."
+  },
+  "checklist_intro": {
+   "en": "Here is one combined list of documents for all {n} schemes. Collect these once:",
+   "hi": "सभी {n} योजनाओं के लिए कागज़ों की एक ही सूची। इन्हें एक बार में इकट्ठा करें:",
+   "hinglish": "Sabhi {n} yojanaon ke liye kagzon ki ek hi list. Inhe ek baar mein ikattha karein:"
+  },
+  "checklist_empty": {
+   "en": "I don't have your schemes yet. Tell me about yourself first, then I can make the document list.",
+   "hi": "अभी मेरे पास आपकी योजनाएँ नहीं हैं। पहले अपने बारे में बताइए, फिर मैं कागज़ों की सूची बना दूँगा।",
+   "hinglish": "Abhi mere paas aapki yojanayein nahi hain. Pehle apne baare mein bataiye, phir main kagzon ki list bana dunga."
+  },
+  "qa_not_found": {
+   "en": "I don't have this information, please check the official link.",
+   "hi": "मेरे पास यह जानकारी नहीं है, कृपया आधिकारिक लिंक देखें।",
+   "hinglish": "Mere paas yeh jaankari nahi hai, kripya official link dekhein."
+  },
+  "qa_unknown_scheme": {
+   "en": "I don't have any information about \"{v}\" in my verified scheme list, so I can't say anything about it. Please check myscheme.gov.in or the concerned department's official website.",
+   "hi": "मेरी सत्यापित योजना सूची में \"{v}\" के बारे में कोई जानकारी नहीं है, इसलिए मैं इसके बारे में कुछ नहीं कह सकता। कृपया myscheme.gov.in या संबंधित विभाग की आधिकारिक वेबसाइट देखें।",
+   "hinglish": "Meri verified list mein \"{v}\" ke baare mein koi jaankari nahi hai, isliye main iske baare mein kuch nahi keh sakta. Kripya myscheme.gov.in ya sambandhit vibhag ki official website dekhein."
+  },
+  "qa_which_scheme": {
+   "en": "Which scheme do you want to know about? Tell me its name, for example \"PM-KISAN documents\".",
+   "hi": "आप किस योजना के बारे में जानना चाहते हैं? नाम बताइए, जैसे \"पीएम किसान के कागज़\"।",
+   "hinglish": "Aap kis yojana ke baare mein jaanna chahte hain? Naam bataiye, jaise \"PM Kisan ke kagaz\"."
+  },
+  "qa_label_benefit": {
+   "en": "Benefit",
+   "hi": "लाभ",
+   "hinglish": "Laabh"
+  },
+  "qa_label_docs": {
+   "en": "Documents needed",
+   "hi": "ज़रूरी कागज़",
+   "hinglish": "Zaroori kagaz"
+  },
+  "qa_label_steps": {
+   "en": "How to apply",
+   "hi": "आवेदन कैसे करें",
+   "hinglish": "Apply kaise karein"
+  },
+  "qa_label_who": {
+   "en": "Who can apply",
+   "hi": "कौन आवेदन कर सकता है",
+   "hinglish": "Kaun apply kar sakta hai"
+  },
+  "qa_label_link": {
+   "en": "Official link",
+   "hi": "आधिकारिक लिंक",
+   "hinglish": "Official link"
+  },
+  "profile_confirm": {
+   "en": "Did I understand correctly?",
+   "hi": "क्या मैंने सही समझा?",
+   "hinglish": "Kya maine sahi samjha?"
+  },
+  "land_note": {
+   "en": "I counted {raw} as about {acres} acres (using the {state} bigha size). Please confirm with your Jamabandi / Khatauni.",
+   "hi": "मैंने {raw} को लगभग {acres} एकड़ माना ({state} के बीघा के हिसाब से)। कृपया अपनी जमाबंदी / खतौनी से पुष्टि करें।",
+   "hinglish": "Maine {raw} ko lagbhag {acres} acre maana ({state} ke bigha ke hisaab se). Kripya apni jamabandi / khatauni se confirm karein."
+  },
+  "ask_prefix": {
+   "en": "",
+   "hi": "",
+   "hinglish": ""
+  },
+  "safe_fallback": {
+   "en": "Here are the schemes that match your details, taken directly from the official scheme records.",
+   "hi": "आपकी जानकारी से मेल खाने वाली योजनाएँ, सीधे आधिकारिक रिकॉर्ड से।",
+   "hinglish": "Aapki jaankari se milti yojanayein, seedhe official record se."
+  },
+  "error": {
+   "en": "Sorry, something went wrong. Please try again.",
+   "hi": "माफ़ कीजिए, कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।",
+   "hinglish": "Maaf kijiye, kuch gadbad ho gayi. Kripya dobara koshish karein."
+  }
+ },
+ "disclaimer": {
+  "en": "Sahay is not an official government service. Always confirm details on the official website before applying.",
+  "hi": "सहाय कोई सरकारी सेवा नहीं है। आवेदन से पहले आधिकारिक वेबसाइट पर जानकारी ज़रूर जाँचें।",
+  "hinglish": "Sahay koi sarkari seva nahi hai. Apply karne se pehle official website par jaankari zaroor check karein."
+ },
+ "other_person": {
+  "en": [
+   [
+    "\\bYou qualify\\b",
+    "They qualify"
+   ],
+   [
+    "\\byou are\\b",
+    "they are"
+   ],
+   [
+    "\\bYou are\\b",
+    "They are"
+   ],
+   [
+    "\\byour\\b",
+    "their"
+   ],
+   [
+    "\\bYour\\b",
+    "Their"
+   ],
+   [
+    "\\byou live\\b",
+    "they live"
+   ],
+   [
+    "\\byou have\\b",
+    "they have"
+   ],
+   [
+    "\\bYou can\\b",
+    "They can"
+   ],
+   [
+    "\\byou can\\b",
+    "they can"
+   ],
+   [
+    "\\byou do not\\b",
+    "they do not"
+   ],
+   [
+    "\\byou own\\b",
+    "they own"
+   ],
+   [
+    "\\byou pay\\b",
+    "they pay"
+   ],
+   [
+    "\\byou belong\\b",
+    "they belong"
+   ],
+   [
+    "\\byou qualify\\b",
+    "they qualify"
+   ],
+   [
+    "\\bdo you\\b",
+    "do they"
+   ],
+   [
+    "\\bDo you\\b",
+    "Do they"
+   ],
+   [
+    "\\bAre you\\b",
+    "Are they"
+   ],
+   [
+    "\\bare you\\b",
+    "are they"
+   ],
+   [
+    "\\bHow old are you\\b",
+    "How old are they"
+   ],
+   [
+    "\\byou\\b",
+    "they"
+   ]
+  ],
+  "hi": [
+   [
+    "आप पात्र हैं",
+    "वे पात्र हैं"
+   ],
+   [
+    "आपकी",
+    "उनकी"
+   ],
+   [
+    "आपके",
+    "उनके"
+   ],
+   [
+    "आपका",
+    "उनका"
+   ],
+   [
+    "आपको",
+    "उन्हें"
+   ],
+   [
+    "आप",
+    "वे"
+   ]
+  ],
+  "hinglish": [
+   [
+    "\\bAap paatr hain\\b",
+    "Woh paatr hain"
+   ],
+   [
+    "\\baapki\\b",
+    "unki"
+   ],
+   [
+    "\\baapke\\b",
+    "unke"
+   ],
+   [
+    "\\baapka\\b",
+    "unka"
+   ],
+   [
+    "\\baapko\\b",
+    "unhe"
+   ],
+   [
+    "\\bAapki\\b",
+    "Unki"
+   ],
+   [
+    "\\bAapke\\b",
+    "Unke"
+   ],
+   [
+    "\\bAapka\\b",
+    "Unka"
+   ],
+   [
+    "\\bAapko\\b",
+    "Unhe"
+   ],
+   [
+    "\\baap\\b",
+    "woh"
+   ],
+   [
+    "\\bAap\\b",
+    "Woh"
+   ]
+  ]
+ }
+}
