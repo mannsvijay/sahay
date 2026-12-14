@@ -1,0 +1,85 @@
+{
+  "id": "e_shram",
+  "name": {
+    "en": "e-Shram Card",
+    "hi": "ई-श्रम कार्ड"
+  },
+  "aliases": [
+    "eshram",
+    "e shram",
+    "shram card",
+    "श्रम कार्ड",
+    "labour card"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Labour & Employment",
+  "category": [
+    "labour"
+  ],
+  "benefit": {
+    "en": "Free registration as an unorganised worker with a Universal Account Number to access social security schemes",
+    "hi": "असंगठित श्रमिक के रूप में मुफ़्त पंजीकरण और सामाजिक सुरक्षा योजनाओं के लिए यूनिवर्सल अकाउंट नंबर"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 16
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 59
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "farmer",
+          "daily_wage",
+          "street_vendor",
+          "artisan",
+          "self_employed"
+        ]
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Self-register on eshram.gov.in with Aadhaar-linked mobile, or visit a CSC",
+      "Fill occupation and bank details",
+      "Download your e-Shram card"
+    ],
+    "hi": [
+      "आधार से जुड़े मोबाइल से eshram.gov.in पर पंजीकरण करें या CSC जाएँ",
+      "व्यवसाय और बैंक विवरण भरें",
+      "ई-श्रम कार्ड डाउनलोड करें"
+    ]
+  },
+  "description": {
+    "en": "National database of unorganised workers (age 16–59) including self-employed, daily wage and gig workers who are not income tax payers or EPFO/ESIC members.",
+    "hi": "असंगठित श्रमिकों (16–59 वर्ष) का राष्ट्रीय डेटाबेस, जिसमें स्वरोज़गार, दिहाड़ी और गिग श्रमिक शामिल हैं जो आयकरदाता या EPFO/ESIC सदस्य नहीं हैं।"
+  },
+  "apply_url": "https://eshram.gov.in",
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/dec/doc20241219474601.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
