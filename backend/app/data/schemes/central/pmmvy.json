@@ -1,0 +1,70 @@
+{
+  "id": "pmmvy",
+  "name": {
+    "en": "PM Matru Vandana Yojana",
+    "hi": "प्रधानमंत्री मातृ वंदना योजना"
+  },
+  "aliases": [
+    "matru vandana",
+    "pmmvy",
+    "pregnancy",
+    "garbhvati",
+    "मातृ वंदना"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Women & Child Development",
+  "category": [
+    "women",
+    "maternity"
+  ],
+  "benefit": {
+    "en": "₹5,000 for the first child (two instalments) and ₹6,000 if the second child is a girl",
+    "hi": "पहले बच्चे पर ₹5,000 (दो किस्तों में) और दूसरी संतान बेटी होने पर ₹6,000"
+  },
+  "benefit_value_inr": 5000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "is_pregnant_or_lactating",
+        "op": "is_true"
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "mcp_card",
+    "bank_passbook",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Register at your Anganwadi centre or on pmmvy.wcd.gov.in",
+      "Complete ante-natal check-up and register the birth",
+      "Money is paid by DBT after each condition is met"
+    ],
+    "hi": [
+      "आंगनवाड़ी केंद्र या pmmvy.wcd.gov.in पर पंजीकरण करें",
+      "प्रसव-पूर्व जाँच कराएँ और जन्म पंजीकरण कराएँ",
+      "हर शर्त पूरी होने पर DBT से भुगतान"
+    ]
+  },
+  "description": {
+    "en": "Maternity benefit for pregnant and lactating women for the first living child, and for the second child if it is a girl (PMMVY 2.0). Women in regular government employment are excluded.",
+    "hi": "गर्भवती और धात्री महिलाओं के लिए पहले जीवित बच्चे पर, और दूसरी संतान बेटी होने पर (PMMVY 2.0) मातृत्व लाभ। नियमित सरकारी नौकरी वाली महिलाएँ बाहर हैं।"
+  },
+  "apply_url": "https://pmmvy.wcd.gov.in",
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025825619601.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
