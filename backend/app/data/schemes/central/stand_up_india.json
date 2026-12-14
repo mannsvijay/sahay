@@ -1,0 +1,75 @@
+{
+  "id": "stand_up_india",
+  "name": {
+    "en": "Stand-Up India",
+    "hi": "स्टैंड-अप इंडिया"
+  },
+  "aliases": [
+    "stand up india",
+    "standup"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Department of Financial Services",
+  "category": [
+    "credit",
+    "women"
+  ],
+  "benefit": {
+    "en": "Bank loans for setting up a new (greenfield) enterprise",
+    "hi": "नया (ग्रीनफ़ील्ड) उद्यम लगाने के लिए बैंक ऋण"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "any": [
+          {
+            "field": "category",
+            "op": "in",
+            "value": [
+              "sc",
+              "st"
+            ]
+          },
+          {
+            "field": "gender",
+            "op": "eq",
+            "value": "female"
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "caste_certificate",
+    "project_report",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on standupmitra.in",
+      "Get handholding support for your project",
+      "Apply to a bank branch for the loan"
+    ],
+    "hi": [
+      "standupmitra.in पर पंजीकरण करें",
+      "परियोजना के लिए मार्गदर्शन सहायता लें",
+      "ऋण के लिए बैंक शाखा में आवेदन करें"
+    ]
+  },
+  "description": {
+    "en": "Bank loans for greenfield enterprises in manufacturing, services, trading or allied agriculture for SC/ST and women entrepreneurs.",
+    "hi": "SC/ST और महिला उद्यमियों के लिए विनिर्माण, सेवा, व्यापार या संबद्ध कृषि में नए उद्यम हेतु बैंक ऋण।"
+  },
+  "apply_url": "https://www.standupmitra.in",
+  "source_url": "https://www.standupmitra.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
