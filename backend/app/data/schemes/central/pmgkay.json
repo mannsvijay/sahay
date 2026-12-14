@@ -1,0 +1,56 @@
+{
+  "id": "pmgkay",
+  "name": {
+    "en": "Free Ration (PMGKAY / NFSA)",
+    "hi": "मुफ़्त राशन (प्रधानमंत्री गरीब कल्याण अन्न योजना)"
+  },
+  "aliases": [
+    "free ration",
+    "garib kalyan anna",
+    "ration card",
+    "राशन"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
+  "category": [
+    "food"
+  ],
+  "benefit": {
+    "en": "Free foodgrains every month through your ration card",
+    "hi": "राशन कार्ड से हर महीने मुफ़्त अनाज"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "has_bpl_card",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "ration_card",
+    "aadhaar"
+  ],
+  "steps": {
+    "en": [
+      "Make sure your ration card is Aadhaar-seeded",
+      "Collect grain from your fair price shop with biometric check",
+      "Use One Nation One Ration Card anywhere in India"
+    ],
+    "hi": [
+      "राशन कार्ड को आधार से जुड़वाएँ",
+      "उचित मूल्य की दुकान से बायोमेट्रिक सत्यापन के साथ अनाज लें",
+      "वन नेशन वन राशन कार्ड से देश में कहीं भी राशन लें"
+    ]
+  },
+  "description": {
+    "en": "Free foodgrains for Antyodaya and priority household ration card holders under the National Food Security Act.",
+    "hi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम के तहत अंत्योदय और प्राथमिक परिवार राशन कार्ड धारकों के लिए मुफ़्त अनाज।"
+  },
+  "apply_url": "https://nfsa.gov.in",
+  "source_url": "https://nfsa.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
