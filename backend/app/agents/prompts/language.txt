@@ -1,0 +1,2 @@
+Identify the language of the user's message. Answer with JSON only: {"language": "hi" | "en" | "hinglish"}.
+"hi" = Hindi in Devanagari script. "hinglish" = Hindi written in Roman letters, possibly mixed with English. "en" = English.
