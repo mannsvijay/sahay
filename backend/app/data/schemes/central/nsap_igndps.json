@@ -1,0 +1,78 @@
+{
+  "id": "nsap_igndps",
+  "name": {
+    "en": "Indira Gandhi National Disability Pension (NSAP)",
+    "hi": "इंदिरा गांधी राष्ट्रीय दिव्यांग पेंशन योजना"
+  },
+  "aliases": [
+    "disability pension",
+    "viklang pension",
+    "दिव्यांग पेंशन"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Rural Development",
+  "category": [
+    "pension",
+    "disability"
+  ],
+  "benefit": {
+    "en": "Central pension of ₹300 per month (₹500 at 80+); states add their own top-up",
+    "hi": "केंद्र की ओर से ₹300 प्रति माह (80+ पर ₹500); राज्य अपनी राशि जोड़ते हैं"
+  },
+  "benefit_value_inr": 3600,
+  "eligibility": {
+    "all": [
+      {
+        "field": "has_disability",
+        "op": "is_true"
+      },
+      {
+        "field": "disability_percent",
+        "op": "gte",
+        "value": 80
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 79
+      },
+      {
+        "field": "has_bpl_card",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "disability_certificate",
+    "age_proof",
+    "bpl_certificate",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply at the Block/Tehsil office or your state's pension portal",
+      "Submit disability certificate (80% or more)",
+      "Pension is paid by DBT"
+    ],
+    "hi": [
+      "ब्लॉक/तहसील कार्यालय या राज्य पेंशन पोर्टल पर आवेदन करें",
+      "दिव्यांगता प्रमाण पत्र (80% या अधिक) जमा करें",
+      "पेंशन DBT से मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Pension for persons with severe or multiple disabilities (80% or more) aged 18 to 79 from BPL households.",
+    "hi": "BPL परिवारों के 18 से 79 वर्ष के गंभीर या बहु-दिव्यांगता (80% या अधिक) वाले व्यक्तियों के लिए पेंशन।"
+  },
+  "apply_url": "https://nsap.nic.in",
+  "source_url": "https://pnrd.assam.gov.in/taxonomy/term/5023",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
