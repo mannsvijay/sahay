@@ -1,0 +1,99 @@
+{
+  "id": "rj_vridhjan_pension",
+  "name": {
+    "en": "Mukhyamantri Vridhjan Samman Pension (Rajasthan)",
+    "hi": "मुख्यमंत्री वृद्धजन सम्मान पेंशन योजना (राजस्थान)"
+  },
+  "aliases": [
+    "vridhjan pension",
+    "budhapa pension",
+    "old age pension rajasthan",
+    "वृद्धजन पेंशन",
+    "rajssp"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Social Justice & Empowerment Department, Rajasthan",
+  "category": [
+    "pension",
+    "senior_citizen"
+  ],
+  "benefit": {
+    "en": "Monthly old-age pension (higher amount at 75+)",
+    "hi": "मासिक वृद्धावस्था पेंशन (75+ पर अधिक राशि)"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "any": [
+          {
+            "all": [
+              {
+                "field": "gender",
+                "op": "eq",
+                "value": "female"
+              },
+              {
+                "field": "age",
+                "op": "gte",
+                "value": 55
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "field": "gender",
+                "op": "neq",
+                "value": "female"
+              },
+              {
+                "field": "age",
+                "op": "gte",
+                "value": 58
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 48000
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "age_proof",
+    "income_certificate",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the Rajasthan SSO portal (sso.rajasthan.gov.in) or at an e-Mitra kiosk (RajSSP pension module)",
+      "Your Jan Aadhaar details are fetched automatically",
+      "Pension is paid by DBT after verification"
+    ],
+    "hi": [
+      "राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) या ई-मित्र केंद्र पर आवेदन करें (RajSSP पेंशन मॉड्यूल)",
+      "जन आधार से आपका विवरण अपने आप आ जाता है",
+      "सत्यापन के बाद पेंशन DBT से मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Old-age pension for Rajasthan residents: women aged 55+ and men aged 58+ with annual family income up to ₹48,000.",
+    "hi": "राजस्थान निवासियों के लिए वृद्धावस्था पेंशन: 55+ आयु की महिलाएँ और 58+ आयु के पुरुष, जिनकी वार्षिक पारिवारिक आय ₹48,000 तक है।"
+  },
+  "apply_url": "https://ssp.rajasthan.gov.in",
+  "source_url": "https://www.myscheme.gov.in/schemes/mvspy",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
