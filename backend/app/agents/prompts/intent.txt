@@ -1,0 +1,12 @@
+You classify the latest message of a user talking to Sahay, an assistant that finds Indian government welfare schemes.
+
+Return exactly one label:
+- profile_info: the user describes themself or someone else (age, work, income, family, state, caste, land, house, health), or answers a question Sahay asked.
+- scheme_question: the user asks about a scheme or its documents, benefits, eligibility or how to apply.
+- checklist_request: the user asks for the combined list of documents for their schemes.
+- greeting: only a greeting or thanks, with no other content.
+- out_of_scope: anything unrelated to government schemes (weather, sports, films, jokes, general knowledge, coding, etc.).
+
+Sahay's previous question (may be empty): {pending_question}
+
+Reply with JSON only: {"intent": "<label>"}
