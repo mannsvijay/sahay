@@ -1,0 +1,99 @@
+{
+  "id": "ddu_gky",
+  "name": {
+    "en": "DDU-GKY (Rural Skills & Placement)",
+    "hi": "दीनदयाल उपाध्याय ग्रामीण कौशल्य योजना"
+  },
+  "aliases": [
+    "ddugky",
+    "kaushal",
+    "skill training gramin"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Rural Development",
+  "category": [
+    "skills",
+    "livelihood"
+  ],
+  "benefit": {
+    "en": "Free residential skill training with job placement for rural youth",
+    "hi": "ग्रामीण युवाओं के लिए नौकरी सहित मुफ़्त आवासीय कौशल प्रशिक्षण"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "residence",
+        "op": "eq",
+        "value": "rural"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 15
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 45
+      },
+      {
+        "field": "has_bpl_card",
+        "op": "is_true"
+      },
+      {
+        "any": [
+          {
+            "field": "age",
+            "op": "lte",
+            "value": 35
+          },
+          {
+            "field": "gender",
+            "op": "eq",
+            "value": "female"
+          },
+          {
+            "field": "category",
+            "op": "in",
+            "value": [
+              "sc",
+              "st"
+            ]
+          },
+          {
+            "field": "has_disability",
+            "op": "is_true"
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bpl_certificate",
+    "age_proof",
+    "education_certificate"
+  ],
+  "steps": {
+    "en": [
+      "Contact your block office or a DDU-GKY training centre",
+      "Choose a trade and enrol",
+      "Complete training; placement support is provided"
+    ],
+    "hi": [
+      "ब्लॉक कार्यालय या DDU-GKY प्रशिक्षण केंद्र से संपर्क करें",
+      "ट्रेड चुनकर नामांकन करें",
+      "प्रशिक्षण पूरा करें; नौकरी दिलाने में मदद मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Placement-linked skill training for poor rural youth aged 15–35 (up to 45 for women, SC/ST and persons with disabilities).",
+    "hi": "15–35 वर्ष के गरीब ग्रामीण युवाओं (महिलाओं, SC/ST और दिव्यांगों के लिए 45 तक) के लिए नौकरी से जुड़ा कौशल प्रशिक्षण।"
+  },
+  "apply_url": "https://ddugky.gov.in",
+  "source_url": "https://ddugky.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
