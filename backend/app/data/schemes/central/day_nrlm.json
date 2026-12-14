@@ -1,0 +1,70 @@
+{
+  "id": "day_nrlm",
+  "name": {
+    "en": "DAY-NRLM (Rural Livelihoods Mission)",
+    "hi": "दीनदयाल अंत्योदय योजना – राष्ट्रीय ग्रामीण आजीविका मिशन"
+  },
+  "aliases": [
+    "nrlm",
+    "aajeevika",
+    "self help group",
+    "shg",
+    "स्वयं सहायता समूह"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Rural Development",
+  "category": [
+    "livelihood",
+    "women"
+  ],
+  "benefit": {
+    "en": "Join a women's Self Help Group to get a revolving fund, bank loans and livelihood training",
+    "hi": "महिला स्वयं सहायता समूह से जुड़कर रिवॉल्विंग फंड, बैंक ऋण और आजीविका प्रशिक्षण पाएँ"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "residence",
+        "op": "eq",
+        "value": "rural"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Contact the block mission office or a local SHG",
+      "Join or form a Self Help Group",
+      "Access revolving fund and bank linkage through the group"
+    ],
+    "hi": [
+      "ब्लॉक मिशन कार्यालय या स्थानीय SHG से संपर्क करें",
+      "स्वयं सहायता समूह से जुड़ें या बनाएँ",
+      "समूह के माध्यम से रिवॉल्विंग फंड और बैंक ऋण पाएँ"
+    ]
+  },
+  "description": {
+    "en": "Mobilises one woman from each poor rural household into Self Help Groups for savings, credit and livelihoods.",
+    "hi": "हर गरीब ग्रामीण परिवार की एक महिला को बचत, ऋण और आजीविका के लिए स्वयं सहायता समूह से जोड़ता है।"
+  },
+  "apply_url": "https://aajeevika.gov.in",
+  "source_url": "https://aajeevika.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
