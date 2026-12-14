@@ -1,0 +1,67 @@
+{
+  "id": "apy",
+  "name": {
+    "en": "Atal Pension Yojana",
+    "hi": "अटल पेंशन योजना"
+  },
+  "aliases": [
+    "atal pension",
+    "apy",
+    "अटल पेंशन"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Finance (PFRDA)",
+  "category": [
+    "pension"
+  ],
+  "benefit": {
+    "en": "Guaranteed pension of ₹1,000 to ₹5,000 per month from age 60, based on your contribution",
+    "hi": "आपके अंशदान के अनुसार 60 वर्ष से ₹1,000 से ₹5,000 प्रति माह की गारंटीड पेंशन"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Visit your bank or post office where you have a savings account",
+      "Fill the APY form and choose a pension amount",
+      "Contribution is auto-debited until age 60"
+    ],
+    "hi": [
+      "जिस बैंक/डाकघर में बचत खाता है वहाँ जाएँ",
+      "APY फ़ॉर्म भरें और पेंशन राशि चुनें",
+      "60 वर्ष तक अंशदान अपने आप कटता है"
+    ]
+  },
+  "description": {
+    "en": "Pension scheme for savings account holders aged 18 to 40. From 1 October 2022, anyone who is or has been an income-tax payer cannot join.",
+    "hi": "18 से 40 वर्ष के बचत खाताधारकों के लिए पेंशन योजना। 1 अक्टूबर 2022 से आयकरदाता इसमें शामिल नहीं हो सकते।"
+  },
+  "apply_url": "https://npstrust.org.in/about-apy",
+  "source_url": "https://pfrda.org.in/web/pfrda/schemes/atal-pension-yojana-apy",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
