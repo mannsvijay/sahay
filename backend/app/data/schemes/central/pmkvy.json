@@ -1,0 +1,73 @@
+{
+  "id": "pmkvy",
+  "name": {
+    "en": "PM Kaushal Vikas Yojana",
+    "hi": "प्रधानमंत्री कौशल विकास योजना"
+  },
+  "aliases": [
+    "pmkvy",
+    "skill india",
+    "kaushal vikas",
+    "कौशल विकास"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Skill Development & Entrepreneurship",
+  "category": [
+    "skills"
+  ],
+  "benefit": {
+    "en": "Free short-term skill training and certification",
+    "hi": "मुफ़्त अल्पकालिक कौशल प्रशिक्षण और प्रमाणपत्र"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 15
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 45
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "unemployed",
+          "student",
+          "daily_wage",
+          "homemaker"
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "education_certificate"
+  ],
+  "steps": {
+    "en": [
+      "Register on the Skill India Digital portal",
+      "Pick a course at a nearby training centre",
+      "Complete training and assessment to get a certificate"
+    ],
+    "hi": [
+      "स्किल इंडिया डिजिटल पोर्टल पर पंजीकरण करें",
+      "नज़दीकी प्रशिक्षण केंद्र पर कोर्स चुनें",
+      "प्रशिक्षण और मूल्यांकन पूरा कर प्रमाणपत्र पाएँ"
+    ]
+  },
+  "description": {
+    "en": "Skill training for youth who are unemployed or school/college dropouts.",
+    "hi": "बेरोज़गार या पढ़ाई छोड़ चुके युवाओं के लिए कौशल प्रशिक्षण।"
+  },
+  "apply_url": "https://www.skillindiadigital.gov.in",
+  "source_url": "https://www.msde.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
