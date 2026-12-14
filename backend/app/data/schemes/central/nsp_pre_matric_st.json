@@ -1,0 +1,75 @@
+{
+  "id": "nsp_pre_matric_st",
+  "name": {
+    "en": "Pre-Matric Scholarship for ST Students (Class 9–10)",
+    "hi": "अनुसूचित जनजाति छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति (कक्षा 9–10)"
+  },
+  "aliases": [
+    "pre matric st"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Tribal Affairs",
+  "category": [
+    "education",
+    "scholarship"
+  ],
+  "benefit": {
+    "en": "Scholarship for class 9 and 10",
+    "hi": "कक्षा 9 और 10 के लिए छात्रवृत्ति"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "category",
+        "op": "eq",
+        "value": "st"
+      },
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "primary"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 250000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "caste_certificate",
+    "marksheet",
+    "school_enrollment",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) with your OTR number",
+      "Fill the application and upload documents",
+      "Your institute verifies it, then the district/state"
+    ],
+    "hi": [
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर OTR नंबर से पंजीकरण करें",
+      "आवेदन भरें और दस्तावेज़ अपलोड करें",
+      "संस्थान, फिर ज़िला/राज्य सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "For ST students in class 9–10 from low-income families.",
+    "hi": "कम आय वाले परिवारों के कक्षा 9–10 के ST छात्रों के लिए।"
+  },
+  "apply_url": "https://scholarships.gov.in",
+  "source_url": "https://purbamedinipur.gov.in/scheme-category/pre-matric-and-post-matric-sc-st-scholarship/",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
