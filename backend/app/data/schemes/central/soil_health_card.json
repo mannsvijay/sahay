@@ -1,0 +1,57 @@
+{
+  "id": "soil_health_card",
+  "name": {
+    "en": "Soil Health Card",
+    "hi": "मृदा स्वास्थ्य कार्ड"
+  },
+  "aliases": [
+    "soil card",
+    "mitti jaanch",
+    "मिट्टी"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": [
+    "agriculture"
+  ],
+  "benefit": {
+    "en": "Free soil testing and a card with crop-wise fertiliser advice",
+    "hi": "मुफ़्त मिट्टी जाँच और फसल के अनुसार उर्वरक सलाह वाला कार्ड"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "land_records",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Contact your block agriculture office or Krishi Vigyan Kendra",
+      "Give a soil sample from your field",
+      "Collect or download your Soil Health Card"
+    ],
+    "hi": [
+      "ब्लॉक कृषि कार्यालय या कृषि विज्ञान केंद्र से संपर्क करें",
+      "अपने खेत की मिट्टी का नमूना दें",
+      "मृदा स्वास्थ्य कार्ड प्राप्त करें या डाउनलोड करें"
+    ]
+  },
+  "description": {
+    "en": "Soil testing for farmers with nutrient status and fertiliser recommendations.",
+    "hi": "किसानों के लिए मिट्टी की जाँच, पोषक तत्व की स्थिति और उर्वरक सुझाव।"
+  },
+  "apply_url": "https://soilhealth.dac.gov.in",
+  "source_url": "https://soilhealth.dac.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
