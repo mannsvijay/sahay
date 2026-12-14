@@ -1,0 +1,89 @@
+{
+  "id": "pm_kmy",
+  "name": {
+    "en": "PM Kisan Maandhan Yojana",
+    "hi": "प्रधानमंत्री किसान मानधन योजना"
+  },
+  "aliases": [
+    "kisan maandhan",
+    "kisan pension",
+    "किसान पेंशन"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": [
+    "agriculture",
+    "pension"
+  ],
+  "benefit": {
+    "en": "₹3,000 per month pension after age 60 (contributory, government matches your contribution)",
+    "hi": "60 वर्ष के बाद ₹3,000 प्रति माह पेंशन (अंशदायी, सरकार बराबर अंशदान देती है)"
+  },
+  "benefit_value_inr": 36000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "field": "land_owned_acres",
+        "op": "gt",
+        "value": 0
+      },
+      {
+        "field": "land_owned_acres",
+        "op": "lte",
+        "value": 4.94
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "land_records",
+    "bank_passbook",
+    "age_proof"
+  ],
+  "steps": {
+    "en": [
+      "Visit your nearest CSC",
+      "Enrol with Aadhaar and bank details (auto-debit)",
+      "Pay the monthly contribution until age 60"
+    ],
+    "hi": [
+      "नज़दीकी CSC पर जाएँ",
+      "आधार और बैंक विवरण से नामांकन करें (ऑटो-डेबिट)",
+      "60 वर्ष तक मासिक अंशदान दें"
+    ]
+  },
+  "description": {
+    "en": "Voluntary pension scheme for small and marginal farmers (up to 2 hectares) aged 18 to 40.",
+    "hi": "18 से 40 वर्ष के लघु और सीमांत किसानों (2 हेक्टेयर तक) के लिए स्वैच्छिक पेंशन योजना।"
+  },
+  "apply_url": "https://maandhan.in",
+  "source_url": "https://maandhan.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
