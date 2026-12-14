@@ -1,0 +1,65 @@
+{
+  "id": "nsap_ignoaps",
+  "name": {
+    "en": "Indira Gandhi National Old Age Pension (NSAP)",
+    "hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना"
+  },
+  "aliases": [
+    "old age pension",
+    "vridha pension",
+    "वृद्धावस्था पेंशन",
+    "budhapa pension"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Rural Development",
+  "category": [
+    "pension",
+    "senior_citizen"
+  ],
+  "benefit": {
+    "en": "Central pension of ₹200 per month (age 60–79) and ₹500 per month (80+); states add their own top-up",
+    "hi": "केंद्र की ओर से ₹200 प्रति माह (60–79 वर्ष) और ₹500 प्रति माह (80+); राज्य अपनी राशि जोड़ते हैं"
+  },
+  "benefit_value_inr": 2400,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 60
+      },
+      {
+        "field": "has_bpl_card",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "age_proof",
+    "bpl_certificate",
+    "bank_passbook",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Apply at the Block/Tehsil social welfare office or your state's pension portal",
+      "Submit age and BPL proof",
+      "Pension is paid by DBT to your bank account"
+    ],
+    "hi": [
+      "ब्लॉक/तहसील समाज कल्याण कार्यालय या राज्य पेंशन पोर्टल पर आवेदन करें",
+      "आयु और BPL प्रमाण जमा करें",
+      "पेंशन DBT से बैंक खाते में आती है"
+    ]
+  },
+  "description": {
+    "en": "Old age pension for persons aged 60 and above from below-poverty-line households, under the National Social Assistance Programme.",
+    "hi": "राष्ट्रीय सामाजिक सहायता कार्यक्रम के तहत गरीबी रेखा से नीचे के परिवारों के 60 वर्ष से अधिक आयु के व्यक्तियों के लिए वृद्धावस्था पेंशन।"
+  },
+  "apply_url": "https://nsap.nic.in",
+  "source_url": "https://prd.wb.gov.in/schemes/detail/b93d105f-8dd5-4a63-a916-041f2d48ea39",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
