@@ -1,0 +1,90 @@
+{
+  "id": "rj_yuva_sambal",
+  "name": {
+    "en": "Mukhyamantri Yuva Sambal Yojana (Rajasthan Berojgari Bhatta)",
+    "hi": "मुख्यमंत्री युवा संबल योजना (राजस्थान बेरोज़गारी भत्ता)"
+  },
+  "aliases": [
+    "yuva sambal",
+    "berojgari bhatta",
+    "unemployment allowance",
+    "बेरोज़गारी भत्ता",
+    "युवा संबल"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Skill, Employment & Entrepreneurship Department, Rajasthan",
+  "category": [
+    "youth",
+    "employment"
+  ],
+  "benefit": {
+    "en": "Monthly unemployment allowance for educated unemployed graduates for up to 2 years (with mandatory part-time internship)",
+    "hi": "शिक्षित बेरोज़गार स्नातकों को 2 वर्ष तक मासिक बेरोज़गारी भत्ता (अनिवार्य अंशकालिक इंटर्नशिप के साथ)"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 21
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 35
+      },
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "unemployed"
+      },
+      {
+        "field": "annual_income",
+        "op": "lt",
+        "value": 200000
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "education_certificate",
+    "income_certificate",
+    "domicile_certificate",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register as a job-seeker on the Rajasthan employment portal (via SSO)",
+      "Apply for Yuva Sambal with graduation details",
+      "Complete the 4-hour daily internship to receive the allowance"
+    ],
+    "hi": [
+      "SSO से राजस्थान रोज़गार पोर्टल पर रोज़गार-इच्छुक के रूप में पंजीकरण करें",
+      "स्नातक विवरण के साथ युवा संबल के लिए आवेदन करें",
+      "भत्ता पाने के लिए प्रतिदिन 4 घंटे की इंटर्नशिप पूरी करें"
+    ]
+  },
+  "description": {
+    "en": "Unemployment allowance for Rajasthan graduates aged 21–35 (relaxations for some categories) with family income below ₹2 lakh, who are registered as job-seekers.",
+    "hi": "राजस्थान के 21–35 वर्ष के स्नातकों (कुछ वर्गों को छूट) के लिए बेरोज़गारी भत्ता, जिनकी पारिवारिक आय ₹2 लाख से कम है और जो रोज़गार-इच्छुक के रूप में पंजीकृत हैं।"
+  },
+  "apply_url": "https://employment.livelihoods.rajasthan.gov.in",
+  "source_url": "https://employment.livelihoods.rajasthan.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
