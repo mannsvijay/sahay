@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.cache/
+backend/.chroma/
+node_modules/
+.next/
+frontend/next-env.d.ts
+*.tsbuildinfo
+user_study/results.csv
+user_study/baseline.csv
