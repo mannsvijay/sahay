@@ -1,0 +1,78 @@
+{
+  "id": "nsp_post_matric_minority",
+  "name": {
+    "en": "Post-Matric Scholarship for Minorities",
+    "hi": "अल्पसंख्यक छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+  },
+  "aliases": [
+    "minority scholarship",
+    "post matric minority"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Minority Affairs",
+  "category": [
+    "education",
+    "scholarship"
+  ],
+  "benefit": {
+    "en": "Fees and maintenance for class 11 to PhD",
+    "hi": "कक्षा 11 से PhD तक शुल्क और भरण-पोषण"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "is_minority",
+        "op": "is_true"
+      },
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "secondary",
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 200000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "caste_certificate",
+    "marksheet",
+    "school_enrollment",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) with your OTR number",
+      "Fill the application and upload documents",
+      "Your institute verifies it, then the district/state"
+    ],
+    "hi": [
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर OTR नंबर से पंजीकरण करें",
+      "आवेदन भरें और दस्तावेज़ अपलोड करें",
+      "संस्थान, फिर ज़िला/राज्य सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "For students from notified minority communities with at least 50% marks in the previous exam and family income up to ₹2 lakh.",
+    "hi": "पिछली परीक्षा में कम से कम 50% अंक और ₹2 लाख तक पारिवारिक आय वाले अधिसूचित अल्पसंख्यक छात्रों के लिए।"
+  },
+  "apply_url": "https://scholarships.gov.in",
+  "source_url": "https://scholarships.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
