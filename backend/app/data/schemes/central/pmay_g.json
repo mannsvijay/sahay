@@ -1,0 +1,79 @@
+{
+  "id": "pmay_g",
+  "name": {
+    "en": "PM Awas Yojana – Gramin",
+    "hi": "प्रधानमंत्री आवास योजना – ग्रामीण"
+  },
+  "aliases": [
+    "awas yojana gramin",
+    "pmay g",
+    "gramin awas",
+    "आवास योजना",
+    "ghar"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Rural Development",
+  "category": [
+    "housing"
+  ],
+  "benefit": {
+    "en": "Financial assistance to build a pucca house in rural areas",
+    "hi": "ग्रामीण क्षेत्र में पक्का घर बनाने के लिए आर्थिक सहायता"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "residence",
+        "op": "eq",
+        "value": "rural"
+      },
+      {
+        "field": "owns_pucca_house",
+        "op": "is_false"
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 180000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "job_card",
+    "family_details"
+  ],
+  "steps": {
+    "en": [
+      "Ask your Gram Panchayat secretary to include you in the Awaas+ survey",
+      "Your name is verified by the Gram Sabha",
+      "Money is released in instalments as construction progresses"
+    ],
+    "hi": [
+      "ग्राम पंचायत सचिव से आवास+ सर्वे में नाम जोड़ने को कहें",
+      "ग्राम सभा आपके नाम का सत्यापन करती है",
+      "निर्माण की प्रगति के अनुसार किस्तों में राशि मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Housing for rural households without a pucca house. Households with monthly income over ₹15,000, income tax payers, government employees, KCC limit of ₹50,000 or more and owners of motorised 3/4-wheelers are excluded.",
+    "hi": "बिना पक्के मकान वाले ग्रामीण परिवारों के लिए आवास। ₹15,000 से अधिक मासिक आय, आयकरदाता, सरकारी कर्मचारी, ₹50,000 या अधिक KCC सीमा वाले और मोटर चालित 3/4 पहिया वाहन मालिक बाहर हैं।"
+  },
+  "apply_url": "https://pmayg.nic.in",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2074713",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
