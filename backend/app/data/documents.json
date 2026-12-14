@@ -1,0 +1,170 @@
+{
+  "aadhaar": {
+    "en": "Aadhaar card",
+    "hi": "आधार कार्ड",
+    "tip_en": "Must be linked to your mobile number for OTP/e-KYC",
+    "tip_hi": "OTP/e-KYC के लिए मोबाइल नंबर से जुड़ा होना चाहिए"
+  },
+  "bank_passbook": {
+    "en": "Bank passbook (Aadhaar-seeded account)",
+    "hi": "बैंक पासबुक (आधार से जुड़ा खाता)",
+    "tip_en": "Ask your bank to seed Aadhaar for DBT payments",
+    "tip_hi": "DBT भुगतान के लिए बैंक से आधार सीडिंग कराएँ"
+  },
+  "land_records": {
+    "en": "Land records (Jamabandi / Khatauni / RoR)",
+    "hi": "भूमि अभिलेख (जमाबंदी / खतौनी)",
+    "tip_en": "Get the latest copy from the Apna Khata (Rajasthan) / state Bhulekh portal or the Tehsil",
+    "tip_hi": "अपना खाता (राजस्थान) / राज्य भूलेख पोर्टल या तहसील से नवीनतम प्रति लें"
+  },
+  "mobile_number": {
+    "en": "Mobile number",
+    "hi": "मोबाइल नंबर",
+    "tip_en": "Keep the phone with you for OTPs",
+    "tip_hi": "OTP के लिए फ़ोन साथ रखें"
+  },
+  "sowing_certificate": {
+    "en": "Sowing certificate / crop declaration",
+    "hi": "बुआई प्रमाण पत्र / फसल घोषणा",
+    "tip_en": "Issued by Patwari/Lekhpal or self-declared as per state rules",
+    "tip_hi": "पटवारी/लेखपाल से या राज्य नियम अनुसार स्व-घोषणा"
+  },
+  "photo": {
+    "en": "Passport-size photograph",
+    "hi": "पासपोर्ट साइज़ फ़ोटो",
+    "tip_en": "Keep 2–3 recent copies",
+    "tip_hi": "2–3 हाल की प्रतियाँ रखें"
+  },
+  "ration_card": {
+    "en": "Ration card",
+    "hi": "राशन कार्ड",
+    "tip_en": "Should be Aadhaar-seeded",
+    "tip_hi": "आधार से जुड़ा होना चाहिए"
+  },
+  "age_proof": {
+    "en": "Age proof (birth certificate, school certificate or Aadhaar)",
+    "hi": "आयु प्रमाण (जन्म प्रमाण पत्र, स्कूल प्रमाण पत्र या आधार)",
+    "tip_en": "Aadhaar age is often accepted",
+    "tip_hi": "अक्सर आधार की आयु मान्य होती है"
+  },
+  "bpl_certificate": {
+    "en": "BPL card / certificate",
+    "hi": "बीपीएल कार्ड / प्रमाण पत्र",
+    "tip_en": "Antyodaya or priority ration card may also work",
+    "tip_hi": "अंत्योदय या पात्र गृहस्थी राशन कार्ड भी मान्य हो सकता है"
+  },
+  "husband_death_certificate": {
+    "en": "Husband's death certificate",
+    "hi": "पति का मृत्यु प्रमाण पत्र",
+    "tip_en": "Get it from the municipal office or Gram Panchayat",
+    "tip_hi": "नगर निकाय या ग्राम पंचायत से प्राप्त करें"
+  },
+  "disability_certificate": {
+    "en": "Disability certificate / UDID card",
+    "hi": "दिव्यांगता प्रमाण पत्र / UDID कार्ड",
+    "tip_en": "Apply for UDID at swavlambancard.gov.in",
+    "tip_hi": "swavlambancard.gov.in पर UDID के लिए आवेदन करें"
+  },
+  "job_card": {
+    "en": "Rural employment job card",
+    "hi": "ग्रामीण रोज़गार जॉब कार्ड",
+    "tip_en": "Issued by your Gram Panchayat",
+    "tip_hi": "ग्राम पंचायत जारी करती है"
+  },
+  "family_details": {
+    "en": "Family details / self-declaration",
+    "hi": "परिवार विवरण / स्व-घोषणा",
+    "tip_en": "Names and Aadhaar of family members",
+    "tip_hi": "परिवार के सदस्यों के नाम और आधार"
+  },
+  "income_certificate": {
+    "en": "Income certificate",
+    "hi": "आय प्रमाण पत्र",
+    "tip_en": "Issued by Tehsil; in Rajasthan apply via e-Mitra / SSO",
+    "tip_hi": "तहसील से जारी; राजस्थान में ई-मित्र / SSO से आवेदन करें"
+  },
+  "residence_proof": {
+    "en": "Address proof",
+    "hi": "निवास/पता प्रमाण",
+    "tip_en": "Aadhaar, voter ID or utility bill",
+    "tip_hi": "आधार, वोटर ID या बिजली बिल"
+  },
+  "electricity_bill": {
+    "en": "Latest electricity bill",
+    "hi": "नवीनतम बिजली बिल",
+    "tip_en": "Consumer number is needed to register",
+    "tip_hi": "पंजीकरण के लिए उपभोक्ता संख्या चाहिए"
+  },
+  "mcp_card": {
+    "en": "Mother & Child Protection (MCP) card",
+    "hi": "मातृ एवं शिशु सुरक्षा (MCP) कार्ड",
+    "tip_en": "Given by your ASHA/ANM at pregnancy registration",
+    "tip_hi": "गर्भावस्था पंजीकरण पर आशा/ANM देती हैं"
+  },
+  "birth_certificate_girl": {
+    "en": "Daughter's birth certificate",
+    "hi": "बेटी का जन्म प्रमाण पत्र",
+    "tip_en": "Register births within 21 days for free",
+    "tip_hi": "21 दिन के भीतर जन्म पंजीकरण मुफ़्त होता है"
+  },
+  "deprivation_declaration": {
+    "en": "Deprivation (14-point) declaration",
+    "hi": "वंचना (14-बिंदु) घोषणा पत्र",
+    "tip_en": "Format available on pmuy.gov.in",
+    "tip_hi": "प्रारूप pmuy.gov.in पर उपलब्ध"
+  },
+  "education_certificate": {
+    "en": "Education certificate / marksheet",
+    "hi": "शैक्षिक प्रमाण पत्र / अंकपत्र",
+    "tip_en": "Highest qualification",
+    "tip_hi": "सबसे ऊँची योग्यता"
+  },
+  "vending_certificate": {
+    "en": "Certificate of Vending or Letter of Recommendation",
+    "hi": "वेंडिंग प्रमाण पत्र या सिफ़ारिश पत्र",
+    "tip_en": "From your Urban Local Body / Town Vending Committee",
+    "tip_hi": "नगर निकाय / टाउन वेंडिंग कमेटी से"
+  },
+  "project_report": {
+    "en": "Business plan / project report",
+    "hi": "व्यवसाय योजना / परियोजना रिपोर्ट",
+    "tip_en": "A simple 1–2 page plan with costs is enough to start",
+    "tip_hi": "लागत सहित 1–2 पेज की सरल योजना काफ़ी है"
+  },
+  "caste_certificate": {
+    "en": "Caste certificate",
+    "hi": "जाति प्रमाण पत्र",
+    "tip_en": "Issued by Tehsil; needed for SC/ST/OBC benefits",
+    "tip_hi": "तहसील से जारी; SC/ST/OBC लाभ के लिए"
+  },
+  "marksheet": {
+    "en": "Previous year marksheet",
+    "hi": "पिछले वर्ष की अंकतालिका",
+    "tip_en": "Self-attested copy",
+    "tip_hi": "स्व-सत्यापित प्रति"
+  },
+  "school_enrollment": {
+    "en": "Admission / fee receipt / bonafide certificate",
+    "hi": "प्रवेश / फ़ीस रसीद / बोनाफ़ाइड प्रमाण पत्र",
+    "tip_en": "From your school or college",
+    "tip_hi": "स्कूल या कॉलेज से"
+  },
+  "minority_declaration": {
+    "en": "Minority community self-declaration",
+    "hi": "अल्पसंख्यक समुदाय स्व-घोषणा",
+    "tip_en": "Format on the National Scholarship Portal",
+    "tip_hi": "प्रारूप राष्ट्रीय छात्रवृत्ति पोर्टल पर"
+  },
+  "domicile_certificate": {
+    "en": "Domicile certificate",
+    "hi": "मूल निवास प्रमाण पत्र",
+    "tip_en": "Issued by Tehsil; in Rajasthan via e-Mitra / SSO (mool niwas)",
+    "tip_hi": "तहसील से; राजस्थान में ई-मित्र / SSO से (मूल निवास)"
+  },
+  "jan_aadhaar": {
+    "en": "Jan Aadhaar card (Rajasthan family ID)",
+    "hi": "जन आधार कार्ड (राजस्थान परिवार पहचान)",
+    "tip_en": "Most Rajasthan schemes fetch your details from Jan Aadhaar; keep it updated at e-Mitra",
+    "tip_hi": "राजस्थान की अधिकतर योजनाएँ जन आधार से विवरण लेती हैं; ई-मित्र पर अपडेट रखें"
+  }
+}
