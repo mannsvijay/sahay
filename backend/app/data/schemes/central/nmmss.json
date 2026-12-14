@@ -1,0 +1,70 @@
+{
+  "id": "nmmss",
+  "name": {
+    "en": "National Means-cum-Merit Scholarship (NMMSS)",
+    "hi": "राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति"
+  },
+  "aliases": [
+    "nmms",
+    "nmmss"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Education",
+  "category": [
+    "education",
+    "scholarship"
+  ],
+  "benefit": {
+    "en": "Scholarship for class 9 to 12 for students who clear the state NMMS exam in class 8",
+    "hi": "कक्षा 8 में राज्य NMMS परीक्षा पास करने वालों को कक्षा 9 से 12 तक छात्रवृत्ति"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "primary"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 350000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "marksheet",
+    "school_enrollment",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) with your OTR number",
+      "Fill the application and upload documents",
+      "Your institute verifies it, then the district/state"
+    ],
+    "hi": [
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर OTR नंबर से पंजीकरण करें",
+      "आवेदन भरें और दस्तावेज़ अपलोड करें",
+      "संस्थान, फिर ज़िला/राज्य सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "For students of government and aided schools who pass the NMMS exam in class 8; parental income limit applies.",
+    "hi": "सरकारी और सहायता प्राप्त स्कूलों के छात्रों के लिए जो कक्षा 8 में NMMS परीक्षा पास करते हैं; माता-पिता की आय सीमा लागू।"
+  },
+  "apply_url": "https://scholarships.gov.in",
+  "source_url": "https://scholarships.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
