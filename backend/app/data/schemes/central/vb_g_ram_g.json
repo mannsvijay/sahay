@@ -1,0 +1,68 @@
+{
+  "id": "vb_g_ram_g",
+  "name": {
+    "en": "VB-G RAM G Rural Employment Guarantee (replaced MGNREGA)",
+    "hi": "विकसित भारत – जी राम जी ग्रामीण रोज़गार गारंटी (मनरेगा की जगह)"
+  },
+  "aliases": [
+    "mgnrega",
+    "nrega",
+    "manrega",
+    "job card",
+    "मनरेगा",
+    "g ram g",
+    "rozgar guarantee"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Rural Development",
+  "category": [
+    "livelihood",
+    "employment"
+  ],
+  "benefit": {
+    "en": "Up to 125 days of guaranteed wage employment per rural household per year",
+    "hi": "प्रति ग्रामीण परिवार प्रति वर्ष 125 दिन तक गारंटीड मज़दूरी रोज़गार"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "residence",
+        "op": "eq",
+        "value": "rural"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "job_card",
+    "bank_passbook",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Apply for a job card at your Gram Panchayat (e-KYC verified MGNREGA job cards remain valid)",
+      "Submit a written demand for work",
+      "Work must be given within the time set by the Act; wages are paid to your bank"
+    ],
+    "hi": [
+      "ग्राम पंचायत में जॉब कार्ड के लिए आवेदन करें (e-KYC वाले मनरेगा जॉब कार्ड मान्य हैं)",
+      "काम के लिए लिखित माँग दें",
+      "अधिनियम में तय समय में काम मिलता है; मज़दूरी बैंक में आती है"
+    ]
+  },
+  "description": {
+    "en": "The VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026. Every rural household whose adult members volunteer for unskilled manual work is entitled to 125 days of wage employment in a financial year.",
+    "hi": "VB-G RAM G अधिनियम, 2025 ने 1 जुलाई 2026 से मनरेगा की जगह ली। अकुशल शारीरिक कार्य करने के इच्छुक वयस्कों वाले हर ग्रामीण परिवार को एक वित्त वर्ष में 125 दिन का मज़दूरी रोज़गार मिलता है।"
+  },
+  "apply_url": "https://rural.gov.in",
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
