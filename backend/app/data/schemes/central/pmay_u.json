@@ -1,0 +1,68 @@
+{
+  "id": "pmay_u",
+  "name": {
+    "en": "PM Awas Yojana – Urban 2.0",
+    "hi": "प्रधानमंत्री आवास योजना – शहरी 2.0"
+  },
+  "aliases": [
+    "awas yojana shahri",
+    "pmay urban",
+    "pmay u",
+    "शहरी आवास"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Housing & Urban Affairs",
+  "category": [
+    "housing"
+  ],
+  "benefit": {
+    "en": "Up to ₹2.5 lakh to build a house (EWS) or home-loan interest subsidy up to ₹1.80 lakh (EWS/LIG/MIG)",
+    "hi": "घर बनाने के लिए ₹2.5 लाख तक (EWS) या गृह ऋण पर ₹1.80 लाख तक ब्याज सब्सिडी (EWS/LIG/MIG)"
+  },
+  "benefit_value_inr": 250000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "residence",
+        "op": "eq",
+        "value": "urban"
+      },
+      {
+        "field": "owns_pucca_house",
+        "op": "is_false"
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 900000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "bank_passbook",
+    "residence_proof"
+  ],
+  "steps": {
+    "en": [
+      "Check eligibility and apply on pmaymis.gov.in",
+      "Choose the vertical (BLC, AHP, ARH or ISS)",
+      "Your Urban Local Body or bank verifies the application"
+    ],
+    "hi": [
+      "pmaymis.gov.in पर पात्रता जाँचें और आवेदन करें",
+      "वर्टिकल चुनें (BLC, AHP, ARH या ISS)",
+      "नगर निकाय या बैंक आवेदन का सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "Urban housing for EWS (income up to ₹3 lakh), LIG (₹3–6 lakh) and MIG (₹6–9 lakh) families who have no pucca house anywhere in India.",
+    "hi": "देश में कहीं भी पक्का घर न रखने वाले EWS (₹3 लाख तक आय), LIG (₹3–6 लाख) और MIG (₹6–9 लाख) शहरी परिवारों के लिए आवास।"
+  },
+  "apply_url": "https://pmaymis.gov.in/PMAYMIS2_2024/",
+  "source_url": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
