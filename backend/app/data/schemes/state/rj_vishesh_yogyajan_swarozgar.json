@@ -1,0 +1,80 @@
+{
+  "id": "rj_vishesh_yogyajan_swarozgar",
+  "name": {
+    "en": "Mukhyamantri Vishesh Yogyajan Swarozgar Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री विशेष योग्यजन स्वरोज़गार योजना (राजस्थान)"
+  },
+  "aliases": [
+    "vishesh yogyajan swarozgar",
+    "divyang loan",
+    "दिव्यांग ऋण"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Specially Abled Persons Department, Rajasthan",
+  "category": [
+    "credit",
+    "disability",
+    "livelihood"
+  ],
+  "benefit": {
+    "en": "Bank loan with a subsidy for self-employment for persons with disabilities",
+    "hi": "दिव्यांगजनों के स्वरोज़गार के लिए सब्सिडी सहित बैंक ऋण"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "has_disability",
+        "op": "is_true"
+      },
+      {
+        "field": "disability_percent",
+        "op": "gte",
+        "value": 40
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 55
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "disability_certificate",
+    "project_report",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the Rajasthan SSO portal (sso.rajasthan.gov.in) or at an e-Mitra kiosk",
+      "Submit the project and disability certificate",
+      "The department forwards the case to a bank; subsidy is adjusted in the loan"
+    ],
+    "hi": [
+      "राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) या ई-मित्र केंद्र पर आवेदन करें",
+      "परियोजना और दिव्यांगता प्रमाण पत्र जमा करें",
+      "विभाग मामला बैंक को भेजता है; सब्सिडी ऋण में समायोजित होती है"
+    ]
+  },
+  "description": {
+    "en": "Self-employment loans for Rajasthan natives aged 18–55 with 40% or more disability.",
+    "hi": "40% या अधिक दिव्यांगता वाले 18–55 वर्ष के राजस्थान मूल निवासियों के लिए स्वरोज़गार ऋण।"
+  },
+  "apply_url": "https://sso.rajasthan.gov.in",
+  "source_url": "https://www.myscheme.gov.in/hi/schemes/mmvyjsy",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
