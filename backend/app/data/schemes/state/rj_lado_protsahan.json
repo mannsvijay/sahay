@@ -1,0 +1,71 @@
+{
+  "id": "rj_lado_protsahan",
+  "name": {
+    "en": "Lado Protsahan Yojana (Rajasthan)",
+    "hi": "लाडो प्रोत्साहन योजना (राजस्थान)"
+  },
+  "aliases": [
+    "lado",
+    "lado protsahan",
+    "rajshree",
+    "लाडो",
+    "राजश्री"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Women & Child Development Department, Rajasthan",
+  "category": [
+    "women",
+    "child",
+    "education"
+  ],
+  "benefit": {
+    "en": "₹1.5 lakh savings bond for a girl child, paid in 7 instalments from birth to graduation",
+    "hi": "बालिका के लिए ₹1.5 लाख का सेविंग बॉन्ड, जन्म से स्नातक तक 7 किस्तों में"
+  },
+  "benefit_value_inr": 150000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "has_girl_child_under_10",
+        "op": "is_true"
+      },
+      {
+        "field": "has_bpl_card",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "birth_certificate_girl",
+    "jan_aadhaar",
+    "aadhaar",
+    "bank_passbook",
+    "mcp_card"
+  ],
+  "steps": {
+    "en": [
+      "Register the birth at a government or accredited hospital (institutional delivery)",
+      "First instalment is linked through PCTS/Jan Aadhaar after birth",
+      "Later instalments follow vaccination, school admission and graduation"
+    ],
+    "hi": [
+      "सरकारी या मान्यता प्राप्त अस्पताल में जन्म का पंजीकरण कराएँ (संस्थागत प्रसव)",
+      "जन्म के बाद पहली किस्त PCTS/जन आधार से जुड़ती है",
+      "आगे की किस्तें टीकाकरण, स्कूल प्रवेश और स्नातक पर मिलती हैं"
+    ]
+  },
+  "description": {
+    "en": "For girls born in poor families of Rajasthan on or after 1 August 2024; Mukhyamantri Rajshree Yojana has been merged into it. Amount raised from ₹1 lakh to ₹1.5 lakh in March 2025.",
+    "hi": "1 अगस्त 2024 या उसके बाद राजस्थान के गरीब परिवारों में जन्मी बालिकाओं के लिए; मुख्यमंत्री राजश्री योजना इसमें मिला दी गई है। राशि मार्च 2025 में ₹1 लाख से बढ़ाकर ₹1.5 लाख की गई।"
+  },
+  "apply_url": "https://wcd.rajasthan.gov.in",
+  "source_url": "https://www.thestatesman.com/india/raj-govts-lado-protsahan-yojana-for-new-born-girl-child-1503375810.html",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
