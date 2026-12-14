@@ -1,0 +1,71 @@
+{
+  "id": "pm_vishwakarma",
+  "name": {
+    "en": "PM Vishwakarma",
+    "hi": "प्रधानमंत्री विश्वकर्मा"
+  },
+  "aliases": [
+    "vishwakarma",
+    "karigar",
+    "artisan",
+    "विश्वकर्मा"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of MSME",
+  "category": [
+    "livelihood",
+    "artisan",
+    "credit"
+  ],
+  "benefit": {
+    "en": "Toolkit incentive up to ₹15,000, skill training with ₹500/day stipend, and loans of ₹1 lakh + ₹2 lakh at 5% interest",
+    "hi": "₹15,000 तक टूलकिट सहायता, ₹500 प्रतिदिन भत्ते के साथ प्रशिक्षण, और 5% ब्याज पर ₹1 लाख + ₹2 लाख ऋण"
+  },
+  "benefit_value_inr": 15000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "artisan"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "mobile_number",
+    "ration_card"
+  ],
+  "steps": {
+    "en": [
+      "Register at a CSC on pmvishwakarma.gov.in",
+      "Verification by Gram Panchayat/ULB, district and state",
+      "Attend basic training to unlock toolkit and loan"
+    ],
+    "hi": [
+      "CSC पर pmvishwakarma.gov.in पर पंजीकरण करें",
+      "ग्राम पंचायत/नगर निकाय, ज़िला और राज्य स्तर पर सत्यापन",
+      "टूलकिट और ऋण के लिए बुनियादी प्रशिक्षण लें"
+    ]
+  },
+  "description": {
+    "en": "For artisans and craftspeople working with hands and tools in one of 18 family-based traditional trades (carpenter, blacksmith, potter, tailor, cobbler and others). One member per family; government employees and their families are excluded.",
+    "hi": "18 पारंपरिक पारिवारिक व्यवसायों (बढ़ई, लोहार, कुम्हार, दर्ज़ी, मोची आदि) में हाथ और औज़ार से काम करने वाले कारीगरों के लिए। परिवार से एक सदस्य; सरकारी कर्मचारी और उनके परिवार बाहर।"
+  },
+  "apply_url": "https://pmvishwakarma.gov.in",
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025916638501.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
