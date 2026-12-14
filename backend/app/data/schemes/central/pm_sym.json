@@ -1,0 +1,90 @@
+{
+  "id": "pm_sym",
+  "name": {
+    "en": "PM Shram Yogi Maandhan",
+    "hi": "प्रधानमंत्री श्रम योगी मानधन"
+  },
+  "aliases": [
+    "shram yogi",
+    "pm sym",
+    "mazdoor pension",
+    "श्रम योगी"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Labour & Employment",
+  "category": [
+    "pension",
+    "labour"
+  ],
+  "benefit": {
+    "en": "Minimum assured pension of ₹3,000 per month after age 60 (government matches your contribution)",
+    "hi": "60 वर्ष के बाद न्यूनतम ₹3,000 प्रति माह पेंशन (सरकार बराबर अंशदान देती है)"
+  },
+  "benefit_value_inr": 36000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 180000
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "farmer",
+          "daily_wage",
+          "street_vendor",
+          "artisan",
+          "self_employed"
+        ]
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Visit your nearest CSC or the Maandhan portal",
+      "Enrol with Aadhaar and savings/Jan Dhan account",
+      "Monthly contribution (₹55–₹200 by age) is auto-debited"
+    ],
+    "hi": [
+      "नज़दीकी CSC या मानधन पोर्टल पर जाएँ",
+      "आधार और बचत/जन धन खाते से नामांकन करें",
+      "मासिक अंशदान (आयु अनुसार ₹55–₹200) अपने आप कटता है"
+    ]
+  },
+  "description": {
+    "en": "Voluntary pension for unorganised workers aged 18–40 earning ₹15,000 per month or less, who are not in EPFO/ESIC/NPS and do not pay income tax.",
+    "hi": "18–40 वर्ष के असंगठित श्रमिकों के लिए पेंशन जिनकी मासिक आय ₹15,000 या कम है, जो EPFO/ESIC/NPS में नहीं हैं और आयकर नहीं देते।"
+  },
+  "apply_url": "https://maandhan.in",
+  "source_url": "https://labour.gov.in/pm-sym",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
