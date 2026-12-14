@@ -1,0 +1,75 @@
+{
+  "id": "pm_kisan",
+  "name": {
+    "en": "PM-KISAN",
+    "hi": "प्रधानमंत्री किसान सम्मान निधि"
+  },
+  "aliases": [
+    "kisan samman nidhi",
+    "pm kisan",
+    "किसान सम्मान निधि",
+    "6000"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": [
+    "agriculture",
+    "income_support"
+  ],
+  "benefit": {
+    "en": "₹6,000 per year in three instalments of ₹2,000",
+    "hi": "₹6,000 प्रति वर्ष, ₹2,000 की तीन किस्तों में"
+  },
+  "benefit_value_inr": 6000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      },
+      {
+        "field": "land_owned_acres",
+        "op": "gt",
+        "value": 0
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "land_records",
+    "bank_passbook",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Visit the official portal or your nearest Common Service Centre (CSC)",
+      "Register as a new farmer with Aadhaar",
+      "Upload land details and complete e-KYC"
+    ],
+    "hi": [
+      "आधिकारिक पोर्टल या नज़दीकी जन सेवा केंद्र (CSC) पर जाएँ",
+      "आधार से नए किसान के रूप में पंजीकरण करें",
+      "ज़मीन का विवरण अपलोड करें और e-KYC पूरा करें"
+    ]
+  },
+  "description": {
+    "en": "Income support for all landholding farmer families. Families where a member paid income tax in the last assessment year, government employees, institutional landholders and some professionals are excluded. e-KYC is mandatory.",
+    "hi": "सभी भूमिधारक किसान परिवारों के लिए आय सहायता। जिन परिवारों में किसी सदस्य ने पिछले वर्ष आयकर दिया हो, सरकारी कर्मचारी, संस्थागत भूमिधारक और कुछ पेशेवर इससे बाहर हैं। e-KYC अनिवार्य है।"
+  },
+  "apply_url": "https://pmkisan.gov.in",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1575610",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
