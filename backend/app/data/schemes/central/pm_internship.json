@@ -1,0 +1,92 @@
+{
+  "id": "pm_internship",
+  "name": {
+    "en": "PM Internship Scheme",
+    "hi": "प्रधानमंत्री इंटर्नशिप योजना"
+  },
+  "aliases": [
+    "internship",
+    "pm internship",
+    "इंटर्नशिप"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Corporate Affairs",
+  "category": [
+    "skills",
+    "youth"
+  ],
+  "benefit": {
+    "en": "12-month paid internship in a top company with a monthly stipend and a one-time grant of ₹6,000",
+    "hi": "शीर्ष कंपनी में 12 महीने की इंटर्नशिप, मासिक स्टाइपेंड और ₹6,000 का एकमुश्त अनुदान"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 21
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 24
+      },
+      {
+        "field": "is_student",
+        "op": "is_false"
+      },
+      {
+        "field": "occupation",
+        "op": "neq",
+        "value": "salaried"
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 800000
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "secondary",
+          "higher_secondary",
+          "graduate"
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "education_certificate",
+    "bank_passbook",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Register on pminternship.mca.gov.in",
+      "Build your profile and apply to up to 5 internships",
+      "Accept an offer to start"
+    ],
+    "hi": [
+      "pminternship.mca.gov.in पर पंजीकरण करें",
+      "प्रोफ़ाइल बनाकर 5 इंटर्नशिप तक आवेदन करें",
+      "ऑफ़र स्वीकार कर शुरू करें"
+    ]
+  },
+  "description": {
+    "en": "For youth aged 21–24 not in full-time education or employment, with family income up to ₹8 lakh and no family member in regular government service. Graduates of IIT/IIM/NLU etc. and holders of master's/professional degrees are excluded.",
+    "hi": "21–24 वर्ष के युवाओं के लिए जो पूर्णकालिक पढ़ाई या नौकरी में नहीं हैं, परिवार की आय ₹8 लाख तक है और कोई सदस्य नियमित सरकारी नौकरी में नहीं है। IIT/IIM/NLU आदि के स्नातक और मास्टर/प्रोफ़ेशनल डिग्री वाले बाहर हैं।"
+  },
+  "apply_url": "https://pminternship.mca.gov.in",
+  "source_url": "https://www.myscheme.gov.in/hi/schemes/pmis",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
