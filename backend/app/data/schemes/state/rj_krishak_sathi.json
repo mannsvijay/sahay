@@ -1,0 +1,79 @@
+{
+  "id": "rj_krishak_sathi",
+  "name": {
+    "en": "Mukhyamantri Krishak Sathi Sahayata Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री कृषक साथी सहायता योजना (राजस्थान)"
+  },
+  "aliases": [
+    "krishak sathi",
+    "kisan sathi",
+    "कृषक साथी",
+    "rajiv gandhi krishak sathi"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Agricultural Marketing Department, Rajasthan",
+  "category": [
+    "agriculture",
+    "insurance"
+  ],
+  "benefit": {
+    "en": "Up to ₹2 lakh to the family for accidental death during farm or mandi work (fixed amounts for injuries)",
+    "hi": "खेती या मंडी कार्य के दौरान दुर्घटना में मृत्यु पर परिवार को ₹2 लाख तक (चोट पर तय राशि)"
+  },
+  "benefit_value_inr": 200000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "farmer",
+          "daily_wage"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 5
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 70
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "land_records",
+    "residence_proof",
+    "family_details"
+  ],
+  "steps": {
+    "en": [
+      "After the accident, apply on the Raj Kisan Sathi portal or at an e-Mitra within the set time",
+      "Attach post-mortem/medical report and FIR/panchnama",
+      "Assistance is paid after verification by the mandi committee"
+    ],
+    "hi": [
+      "दुर्घटना के बाद तय समय में राज किसान साथी पोर्टल या ई-मित्र पर आवेदन करें",
+      "पोस्टमार्टम/मेडिकल रिपोर्ट और FIR/पंचनामा लगाएँ",
+      "मंडी समिति के सत्यापन के बाद सहायता मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Accident assistance for farmers, farm workers and mandi labourers (hamals) in Rajasthan injured or killed during agricultural or market work. Formerly Rajiv Gandhi Krishak Sathi Sahayata Yojana.",
+    "hi": "राजस्थान में खेती या मंडी कार्य के दौरान घायल या मृत किसानों, खेतिहर मज़दूरों और मंडी हम्मालों के लिए दुर्घटना सहायता। पहले राजीव गांधी कृषक साथी सहायता योजना।"
+  },
+  "apply_url": "https://rajkisan.rajasthan.gov.in",
+  "source_url": "https://en.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-rajasthan/mukhyamantri-krishak-sathi-sahayata-yojana-of-rajsthan-govt?lgn=en",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
