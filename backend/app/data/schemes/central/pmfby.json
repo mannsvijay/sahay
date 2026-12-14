@@ -1,0 +1,59 @@
+{
+  "id": "pmfby",
+  "name": {
+    "en": "PM Fasal Bima Yojana",
+    "hi": "प्रधानमंत्री फसल बीमा योजना"
+  },
+  "aliases": [
+    "fasal bima",
+    "crop insurance",
+    "फसल बीमा"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Agriculture & Farmers Welfare",
+  "category": [
+    "agriculture",
+    "insurance"
+  ],
+  "benefit": {
+    "en": "Crop insurance against natural calamities, pests and diseases at a low farmer premium",
+    "hi": "प्राकृतिक आपदा, कीट और रोग से फसल नुकसान पर कम प्रीमियम में फसल बीमा"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "land_records",
+    "bank_passbook",
+    "sowing_certificate"
+  ],
+  "steps": {
+    "en": [
+      "Apply through your bank, CSC or the PMFBY portal before the season's cut-off date",
+      "Give land and crop sowing details",
+      "Pay the farmer share of premium"
+    ],
+    "hi": [
+      "सीज़न की अंतिम तिथि से पहले बैंक, CSC या PMFBY पोर्टल से आवेदन करें",
+      "ज़मीन और बोई गई फसल का विवरण दें",
+      "प्रीमियम का किसान हिस्सा जमा करें"
+    ]
+  },
+  "description": {
+    "en": "Crop insurance for loanee and non-loanee farmers, including tenant and sharecropper farmers, for notified crops in notified areas.",
+    "hi": "अधिसूचित क्षेत्रों में अधिसूचित फसलों के लिए ऋणी और गैर-ऋणी किसानों, बटाईदार व किरायेदार किसानों सहित, के लिए फसल बीमा।"
+  },
+  "apply_url": "https://pmfby.gov.in",
+  "source_url": "https://pmfby.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
