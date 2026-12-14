@@ -1,0 +1,83 @@
+{
+  "id": "rj_yuva_swarozgar",
+  "name": {
+    "en": "Mukhyamantri Yuva Swarozgar Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री युवा स्वरोज़गार योजना (राजस्थान)"
+  },
+  "aliases": [
+    "yuva swarozgar",
+    "yuva swarojgar",
+    "interest free loan rajasthan",
+    "युवा स्वरोज़गार"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Industries & Commerce Department, Rajasthan",
+  "category": [
+    "credit",
+    "youth",
+    "livelihood"
+  ],
+  "benefit": {
+    "en": "Interest-free loan up to ₹10 lakh (state pays the interest) plus margin-money support to start or expand a business",
+    "hi": "व्यवसाय शुरू करने या बढ़ाने के लिए ₹10 लाख तक ब्याज-मुक्त ऋण (ब्याज राज्य देगा) और मार्जिन मनी सहायता"
+  },
+  "benefit_value_inr": 1000000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 45
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "primary",
+          "secondary",
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "education_certificate",
+    "project_report",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply online through the Industries Department portal (via SSO)",
+      "Submit your project and education details",
+      "The bank sanctions the loan; the state reimburses the interest"
+    ],
+    "hi": [
+      "उद्योग विभाग पोर्टल (SSO से) पर ऑनलाइन आवेदन करें",
+      "परियोजना और शिक्षा विवरण जमा करें",
+      "बैंक ऋण स्वीकृत करता है; ब्याज की भरपाई राज्य करता है"
+    ]
+  },
+  "description": {
+    "en": "Launched 12 January 2026 for permanent residents of Rajasthan aged 18–45; loan size depends on education and sector (class 8–12 pass lower limits, graduates/ITI up to ₹10 lakh). Runs until 31 March 2029.",
+    "hi": "12 जनवरी 2026 को राजस्थान के 18–45 वर्ष के स्थायी निवासियों के लिए शुरू; ऋण राशि शिक्षा और क्षेत्र पर निर्भर (8वीं–12वीं पास के लिए कम सीमा, स्नातक/ITI के लिए ₹10 लाख तक)। 31 मार्च 2029 तक।"
+  },
+  "apply_url": "https://sso.rajasthan.gov.in",
+  "source_url": "https://en.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-rajasthan/mukhyamantri-yuva-swarozgar-yojana",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
