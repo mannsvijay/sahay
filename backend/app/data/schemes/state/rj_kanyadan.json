@@ -1,0 +1,85 @@
+{
+  "id": "rj_kanyadan",
+  "name": {
+    "en": "Mukhyamantri Kanyadan Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री कन्यादान योजना (राजस्थान)"
+  },
+  "aliases": [
+    "kanyadan",
+    "kanyadaan",
+    "sahyog uphar",
+    "कन्यादान"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Social Justice & Empowerment Department, Rajasthan",
+  "category": [
+    "women",
+    "marriage"
+  ],
+  "benefit": {
+    "en": "Cash assistance for the marriage of daughters of BPL and other eligible poor families, with extra incentive if the bride has passed 10th/12th/graduation",
+    "hi": "BPL और अन्य पात्र गरीब परिवारों की बेटियों के विवाह के लिए नकद सहायता, दुल्हन के 10वीं/12वीं/स्नातक पास होने पर अतिरिक्त प्रोत्साहन"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "field": "marital_status",
+        "op": "eq",
+        "value": "single"
+      },
+      {
+        "field": "has_bpl_card",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "bpl_certificate",
+    "age_proof",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the Rajasthan SSO portal (sso.rajasthan.gov.in) or at an e-Mitra kiosk",
+      "Apply within the set period of the marriage with Jan Aadhaar details",
+      "Assistance is paid by DBT after verification"
+    ],
+    "hi": [
+      "राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) या ई-मित्र केंद्र पर आवेदन करें",
+      "विवाह के तय समय में जन आधार विवरण के साथ आवेदन करें",
+      "सत्यापन के बाद सहायता DBT से मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Marriage assistance (formerly Sahyog evam Uphar Yojana) for daughters aged 18+ of BPL families, Antyodaya families, widows and specially-abled persons in Rajasthan.",
+    "hi": "राजस्थान में BPL परिवार, अंत्योदय परिवार, विधवा और विशेष योग्यजन की 18+ आयु की बेटियों के विवाह हेतु सहायता (पहले सहयोग एवं उपहार योजना)।"
+  },
+  "apply_url": "https://sso.rajasthan.gov.in",
+  "source_url": "https://myscheme.gov.in/schemes/mky",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
