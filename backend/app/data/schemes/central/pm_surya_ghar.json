@@ -1,0 +1,58 @@
+{
+  "id": "pm_surya_ghar",
+  "name": {
+    "en": "PM Surya Ghar Muft Bijli Yojana",
+    "hi": "पीएम सूर्य घर मुफ़्त बिजली योजना"
+  },
+  "aliases": [
+    "surya ghar",
+    "solar",
+    "muft bijli",
+    "सूर्य घर"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of New and Renewable Energy",
+  "category": [
+    "energy",
+    "housing"
+  ],
+  "benefit": {
+    "en": "Subsidy for rooftop solar on your house, so you pay less for electricity",
+    "hi": "घर की छत पर सोलर लगाने के लिए सब्सिडी, जिससे बिजली का बिल कम हो"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "owns_pucca_house",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "electricity_bill",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on pmsuryaghar.gov.in with your electricity connection details",
+      "Choose a registered vendor and install rooftop solar",
+      "Subsidy is credited after inspection"
+    ],
+    "hi": [
+      "बिजली कनेक्शन विवरण के साथ pmsuryaghar.gov.in पर पंजीकरण करें",
+      "पंजीकृत विक्रेता चुनकर छत पर सोलर लगवाएँ",
+      "निरीक्षण के बाद सब्सिडी खाते में आती है"
+    ]
+  },
+  "description": {
+    "en": "Central financial assistance for residential rooftop solar for households that own a house with a suitable roof and a valid electricity connection.",
+    "hi": "उपयुक्त छत और वैध बिजली कनेक्शन वाले अपने घर के मालिक परिवारों के लिए छत पर सोलर हेतु केंद्रीय सहायता।"
+  },
+  "apply_url": "https://pmsuryaghar.gov.in",
+  "source_url": "https://pmsuryaghar.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
