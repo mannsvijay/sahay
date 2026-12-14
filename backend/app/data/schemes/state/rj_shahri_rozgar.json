@@ -1,0 +1,75 @@
+{
+  "id": "rj_shahri_rozgar",
+  "name": {
+    "en": "Mukhyamantri Shahri Rojgar Guarantee Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री शहरी रोज़गार गारंटी योजना (राजस्थान)"
+  },
+  "aliases": [
+    "shahri rozgar",
+    "urban rozgar",
+    "indira gandhi shahari",
+    "शहरी रोज़गार",
+    "urban job card"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Local Self Government Department, Rajasthan",
+  "category": [
+    "livelihood",
+    "employment"
+  ],
+  "benefit": {
+    "en": "Up to 125 days of wage employment per family per year in urban areas",
+    "hi": "शहरी क्षेत्रों में प्रति परिवार प्रति वर्ष 125 दिन तक मज़दूरी रोज़गार"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "residence",
+        "op": "eq",
+        "value": "urban"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 60
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "job_card",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register free with your Jan Aadhaar at an e-Mitra for an urban job card",
+      "Demand work at your urban local body",
+      "Wages are paid to your bank account"
+    ],
+    "hi": [
+      "शहरी जॉब कार्ड के लिए ई-मित्र पर जन आधार से मुफ़्त पंजीकरण करें",
+      "अपने नगर निकाय में काम की माँग करें",
+      "मज़दूरी बैंक खाते में आती है"
+    ]
+  },
+  "description": {
+    "en": "Urban employment guarantee for people aged 18–60 living within urban local body limits in Rajasthan. Launched in 2022 as Indira Gandhi Shahari Rozgar Guarantee Yojana; days raised from 100 to 125 from 1 April 2023.",
+    "hi": "राजस्थान के नगर निकाय क्षेत्र में रहने वाले 18–60 वर्ष के लोगों के लिए शहरी रोज़गार गारंटी। 2022 में इंदिरा गांधी शहरी रोज़गार गारंटी योजना के रूप में शुरू; 1 अप्रैल 2023 से दिन 100 से बढ़ाकर 125।"
+  },
+  "apply_url": "https://irgyurban.rajasthan.gov.in",
+  "source_url": "https://www.deccanherald.com/amp/story/india%2Fcm-gehlot-raises-number-of-work-days-under-indira-gandhi-urban-employment-guarantee-scheme-to-125-1195064.html",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
