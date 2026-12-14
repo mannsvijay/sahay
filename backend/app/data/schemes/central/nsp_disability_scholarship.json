@@ -1,0 +1,83 @@
+{
+  "id": "nsp_disability_scholarship",
+  "name": {
+    "en": "Post-Matric Scholarship for Students with Disabilities",
+    "hi": "दिव्यांग छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+  },
+  "aliases": [
+    "disability scholarship",
+    "divyang scholarship"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Department of Empowerment of Persons with Disabilities",
+  "category": [
+    "education",
+    "scholarship"
+  ],
+  "benefit": {
+    "en": "Fees and maintenance allowance for studies after class 10",
+    "hi": "कक्षा 10 के बाद पढ़ाई के लिए शुल्क और भरण-पोषण भत्ता"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "has_disability",
+        "op": "is_true"
+      },
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "secondary",
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 250000
+      },
+      {
+        "field": "disability_percent",
+        "op": "gte",
+        "value": 40
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "disability_certificate",
+    "marksheet",
+    "school_enrollment",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) with your OTR number",
+      "Fill the application and upload documents",
+      "Your institute verifies it, then the district/state"
+    ],
+    "hi": [
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर OTR नंबर से पंजीकरण करें",
+      "आवेदन भरें और दस्तावेज़ अपलोड करें",
+      "संस्थान, फिर ज़िला/राज्य सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "For students with 40% or more disability studying after class 10 with parents' income up to ₹2.5 lakh.",
+    "hi": "40% या अधिक दिव्यांगता वाले कक्षा 10 के बाद के छात्रों के लिए जिनके माता-पिता की आय ₹2.5 लाख तक है।"
+  },
+  "apply_url": "https://scholarships.gov.in",
+  "source_url": "https://eparlib.nic.in/bitstream/123456789/658613/1/13305.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
