@@ -1,0 +1,70 @@
+{
+  "id": "pm_mudra",
+  "name": {
+    "en": "PM Mudra Yojana",
+    "hi": "प्रधानमंत्री मुद्रा योजना"
+  },
+  "aliases": [
+    "mudra",
+    "mudra loan",
+    "shishu loan",
+    "मुद्रा"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Finance",
+  "category": [
+    "credit",
+    "livelihood"
+  ],
+  "benefit": {
+    "en": "Collateral-free business loans from banks for small non-farm enterprises",
+    "hi": "छोटे गैर-कृषि व्यवसायों के लिए बैंकों से बिना गारंटी ऋण"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "self_employed",
+          "street_vendor",
+          "artisan",
+          "unemployed"
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook",
+    "project_report",
+    "residence_proof"
+  ],
+  "steps": {
+    "en": [
+      "Prepare a simple business plan",
+      "Apply at any bank, NBFC or on the Udyamimitra portal",
+      "Choose Shishu, Kishore or Tarun category by loan size"
+    ],
+    "hi": [
+      "एक सरल व्यवसाय योजना बनाएँ",
+      "किसी भी बैंक, NBFC या उद्यमी मित्र पोर्टल पर आवेदन करें",
+      "ऋण राशि के अनुसार शिशु, किशोर या तरुण श्रेणी चुनें"
+    ]
+  },
+  "description": {
+    "en": "Loans for income-generating micro enterprises in manufacturing, trading and services through banks and NBFCs.",
+    "hi": "विनिर्माण, व्यापार और सेवा क्षेत्र के सूक्ष्म उद्यमों के लिए बैंकों और NBFC के माध्यम से ऋण।"
+  },
+  "apply_url": "https://www.udyamimitra.in",
+  "source_url": "https://www.mudra.org.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
