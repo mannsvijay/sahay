@@ -1,0 +1,71 @@
+{
+  "id": "pm_vidyalaxmi",
+  "name": {
+    "en": "PM Vidyalaxmi",
+    "hi": "पीएम विद्यालक्ष्मी"
+  },
+  "aliases": [
+    "vidyalaxmi",
+    "education loan",
+    "शिक्षा ऋण"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Education",
+  "category": [
+    "education",
+    "credit"
+  ],
+  "benefit": {
+    "en": "Collateral-free, guarantor-free education loan, with interest subvention for lower-income families",
+    "hi": "बिना गारंटी और बिना गारंटर शिक्षा ऋण, कम आय वाले परिवारों के लिए ब्याज में छूट"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "higher_secondary",
+          "graduate"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 800000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "marksheet",
+    "school_enrollment"
+  ],
+  "steps": {
+    "en": [
+      "Get admission in an eligible higher education institution",
+      "Apply on the PM-Vidyalaxmi portal",
+      "Choose a bank; loan is processed online"
+    ],
+    "hi": [
+      "पात्र उच्च शिक्षा संस्थान में प्रवेश लें",
+      "पीएम-विद्यालक्ष्मी पोर्टल पर आवेदन करें",
+      "बैंक चुनें; ऋण ऑनलाइन प्रक्रिया से मिलता है"
+    ]
+  },
+  "description": {
+    "en": "Education loans for students admitted to quality higher education institutions; interest subvention for families with income up to ₹8 lakh.",
+    "hi": "गुणवत्तापूर्ण उच्च शिक्षा संस्थानों में प्रवेश पाने वाले छात्रों के लिए शिक्षा ऋण; ₹8 लाख तक आय वाले परिवारों को ब्याज में छूट।"
+  },
+  "apply_url": "https://pmvidyalaxmi.co.in",
+  "source_url": "https://pmvidyalaxmi.co.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
