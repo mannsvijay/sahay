@@ -1,0 +1,62 @@
+{
+  "id": "pmsby",
+  "name": {
+    "en": "PM Suraksha Bima Yojana",
+    "hi": "प्रधानमंत्री सुरक्षा बीमा योजना"
+  },
+  "aliases": [
+    "suraksha bima",
+    "pmsby",
+    "20 rupay bima",
+    "सुरक्षा बीमा"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Finance",
+  "category": [
+    "insurance"
+  ],
+  "benefit": {
+    "en": "₹2 lakh accident cover (₹1 lakh for partial disability) for ₹20 a year",
+    "hi": "₹20 प्रति वर्ष में ₹2 लाख दुर्घटना बीमा (आंशिक दिव्यांगता पर ₹1 लाख)"
+  },
+  "benefit_value_inr": 200000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 70
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Visit your bank or post office, or use net banking",
+      "Give consent for auto-debit of ₹20 a year",
+      "Add a nominee"
+    ],
+    "hi": [
+      "बैंक/डाकघर जाएँ या नेट बैंकिंग का उपयोग करें",
+      "₹20 वार्षिक ऑटो-डेबिट की सहमति दें",
+      "नॉमिनी जोड़ें"
+    ]
+  },
+  "description": {
+    "en": "Accidental death and disability insurance for bank or post office account holders aged 18–70.",
+    "hi": "18–70 वर्ष के बैंक/डाकघर खाताधारकों के लिए दुर्घटना मृत्यु और दिव्यांगता बीमा।"
+  },
+  "apply_url": "https://jansuraksha.gov.in",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
