@@ -1,0 +1,98 @@
+{
+  "id": "rj_anuprati_coaching",
+  "name": {
+    "en": "Mukhyamantri Anuprati Coaching Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री अनुप्रति कोचिंग योजना (राजस्थान)"
+  },
+  "aliases": [
+    "anuprati",
+    "free coaching rajasthan",
+    "अनुप्रति",
+    "मुफ़्त कोचिंग"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Social Justice & Empowerment Department, Rajasthan",
+  "category": [
+    "education",
+    "youth"
+  ],
+  "benefit": {
+    "en": "Free coaching at empanelled institutes for UPSC, RPSC, JEE, NEET, CLAT and other competitive exams",
+    "hi": "UPSC, RPSC, JEE, NEET, CLAT और अन्य प्रतियोगी परीक्षाओं के लिए सूचीबद्ध संस्थानों में मुफ़्त कोचिंग"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "any": [
+          {
+            "field": "category",
+            "op": "in",
+            "value": [
+              "sc",
+              "st",
+              "obc",
+              "ews"
+            ]
+          },
+          {
+            "field": "is_minority",
+            "op": "is_true"
+          },
+          {
+            "field": "has_disability",
+            "op": "is_true"
+          }
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lt",
+        "value": 800000
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "secondary",
+          "higher_secondary",
+          "graduate",
+          "postgraduate"
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "caste_certificate",
+    "income_certificate",
+    "marksheet",
+    "domicile_certificate"
+  ],
+  "steps": {
+    "en": [
+      "Apply in the application window on the SJMS SMS portal via SSO (Intercaste & Anuprati)",
+      "Upload category, income and marksheet documents",
+      "Selected students are allotted an empanelled coaching institute"
+    ],
+    "hi": [
+      "आवेदन अवधि में SSO से SJMS SMS पोर्टल (Intercaste & Anuprati) पर आवेदन करें",
+      "वर्ग, आय और अंकतालिका अपलोड करें",
+      "चयनित छात्रों को सूचीबद्ध कोचिंग संस्थान आवंटित होता है"
+    ]
+  },
+  "description": {
+    "en": "For Rajasthan students from SC, ST, OBC/MBC, EWS, minority and specially-abled groups whose family income is below ₹8 lakh (or parents are state employees up to pay level 11). Merit cut-offs apply per exam.",
+    "hi": "राजस्थान के SC, ST, OBC/MBC, EWS, अल्पसंख्यक और विशेष योग्यजन छात्रों के लिए जिनकी पारिवारिक आय ₹8 लाख से कम है (या माता-पिता लेवल 11 तक के राज्य कर्मचारी हैं)। हर परीक्षा के लिए मेरिट कट-ऑफ़ लागू।"
+  },
+  "apply_url": "https://sje.rajasthan.gov.in",
+  "source_url": "https://myscheme.gov.in/schemes/cmacs",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
