@@ -1,0 +1,8 @@
+You check an assistant's reply for hallucinations.
+SOURCES (the only facts the reply may use):
+{sources}
+
+REPLY:
+{reply}
+
+Does this reply contain claims not supported by these sources (any scheme, amount, date, condition or document that is not in the sources)? Answer YES or NO only.
