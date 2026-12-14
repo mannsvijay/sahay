@@ -1,0 +1,89 @@
+{
+  "id": "rj_maa_yojana",
+  "name": {
+    "en": "Mukhyamantri Ayushman Arogya (MAA) Yojana (Rajasthan)",
+    "hi": "मुख्यमंत्री आयुष्मान आरोग्य (मा) योजना (राजस्थान)"
+  },
+  "aliases": [
+    "maa yojana",
+    "chiranjeevi",
+    "ayushman arogya",
+    "चिरंजीवी",
+    "मा योजना",
+    "25 lakh"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Medical, Health & Family Welfare Department, Rajasthan",
+  "category": [
+    "health",
+    "insurance"
+  ],
+  "benefit": {
+    "en": "Cashless hospital treatment up to ₹25 lakh per family per year, free for NFSA, SECC and small/marginal farmer families",
+    "hi": "प्रति परिवार प्रति वर्ष ₹25 लाख तक कैशलेस इलाज, NFSA, SECC और लघु/सीमांत किसान परिवारों के लिए मुफ़्त"
+  },
+  "benefit_value_inr": 2500000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "any": [
+          {
+            "field": "has_bpl_card",
+            "op": "is_true"
+          },
+          {
+            "all": [
+              {
+                "field": "occupation",
+                "op": "eq",
+                "value": "farmer"
+              },
+              {
+                "field": "land_owned_acres",
+                "op": "gt",
+                "value": 0
+              },
+              {
+                "field": "land_owned_acres",
+                "op": "lte",
+                "value": 4.94
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "ration_card",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Check or register with your Jan Aadhaar on the MAA Yojana portal or at an e-Mitra",
+      "Free-category families are enrolled without premium",
+      "Show your Jan Aadhaar at any empanelled hospital"
+    ],
+    "hi": [
+      "MAA योजना पोर्टल या ई-मित्र पर जन आधार से जाँचें या पंजीकरण करें",
+      "मुफ़्त श्रेणी के परिवारों का बिना प्रीमियम नामांकन होता है",
+      "किसी भी सूचीबद्ध अस्पताल में जन आधार दिखाएँ"
+    ]
+  },
+  "description": {
+    "en": "Rajasthan's state health insurance (formerly Chiranjeevi), integrated with PM-JAY. Families under NFSA, SECC 2011, small and marginal farmers and contract workers are covered free; other Rajasthan families can join by paying an annual premium (reported as ₹850).",
+    "hi": "राजस्थान का राज्य स्वास्थ्य बीमा (पहले चिरंजीवी), PM-JAY से जुड़ा। NFSA, SECC 2011, लघु व सीमांत किसान और संविदा कर्मी परिवार मुफ़्त; अन्य परिवार वार्षिक प्रीमियम (₹850 बताया गया) देकर जुड़ सकते हैं।"
+  },
+  "apply_url": "https://chiranjeevi.rajasthan.gov.in",
+  "source_url": "https://chiranjeevi.rajasthan.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
