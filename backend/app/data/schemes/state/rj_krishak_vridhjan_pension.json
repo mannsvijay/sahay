@@ -1,0 +1,109 @@
+{
+  "id": "rj_krishak_vridhjan_pension",
+  "name": {
+    "en": "Laghu evam Seemant Vridhjan Krishak Samman Pension (Rajasthan)",
+    "hi": "लघु एवं सीमांत वृद्धजन कृषक सम्मान पेंशन योजना (राजस्थान)"
+  },
+  "aliases": [
+    "krishak pension",
+    "kisan pension rajasthan",
+    "कृषक पेंशन",
+    "किसान पेंशन"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Social Justice & Empowerment Department, Rajasthan",
+  "category": [
+    "pension",
+    "agriculture",
+    "senior_citizen"
+  ],
+  "benefit": {
+    "en": "Monthly pension for elderly small and marginal farmers",
+    "hi": "वृद्ध लघु एवं सीमांत किसानों के लिए मासिक पेंशन"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      },
+      {
+        "field": "land_owned_acres",
+        "op": "gt",
+        "value": 0
+      },
+      {
+        "field": "land_owned_acres",
+        "op": "lte",
+        "value": 4.94
+      },
+      {
+        "any": [
+          {
+            "all": [
+              {
+                "field": "gender",
+                "op": "eq",
+                "value": "female"
+              },
+              {
+                "field": "age",
+                "op": "gte",
+                "value": 55
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "field": "gender",
+                "op": "neq",
+                "value": "female"
+              },
+              {
+                "field": "age",
+                "op": "gte",
+                "value": 58
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "land_records",
+    "age_proof",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the Rajasthan SSO portal (sso.rajasthan.gov.in) or at an e-Mitra kiosk (RajSSP pension module)",
+      "Attach land records showing small/marginal holding",
+      "Pension is paid by DBT after verification"
+    ],
+    "hi": [
+      "राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) या ई-मित्र केंद्र पर आवेदन करें (RajSSP पेंशन मॉड्यूल)",
+      "लघु/सीमांत जोत दिखाने वाले भूमि अभिलेख लगाएँ",
+      "सत्यापन के बाद पेंशन DBT से मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Pension for small and marginal farmers of Rajasthan — women aged 55+ and men aged 58+.",
+    "hi": "राजस्थान के लघु एवं सीमांत किसानों के लिए पेंशन — 55+ आयु की महिलाएँ और 58+ आयु के पुरुष।"
+  },
+  "apply_url": "https://ssp.rajasthan.gov.in",
+  "source_url": "https://www.myscheme.gov.in/schemes/slesvkspy",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
