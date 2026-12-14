@@ -1,0 +1,74 @@
+{
+  "id": "nsp_pre_matric_minority",
+  "name": {
+    "en": "Pre-Matric Scholarship for Minorities (Class 9–10)",
+    "hi": "अल्पसंख्यक छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति (कक्षा 9–10)"
+  },
+  "aliases": [
+    "pre matric minority"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Minority Affairs",
+  "category": [
+    "education",
+    "scholarship"
+  ],
+  "benefit": {
+    "en": "Scholarship for class 9 and 10",
+    "hi": "कक्षा 9 और 10 के लिए छात्रवृत्ति"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "is_minority",
+        "op": "is_true"
+      },
+      {
+        "field": "is_student",
+        "op": "is_true"
+      },
+      {
+        "field": "education_level",
+        "op": "in",
+        "value": [
+          "primary"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 100000
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "income_certificate",
+    "minority_declaration",
+    "marksheet",
+    "school_enrollment",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) with your OTR number",
+      "Fill the application and upload documents",
+      "Your institute verifies it, then the district/state"
+    ],
+    "hi": [
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर OTR नंबर से पंजीकरण करें",
+      "आवेदन भरें और दस्तावेज़ अपलोड करें",
+      "संस्थान, फिर ज़िला/राज्य सत्यापन करता है"
+    ]
+  },
+  "description": {
+    "en": "For minority students in class 9–10 with family income up to ₹1 lakh.",
+    "hi": "₹1 लाख तक पारिवारिक आय वाले कक्षा 9–10 के अल्पसंख्यक छात्रों के लिए।"
+  },
+  "apply_url": "https://scholarships.gov.in",
+  "source_url": "https://scholarships.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
