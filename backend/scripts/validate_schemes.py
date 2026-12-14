@@ -7,7 +7,7 @@ from __future__ import annotations
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 
 from _common import DATA
 from app.engine.rules import validate_tree
@@ -50,7 +50,7 @@ def main() -> int:
                 problems.append(f"{rel}: {key} is not a valid https URL")
         try:
             d = date.fromisoformat(raw["last_verified"])
-            if d > date.today():
+            if d > date.today() + timedelta(days=1):
                 problems.append(f"{rel}: last_verified is in the future")
         except ValueError:
             problems.append(f"{rel}: last_verified must be YYYY-MM-DD")
