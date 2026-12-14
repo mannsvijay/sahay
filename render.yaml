@@ -1,0 +1,28 @@
+# Render Blueprint: New > Blueprint > connect this repo. Free plan.
+services:
+  - type: web
+    name: sahay-backend
+    runtime: docker
+    plan: free
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false          # set to your Vercel URL, e.g. https://sahay.vercel.app
+      - key: MODEL_LARGE
+        value: openai/gpt-oss-120b
+      - key: MODEL_SMALL
+        value: openai/gpt-oss-20bt
+      - key: MODEL_STT
+        value: whisper-large-v3
+      - key: GROQ_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: MOCK_LLM
+        value: "false"
+      - key: EMBEDDING_BACKEND
+        value: hash
