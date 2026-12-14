@@ -1,0 +1,80 @@
+{
+  "id": "rj_kisan_samman_nidhi",
+  "name": {
+    "en": "Mukhyamantri Kisan Samman Nidhi (Rajasthan)",
+    "hi": "मुख्यमंत्री किसान सम्मान निधि (राजस्थान)"
+  },
+  "aliases": [
+    "mukhyamantri kisan samman nidhi",
+    "cm kisan",
+    "kisan samman nidhi rajasthan",
+    "9000"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Cooperative Department, Rajasthan",
+  "category": [
+    "agriculture",
+    "income_support"
+  ],
+  "benefit": {
+    "en": "Extra ₹3,000 per year from the state on top of PM-KISAN's ₹6,000 (₹9,000 in total)",
+    "hi": "PM-KISAN के ₹6,000 के ऊपर राज्य से ₹3,000 प्रति वर्ष अतिरिक्त (कुल ₹9,000)"
+  },
+  "benefit_value_inr": 3000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      },
+      {
+        "field": "land_owned_acres",
+        "op": "gt",
+        "value": 0
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_govt_employee",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "jan_aadhaar",
+    "land_records",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register for PM-KISAN first (state top-up goes to PM-KISAN beneficiaries)",
+      "Keep e-KYC and Aadhaar-seeded bank account updated",
+      "The state instalment is credited separately by DBT"
+    ],
+    "hi": [
+      "पहले PM-KISAN में पंजीकरण करें (राज्य की अतिरिक्त राशि PM-KISAN लाभार्थियों को मिलती है)",
+      "e-KYC और आधार से जुड़ा बैंक खाता अपडेट रखें",
+      "राज्य की किस्त अलग से DBT द्वारा आती है"
+    ]
+  },
+  "description": {
+    "en": "State top-up for PM-KISAN beneficiary farmers in Rajasthan, launched 30 June 2024 (₹2,000) and raised to ₹3,000 a year from 2025-26.",
+    "hi": "राजस्थान के PM-KISAN लाभार्थी किसानों के लिए राज्य की अतिरिक्त राशि, 30 जून 2024 को शुरू (₹2,000) और 2025-26 से ₹3,000 प्रति वर्ष।"
+  },
+  "apply_url": "https://pmkisan.gov.in",
+  "source_url": "https://theprint.in/india/rajasthan-cm-transfers-rs-718-cr-to-72-lakh-farmers-under-mukhyamantri-kisan-samman-nidhi/2766869",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
