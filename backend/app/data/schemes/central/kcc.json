@@ -1,0 +1,63 @@
+{
+  "id": "kcc",
+  "name": {
+    "en": "Kisan Credit Card",
+    "hi": "किसान क्रेडिट कार्ड"
+  },
+  "aliases": [
+    "kcc",
+    "kisan credit"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Agriculture & Farmers Welfare / Department of Financial Services",
+  "category": [
+    "agriculture",
+    "credit"
+  ],
+  "benefit": {
+    "en": "Short-term crop loans at concessional interest, with interest subvention for prompt repayment",
+    "hi": "रियायती ब्याज पर अल्पकालिक फसल ऋण, समय पर चुकाने पर ब्याज में छूट"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "land_records",
+    "bank_passbook",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Visit your bank branch or apply through the PM-KISAN portal KCC form",
+      "Submit land records and identity proof",
+      "Bank sets your credit limit and issues the card"
+    ],
+    "hi": [
+      "अपनी बैंक शाखा जाएँ या PM-KISAN पोर्टल के KCC फ़ॉर्म से आवेदन करें",
+      "भूमि अभिलेख और पहचान पत्र जमा करें",
+      "बैंक क्रेडिट सीमा तय कर कार्ड जारी करेगा"
+    ]
+  },
+  "description": {
+    "en": "Credit for cultivation, post-harvest and allied activities for farmers, including tenant farmers, oral lessees and sharecroppers.",
+    "hi": "खेती, कटाई के बाद के खर्च और संबद्ध गतिविधियों के लिए किसानों को ऋण, जिसमें बटाईदार और किरायेदार किसान भी शामिल हैं।"
+  },
+  "apply_url": "https://pmkisan.gov.in",
+  "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
