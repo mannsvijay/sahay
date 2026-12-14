@@ -1,0 +1,81 @@
+{
+  "id": "jsy",
+  "name": {
+    "en": "Janani Suraksha Yojana",
+    "hi": "जननी सुरक्षा योजना"
+  },
+  "aliases": [
+    "janani suraksha",
+    "jsy",
+    "delivery",
+    "जननी सुरक्षा"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Health & Family Welfare",
+  "category": [
+    "women",
+    "maternity",
+    "health"
+  ],
+  "benefit": {
+    "en": "Cash assistance for delivery in a government or accredited hospital (amount depends on state and area)",
+    "hi": "सरकारी या मान्यता प्राप्त अस्पताल में प्रसव पर नकद सहायता (राशि राज्य और क्षेत्र पर निर्भर)"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "is_pregnant_or_lactating",
+        "op": "is_true"
+      },
+      {
+        "any": [
+          {
+            "field": "has_bpl_card",
+            "op": "is_true"
+          },
+          {
+            "field": "category",
+            "op": "in",
+            "value": [
+              "sc",
+              "st"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "mcp_card",
+    "bpl_certificate",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Register your pregnancy with your ASHA worker or ANM",
+      "Deliver at a government or accredited hospital",
+      "Assistance is paid to your bank account"
+    ],
+    "hi": [
+      "आशा कार्यकर्ता या ANM के पास गर्भावस्था पंजीकृत कराएँ",
+      "सरकारी या मान्यता प्राप्त अस्पताल में प्रसव कराएँ",
+      "सहायता राशि बैंक खाते में आती है"
+    ]
+  },
+  "description": {
+    "en": "Safe-motherhood scheme under the National Health Mission promoting institutional delivery among poor pregnant women.",
+    "hi": "राष्ट्रीय स्वास्थ्य मिशन के तहत गरीब गर्भवती महिलाओं में संस्थागत प्रसव को बढ़ावा देने वाली योजना।"
+  },
+  "apply_url": "https://nhm.gov.in",
+  "source_url": "https://nhm.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
