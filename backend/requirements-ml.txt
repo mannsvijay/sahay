@@ -1,0 +1,4 @@
+# Optional: real multilingual embeddings (EMBEDDING_BACKEND=sentence_transformers).
+# Needs ~500 MB RAM; use on a Hugging Face Space, not on Render's free 512 MB tier.
+-r requirements.txt
+sentence-transformers>=3.0
