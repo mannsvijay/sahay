@@ -17,7 +17,7 @@ services:
       - key: MODEL_LARGE
         value: openai/gpt-oss-120b
       - key: MODEL_SMALL
-        value: openai/gpt-oss-20bt
+        value: openai/gpt-oss-20b
       - key: MODEL_STT
         value: whisper-large-v3
       - key: GROQ_BASE_URL
