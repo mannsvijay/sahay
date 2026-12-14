@@ -1,0 +1,85 @@
+{
+  "id": "rj_ekal_nari_pension",
+  "name": {
+    "en": "Mukhyamantri Ekal Nari Samman Pension (Rajasthan)",
+    "hi": "मुख्यमंत्री एकल नारी सम्मान पेंशन योजना (राजस्थान)"
+  },
+  "aliases": [
+    "ekal nari",
+    "widow pension rajasthan",
+    "vidhwa pension",
+    "एकल नारी",
+    "विधवा पेंशन"
+  ],
+  "level": "state",
+  "state": "RJ",
+  "ministry": "Social Justice & Empowerment Department, Rajasthan",
+  "category": [
+    "pension",
+    "women"
+  ],
+  "benefit": {
+    "en": "Monthly pension for widowed, divorced or abandoned women",
+    "hi": "विधवा, तलाकशुदा या परित्यक्ता महिलाओं के लिए मासिक पेंशन"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "state",
+        "op": "eq",
+        "value": "RJ"
+      },
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "marital_status",
+        "op": "in",
+        "value": [
+          "widowed",
+          "divorced"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 60000
+      }
+    ]
+  },
+  "documents": [
+    "jan_aadhaar",
+    "aadhaar",
+    "husband_death_certificate",
+    "income_certificate",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Apply on the Rajasthan SSO portal (sso.rajasthan.gov.in) or at an e-Mitra kiosk (RajSSP pension module)",
+      "Attach the husband's death certificate or divorce decree",
+      "Pension is paid by DBT after verification"
+    ],
+    "hi": [
+      "राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) या ई-मित्र केंद्र पर आवेदन करें (RajSSP पेंशन मॉड्यूल)",
+      "पति का मृत्यु प्रमाण पत्र या तलाक की डिक्री लगाएँ",
+      "सत्यापन के बाद पेंशन DBT से मिलती है"
+    ]
+  },
+  "description": {
+    "en": "Pension for widowed, divorced and abandoned women aged 18+ living in Rajasthan, with own annual income up to ₹60,000 (as listed on the National Portal of India).",
+    "hi": "राजस्थान में रहने वाली 18+ आयु की विधवा, तलाकशुदा और परित्यक्ता महिलाओं के लिए पेंशन, जिनकी स्वयं की वार्षिक आय ₹60,000 तक है (भारत के राष्ट्रीय पोर्टल के अनुसार)।"
+  },
+  "apply_url": "https://ssp.rajasthan.gov.in",
+  "source_url": "https://services.india.gov.in/service/detail/apply-for-chief-minister-ekalnaari-samman-pension-scheme-rajasthan",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
