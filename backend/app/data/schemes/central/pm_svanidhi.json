@@ -1,0 +1,66 @@
+{
+  "id": "pm_svanidhi",
+  "name": {
+    "en": "PM SVANidhi",
+    "hi": "प्रधानमंत्री स्वनिधि"
+  },
+  "aliases": [
+    "svanidhi",
+    "street vendor loan",
+    "rehdi",
+    "thela",
+    "स्वनिधि"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Housing & Urban Affairs",
+  "category": [
+    "livelihood",
+    "credit"
+  ],
+  "benefit": {
+    "en": "Collateral-free working capital loans of ₹15,000, then ₹25,000, then ₹50,000, with 7% interest subsidy",
+    "hi": "बिना गारंटी कार्यशील पूंजी ऋण: ₹15,000, फिर ₹25,000, फिर ₹50,000, 7% ब्याज सब्सिडी के साथ"
+  },
+  "benefit_value_inr": 15000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "street_vendor"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "vending_certificate",
+    "bank_passbook",
+    "mobile_number"
+  ],
+  "steps": {
+    "en": [
+      "Apply on pmsvanidhi.mohua.gov.in, the mobile app, or through your Urban Local Body",
+      "Submit Certificate of Vending or Letter of Recommendation",
+      "Repay on time to unlock the next loan and a UPI RuPay credit card"
+    ],
+    "hi": [
+      "pmsvanidhi.mohua.gov.in, मोबाइल ऐप या नगर निकाय से आवेदन करें",
+      "वेंडिंग प्रमाणपत्र या सिफ़ारिश पत्र दें",
+      "समय पर चुकाएँ ताकि अगला ऋण और UPI RuPay क्रेडिट कार्ड मिले"
+    ]
+  },
+  "description": {
+    "en": "Restructured scheme (lending until 31 March 2030) for street vendors: three loan tranches, a UPI-linked RuPay credit card up to ₹30,000 after repaying the second loan, and digital cashback.",
+    "hi": "रेहड़ी-पटरी विक्रेताओं के लिए पुनर्गठित योजना (31 मार्च 2030 तक): तीन ऋण किस्तें, दूसरा ऋण चुकाने पर ₹30,000 तक UPI RuPay क्रेडिट कार्ड, और डिजिटल कैशबैक।"
+  },
+  "apply_url": "https://pmsvanidhi.mohua.gov.in",
+  "source_url": "https://www.mohua.gov.in/static/uploads/2026/07/d8d54098c59ba07acbdc2fc48e02d635.pdf",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
