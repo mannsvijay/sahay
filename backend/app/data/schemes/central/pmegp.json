@@ -1,0 +1,71 @@
+{
+  "id": "pmegp",
+  "name": {
+    "en": "PMEGP",
+    "hi": "प्रधानमंत्री रोज़गार सृजन कार्यक्रम"
+  },
+  "aliases": [
+    "pmegp",
+    "kvic",
+    "rozgar srijan"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of MSME (KVIC)",
+  "category": [
+    "credit",
+    "livelihood"
+  ],
+  "benefit": {
+    "en": "Margin-money subsidy on bank loans to set up a new micro enterprise",
+    "hi": "नया सूक्ष्म उद्यम लगाने के लिए बैंक ऋण पर मार्जिन मनी सब्सिडी"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "unemployed",
+          "self_employed",
+          "artisan",
+          "street_vendor",
+          "homemaker",
+          "student"
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "project_report",
+    "education_certificate",
+    "caste_certificate"
+  ],
+  "steps": {
+    "en": [
+      "Apply online on the KVIC PMEGP e-portal",
+      "Attend the interview by the district task force",
+      "Bank sanctions the loan; complete EDP training"
+    ],
+    "hi": [
+      "KVIC PMEGP ई-पोर्टल पर ऑनलाइन आवेदन करें",
+      "ज़िला टास्क फ़ोर्स के साक्षात्कार में जाएँ",
+      "बैंक ऋण स्वीकृत करता है; EDP प्रशिक्षण पूरा करें"
+    ]
+  },
+  "description": {
+    "en": "Credit-linked subsidy for new manufacturing and service units. Any individual above 18 can apply; class 8 pass is needed for larger projects.",
+    "hi": "नई विनिर्माण और सेवा इकाइयों के लिए ऋण-आधारित सब्सिडी। 18 वर्ष से ऊपर कोई भी आवेदन कर सकता है; बड़ी परियोजनाओं के लिए 8वीं पास ज़रूरी।"
+  },
+  "apply_url": "https://www.kviconline.gov.in/pmegpeportal",
+  "source_url": "https://www.kviconline.gov.in/pmegpeportal",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
