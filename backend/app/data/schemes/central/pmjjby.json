@@ -1,0 +1,62 @@
+{
+  "id": "pmjjby",
+  "name": {
+    "en": "PM Jeevan Jyoti Bima Yojana",
+    "hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना"
+  },
+  "aliases": [
+    "jeevan jyoti",
+    "pmjjby",
+    "436",
+    "जीवन ज्योति"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Finance",
+  "category": [
+    "insurance"
+  ],
+  "benefit": {
+    "en": "₹2 lakh life cover for an annual premium of ₹436",
+    "hi": "₹436 वार्षिक प्रीमियम पर ₹2 लाख का जीवन बीमा"
+  },
+  "benefit_value_inr": 200000,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 50
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "bank_passbook"
+  ],
+  "steps": {
+    "en": [
+      "Visit your bank or post office, or use net banking",
+      "Give consent for auto-debit of ₹436 a year",
+      "Add a nominee"
+    ],
+    "hi": [
+      "बैंक/डाकघर जाएँ या नेट बैंकिंग का उपयोग करें",
+      "₹436 वार्षिक ऑटो-डेबिट की सहमति दें",
+      "नामांकित व्यक्ति (नॉमिनी) जोड़ें"
+    ]
+  },
+  "description": {
+    "en": "Life insurance for savings bank or post office account holders aged 18–50; cover can continue to age 55.",
+    "hi": "18–50 वर्ष के बचत खाताधारकों के लिए जीवन बीमा; कवर 55 वर्ष तक जारी रह सकता है।"
+  },
+  "apply_url": "https://jansuraksha.gov.in",
+  "source_url": "https://financialservices.gov.in/pmjjby",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
