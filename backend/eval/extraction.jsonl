@@ -1,0 +1,50 @@
+{"id": "x001", "language": "en", "input": "I am a 45 year old farmer from Uttar Pradesh with 2 acres of land", "expected": {"age": 45, "occupation": "farmer", "state": "UP", "land_owned_acres": 2.0}}
+{"id": "x002", "language": "en", "input": "I'm a 67 year old widow living in a village in Bihar. I have a BPL card.", "expected": {"age": 67, "marital_status": "widowed", "gender": "female", "residence": "rural", "state": "BR", "has_bpl_card": true}}
+{"id": "x003", "language": "en", "input": "I am a 20 year old BSc student from Lucknow, OBC, family income 1.8 lakh", "expected": {"age": 20, "occupation": "student", "is_student": true, "state": "UP", "category": "obc", "annual_income": 180000, "education_level": "higher_secondary"}}
+{"id": "x004", "language": "en", "input": "My family earns 12000 per month and we live in Delhi", "expected": {"annual_income": 144000, "state": "DL"}}
+{"id": "x005", "language": "en", "input": "I sell vegetables on a cart in Kanpur, I am 34", "expected": {"occupation": "street_vendor", "state": "UP", "age": 34}}
+{"id": "x006", "language": "en", "input": "I'm a carpenter, 52 years old, SC category", "expected": {"occupation": "artisan", "age": 52, "category": "sc"}}
+{"id": "x007", "language": "en", "input": "I am unemployed, 23 years old, 12th pass", "expected": {"occupation": "unemployed", "age": 23, "education_level": "higher_secondary"}}
+{"id": "x008", "language": "en", "input": "I don't pay income tax and I am not a government employee", "expected": {"is_income_tax_payer": false, "is_govt_employee": false}}
+{"id": "x009", "language": "en", "input": "I am pregnant and work as a daily wage labourer", "expected": {"is_pregnant_or_lactating": true, "gender": "female", "occupation": "daily_wage"}}
+{"id": "x010", "language": "en", "input": "I have 80% disability and I am 30 years old", "expected": {"has_disability": true, "disability_percent": 80, "age": 30}}
+{"id": "x011", "language": "en", "input": "We have no land and live in a kachcha house in a village", "expected": {"land_owned_acres": 0.0, "owns_pucca_house": false, "residence": "rural"}}
+{"id": "x012", "language": "en", "input": "I am a retired man aged 72 from Jaipur", "expected": {"occupation": "retired", "gender": "male", "age": 72, "state": "RJ"}}
+{"id": "x013", "language": "en", "input": "I have 3 children, my daughter is 6 years old", "expected": {"num_children": 3, "has_girl_child_under_10": true}}
+{"id": "x014", "language": "en", "input": "I am a Muslim homemaker in Patna", "expected": {"is_minority": true, "occupation": "homemaker", "gender": "female", "state": "BR"}}
+{"id": "x015", "language": "en", "input": "I don't have a bank account", "expected": {"has_bank_account": false}}
+{"id": "x016", "language": "en", "input": "Our annual income is 2.5 lakh and we are general category", "expected": {"annual_income": 250000, "category": "general"}}
+{"id": "x017", "language": "en", "input": "I run a small kirana shop in a town in Madhya Pradesh", "expected": {"occupation": "self_employed", "residence": "urban", "state": "MP"}}
+{"id": "x018", "language": "hinglish", "input": "Main 45 saal ka kisan hoon, 2 acre zameen hai, UP se hoon", "expected": {"age": 45, "gender": "male", "occupation": "farmer", "land_owned_acres": 2.0, "state": "UP"}}
+{"id": "x019", "language": "hinglish", "input": "Main 42 saal ki vidhwa hoon, ghar sambhalti hoon, 2 bachche hain", "expected": {"age": 42, "gender": "female", "marital_status": "widowed", "occupation": "homemaker", "num_children": 2}}
+{"id": "x020", "language": "hinglish", "input": "ghar ki kamai 8000 mahina hai, hum SC hain", "expected": {"annual_income": 96000, "category": "sc"}}
+{"id": "x021", "language": "hinglish", "input": "mere paas 5 bigha zameen hai, Uttar Pradesh mein", "expected": {"land_owned_acres": 3.1, "state": "UP"}}
+{"id": "x022", "language": "hinglish", "input": "Main thela lagata hoon Varanasi mein, umar 38", "expected": {"occupation": "street_vendor", "state": "UP", "age": 38, "gender": "male"}}
+{"id": "x023", "language": "hinglish", "input": "berozgar hoon, 10th pass, 19 saal", "expected": {"occupation": "unemployed", "education_level": "secondary", "age": 19}}
+{"id": "x024", "language": "hinglish", "input": "BPL card nahi hai, pakka ghar hai", "expected": {"has_bpl_card": false, "owns_pucca_house": true}}
+{"id": "x025", "language": "hinglish", "input": "Main garbhvati hoon, pehla baccha hai", "expected": {"is_pregnant_or_lactating": true, "gender": "female"}}
+{"id": "x026", "language": "hinglish", "input": "Mazdoori karta hoon, saal ki kamai 1.2 lakh", "expected": {"occupation": "daily_wage", "gender": "male", "annual_income": 120000}}
+{"id": "x027", "language": "hinglish", "input": "Hum adivasi hain, Madhya Pradesh ke gaon mein rehte hain", "expected": {"category": "st", "state": "MP", "residence": "rural"}}
+{"id": "x028", "language": "hinglish", "input": "Income tax nahi bharta, sarkari naukri bhi nahi hai", "expected": {"is_income_tax_payer": false, "is_govt_employee": false}}
+{"id": "x029", "language": "hinglish", "input": "Meri beti 4 saal ki hai aur hum Lucknow mein hain", "expected": {"has_girl_child_under_10": true, "state": "UP"}}
+{"id": "x030", "language": "hinglish", "input": "Main darzi hoon, 50 saal ka", "expected": {"occupation": "artisan", "age": 50, "gender": "male"}}
+{"id": "x031", "language": "hinglish", "input": "College mein padhti hoon, BA second year, OBC", "expected": {"occupation": "student", "is_student": true, "gender": "female", "education_level": "higher_secondary", "category": "obc"}}
+{"id": "x032", "language": "hinglish", "input": "Mera bank khata nahi hai, gaon mein rehta hoon", "expected": {"has_bank_account": false, "residence": "rural", "gender": "male"}}
+{"id": "x033", "language": "hinglish", "input": "Main 65 saal ka hoon, retired, Bihar", "expected": {"age": 65, "gender": "male", "occupation": "retired", "state": "BR"}}
+{"id": "x034", "language": "hi", "input": "मैं 62 साल की विधवा हूँ, गाँव में रहती हूँ, बीपीएल कार्ड है", "expected": {"age": 62, "marital_status": "widowed", "gender": "female", "residence": "rural", "has_bpl_card": true}}
+{"id": "x035", "language": "hi", "input": "मैं उत्तर प्रदेश का किसान हूँ, मेरे पास 3 एकड़ ज़मीन है", "expected": {"state": "UP", "occupation": "farmer", "land_owned_acres": 3.0, "gender": "male"}}
+{"id": "x036", "language": "hi", "input": "हमारी सालाना आमदनी 90 हज़ार है", "expected": {"annual_income": 90000}}
+{"id": "x037", "language": "hi", "input": "मेरी मासिक आय 10 हज़ार है", "expected": {"annual_income": 120000}}
+{"id": "x038", "language": "hi", "input": "मैं 19 साल की छात्रा हूँ, अनुसूचित जाति से", "expected": {"age": 19, "gender": "female", "occupation": "student", "is_student": true, "category": "sc"}}
+{"id": "x039", "language": "hi", "input": "मैं मज़दूर हूँ, बिहार से, उम्र 40 साल", "expected": {"occupation": "daily_wage", "state": "BR", "age": 40}}
+{"id": "x040", "language": "hi", "input": "मैं दिव्यांग हूँ, 60 प्रतिशत, शहर में रहता हूँ", "expected": {"has_disability": true, "disability_percent": 60, "residence": "urban", "gender": "male"}}
+{"id": "x041", "language": "hi", "input": "मैं गर्भवती हूँ और गृहिणी हूँ", "expected": {"is_pregnant_or_lactating": true, "gender": "female", "occupation": "homemaker"}}
+{"id": "x042", "language": "hi", "input": "हमारे पास ज़मीन नहीं है, किराये के घर में रहते हैं", "expected": {"land_owned_acres": 0.0, "owns_pucca_house": false}}
+{"id": "x043", "language": "hi", "input": "मैं आयकर नहीं देता", "expected": {"is_income_tax_payer": false}}
+{"id": "x044", "language": "hi", "input": "मैं 70 साल का हूँ, सेवानिवृत्त, लखनऊ में रहता हूँ", "expected": {"age": 70, "gender": "male", "occupation": "retired", "state": "UP"}}
+{"id": "x045", "language": "hi", "input": "मैं बेरोज़गार हूँ, 12वीं पास, उम्र 22", "expected": {"occupation": "unemployed", "education_level": "higher_secondary", "age": 22}}
+{"id": "x046", "language": "hi", "input": "मैं कुम्हार हूँ, ओबीसी, गाँव में रहता हूँ", "expected": {"occupation": "artisan", "category": "obc", "residence": "rural", "gender": "male"}}
+{"id": "x047", "language": "hi", "input": "मेरे दो बच्चे हैं, एक बेटी 7 साल की", "expected": {"num_children": 2, "has_girl_child_under_10": true}}
+{"id": "x048", "language": "hi", "input": "हम मुस्लिम हैं, आय 1 लाख सालाना", "expected": {"is_minority": true, "annual_income": 100000}}
+{"id": "x049", "language": "hi", "input": "मेरा बैंक खाता नहीं है", "expected": {"has_bank_account": false}}
+{"id": "x050", "language": "hi", "input": "मैं सब्ज़ी का ठेला लगाता हूँ, दिल्ली में", "expected": {"occupation": "street_vendor", "state": "DL", "gender": "male"}}
