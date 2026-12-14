@@ -1,0 +1,61 @@
+{
+  "id": "pmjdy",
+  "name": {
+    "en": "PM Jan Dhan Yojana",
+    "hi": "प्रधानमंत्री जन धन योजना"
+  },
+  "aliases": [
+    "jan dhan",
+    "bank account",
+    "zero balance",
+    "जन धन"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Finance",
+  "category": [
+    "banking"
+  ],
+  "benefit": {
+    "en": "Zero-balance bank account with RuPay debit card and accident insurance",
+    "hi": "RuPay डेबिट कार्ड और दुर्घटना बीमा के साथ शून्य बैलेंस बैंक खाता"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 10
+      },
+      {
+        "field": "has_bank_account",
+        "op": "is_false"
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Visit any bank branch or Bank Mitra",
+      "Fill the account opening form with Aadhaar",
+      "Collect your passbook and RuPay card"
+    ],
+    "hi": [
+      "किसी भी बैंक शाखा या बैंक मित्र के पास जाएँ",
+      "आधार के साथ खाता खोलने का फ़ॉर्म भरें",
+      "पासबुक और RuPay कार्ड लें"
+    ]
+  },
+  "description": {
+    "en": "Basic savings bank account for every unbanked adult, with no minimum balance.",
+    "hi": "हर बिना बैंक खाते वाले व्यक्ति के लिए बिना न्यूनतम राशि का बचत खाता।"
+  },
+  "apply_url": "https://pmjdy.gov.in",
+  "source_url": "https://pmjdy.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
