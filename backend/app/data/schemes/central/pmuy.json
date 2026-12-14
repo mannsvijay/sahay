@@ -1,0 +1,82 @@
+{
+  "id": "pmuy",
+  "name": {
+    "en": "PM Ujjwala Yojana",
+    "hi": "प्रधानमंत्री उज्ज्वला योजना"
+  },
+  "aliases": [
+    "ujjwala",
+    "gas connection",
+    "lpg",
+    "उज्ज्वला",
+    "gas"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Petroleum & Natural Gas",
+  "category": [
+    "women",
+    "energy"
+  ],
+  "benefit": {
+    "en": "Deposit-free LPG connection in the woman's name",
+    "hi": "महिला के नाम पर बिना जमा राशि का LPG कनेक्शन"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "any": [
+          {
+            "field": "has_bpl_card",
+            "op": "is_true"
+          },
+          {
+            "field": "category",
+            "op": "in",
+            "value": [
+              "sc",
+              "st"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "documents": [
+    "aadhaar",
+    "ration_card",
+    "bank_passbook",
+    "deprivation_declaration"
+  ],
+  "steps": {
+    "en": [
+      "Apply on pmuy.gov.in, at an LPG distributor or a CSC",
+      "Submit KYC and the deprivation declaration",
+      "Biometric Aadhaar check at the distributor"
+    ],
+    "hi": [
+      "pmuy.gov.in, LPG वितरक या CSC पर आवेदन करें",
+      "KYC और वंचना घोषणा पत्र जमा करें",
+      "वितरक पर बायोमेट्रिक आधार सत्यापन"
+    ]
+  },
+  "description": {
+    "en": "LPG connection for an adult woman from a poor household (SC/ST, AAY, PMAY-G, SECC or 14-point deprivation declaration) with no existing LPG connection in the household.",
+    "hi": "गरीब परिवार (SC/ST, AAY, PMAY-G, SECC या 14-बिंदु घोषणा) की वयस्क महिला के लिए LPG कनेक्शन, यदि घर में पहले से कोई LPG कनेक्शन न हो।"
+  },
+  "apply_url": "https://www.pmuy.gov.in",
+  "source_url": "https://www.pmuy.gov.in/index.html",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
