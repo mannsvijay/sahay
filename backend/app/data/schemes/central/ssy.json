@@ -1,0 +1,60 @@
+{
+  "id": "ssy",
+  "name": {
+    "en": "Sukanya Samriddhi Yojana",
+    "hi": "सुकन्या समृद्धि योजना"
+  },
+  "aliases": [
+    "sukanya",
+    "ssy",
+    "beti khata",
+    "सुकन्या"
+  ],
+  "level": "central",
+  "state": null,
+  "ministry": "Ministry of Finance",
+  "category": [
+    "women",
+    "savings",
+    "child"
+  ],
+  "benefit": {
+    "en": "High-interest savings account for a daughter under 10, with tax benefits",
+    "hi": "10 वर्ष से कम आयु की बेटी के लिए अधिक ब्याज वाला बचत खाता, कर लाभ सहित"
+  },
+  "benefit_value_inr": null,
+  "eligibility": {
+    "all": [
+      {
+        "field": "has_girl_child_under_10",
+        "op": "is_true"
+      }
+    ]
+  },
+  "documents": [
+    "birth_certificate_girl",
+    "aadhaar",
+    "residence_proof",
+    "photo"
+  ],
+  "steps": {
+    "en": [
+      "Visit a post office or authorised bank",
+      "Open the account in your daughter's name with her birth certificate",
+      "Deposit at least once a year"
+    ],
+    "hi": [
+      "डाकघर या अधिकृत बैंक जाएँ",
+      "बेटी के जन्म प्रमाण पत्र से उसके नाम पर खाता खोलें",
+      "हर साल कम से कम एक बार जमा करें"
+    ]
+  },
+  "description": {
+    "en": "Small-savings scheme a parent or guardian can open for a girl child below 10 years; interest rate is notified by government each quarter.",
+    "hi": "10 वर्ष से कम आयु की बालिका के लिए माता-पिता/अभिभावक द्वारा खोला जाने वाला छोटी बचत खाता; ब्याज दर सरकार हर तिमाही तय करती है।"
+  },
+  "apply_url": "https://www.indiapost.gov.in",
+  "source_url": "https://www.nsiindia.gov.in",
+  "last_verified": "2026-12-15",
+  "verified_by": "AI research - spot-check recommended"
+}
