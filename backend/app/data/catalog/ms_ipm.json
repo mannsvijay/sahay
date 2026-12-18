@@ -1,0 +1,37 @@
+{
+  "id": "ms_ipm",
+  "tier": "catalog",
+  "name": {
+    "en": "Plant Protection including Integrated Pest Management Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Plant Protection including Integrated Pest Management (IPM) Scheme” is a State Plan Scheme, which is implemented by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya. The objective of the scheme is to mobilize and support farmers to use bio-pesticides and bio- agents for plant health management through the distribution of bio-pesticides and other IPM tools and through the sale of Sprayers and Plant Protection Equipment to encourage organic crop production.",
+      "benefits": "Pattern of Assistance:\nDistribution of bio-pesticide and other IPM tools to farmers.\nSale of Sprayers and Plant Protection Equipment.\nType of Assistance and Entitlement (If any):\nFree distribution of Bio-pesticides and other IPM tools.\n50% subsidy sale on Plant Protection Equipment.",
+      "eligibility": "The applicant should be a resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible bonafide farmers can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the relevant documents at the nearest office of the Agriculture Development Officer of a CD Block/Agriculture Circle.\nMode of Selection of Beneficiary(s):\nThe bonafide farmers having sufficient available cultivable land shall be selected on a first come first served basis.\nWhom to Contact:\nDistrict Agriculture Officers of the concerned districts.\nSub-Divisional Agricultural Officers of the concerned sub-divisions.\nDistrict Training Officers, Tura/Shillong.\nAgricultural Development Officers of the concerned Community and Rural Development Blocks.",
+      "documents": "Passport-size photograph\nIdentity Proof\nDocuments proof of having sufficient available cultivable land\nAny other document as required",
+      "references": "Official Website\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=34"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONAGRICULTURESCHEMES.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ipm",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

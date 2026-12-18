@@ -1,0 +1,33 @@
+{
+  "id": "ms_faotndodap",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance on the Natural Death of Differently Abled Person"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Financial Assistance on the Natural Death of Differently Abled Person\" was launched by the Department for the Welfare of Differently Abled Persons, Government of Tamil Nadu. Through this scheme, financial assistance of ₹15,000/- is provided to the legal heir in the event of the natural death of the differently-abled person. The applications are accepted offline in the prescribed form available at the District Differently Abled Welfare Office.",
+      "benefits": "Financial Assistance of ₹15,000/- to the legal heir.",
+      "eligibility": "The applicant should be the legal heir of the differently abled person.\nThe differently-abled person should have died a natural death.\nThe differently abled person should have been a registered member of the \"Welfare Board for the Differently-abled\".",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the District Differently Abled Welfare Officer and request a hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the District Differently Abled Welfare Officer.\nStep 4: Request a receipt or acknowledgement from the District Differently Abled Welfare Officer to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Death Certificate.\nLegal Heir Certificate.\nDifferently Abled Person Original National Identity Card (issued by the welfare board for the differently abled).",
+      "references": "Citizen’s Charter (2022)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000
+  ],
+  "official_links": [
+    {
+      "text": "Citizen’s Charter (2022)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/wda_e_cc_2022_23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/faotndodap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

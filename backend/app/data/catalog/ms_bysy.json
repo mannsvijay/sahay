@@ -1,0 +1,40 @@
+{
+  "id": "ms_bysy",
+  "tier": "catalog",
+  "name": {
+    "en": "Biju Yuva Sashaktikaran Yojana"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "categories": [
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Biju Yuva Sashaktikaran Yojana\" has been implemented by the Department of Higher Education, Govt. of Odisha. In this scheme, ₹30,000/- per student is transferred directly to the bank accounts of 15,000 meritorious +2 students through Direct Benefit Transfer (DBT) for the purchase of a laptop. The allocation earmarked to SC & ST students in a particular stream is bifurcated between SC and ST as per the ratio 16.25:22.5, which is also the reservation ratio in employment in the State. The scheme is applicable to students from the CHSE Board and Upshastri Students passing from Shree Jagannath Sanskrit University, Puri.",
+      "benefits": "An amount of ₹30,000/- per student is transferred directly to the bank accounts of 15,000 meritorious +2 students through Direct Benefit Transfer (DBT) for the purchase of laptop.",
+      "eligibility": "The applicant must be a resident/domiciliary of the state of Odisha.\nThe application must be a +2 Passout from the Council of Higher Secondary Education, Odisha.\nThe students clearing the Upshastri Exam from Shree Jagannath Sanskrit University, Puri, are also eligible.",
+      "application_process": "Online\nRegistration:\nStep 1: Visit the Official Website of the State Scholarship Portal, Government of Odisha: https://scholarship.odisha.gov.in/\nStep 2: Click on \"Registration\".\nStep 3: Read the Instructions/Declaration carefully.\nStep 4: Select the Checkbox and Click \"I Agree\".\nStep 5: On the next page, provide your Aadhaar Number, Mobile Number, and all the mandatory fields: Name, Gender, Date of Birth, and Email ID. Click \"Register\".\nYou will be successfully registered on the portal. Your login details will be displayed on the confirmation page.\nYour login credentials will also be sent to the registered Mobile Number and Email ID.\n\nApplication:\nStep 1: Visit the Official Website of the State Scholarship Portal, Government of Odisha: https://scholarship.odisha.gov.in/. Click \"Login\". Now click on \"Student Login\". Log in using the credentials received on your Email ID / Mobile Number.\nStep 2: Click on the \"Schemes and Scholarship\" section. Optionally, you can check your eligibility for the scheme by clicking \"View Eligibility\". Else, click \"Online Application Module For Scholarship And Loan\".\nStep 3: Select \"Biju Yuva Sashaktikaran Yojana\" from the dropdown menu. Fill in all the mandatory fields and upload the required documents in the said file type and filesize.\nStep 4: Click \"Submit\". Take two printed hard copies of the online application along with relevant documents, and submit the same to the Principal/ Head of the Institution for further processing.",
+      "documents": "Aadhaar Card of the Student\nResidence Certificate of the Student\nCaste Certificate (if applicable)\nPassbook of Bank Account with Account Number and IFSC Code of the Bank Branch\nPassport Size Photograph of Student\nID Card of the Student\nMarksheet / Passing Certificate of Class 12th.\nAdmit Card / Hall Ticket of CHSE Exam or Sanskrit Exam.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000
+  ],
+  "official_links": [
+    {
+      "text": "https://scholarship.odisha.gov.in/",
+      "url": "https://scholarship.odisha.gov.in/"
+    },
+    {
+      "text": "Click Here",
+      "url": "https://scholarship.odisha.gov.in/Admin/getAfile/eyJpdiI6ImMrYWNPa3lxM1NLWW9WRVpkZFdnaFE9PSIsInZhbHVlIjoieXFRTTR1aElvYStcL3RKVmZIK09FVWR2ZlZjTkFMREpDMDR4N2J2dFlmcG9pek1QQlwveGtaNmhEc0puV1JYSFwvVU96bnhIQkh1ckNuRXBBanhQa0dLc2c9PSIsIm1hYyI6ImVjYWRjZmI2ZjNjMWViNzI2NjlmNmYwYjM3ODFiOWZjNDBjNDc5NmJmOWE2NWQwZTA5M2I4ZWJhY2U3ODBlYTAifQ=="
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bysy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

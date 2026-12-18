@@ -1,0 +1,51 @@
+{
+  "id": "ms_cmcsrs",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister’s College Students Rehabilitation Scheme (CMCSRS)"
+  },
+  "level": "state",
+  "state": "Manipur",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The ‘Chief Minister’s College Students Rehabilitation Scheme (CMCSRS)' implemented by the Directorate of University & Higher Education, Govt. of Manipur aims at providing the required educational facilities to the displaced and affected undergraduate students because of the prevailing social unrest in the state. This scheme is initiated to enable such students to continue with their education without interruption.\n\f\f\n\nObjectives\nTo facilitate the transfer of students from the present college to a new college as per the request made by the students.\nTo provide free admission/waiver for affected students in the Government and Government Aided Colleges of Manipur for the academic session.\nTo provide monetary grants to the affected undergraduate students for the purchase of books, stationery, uniforms and other requirements for continuing with their education.\nTo control the dropout rate of the students at the undergraduate level as envisaged under NEP 2020.\nTo maintain a healthy Gross Enrolment Ratio (GER) of the ‘students in the colleges of Manipur as provided under NEP 2020.\nTo encourage a hybrid/blended mode of learning in higher education by making provisions for the availability of IT gadgets and software etc. to the affected students.\n\nNotification\nThe notification for application shall be published in major newspapers of the state and announced on All India Radio/Local TV Channels. The tentative timeline for notification will be around 3rd week of July 2023.\n\nHelpdesk\nThe general public that any query on the scheme may be obtained by dialling the dedicated Mobile Number 7085303429 from 10 AM to 4 PM on all working days.",
+      "benefits": "Component 1: Directly Affected Students\nTransfer to a new college (as per request).\nFree admission for 2023-24 (Admission amount ranging from ₹5,000 to ₹9,000 as per the stream/subjects offered).\nOne-time rehabilitation grant of ₹10,000/- (₹5,000/- as book/stationery grant and ₹2,000/- for uniform and ₹3,000 for miscellaneous expenditure)\nFree Smart Phones under CMCMESS.\nProvision for free sanitary pads and sports equipment under UHEHFS (for girl students)\n\nComponent 2: Inter-College Transfer Facility\nTransfer to a new college (as per request).\nFree admission for 2023-24 (Admission amount ranging from ₹5,000 to ₹9,000 as per the stream/subjects offered), wherever applicable.",
+      "eligibility": "The applicant should be a student.\nThe applicant should be studying in an Undergraduate Programme.\nThe applicant should be studying in a Government or Government Aided College.\nThe college should be located in the state of Manipur.",
+      "application_process": "Online\nOffline\nInterested candidates may apply online in a given portal/link to be notified later.",
+      "documents": "Passport Size Photograph\nAadhaar Card\nCollege Identity Card\nBank Details\nCertificate Issued by Sub-Divisional Officer (SDO) / Sub-Divisional Commissioner (SDC)",
+      "references": "Guidelines\n\nList Of Eligible Colleges\n\nPublic Notice\n\nMyGov Blog"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000,
+    3000,
+    5000,
+    9000,
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://highereducationmanipur.gov.in/wp-content/uploads/2023/07/CMCSRS2023-Flyer.pdf"
+    },
+    {
+      "text": "List Of Eligible Colleges",
+      "url": "https://static.mygov.in/static/s3fs-public/mygov_1689572757110258821.pdf"
+    },
+    {
+      "text": "Public Notice",
+      "url": "https://highereducationmanipur.gov.in/wp-content/uploads/2023/07/CMCSRS-Public-Notice.pdf"
+    },
+    {
+      "text": "MyGov Blog",
+      "url": "https://blog.mygov.in/chief-ministers-college-students-rehabilitation-scheme-cmcsrs-2023/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmcsrs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

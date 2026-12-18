@@ -1,0 +1,56 @@
+{
+  "id": "ms_bys",
+  "tier": "catalog",
+  "name": {
+    "en": "Bhagyalaxmi Scheme"
+  },
+  "level": "state",
+  "state": "Karnataka",
+  "categories": [
+    "women_child",
+    "education",
+    "health",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "Detail\nThe Karnataka state government will give female children financial aid under the Karnataka Bhagya Lakshmi Scheme. The payment of this support is to be made through the mother, father, or legal guardian provided that all requirements are met.\n\nThe objective of this scheme\nTo promote the birth of girl children among families identified as below the poverty line.\nTo increase the status of girl child thereby raising the status of the society.\nTo Promote the birth of girl child in economically weaker families and to raise their status within the family and society.\nTo provide Financial assistance to the girl child through her mother/father/natural guardian subject to the fulfilment of certain conditions",
+      "benefits": "Beneficiary: Mother/Father/Natural guardian\nThe child gets health insurance coverage up to a maximum of Rs. 25,000 a year.\nThe annual scholarship of Rs. 300 to Rs. 1,000 up to the tenth standard is given to the girl\nTo Promote the birth of girl children in economically weaker families and to raise their status within the family and society.\nTo provide Financial assistance to the girl child through her mother/father/natural guardian subject to the fulfilment of certain conditions\nApart from these benefits, the parents have got Rs. 1 lakh in case of an accident and Rs. 42,500 for the natural death of the beneficiary. At the end of 18 years, the beneficiary would be paid Rs.34, 751.\nCertain interim payments such as annual scholarships and insurance benefits have made available to the beneficiary on continued fulfilment of the eligibility criteria\n\nThe annual scholarship amount for Bhagya Laxmi Scheme is given in the table below:\nA scholarship of Rs.300 per annum for girls in classes 1st to 3rd\nA scholarship of Rs.500 per annum for girls in classes 4th\nA scholarship of Rs.600 per annum for girls in classes 5th\nA scholarship of Rs.700 per annum for girls in classes 6th and 7th\nA scholarship of Rs.800 per annum for girls in classes 8th\nA scholarship of Rs.1,000 per annum for girls in classes 9th and 10th",
+      "eligibility": "A girl’s birth must be registered within a year after her birth date.\nGirls shouldn’t engage in child labour.\nBenefits from the Bhagyalakshmi scheme are available to BPL families with up to 2 female children.\nGirls should have been immunized correctly in the health department’s program.\nGirl children must be born after 31 March 2006 in a BPL family.\nA girl must have completed the eighth grade to be eligible for the maturity amount\nShe cannot have been married off before turning 18 years old.",
+      "application_process": "Online\nOffline",
+      "documents": "List of the required documents\nApplication form of the Bhagya Laxmi Scheme.\nCertified copy of the birth certificate of the girl child.\nIncome details of the parents.\nAddress proof of the parents of the girl child.\nBPL Card.\nBank details of the girl child card.\nPhotograph of a child with parents.\nWhile registering 2nd child under the scheme, a Family Planning certificate is to be submitted along with all the above documents.\nCopy of marriage certificate/Self-declaration certificate of parents.",
+      "faq": "Who can apply for the Bhagya Laxmi scheme?\n\nHow much scholarship is offered to the girl child under the scheme?\n\nDoes the girl child also get health insurance in the scheme?\n\nIf one have 3 girl children ,Can I get the benefits of this scheme?\n\nWhat is the benfit of Bhagyalaxshmi Scheme?\n\nShould the girls be vaccinated?\n\nAfter what age the girl can be married?\n\nWhat is the minimum education girls must have?\n\nHow many girl child are eligible for this scheme?\n\nWhat is the mode for applying this scheme ?\n\nWhat is the official link to apply for this scheme ?\n\nWhat are the documents required\n\nWhere can I check the eligibity criteria?\n\nHow can I apply offline?",
+      "references": "Guideline\n\nOfficial Site"
+    }
+  },
+  "amounts_mentioned_inr": [
+    34,
+    300,
+    500,
+    600,
+    700,
+    800,
+    1000,
+    25000,
+    42500,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "official website",
+      "url": "http://blakshmi.kar.nic.in:8080/First.jsp"
+    },
+    {
+      "text": "form link.",
+      "url": "https://pmmodiyojana.in/wp-content/uploads/2023/02/Bhagya-Form.pdf"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://kmea.karnataka.gov.in/storage/pdf-files/Reports%20and%20other%20docs/ToR%20Bhagyalakshmi.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bys",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

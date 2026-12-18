@@ -1,0 +1,39 @@
+{
+  "id": "ms_lcta",
+  "tier": "catalog",
+  "name": {
+    "en": "Living Craft Treasure Award"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Living Craft Treasure Award\" scheme was launched by the Handlooms, Handicrafts, Textiles, and Khadi Department, Government of Tamil Nadu. This is the highest award for handicrafts at the state level was introduced in the year 2013-2014 to craftsperson’s of eminence who are above the age of 65 years. This award consists of a cash prize of Rs.1.00 lakh, a thamirapattiram, an 8-gram gold medal, and a certificate. The award is granted yearly.",
+      "benefits": "Cash Prize of ₹1,00,000/-.\nThamirapattiram.\n8-gram Gold Medal.\nCertificate.",
+      "eligibility": "The applicant should be an artisan.\nThe applicant should be a native of Tamil Nadu.\nThe applicant should be working in the handicraft industry in Tamil Nadu.\nThe applicant should be 65 years of age or above.\nThe experience of the craftsman and the service he has rendered in his profession's special features will be taken into consideration during selection.",
+      "application_process": "Offline\nAdvertisements are released in June every year.\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents (during office hours-Monday-Friday) to the Head Office only through Poompucar Sales and Manufacturing Plant Managers.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nNOTE:\nArtisans participating in the examination should send the handicrafts.\nApplication and all documents attached with applications should be on A4 size paper.\nAll documents should be done. Page Numbered and Spiral Binding.\nAll the above should be sent details and recording on CD.",
+      "documents": "Passport-size Photograph.\nAge Proof.\nEducational Certificate.\nSkill Qualification Certificate.\nAddress Proof.\nAadhaar Card.\nFront Page of Passbook.\nCraftsman Service photograph.\nCertificate of Any Person (Well-wisher/Personally aware).\nArtisan's Affidavit on ₹20/- Stamp Paper, attested by a First Class Criminal Judge or Notary Public.\nRecommendation Certificate, attested by any of the Managers of Poombucar Outlets and Manufacturing Plants / the respective Area Assistant Directors (Handicrafts / Craft Council (Tamil Nadu/India/World) under the Office of the Development Commissioner, New Delhi.",
+      "references": "Citizen Charter (2021)\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://poompuhar.com/tnhdc/downloads/16966657771539106549.pdf"
+    },
+    {
+      "text": "Citizen Charter (2021)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/tnhdc_e_cc_2021_22.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lcta",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

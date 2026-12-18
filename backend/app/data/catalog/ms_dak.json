@@ -1,0 +1,56 @@
+{
+  "id": "ms_dak",
+  "tier": "catalog",
+  "name": {
+    "en": "Delhi Arogya Kosh"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Delhi Arogya Kosh\" is a registered society that provides financial assistance to needy eligible patients requiring treatment for illnesses, diseases, or medical interventions in Government Hospitals. Financial assistance of up to ₹5,00,000/- is provided for eligible treatment in Government Hospitals run by the Delhi Government, Central Government, All India Institute of Medical Sciences, Autonomous Institutes, or Local Bodies in the National Capital Territory of Delhi. The scheme also provides financial assistance for specified diagnostic imaging services and identified surgeries for eligible patients under the applicable guidelines. Eligible patients may also receive free identified surgeries through empanelled hospitals and specified diagnostic services through empanelled diagnostic centres, subject to the applicable conditions.",
+      "benefits": "Financial Assistance for Treatment: Financial assistance of up to ₹5,00,000/- is provided for eligible treatment, illness, disease, or medical intervention in Government Hospitals run by Delhi  Government or Central Government or Local Bodies or Autonomous Hospitals under State Government.",
+      "eligibility": "Patients with annual family income up to ₹3,00,000/-  are eligible.\nThe patient should be a bonafide resident of Delhi for the last 3 years ( prior to the date of submission of the application).\nThe patient requiring treatment for any illness/ treatment/ intervention in a Government Hospital run by Delhi Govt. /Central Govt. /AIIMS /Autonomous Institutes of the State Govt. /Local Bodies.",
+      "application_process": "Online\nStep 1: Download the application form.\nStep 2: Check the List Of Dak Empanelled Hospitals For Free Surgery Scheme.\nStep 3: A Complete application form along with all the requisite documents is processed by the concerned hospital and sent to the Director of General Health Services through e-office for his approval.\nStep 4: Thereafter, the application needs approval from the Finance Department, GNCTD and is thence forwarded to Chairman, DAK for their approval, respectively.\nStep 5: Financial Assistance up to Rs. 25,000/- is sanctioned at the level of Directorate General Of Health Services (DGHS), up to Rs. 1.5 lakh is sanctioned at the level of DGHS after approval of the finance department.\nStep 6: Financial Assistance above Rs. 1.5 lakh upto Rs. 5 lakhs is sanctioned at the level of Chairman, DAK\nStep 7: After the due approvals from the competent authority on rotation, the application comes back to Patient Welfare Cell and the sanctioned amount is issued in favour of the concerned Government Hospital through the ECS facility.\nStep 8: The concerned hospital is informed regarding the patient and the sanctioned amount for further necessary action at the level of the hospital.\nStep 9: The applicant, too, is informed through a letter sent by Speed-post and, if a contact number is available, telephonically.",
+      "documents": "Requisite documents for verification of INCOME (any one of the following):\nNational Food Security Card for income less than ₹1,00,000/-  per annum.\nIncome Certificate issued from area SDM (or any other officer authorized on this behalf by the Revenue Department) for income up to ₹3,00,000/-  per annum.\nRequisite document for verification of DOMICILE for the last 03 years (any one of the following):\nDomicile Certificate issued from area SDM.\nRation card.\nEPIC (Voter ID).\nDriving License.\nPassport.\nExtract from the Electoral Roll.\nAadhar Card.\nNote:  In case the patient is a minor, Birth Certificate of the patient and the domicile proof of either of the parent (any one of the aforementioned documents).",
+      "references": "Official Website\n\nApplication Form\n\nDAK Empanelled Hospitals Under Cashless Specified Surgery Scheme\n\nList Of Empanelled Dialysis Centers/Hospitals\n\nAmendment"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://dgehs.delhi.gov.in/sites/default/files/inline-files/dajsal.pdf"
+    },
+    {
+      "text": "Dak Empanelled Hospitals",
+      "url": "https://dgehs.delhi.gov.in/sites/default/files/inline-files/dak_19.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://dgehs.delhi.gov.in/dghs/delhi-arogya-kosh"
+    },
+    {
+      "text": "DAK Empanelled Hospitals Under Cashless Specified Surgery Scheme",
+      "url": "https://dgehs.delhi.gov.in/sites/default/files/inline-files/dakcs.pdf"
+    },
+    {
+      "text": "List Of Empanelled Dialysis Centers/Hospitals",
+      "url": "https://dgehs.delhi.gov.in/sites/default/files/inline-files/dak_18.pdf"
+    },
+    {
+      "text": "Amendment",
+      "url": "https://dgehs.delhi.gov.in/sites/default/files/inline-files/om_dak.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dak",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

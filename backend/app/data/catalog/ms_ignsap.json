@@ -1,0 +1,42 @@
+{
+  "id": "ms_ignsap",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Gandhi National Special Ability Pension"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "disability",
+    "pension",
+    "housing",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Indira Gandhi National Special Ability Pension is a scheme introduced by the Government of India for the welfare of specially-abled persons residing in the country. This scheme aims to provide financial assistance to people with 80% or more special ability, who belong to below-poverty-line households. The scheme is specifically designed to cater to the needs of individuals between the age group of 18 to 79 years. The scheme was initiated to provide financial support and to encourage the specially abled to lead a life of dignity and independence.\n\nIndividuals who have a disability of 80 percent or more and are between 18 to 79 years old and living below the poverty line are eligible for a monthly sum of Rs. 300 from the Government of India.\nThe state government also provides an additional amount of Rs. 1000 per month, bringing the total pension amount to Rs. 1300 per month.\nThe Department of Social Welfare also offers Disability Relief Allowance at the rate of Rs. 750 per month to those disabled individuals whose disability is between 40 to 69 percent, and the annual income is not more than Rs. 35000 per month.\nIndividuals with more than 70 percent disability, who are not working in a government/semi-government/corporations/boards, are being given a sum of Rs. 1300 per month without any income limit.\nDisability Relief for mentally challenged persons is being provided without any income limit.",
+      "benefits": "Individuals who have a disability of 80 percent or more and are between 18 to 79 years old and living below the poverty line are eligible for a monthly sum of Rs. 300 from the Government of India.\nThe state government also provides an additional amount of Rs. 1000 per month, bringing the total pension amount to Rs. 1300 per month.\nThe Department of Social Welfare also offers Disability Relief Allowance at the rate of Rs. 750 per month to those disabled individuals whose disability is between 40 to 69 percent, and the annual income is not more than Rs. 35000 per month.\nIndividuals with more than 70 percent disability, who are not working in a government/semi-government/corporations/boards, are being given a sum of Rs. 1300 per month without any income limit.\nDisability Relief for mentally challenged persons is being provided without any income limit",
+      "eligibility": "1.\tThe applicant must be a citizen of India.\n2.\tThe person must be between 18 to 79 years old.\n3.\tThe applicant should have 80% or more special ability.\n4.\tThe person should belong to a below-poverty-line household.\n5.\tThe applicant should have a valid bank account.",
+      "application_process": "Offline\n1.\tThe applicant can visit the nearest Department of Social Welfare office to apply for the scheme.\n2.\tThe applicant can fill in the application form with all the necessary details.\n3.\tThe applicant should attach all the relevant documents with the application form.\n4.\tThe application should be submitted to the Department of Social Welfare office.",
+      "documents": "Disability Certificate- Applicant must be 80% or more handicapped.\nLatest BPL Certificate.\nCopy of the Parivar Register\nAadhaar Card.\nBank Account.",
+      "references": "Govt Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    750,
+    1000,
+    1300,
+    35000
+  ],
+  "official_links": [
+    {
+      "text": "Govt Portal",
+      "url": "http://himachalpr.gov.in/PressReleaseByYear.aspx?Language=1&ID=12335&Type=2&Date=10/06/2018"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ignsap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

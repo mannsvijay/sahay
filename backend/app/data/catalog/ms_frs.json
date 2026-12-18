@@ -1,0 +1,45 @@
+{
+  "id": "ms_frs",
+  "tier": "catalog",
+  "name": {
+    "en": "Fee Reimbursement Scheme"
+  },
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "categories": [
+    "education",
+    "health",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Education is top-seeded to uplift the backward classes, Because of the lack of education, a social category remains backward. In spite of the long duration passed since the independence of the country, no expected improvement seen in the educational status of Other Backward Classes. Many efforts have been made to improve the educational status.\nAt present, the Fee Reimbursement scheme is being operated in online mode by the Department of Backward Classes Welfare with the objective of developing backward classes and uplifting their educational status.  Under this scheme, students of Other Backward Classes studying in all government schools, and aided and recognized educational institutes are being provided with a scholarship each year.  Department of Backward Classes Welfare is continuously working to uplift the educational status of backward classes.",
+      "benefits": "Course group-wise maximum amount payable for fee reimbursement\nIn Group -1, the maximum payable annual fee reimbursement is Rs. 50,000/- under the following course :\nDegree and Master Degree Courses, M. Fil.-Ph.D., Courses of all medical therapies, Technology, Engineering, Planning, Architecture, Design, Fashion Technology, Agriculture, Animal Husbandry, Allied Sciences, Business Finance, Management Administration, Computer Science etc, C.P.L. Courses, Post Graduate Diploma in Medical Management, C.A., I.C.W.A., C.S., I.C.F.A., LL.M., D. Lit, D.S.C. etc.\nIn Group -2, the Maximum payable annual fee reimbursement is Rs. 30,000/- under the following course :\nGraduate/Post Graduate level Degree Diploma, certificate courses like Pharmacy, Nursing, LL.B., B.F.S., Para-Medical like rehabilitation, Diagnosis etc, Mass-Communication, Hotel Management, Interior Decoration, Nutrition and Dietetics, Commercial Art, Tourism Hospitality, Financial Services (e.g. Banking Insurance, Taxation etc.), in which minimum qualification is Intermediate or equivalent and postgraduate courses which are not included in Group-1 like M.A./M.Sc./M. Com./M. Ed./M. Pharma/B. Ed. Etc.\nIn Group -3, the Maximum payable annual fee reimbursement is Rs. 20,000/- under the following course :\nAll graduate level courses which are not included in Group-I and II, like B.A., B. Sc. and B. Com./B.T.C etc.\nIn Group -4, the Maximum payable annual fee reimbursement is Rs. 10,000/- under the following course :\nAll non-degree level courses, where-in the minimum entrance qualification, is High School, like I.T.I. and three year diploma courses (Polytechnic) etc.",
+      "eligibility": "Native and under study in Uttar Pradesh.\nThe annual income of the parents/guardians of the student is up to Rs. 2 Lakh.\nStudents belonging to Other Backward Classes studying in all the government schools, aided and recognized educational institutes of the state, based on the Cut-Off merit of marks percentage of last year (up to the budget availability), are eligible.",
+      "application_process": "Online\nVisit the official website https://scholarship.up.gov.in\nClick on the Option available in Student Section (by OBC students).\nStart the registration by providing the Aadhaar number.\nThen, fill out the application form.\nTake the printout of the filled application form.\nDeposit prints out along with all enclosures in the educational institute.",
+      "documents": "Aadhaar\nCaste Certificate.\nPrevious course certificate\nApplicant photograph.\nAnnual Income certificate.",
+      "references": "Guidelines\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    20000,
+    30000,
+    50000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "https://scholarship.up.gov.in",
+      "url": "https://scholarship.up.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.backwardwelfareup.gov.in/en/page/prematric"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/frs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ms_ksis",
+  "tier": "catalog",
+  "name": {
+    "en": "Kera Suraksha Insurance Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "health",
+    "disability",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Kera Suraksha Insurance Scheme,\" under the Ministry of Agriculture and Farmers Welfare and implemented by the Coconut Development Board, provides coverage for Coconut Tree Climbers (CTC), Neera Technicians, and Coconut Harvesters in all coconut-growing states. The scheme offers a sum assured of ₹7.00 lakhs for 24-hour accident-related risks, including death. The annual premium is ₹956, with ₹717 covered by the Board and ₹239 paid by the beneficiary via DD or online mode.\nObjective:\nThe aim is to attract unemployed youth to show more interest in the agriculture sector.\nTo overcome the shortage of coconut tree climbers, the Board launched a skill development program called 'Friends of Coconut Tree (FoCT).\nInterested youths were imparted training on coconut tree climbing with a machine specially developed for the purpose as well as on scientific management of the palm, plant protection techniques, and other related activities.",
+      "benefits": "1. Components under the scheme and present compensation:\nSl. No.\tBenefits available - due to accidents only\tSum insured\n1\tDeath/Permanent Total disability\t₹7,00,000/-\n2\tPermanent Partial Disablement \t₹3,50,000/-\n3\tHospital expenses reimbursement (minimum 24 hours hospitalization)\t₹2,00,000/-\n4\tAmbulance charges\t₹3,500/-\n5\tWeekly Compensation in case of TTD\t₹21,000/-  (Maximum 1 claim in a year for a maximum of six weeks @₹3,500/- per week)\n6\tBystander expenses in case of hospitalization\t₹3,000/- (Maximum for 15 days @ ₹200 per day)\n7\tFuneral expenses in case of accidental death (subject to production of bills)\t₹5,500/-\n2. For the trainees ongoing the skill development training of the Board viz. Friends of Coconut Tree (FoCT)/Neera Technician Training Programme, the first-year premium is fully borne by the Board from the date of commencement of training.",
+      "eligibility": "The applicant should be a Coconut Tree Climber/Neera Technician/Coconut Harvester/Trainee.\nThe age of the applicant should be between 18 to 65 years.\nResponsibilities of Climbers /Harvesters/Neera Technicians/Trainees(Beneficiaries):\nSubmit applications for insurance under the insurance scheme in the prescribed format with all mandatory documents.\nPayment of his/her/their share of premium prescribed by the Board by way of demand draft/ online mode.\nSafe custody of policy document/ policy number received from the Board\nIntimation of accident within 72 hours of its occurrence to Board.\nSubmission of claim form along with mandatory documents to Board, in case of accidents-related hospital expenses/death, for getting benefits under the scheme.",
+      "application_process": "Offline\nApplying for Insurance:\nApplication form duly filled in and countersigned by Agriculture officer/Panchayath President/CPF office bearers/CPC Directors along with premium share and age proof needs to be sent to Chairman, Coconut Development Board, Kera Bhavan, SRVHS Road, Kochi - 682011, Kerala.\nProcedure for applying claim:\nAll claim-related documents/correspondence have to be forwarded to the office of the Coconut Development Board given below:\nHeadquarters: PB No. 1021, KERA BHAVAN, SRV Road, Kochi, Kerala - 682011,\nTel: 0484 - 2376265, Fax: 0484 - 2377902,\nContact person: Statistical Officer\nEmail: ho-stats@coconutboard.gov.in (Application Forms)\nFor any discrepancies/queries on claim settlement, you may contact:\nOffice of The New India Assurance Company Limited for implementation of KESRI:\nThe New India Assurance Company Ltd, Divisional Office – I(730900), Jerome Building, 2nd Floor, Fort Station Road, Trichy -620 002",
+      "documents": "Documents required to apply under the scheme;\nAadhaar card\nProof of age\nCaste certificate, if applicable\nDeclaration for Assignment\nDeclaration Form\nCertificate issued by competent authority stating that the applicant is currently engaged in skilled labour as a Coconut Tree Climber/Neera Technician/Harvester\nPayment details\nAny other document, as required\nIn case of Accident:\nOriginal Discharge summary/ OP Ticket\nOriginal Medical Bills ( duly certified by a doctor)\nOriginal Lab reports(if any)\nImmobilizations Certificate (Minimum 5 days continuous disablement is required)\nFitness Certificate\nDisability Certificate (In case of disablement due to accident)\nFIR/GD Entry/CSR/Police Report (In case of road accident)\nNEFT details (Bank name, Branch, Account Number and IFSC)\nDuly signed claim voucher\nIn case of Death:\nOriginal Medical Reports\nOriginal Death Certificate\nLegal Heirship certificate\nPost Mortem Report\nFIR\nNewspaper cutting\nViscera Report (if any)\nInquest Report\nNEFT details (Bank name, Branch, Account Number and IFSC)\nDuly signed claim voucher",
+      "references": "Scheme Guideline\n\nScheme Details\n\nApplication Form\n\nApplication Form - Malayalam\n\nAccident Claim Form - Oriental Insurance Co.Ltd.\n\nAccident Claim Form - New India Assurance Co.Ltd.\n\nAmendment"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200,
+    3000,
+    3500,
+    5500,
+    21000,
+    200000,
+    350000,
+    700000
+  ],
+  "official_links": [
+    {
+      "text": "Application form",
+      "url": "https://coconutboard.gov.in/docs/Appl-Kerasuraksha.pdf"
+    },
+    {
+      "text": "Application Forms",
+      "url": "https://coconutboard.gov.in/ApplicationForms.aspx#suraksha"
+    },
+    {
+      "text": "Scheme Guideline",
+      "url": "https://coconutboard.gov.in/docs/kesri-guidelines.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1880306"
+    },
+    {
+      "text": "Application Form - Malayalam",
+      "url": "https://coconutboard.gov.in/docs/Appl-Kerasuraksha-malayalam.pdf"
+    },
+    {
+      "text": "Accident Claim Form - Oriental Insurance Co.Ltd.",
+      "url": "https://coconutboard.gov.in/docs/Appl-Claim-Kerasuraksha.pdf"
+    },
+    {
+      "text": "Accident Claim Form - New India Assurance Co.Ltd.",
+      "url": "https://coconutboard.gov.in/docs/Claim-Form-New-India-Assurance-Co-Ltd.pdf"
+    },
+    {
+      "text": "Amendment",
+      "url": "https://coconutboard.gov.in/docs/operationalguidelines-kesri.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ksis",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

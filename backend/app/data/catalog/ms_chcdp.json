@@ -1,0 +1,34 @@
+{
+  "id": "ms_chcdp",
+  "tier": "catalog",
+  "name": {
+    "en": "Comprehensive Handicrafts Cluster Development Programme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The objective is to develop these two clusters with world-class infrastructure. The guiding principle behind the design of clusters would be to create world-class infrastructure that caters to the business needs of the local artisans & SMEs to boost production and export. In brief, the main objective of setting up these clusters is to assist the artisans & entrepreneurs in setting up world-class units with modern infrastructure, the latest technology, and adequate training and HRD inputs, coupled with market linkages and production diversification. SPV is designed in such a way, it will have Standard Models of units of SSI and SME with infrastructure that is customized to give a competitive edge and these centers have greater potential to become globally competitive.",
+      "benefits": "Under the Comprehensive Handicrafts Cluster Development Scheme, interventions such as baseline Survey and activity Mapping, Skill Training, Marketing events, Improved Tool Kits, Publicity, Seminars, capacity building, Design workshops, etc will be provided. The scheme will also provide for Emporiums, Common Facility Centres, Raw Material Banks, Trade Common Production Centres, Facilitation Centres, and Design & Resource Centres.",
+      "eligibility": "The Implementing Agency (lA), which will be a Special Purpose Vehicle (SPV), shall be a legal entity, preferably a company, with the participation of related stakeholders, particularly the leading manufacturers, suppliers, buyers, and artisan federations/SHGs. The SPV shall be selected preferably through an open competitive bidding process. However, selection of SPV would mainly depend on the project profile, activities required to be intervened, and on various other parameters, therefore selection of such suitable SPV after seeking formal approval of PAMC. As the Handicrafts sector is highly unorganized, the procedure for selection of SPV in special cases shall be kept open for PAMC/Government.",
+      "application_process": "Offline\nApplication to be submitted by the Executing Agency (EA) at the concerned Regional office of the Textile Commissioner.",
+      "documents": "1.Detailed Project Report\n2.Nature of SPV\n3.Sale /lease deed of land/building in the name of SPV.\n4.Non-agricultural land certificate.\n5.Approved layout plan.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://handicrafts.nic.in/pdf/Scheme.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/chcdp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

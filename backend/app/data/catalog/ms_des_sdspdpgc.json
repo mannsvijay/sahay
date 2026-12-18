@@ -1,0 +1,54 @@
+{
+  "id": "ms_des_sdspdpgc",
+  "tier": "catalog",
+  "name": {
+    "en": "Distance Education Scholarship–Scholarship For Disabled Students Pursuing Degree, PG Courses"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "education",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Distance Education Scholarship–Scholarship for Disabled Students Pursuing Degree, PG Courses” was launched by the Department of Social Justice, Government of Kerala. Under the scheme, differently abled students pursuing Degrees, and PG courses through Open Universities, distance education, or Private registration (Universities inside Kerala) are eligible to apply for scholarships. The scholarship is being provided for meeting the expenses of Registration fee, Course fee, Tuition fee, Exam fee, Purchase of books, study materials, etc. Further, financial assistance will be granted only for the duration of the course concerned.",
+      "benefits": "Under the scheme, the scholarship is given to eligible students for meeting the expenses of Registration fees, Course fees, Tuition fees, Exam fees, Purchase of books, study materials, etc.\nThe amount of assistance is provided up to a maximum of ₹10,000/-.\nNote: Financial assistance will be granted only for the duration of the course concerned.",
+      "eligibility": "The applicant should be a permanent resident of Kerala.\nThe applicant should be a differently abled student.\nThe differently abled students pursuing Degrees, PG courses through Open universities, Distance education, or through Private registration (Universities inside Kerala) are eligible to apply for scholarships.\nThe annual family income of the student should not exceed ₹1,00,000/-.\nOnly those students who are appearing for the exam each year will be eligible for further financial assistance.\nNote 01: The grant of scholarship in further subjects will be based on the assessment of the student's academic progress during the course concerned. If the course is stopped midway, the eligibility for financial assistance will be lost.\nNote 02: If there are more applicants, priority will be given based on qualifying marks.",
+      "exclusions": "The students who are receiving financial assistance under any other scheme of Central and State Governments are not eligible for financial assistance under this scheme.",
+      "application_process": "Online\nOffline\nRegistration Process:\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit SUNEETHI- Online Service Application Portal\nStep 02: On the home page, click on “One time Registration”\nStep 03: Fill in the details like Name, Email ID & Mobile Number and click on ‘Register’.\nStep 04: The applicant needs to enter the verification code received on the mobile number and click on ‘Verify’.\nStep 05: Now, a form will open to create the new profile, fill in all the mandatory details and click on ‘Register’.\nLogin/Application Process:\nStep 01: Once the registration process is completed, the applicant should visit SUNEETHI- Online Service Application Portal and click on “Citizen Login”.\nStep 02: Enter the user name i.e. Mobile Number and Password and click on “Sign in”.\nStep 03: Now, the applicant needs to update all their details i.e. Personal Information, Contact Details, Identity Cards & Bank Details by clicking on the 'Edit' button.\nStep 04: Once the applicant updated their profile successfully, the schemes will appear on the left side of the screen.\nStep 05: Select the scheme and click on the “Apply Now” button.\nStep 06: Fill in all the mandatory details in the application form and click on the ‘Submit’ button.\nNote: Application must be submitted within 3 months of registration for the course.",
+      "documents": "Identity card i.e. Aadhaar Card\nMobile number\nEmail id\nPassport size photo\nDisability certificate from Medical board/  Disability Identity card\nEducational Certificates\nCopy of current course certificate\nCertificate of Authorized Officer\nCopy of Parent's Identity Document\nIncome Certificate showing the Annual Income of the family from the concerned revenue official\nCopy of bills, receipts countersigned by the CDPOs (receipts of the registration fee, course fee, /tuition fee, and bills of purchased study materials and books\nApplicants from the second year onwards must submit the document of appearing in the previous year's examination.\nBank details- Copy of Pass Book\nOther documents, if any",
+      "references": "Official Website\n\nApplication Form\n\nOrder/Notice"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "SUNEETHI- Online Service Application Portal",
+      "url": "https://suneethi.sjd.kerala.gov.in/"
+    },
+    {
+      "text": "Certificate of Authorized Officer",
+      "url": "https://suneethi.sjd.kerala.gov.in/smartoffice/suneethi_downloads/distance_education.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTE2c1Y4dXFSI3Z5"
+    },
+    {
+      "text": "Application Form",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/12528.pdf"
+    },
+    {
+      "text": "Order/Notice",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/12527.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/des-sdspdpgc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ms_css",
+  "tier": "catalog",
+  "name": {
+    "en": "Cancer Suraksha Scheme"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "health",
+    "education",
+    "women_child",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Government of Kerala launched the “Cancer Suraksha Scheme” on 1st November 2008 for children below the age of 18 who suffer from cancer and belong to such families which are too poor to afford treatment. This scheme was launched under Kerala Social Security Mission. Those patients found eligible would be registered under the scheme and a Patient Card would be issued. Registered patients would be provided treatment free of cost at the designated hospitals. On further verification, if it is found that any registered patient is ineligible for assistance, the assistance would be stopped forthwith.\n             Cancer, the killer disease, was once considered incurable. However, advances in medical science have helped conquer the disease to a very large extent. It is scientifically proven that pediatric cases of cancer are largely curable if treated early. Recognizing the urgent need to extend financial support to cancer victims from families, who are too poor to afford treatment, the Government of Kerala launched this scheme.\n            To provide cashless transactions funds have already been deposited with the superintendents of the hospitals. The patients who are eligible for assistance would receive the benefit from these hospitals directly without approaching the Mission.\nHospitals Covered under the Scheme:\nRegional Cancer Centre, Thiruvananthapuram\nGovernment Medical College Thiruvananthapuram\nSree AvitamThirunal (SAT) Hospital, Thiruvananthapuram\nGovernment Medical College Alapuzha\nGovernment Medical College Kottayam\nGovernment Medical College Thrissur\nGovernment Medical College Kozhikode\nCo-operative Medical College Pariyaram, Kannur\nMalabar Cancer Centre, Thalassery, Kannur\nGovernment General Hospital, Ernakulam\nInstitute of Maternal and Child Health, Kozhikode\nGovt. Medical College Hospital, Ernakulam",
+      "benefits": "Under this scheme, children under 18 years would be given free treatment for cancer through designated Government hospitals in the state.\nThe entire cost of treatment, including the cost of investigations, would be borne by the hospitals through the funds provided by the Mission.\nThe ceiling of expenditure per child would be initially ₹50,000/-.\nNote: The hospital can incur additional expenditure, based on the report of the committee comprising the Oncologist/treating doctor, the Head of the Radiology Department, and the Superintendent, subject to ratification by the Mission.",
+      "eligibility": "The applicant should be a resident of Kerala State and scheme is applicable only to patients from Kerala.\nCancer patients up to the age of 18 years in the Below Poverty Line (BPL) groups are eligible to be included in this scheme.\nCancer patients should belong to families which are too poor to afford treatment.\nTo be included in this scheme a confirmed diagnosis of cancer is a must.\nThose patients who are yet to complete 18 years of age and need treatment are eligible for the benefit for one more year.",
+      "exclusions": "Patients over 18 years old are not eligible to apply under the scheme.\nPatients already receiving free treatment in government hospitals are not eligible.\nPatients who are not domiciled in Kerala state.\nThose patients who avail of the pay ward facility and are eligible for medical reimbursement from other sources or have medical insurance are not eligible for this scheme.",
+      "application_process": "Offline\nTo avail of the benefits of the scheme, the applicant may contact the following authorities:\n1.\tScheme counselor who is appointed at selected hospitals/covered hospitals under this scheme.\n2.\tConcerned District Social Justice Officer.",
+      "documents": "1.\tCopy of Aadhaar/ Proof of Identity of patient\n2.\tProof of age of the patient\n3.\tCopy of BPL card\n4.\tCopy of Ration card\n5.\tResidence certificate\n6.\tPassport-size photograph\n7.\tProof/report confirming the diagnosis of cancer\n8.\tRegistered Patient Card under the scheme",
+      "references": "Official Website\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://socialsecuritymission.gov.in/scheme_info.php?id=MQ=="
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://palakkad.nic.in/en/scheme/cancer-suraksha/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/css",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ms_faoapstbc",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Old Age Pensioner Suffering From TB/ Cancer"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "pension",
+    "women_child",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance to Old Age Pensioner Suffering From TB/ Cancer” by the Department of Women & Child Development, Government of Puducherry, was introduced to extend a helping hand by way of a monthly financial assistance of ₹ 500/- to Old Age/Destitute Pensioners who are suffering from TB/Cancer to meet out the medical expenses.",
+      "benefits": "₹500/- per month in addition to the old age pension amount.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be 60 years or above in age.\nThe applicant should be a Old Age Pensioner or a Destitute Pensioner.\nThe applicant should be suffering from T.B./Cancer.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Women and Child Development, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Deputy Director (Women Development) or the Child Development Project Officer (depending on the location), at least 30 days before the proposed marriage date.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nResidence Certificate from the Revenue Department.\nIncome Certificate from the Revenue Department.\nPassport-sized Photograph.\nDeclaration/undertaking (if Any).\nMedical Certificate From the Medical Authority of the Government Hospital or Institution.\nPhotocopy of the Old Age Pension Book.\n\nIn the absence of an Aadhaar Card; the applicant is required to provide his/her Aadhaar Enrolment ID along with ANY ONE of the following documents -\n1. Bank or Post Office Passbook with Photo.\n2. Permanent Account Number (PAN) Card.\n3. Passport.\n4. Ration Card.\n5. Voter Identity Card.\n6. MGNREGA Card.\n7. Kisan Photo Passbook.\n8. Driving license issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 of 1988).\n9. Certificate of identity having a photo of such person issued by a Gazetted Officer or a Tehsildar on an official letterhead.\n10. Any other document as specified by the Department.",
+      "references": "Guidelines\n\nApplication Form\n\nContact Us\n\nOffice Locations\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://wcd.py.gov.in/office-locations"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://wcd.py.gov.in/sites/default/files/oap-medical-treat-appl.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://wcd.py.gov.in/financial-assistance-old-age-pensioner-suffering-tbcancer"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://wcd.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://wcd.py.gov.in/ta/central-public-grievance-redress-and-monitoring-system"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/faoapstbc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ms_da_60ada",
+  "tier": "catalog",
+  "name": {
+    "en": "60% and above Disability Allowances"
+  },
+  "level": "state",
+  "state": "Tripura",
+  "categories": [
+    "pension",
+    "disability",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"60% and Disability Allowance\" is a pension scheme by the Directorate of Social Welfare and Social Education, Government of Tripura. The scheme aims to provide financial assistance in the form of a monthly pension of ₹2,000/- to differently-abled persons with a disability of 60% and above. The applicant should be submitted in person to the Child Development Project Officer.",
+      "benefits": "Pension of ₹2,000/- per month.",
+      "eligibility": "The applicant should be a resident of Tripura.\nThe applicant should be a Person with Disability.\nThe percentage of disability should be 60% and above.\nThe applicant's age should be 10 years and above.\nThe family income of the applicant should be ₹1,00,000/- per annum.\nNone of the family members of the applicant should be a government employee.",
+      "application_process": "Offline\nThe applications would be invited from the eligible candidates by giving wide publicity through print media and electronic media.\nStep 1: The interested applicant should visit (during office hours) the Office of the Child Development Project Officer (CDPO) of the concerned area\nand request a hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the CDPO.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nIncome Certificate, issued by the local DCM/SDM (not applicable for BPL Family).\nPassport-size Photograph.\nBank Passbook.\nRation Card.\nAddress Proof.\nAge Proof.\nVoter ID.\nPermanent Resident of Tripura Certificate (PRTC).\nMedical Certificate",
+      "references": "Citizen's Charter\n\nRevised Rate Of Pension"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Office",
+      "url": "https://socialwelfare.tripura.gov.in/sites/default/files/List-of-Service-Provider-Protection-Officer_0.pdf"
+    },
+    {
+      "text": "socwelfare.py.gov.in",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://slsa.tripura.gov.in/sites/default/files/SW%20%26%20SE_0.pdf"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socialwelfare.tripura.gov.in/sites/default/files/Citizen%20Charter.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/da-60ada",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ms_amrut",
+  "tier": "catalog",
+  "name": {
+    "en": "Atal Mission For Rejuvenation And Urban Transformation"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "health",
+    "employment",
+    "housing",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The purpose of the Atal Mission for Rejuvenation and Urban Transformation (AMRUT) is to\n\nEnsure that every household has access to a tap with the assured supply of water and a sewerage connection.\nIncrease the amenity value of cities by developing greenery and well maintained open spaces (e.g. parks) and\nReduce pollution by switching to public transport or constructing facilities for non-motorized transport (e.g. walking and cycling).\n\nAll these outcomes are valued by citizens, particularly women, and indicators and standards have been prescribed by the Ministry of Housing and Urban Affairs (MoHUA ) in the form of Service Level Benchmarks (SLBs).\n\nThrust Areas\nThe Mission will focus on the following Thrust Areas:\n\nWater Supply\nSewerage and septage management\nStorm Water Drainage to reduce flooding\nNon-motorized Urban Transport\nGreen space/parks\n\nCoverage\nFive hundred cities have been selected under AMRUT. The category of cities that have been selected under AMRUT is given below:\n\nAll Cities and Towns with a population of over one lakh with notified Municipalities as per Census 2011, including Cantonment Boards (Civilian areas),\nAll Capital Cities/Towns of States/ UTs, not covered in above ,\nAll  Cities/  Towns  classified  as  Heritage  Cities  by  MoHUA  under  the  HRIDAY Scheme,\nThirteen Cities and Towns on the stem of the main rivers with a population above 75,000 and less than 1 lakh, and\nTen Cities from hill states, islands and tourist destinations (not more than one from each State).",
+      "benefits": "The components of the AMRUT consist of capacity building, reform implementation, water supply, sewerage and septage management, storm water drainage, urban transport and development of green spaces and parks. During the process of planning, the Urban Local Bodies (ULBs) will strive to include some smart features in the physical infrastructure components.\n\nThe details of the Mission components are given below.\nWater Supply\nWater supply systems including augmentation of existing water supply, water treatment plants and universal metering.\nRehabilitation of old water supply systems, including treatment plants.\nRejuvenation of water bodies specifically for drinking water supply and recharging of ground water.\nSpecial water supply arrangement for difficult areas, hill and coastal cities, including those having water quality problems (e.g. arsenic, fluoride)\n\nSewerage\nDecentralised, networked underground sewerage systems, including augmentation of existing sewerage systems and sewage treatment plants.\nRehabilitation of old sewerage system and treatment plants.\nRecycling of water for beneficial purposes and reuse of wastewater.\n\nSeptage\nFaecal Sludge Management- cleaning, transportation and treatment in a cost-effective manner.\nMechanical and biological cleaning of sewers and septic tanks and recovery of operational cost in full.\n\nStorm Water Drainage\nConstruction and improvement of drains and storm water drains in order to reduce and eliminate flooding.\n\nUrban Transport\nFerry vessels for inland waterways (excluding port/bay infrastructure) and buses.\nFootpaths/walkways, sidewalks, foot over-bridges and facilities for non-motorised transport (e.g. bicycles).\nMulti-level parking.\nBus Rapid Transit System (BRTS).\n\nGreen space and parks\nDevelopment of green space and parks with special provision for child-friendlycomponents.\n\nReforms management & support\nSupport structures, activities and funding support for reform implementation.\nIndependent Reform monitoring agencies.\n\n Capacity Building\nThis has two components- individual and institutional capacity building.\nThe capacity building will not be limited to the Mission Cities, but will be extended to other ULBs as well.\nContinuation of the Comprehensive Capacity Building Programme (CCBP) after its realignment towards the new Missions.\n\nIndicative (not exhaustive) list of inadmissible components\nPurchase of land for projects or project related works,\nStaff salaries of both the State Governments/ULBs,\nPower,\nTelecom,\nHealth,\nEducation, and\nWage employment programme and staff component.",
+      "eligibility": "This is an open scheme and there is no eligibility required for the scheme.\n\nFive hundred cities have been selected under AMRUT.",
+      "application_process": "Offline\nThe applicant need not apply for the scheme.\nProjects will be executed by Urban Local Bodies (ULBs).\nIn case the ULBs do not have adequate capacity to handle projects, the State Government may recommend in State Annual Action Plan (SAAP), upon a Resolution passed by the ULB, for the execution of the projects by specialized parastatal agencies of the State or Central Governments. Such arrangements should necessarily be executed by way of a tripartite Memorandum of Understanding (MoU) amongst the State Government, the specialized Parastatal agencies and the concerned Municipality.\nIn such a case, the capacity of the ULBs will be augmented through the capacity-building component of the AMRUT. The maintenance and upkeep of the created assets will be the responsibility of the ULB and the State Government.",
+      "documents": "There are no documents required for the scheme.",
+      "faq": "Is my city listed in the 500 cities selected for AMRUT Mission?\n\nCan the ULB hire consultant for the SLIP preparation?\n\n2. Is there any limit to the project cost for each sector that the ULBs will propose for SLIP?\n\nHow ULB Will Share 30% In AMRUT? It Is Very Difficult Of ULBs Which Are Depended On States.\n\nWhat shall be the general order of prioritization of projects in water and sewerage sector?\n\nHow should replacement of pipes be decided in identifying the activities?\n\nIs separate budget for city mission management units and state mission management shall be provided?\n\nCan the incentive for Reforms be extended to ULBs other than AMRUT cities?\n\nCan the Capacity Building be extended to ULBs other than AMRUT cities?",
+      "references": "Scheme Guidelines\n\nMission Progress Dashboard"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Scheme Guidelines",
+      "url": "http://amrut.gov.in/upload/uploadfiles/files/AMRUT%20Guidelines%20(1).pdf"
+    },
+    {
+      "text": "Mission Progress Dashboard",
+      "url": "http://amrut.gov.in/content/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/amrut",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

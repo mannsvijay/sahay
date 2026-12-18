@@ -1,0 +1,49 @@
+{
+  "id": "ms_fgrmb_faascdmf",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Financial Grant for Reactivation of Mechanised Boats\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\""
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "agriculture",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Financial Grant for Reactivation of Mechanised Boats\" is a Sub-Component under the Umbrella Scheme \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\" by the Department of Fisheries and Fishermen Welfare, Government of Puducherry. The scheme is introduced with the objective of increasing marine fish production by extending financial grants for the reactivation of wooden/steel mechanized boats.",
+      "benefits": "A financial grant for the reactivation of a registered wooden/steel mechanized boat will be extended at ₹ 10,000 per boat and ₹ 5,000 for a registered fiber-reinforced plastic mechanized boat.\n*The grant is subject to revision as and when approved by the Government from time to time.",
+      "eligibility": "The applicant should either belong to the fishermen community or be one of those professionally engaged in fishing/fish trade occupation on a full-time basis/prospective entrepreneurs.\nThe applicant must have resided in the Union territory of Puducherry for a continuous period of not less than five years at the time of applying for extending subsidies/ grants.\nThe applicant must have been enrolled as a member of the Fishermen Co-operative Society and be above the age of 23 years and below 60 years.\nThe applicant must not have been a recipient of Old Age Pension, issued by the department.\nThe applicant should not be employed in Government/ Government Undertakings/Fishermen Co-operative Society.\nThe applicant must not have any dues to be paid to the Department/Fishermen Co-operative Societies at the time of making the application.\nThe applicant should possess a registered mechanized boat.\nThe applicant should have carried out overhauling/ repairs to the engine/hull during the notified fishing ban period and should not have ventured fishing during the notified ban on fishing periods.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Office/ Sub-Office of the Department of Fisheries and Fishermen Welfare.\nStep 1: The interested applicant should request the hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Passport Sized Photograph.\nAadhaar Card.\nElection Photo Identity Card (for Proof of Identity).\nRation Card (for Proof of Address).\nBirth Certificate (for Proof of Age).\nMembership Certificate from the President/Administrator of Fishermen/Fisherwoman Co-operative Society (in the case of fishermen).\nDocument attesting full-time engagement in fishing or fish trade occupation (in the case of Fish Traders).\nResidence Certificate indicating a continuous period of not less than five years in the Union territory of Puducherry (from Deputy Tahsildar of the Area of Residence).\nEnrollment certificate as a member of the Fishermen Co-operative Society.\nDeclaration of not being a recipient of Old Age Pension.\nDeclaration of not being employed in Government/Government Undertakings/Fishermen Co-operative Society.\nDeclaration certifying that the applicant has no outstanding dues to the Department/Fishermen Co-operative Societies at the time of application.\nProof of possession of a registered mechanized boat.\nProof of overhauling/ repairs to the engine/hull during the notified fishing ban period.\nA declaration/affidavit that the applicant has not ventured for fishing during the notified ban on fishing periods.",
+      "references": "Guidelines\n\nApplication Form\n\nList Of Sub-Offices\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://fisheries.py.gov.in/sub-offices"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://fisheries.py.gov.in/sites/default/files/subsidies-application007.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.py.gov.in/sites/default/files/reimbursement20of20hsd20notification.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://fisheries.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fgrmb-faascdmf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

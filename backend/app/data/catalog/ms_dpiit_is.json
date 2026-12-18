@@ -1,0 +1,43 @@
+{
+  "id": "ms_dpiit_is",
+  "tier": "catalog",
+  "name": {
+    "en": "DPIIT Internship Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce & Industry has been implementing internship scheme for students pursuing Under Graduate/Post Graduate degree or are Research Scholars enrolled in recognized University/Institution within India or abroad. The objective behind the internship scheme is to give exposure to the students to understand the working culture of Govt. of India and exposure to the schemes being run by this Department.\nStudents can choose a period of their choice ranging from one month /two months / three months as per their requirements. The applications will be accepted online mode only.",
+      "benefits": "Stipend:\nInterns would be paid a stipend of ₹10,000/- per month. The processing of payment towards the stipend amount will be initiated after the completion of the internship period.\nNumber of Interns:\nMaximum Number of Interns selected at a time will not be more than 20.\nPeriod of Internship:\nThe period of Internship shall be minimum one month and maximum three months.\nAfter completing internship, students will be awarded an Experience Certificate.\nThose who will not satisfactorily complete the requisite period of internship will not be awarded any certificate or stipend.",
+      "eligibility": "Applicants pursuing Graduation/Post Graduation/Research in the following domains are eligible to apply:\nEngineering\nManagement\nLaw\nEconomics\nFinance\nComputers\nLibrary Management\nNote 01: Candidates from other domains can also be considered based on requirements on case to case basis.\nNote 02: Interns shall be required to submit a brief report/paper at the end of their assignment to the concerned Divisional Head about their learning experience.",
+      "application_process": "Online\nApplication Process:\nStep 01: To apply for the Internship, the applicant may submit the application form: https://apps.dpiit.gov.in/internship/\nStep 02: Fill in all the mandatory details in the form and agree to the terms & conditions.\nStep 03: Verify your Mobile Number and Email ID.\nStep 04: Click on \"Submit\".\nSelection Procedure:\nStep 01: All the applications received through online mode in the Department will be compiled at one place in the Establishment Division.\nStep 02: Sections/divisions will send their requirement of “Interns” to the Establishment Division.\nStep 03: On receipt of a request from Division/Section for intern/s belonging to a particular discipline, the database of the available applications of that discipline will be provided to the concerned Division/section.\nStep 04: The concerned Division/section will transparently adopt a procedure and select the student(s) with the approval of the concerned Wing Head (AS/JS/DDG) based on their requirement and inform the same to Estt. G Section. Thereafter, Estt. G Section will obtain approval of Dir/DS (Estt) and send the offer of internship to selected Interns.\nNote 01: Online portal on DPIIT’s shall be henceforth open during the period from 1st March to 30th April and 1st September to 31st October of every year for receiving applications from Students for internship.\nNote 02: Applications received during the period from 1st March - 30th April shall be considered for internship during the period from June-August of every year. The database of Students who have applied during March- April will be deleted from server in the end of August.\nNote 03: Applications received during the period from 1st September- 31st October shall be considered for internship during the period from November to January of every year. The database of Students who have applied during September-October will be deleted from the server in the end of January.",
+      "documents": "Aadhaar Number\nProof of Identity\nProof of Address\nProof of Age/DOB (Class 10th/12th Marksheet)\nProof of Current Educational Qualification\nBank Details (for the payment of stipend)\nAny other documents as required",
+      "references": "Guidelines\n\nApplication Portal\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "https://apps.dpiit.gov.in/internship/",
+      "url": "https://apps.dpiit.gov.in/internship/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.dpiit.gov.in/static/uploads/2025/10/2adb2fab3dd37549d13c60367cc597e2.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://apps.dpiit.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dpiit-is",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

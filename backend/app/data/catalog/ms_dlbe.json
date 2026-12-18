@@ -1,0 +1,43 @@
+{
+  "id": "ms_dlbe",
+  "tier": "catalog",
+  "name": {
+    "en": "Direct Loans For Business Enterprise"
+  },
+  "level": "state",
+  "state": "Karnataka",
+  "categories": [
+    "finance_insurance",
+    "business",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The main objective of this scheme is to provide financial assistance in the form of loans to persons belonging to the State's Religious Minority Communities so as to help them to start their businesses or expand their existing ones.\nUnder this scheme, loans will be provided to eligible entrepreneurs to start or expand their businesses by mortgaging property (building or land).\nLoans will be provided only on a mortgage of property (building/land) to the corporation. The value of the property should not be less than the loan amount.\nBusiness/Enterprise Loan will be given to only one member of a family.\nIf the applicant's family income is below Rs 8.00 lakhs, then the loan will be provided up to Rs 20 lakhs at a 4% interest rate.\nIf the applicant's family income is Rs 8.00 lakhs to 15 lakhs, then the loan will be provided up to Rs 20 lakhs at a 6% interest rate.\nPeople belonging to State Religious Minority Communities are covered under this scheme. (State Religious Minority Communities consist of People belonging to Muslim, Christian, Sikh, Buddhist, and Jain Communities).\n\nThe following are the eligibility criteria for this scheme\nApplicant should be a resident of Karnataka state\nApplicant should belong to the minority community\nApplicant should belong to a minority community\nApplicant Age should be between 18 to 55 years\nBusiness/Enterprise loan will be given to only one member of a family\n\nSpecific documents regarding the viability of the business are required while applying for this scheme, and some other Documents are Required After Selection as well.\nDocuments Required While Applying\nCopy of Aadhaar as residential proof\nCaste Certificate Issued by the competent authority\nIncome Certificate Issued by the competent authority\nLease deed/Partition deed/Release deed/Gift deed/Rental agreement/Sale deed of the property\nProject report/Profile of activities from CA(Chartered Accountant)\nQuotations related to the project\nLicense from respective authorities with respect to property proposed to be mortgaged\nBuilding's Khata extract and Khata certificate or land's Mutation copy.\nPhodi/Partition deed with respect to revenue lands and phani-RTC\nEncumbrance Certificate-(EC)/Form No.15\nUp-to-date tax-paid receipts from the local bodies\nGuidance value of the land from the competent authority\nNo objection from the family members to pledge the title deed, with the family tree\nIn the case of a building, a Valuation report by a  registered valuer- Valuation Certificate\nSelf-Declaration Form\nDocuments Required After  Selection\nCommittee Approval Order\nAffidavit from Applicant\nJoint Affidavit from the Beneficiary & the Guarantor\nDemand Promissory Note (DPN)\nHypothecation & Mortgage Deed\nLetter of Repayment\nLetter of Guarantee\nLoan Agreement\nConsideration of Receipt\nAcknowledgment of debt from the  Borrower",
+      "benefits": "Under this scheme, loans will be provided to eligible entrepreneurs to start or expand their businesses by mortgaging property (building or land).\nIf the applicant's family income is below Rs 8.00 lakhs, then the loan will be provided up to Rs 20 lakhs at a 4% interest rate.\nIf the applicant's family income is Rs 8.00 lakhs to 15 lakhs, then the loan will be provided up to Rs 20 lakhs at a 6% interest rate.",
+      "eligibility": "Applicant should be a resident of Karnataka state\nApplicant should belong to the  minority community\nApplicant should belong to a minority community\nApplicant Age should be between 18 to 55 years\nBusiness/Enterprise loan will be given to only one member of a family",
+      "exclusions": "Applicant should not be a loan defaulter of K.M.D.C.",
+      "application_process": "Online\nOffline\nThe application is to be completed in two parts, first online and then offline.\nStep 01: First go to the official website, and fill out the application form.\nStep 02: Print the application form.\nStep 03: Submit this application form along with other relevant documents to the Selection Panel of your concerned district.\nStep 04: After the approval of the Selection Panel, the loan amount will be transferred to your bank account.",
+      "documents": "Documents Required While Applying\nCopy of Aadhaar as residential proof\nCaste Certificate Issued by the competent authority\nIncome Certificate Issued by the competent authority\nLease deed/Partition deed/Release deed/Gift deed/Rental agreement/Sale deed of the property\nProject report/Profile of activities from CA(Chartered Accountant)\nQuotations related to the project\nLicense from respective authorities with respect to property proposed to be mortgaged\nBuilding's Khata extract and Khata certificate or land's Mutation copy.\nPhodi/Partition deed with respect to revenue lands and phani-RTC\nEncumbrance Certificate-(EC)/Form No.15\nUp-to-date tax-paid receipts from the local bodies\nGuidance value of the land from the competent authority\nNo objection from the family members to pledge the title deed, with the family tree\nIn the case of a building, a Valuation report by a  registered valuer- Valuation Certificate\nSelf-Declaration Form\n\nDocuments Required After  Selection\nCommittee Approval Order\nAffidavit from Applicant\nJoint Affidavit from the Beneficiary & the Guarantor\nDemand Promissory Note (DPN)\nHypothecation & Mortgage Deed\nLetter of Repayment\nLetter of Guarantee\nLoan Agreement\nConsideration of Receipt\nAcknowledgment of debt from the  Borrower\nAcknowledgment of debt from the Guarantor\nMemorandum of deposit of title deeds/equitable mortgage deed\nBlood Relations Power of Attorney (if the property is not in the applicant's name)",
+      "references": "Application Link\n\nScheme Description"
+    }
+  },
+  "amounts_mentioned_inr": [
+    800000,
+    2000000
+  ],
+  "official_links": [
+    {
+      "text": "Application Link",
+      "url": "https://kmdconline.karnataka.gov.in/Portal/home"
+    },
+    {
+      "text": "Scheme Description",
+      "url": "https://kmdc.karnataka.gov.in/33/business-direct-credit-scheme/en"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dlbe",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

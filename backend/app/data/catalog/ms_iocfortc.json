@@ -1,0 +1,31 @@
+{
+  "id": "ms_iocfortc",
+  "tier": "catalog",
+  "name": {
+    "en": "Concession in Railway Travel"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Concession in Railway Travel\" was launched by the Department of Art and Culture, Tamil Nadu. Under the scheme, individual artists and troupes consisting of more than three artists are allowed to travel in the train on concession by the Railways. A concession certificate will be issued by the Mandram.",
+      "benefits": "75% concession in Second Class Fare.\n50% concession in First Class Fare.",
+      "eligibility": "The applicant should be an individual artist or a troupe consisting of more than three artists.\nThe applicant should undertake the journey by train.\nThe purpose of the journey should be to deliver a cultural performance (public programme) in the outstation.\nThe distance between the place from which the cultural troupe is to start and the place of performance should be beyond 300 km as fixed by the Indian Railways.",
+      "application_process": "Offline\nThe advertisement is published in the newspapers, calling for applications by the Tamil Nadu Eyal Isai Nataka Mandram.\nStep 1: The interested applicant should visit (during office hours) the office Mandram and request a hard copy of the prescribed format of the application form from the concerned staff.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Tamil Nadu Eyal Isai Nataka Mandram.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Bio-Data of the Artist.\nProof of Identity.\nTrain Ticket.\nConfirmation letter obtained from the programme organizer or advertisement details.\nAny other document, required by the Department.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://www.tn.gov.in/rti/proactive/inftour/handbook_artculture.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/iocfortc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

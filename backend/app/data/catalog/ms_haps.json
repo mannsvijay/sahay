@@ -1,0 +1,39 @@
+{
+  "id": "ms_haps",
+  "tier": "catalog",
+  "name": {
+    "en": "Hiv / Aids Pension Scheme"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "women_child",
+    "health",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Government of Puducherry introduced the HIV / AIDS Pension Scheme to extend a helping hand through monthly financial assistance to HIV/AIDS Affected People so that they could defray some petty personal/ medical expenses without depending on others.",
+      "benefits": "₹ 1500/- per month with age less than 60 years.\n₹ 2000/- per month with age between 60 years and 79 years.\n₹ 3000/- per month with age 80 years and above.",
+      "eligibility": "He/She must be a resident of UT of Puducherry.\nHe/She should be a registrant in the ART Centre, IGMC&RI, Puducherry / Link ART Centre JIPMER in respect of Puducherry region, ART Centre, Nagapattinam in respect of Karaikal region, ART Centre, Calicut in respect of Mahe region, ART Centre, Kakinada in respect of Yanam region and taking regular treatment and any other ART/Link ART centres to be established in future in the UT of Puducherry.",
+      "application_process": "Offline\nWhom to Apply\nPuducherry: The Deputy Director (Social Defence), Old Age Pension Section, Department of Women and Child Development, Puducherry.\nKaraikal: The Child Development Project Officer, Karaikal.\nMahe/Yanam: The Welfare Officer, Mahe/ Yanam.\nProcessing Time\nThe selection is periodical and depends on the vacancies and on the availability of funds.\nIn case of delay whom to contact?\nPuducherry: The Director, Department of Women and Child Development, Sithankudi, Puducherry.\nKaraikal: The Collector, Karaikal.\nMahe/Yanam: The Regional Administrator, Mahe/Yanam.",
+      "documents": "Registration / Treatment Certificate issued by the ART Medical Officer concerned.\nCopy of Aadhaar card.\nCopy of Voter ID card.\nCopy of Ration card.",
+      "references": "Source"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500,
+    2000,
+    3000
+  ],
+  "official_links": [
+    {
+      "text": "Source",
+      "url": "https://oaps.py.gov.in/Home/hiv.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/haps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

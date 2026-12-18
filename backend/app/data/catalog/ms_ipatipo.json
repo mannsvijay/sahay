@@ -1,0 +1,33 @@
+{
+  "id": "ms_ipatipo",
+  "tier": "catalog",
+  "name": {
+    "en": "Internship Program At The Indian Patent Office"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Internship Program by the Indian Patent Office recognizes the abundance of creative and innovative energies that flow in India, and the need to tap into and channelize these energies. The program aims to work towards the fulfilment of the objectives of the National IPR Policy.\n\nObjectives\nThis internship program aims to work towards the fulfilment of the following objectives of the National IPR Policy 2016:\nIPR Awareness: Outreach and Promotion – To create public awareness about the economic, social and cultural benefits of IPRs among all sections of society.\nGeneration of IPRs - To stimulate the generation of IPRs.\nHuman Capital Development - To strengthen and expand human resources, institutions and capacities for teaching, training, research and skill building in IPRs.\n\nNumber of Interns\nThe number of interns to be taken every year by the office of CGPDTM will be decided by the office every year depending upon the requirement, infrastructure and other facilities of the office.\n\nDuration\nThe duration of the internship shall be as per the requirement of the course curriculum.\n\nPlace of Internship\nThe place of internship can be at the IP Office in Delhi, Mumbai, Kolkata, Chennai and RGNIIPM, Nagpur.",
+      "benefits": "Certificate\nUpon successful completion of the internship, a certificate shall be issued by the Head of Office where the intern has interned.\n\nHonorarium\nNo honorarium of any sort shall be paid to the intern.\n\nLeave\nA leave of three days per month, excluding medical leave, will be provided to the intern.",
+      "eligibility": "1.   The applicant should be a citizen of India.\n2.   The applicant should be pursuing or has completed one of the following programs from a University established under law in the territory of India.\n      a)   Post-Graduation / Doctoral Studies in Science.\n      b)   Graduation / Post-Graduation / Doctoral Studies in Engineering or Technology.\n      c)   Graduation / Post-Graduation / Doctoral Studies in Law.\n3.   In the case of candidates pursuing graduation / post-graduation / doctoral studies, the internship should be a requirement specified under their course curriculum.\n4.   The graduation / post-graduation / doctoral studies of the applicant should be from a government-recognized institute.",
+      "application_process": "Online\nThe applicants are requested to submit their CV and a cover letter containing a brief synopsis of the proposed topic of study during the internship to cgoffice-mh@nic.in.",
+      "documents": "At the time of applying for the Internship\nCurriculum Vitae.\nCover Letter.\nA brief synopsis of the proposed topic of study.\n\nAt the time of Joining the Internship\nProof of Educational Qualifications (Marksheets, Passing Certificates, etc).",
+      "references": "Guidelines (English)"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines (English)",
+      "url": "https://search.ipindia.gov.in/ipr-internship-portal/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ipatipo",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

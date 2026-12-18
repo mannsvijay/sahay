@@ -1,0 +1,53 @@
+{
+  "id": "ms_fasuccu",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance for Setting up Crab Culture Unit"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance for Setting up Crab Culture Unit” is a scheme by the Department of Fisheries, Government of Goa. Through this scheme, financial assistance of 25% of the actual cost, limited to ₹1,50,000 per hectare is provided to eligible fishermen for setting up crab culture unit. Only Fish Farmer/ Individual/ Registered Self Help Group/ Societies, interested in the setting up of the Crab Farming Unit in the State of Goa can apply to this scheme. The applications are accepted only in offline mode.",
+      "benefits": "Setting Up of the Crab Culture Unit\nFinancial assistance of 25% of the actual cost, limited to ₹1,50,000 per hectare.\nThe assistance can be availed for up to 2 hectares of land.\n\nPurchase of Seed and Feed\n50% of the actual cost, limited to ₹75,000 per hectare.\nThe assistance can be availed for up to 2 hectares of land.",
+      "eligibility": "The applicant should be a Fish Farmer/ Individual/ Registered Self Help Group/ Societies, interested in the setting up of the Crab Farming Unit in the State of Goa.\nThe applicant should be a resident of Goa for the last fifteen years.\nThe applicant should undergo a training programme on Crab Farming organized by the Fisheries Department/ MPEDA/ ICAR/ Other Institutes.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at the Department of Fisheries, Dayanand Bandodkar Marg, Patto Colony, Panaji Goa - 403 521, or to the official posted at BDO Office/ Sub-Offices of the Department of Fisheries.\n\nGrievance Redressal\nAny dissatisfaction or complaint about any service or its standards can be registered with the Department's Grievance Redressal Officer. The grievance can also be lodged on the link dir-fish.goa@nic.in. All complaints will be acknowledged by us and final action taken will be communicated within 30 days.",
+      "documents": "Application in Prescribed Form.\nJoint Photograph of Applicant.\nSurvey Plan Showing Neighboring Area in Original.\nEngineering Layout.\nProject Report.\nAffidavit.\nForm 1 & Form 14 of the Proposed Land.\nNOC From Local Panchayat.\nProof of Existence of the Farm in Case the Farm is an Existing Traditional Farm.\nOwnership/Leased Document.\nResidence Certificate of 15 Years in Goa.\nTraining Completion Certificate of Crab Farming From Directorate of Fisheries/MPEDA/ICAR/Any Other Institute.\nMandate Form.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nApplication Form (Crab Culture Unit)\n\nApplication Form (Seed And Feed)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    75000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "BDO Office/ Sub-Offices",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.goa.gov.in/schemes-services/"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/07/CitizenCharter-2.pdf"
+    },
+    {
+      "text": "Application Form (Crab Culture Unit)",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/Crab-Unit-1.pdf"
+    },
+    {
+      "text": "Application Form (Seed And Feed)",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/Crab-SEED-FEED-1.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fasuccu",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ms_aasfsv",
+  "tier": "catalog",
+  "name": {
+    "en": "Aushadhi Avam Sugandhit Fasal Shetra Vistar"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Aushadhi Avam Sugandhit Fasal Shetra Vistar is a scheme under the Horticulture and Food Processing Department of the Madhya Pradesh Government. Madhya Pradesh government provides grants to farmers under this scheme to promote the cultivation of medicinal plants. According to the scheme, farmers are given 20 to 50 percent subsidy for expanding the area of medicinal and aromatic crops suitable to the area.\n\nSelected Crop\nAmla,\nAshvagandha,\nBel,\nKoliyas\nGudamaar\nKaalamegh\nSaphed moosalee\nSarpagandha\nSataavar\nTulasi",
+      "benefits": "The following subsidy is given to the beneficiary farmers on the production of medicinal and aromatic crops:\nS No.\tCrop\tper hectare in rupees\tGrant eligibility in Percentage\tgrant amount in rupees\n1\tAmla\t₹65,000/-\t20%\t₹13,000/-\n2\tAshvagandha\t₹25,000/-\t20%\t₹5,000/-\n3\tBell\t₹40,000/-\t50%\t₹20,000/-\n4\tKoliyas\t₹43,000/-\t20%\t₹8,600/-\n5\tGudamaar\t₹25,000/-\t20%\t₹5,000/-\n6\tKaalamegh\t₹25,000/-\t20%\t₹5,000/-\n7\tSaphed moosalee\t₹3,12,500/-\t20%\t₹62,500/-\n8\tSarpagandha\t₹62,500/-\t50%\t₹31,250/-\n9\tSataavar\t₹62,500/-\t20%\t₹12,500/-\n10\tTulasi\t₹30,000/-\t20%\t₹6,000/-",
+      "eligibility": "This scheme will be applicable for all sections.\nFarmers who have obtained forest rights certificates to will also be eligible to avail the benefits.\nThe grant will be payable only once to a farmer.\nA farmer can do farming for the first time in as much area as he wants but the grant will be payable for minimum 0.25 hectare and maximum 2.00 hectare.",
+      "application_process": "Online\nStep 1: Applicants have to visit the official portal.\nStep 2: Click on \"New Registration \".\nStep 3: Enter your mobile number and click on OTP Send.\nStep 4: Now Fill in the details and upload the documents.\nStep 5: After, fill in all the information and upload the document click on the submit button.",
+      "documents": "Photo.\nAadhaar Card.\nKhasra Number/B1/Copy of Forest Patta.\nBank Passbook.\nBirth Certificate.",
+      "references": "Guidelines\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    6000,
+    8600,
+    12500,
+    13000,
+    20000,
+    25000,
+    30000,
+    31250,
+    40000,
+    43000,
+    62500,
+    65000,
+    312500
+  ],
+  "official_links": [
+    {
+      "text": "official portal.",
+      "url": "https://mpfsts.mp.gov.in/mphd/HomeIndex/NewIndex"
+    },
+    {
+      "text": "New Registration \"",
+      "url": "https://mpfsts.mp.gov.in/mphd/#/new-application"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.mphorticulture.gov.in/sites/default/files/aushdhiDishanirdesh_page-0001.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://www.mphorticulture.gov.in/sites/default/files/%E0%A4%94%E0%A4%B7%E0%A4%A7%E0%A5%80%E0%A4%AF%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%B8%E0%A5%81%E0%A4%97%E0%A4%82%E0%A4%A7%E0%A4%BF%E0%A4%A4%20%E0%A4%AB%E0%A4%B8%E0%A4%B2%20%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE_page-0001.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aasfsv",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

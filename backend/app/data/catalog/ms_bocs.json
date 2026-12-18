@@ -1,0 +1,39 @@
+{
+  "id": "ms_bocs",
+  "tier": "catalog",
+  "name": {
+    "en": "Building And Other Construction Scholarship"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Building and Other Construction Scholarship\" has been implemented by the Skill Development and Technical Education Department, Government of Odisha. The main objective is to provide scholarships to students pursuing technical education who have secured good or excellent merit records while carrying out their studies. This will provide social security provisions to students belonging to the SC category or community. The student must be an ITI/ITC Polytechnic or Diploma. Another objective of launching the BOC Scholarship is to provide social and economic welfare to the students so that they will be able to carry out their technical studies while getting the scholarship amount. The Department of Skill Development & Technical Education will initiate all scholarship operations.",
+      "benefits": "This scholarship offers various opportunities to SC-category students across the world. Under this scheme, the selected students will receive variable financial support from the Odisha government. Under the BOC scholarship, no living costs of the students are covered.",
+      "eligibility": "The student must be a permanent resident of Odisha.\nThe student must belong to the SC category.\nThe applicant must be pursuing technical education or ITI/Polytechnic courses.",
+      "application_process": "Online\nStep 1: For registration, click on the Registration button on the home page of Official Website.\nThe registration form will get displayed on your screen where you will need to fill in the details such as: Aadhar number, Name, DOB, Gender, Mobile number, Alternative Mobile Number, Email Id, Create Password and Confirm Password.\nStep 2: Then click on the Register button.\nStep 3: Then once again open the official website and click on the tab Apply Scholarship.\nStep 4: Scroll throughout the page looking for the scholarship name for which you want to apply for.\nStep 5: After getting the scholarship name, click on the Apply Button.\nStep 6: The login page will get displayed.\nStep 7: Enter your details for getting a login.\nStep 8: After getting a login you will be able to get applied for the scholarship",
+      "documents": "Aadhaar Card of student\nCaste Certificate of the Student\nCopy of passbook of Bank account with the account number and IFSC code of the bank branch\nPassport-size Photograph of a student\nCollege Id Card of the Student\nAnnual Contribution Certificate of Parent/ guardian\nThe Marksheet of the last exam passed",
+      "faq": "What is the Eligibility Criteria ?\n\nWhat are the benefits of BOC scholarship ?\n\nWhat is the official website to check the details\n\nCan we apply online for scholarship ?\n\nWhat are documents are required ?",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website.",
+      "url": "https://www.scholarship.odisha.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://scholarship.odisha.gov.in/website/scholarship-details"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bocs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

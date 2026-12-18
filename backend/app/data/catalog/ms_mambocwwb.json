@@ -1,0 +1,76 @@
+{
+  "id": "ms_mambocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Medical Assistance (MBOCWWB)"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "employment",
+    "health",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Medical Assistance” is a social security scheme, implemented by the Meghalaya Building and Other Construction Workers Welfare Board (MBOCWWB), Labour Department, Government of Meghalaya. Under the scheme, the Board shall provide financial assistance to registered construction workers who are hospitalized for five or more days due to an accident or any disease.",
+      "benefits": "The financial assistance shall be ₹200/- for first 5 days and ₹20/- each for the remaining days subject to a minimum ₹1,000/-.\nThis assistance shall also be given to the beneficiary who meets with an accident and is put in plaster at the residence.\nIf disability resulted due to an accident, the worker shall be eligible for financial assistance upto a maximum ₹5,000/- depending upon the percentage of disability.",
+      "eligibility": "The beneficiary should be a resident of Meghalaya.\nThe beneficiary should be engaged in a building or other construction work.\nThe beneficiary should be registered under the Meghalaya Building & Other Construction Workers Welfare Board.\nThe beneficiary should have an active membership of the Board.\nThe registered construction workers who are hospitalized for five or more days due to an accident or any disease are eligible to apply under the scheme.",
+      "application_process": "Online\nOffline\nOnline Worker Registration Process (Portal):\nStep 01: The applicants may visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: The applicant can register by creating a new account, on the home page click on the ‘Worker’ button and enter all the mandatory information.\nStep 03: After filling in all the details, click on ‘Register’.\nStep 04: After successful registration, the applicant will see the message “Registered Successfully”.\nApplication Process for New Registration under the MBOCWWB:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on ‘Apply for New Registration’ from the menu.\nStep 04: Fill in all the required details in the Registration Form i.e. Personal Details, Service/Work Details, Bank Details, and Demographic Details, etc.\nStep 05: Click on Submit.\nStep 06: After successful registration, you will be directed to another page to manage all the Family & Nominee Details. Click on ‘Add New’ to add Family members and Nominee Details.\nStep 07: After adding all the Family & Nominee Details, click on Proceed.\nStep 08: Now upload all the required enclosures i.e. Photograph, ID Proof, Employer Certificate/Self Certification, Bank Passbook of the Worker.\nStep 09: Click on the 'Complete' Button to complete the registration process.\nStep 10: Once your application has been processed and verified by Block/District LDA, Block/District Labour Inspector, and approved District Labour Commissioner (DLC), a Registration Certificate will be generated.\nApplication Process for Medical Benefit:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on the “Medical Benefit” scheme from the Dashboard.\nStep 04: Fill in all the required information and necessary enclosures.\nStep 05: Click Submit to apply for benefits.\nApplication Process to Track/Update:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password and Enter Security Code. Click on Login.\nStep 03: From the menu, click on ‘Track Application Status’.\nStep 04: Click on ‘View Details’ to view your application.\nStep 05: Click on ‘Application History’ to view the application history.\nStep 06: Click on ‘Update’ to update your application.\nNote: Once your application is under process or processed, you cannot update it.\n(Worker’s User Manual)",
+      "documents": "Enclosures required for New Registration under MBOCWWB:\nPhotograph of the worker\nID Proof of worker (Electoral Card, Ration Card, Driver's License, Aadhaar Card, Passport are acceptable)\nEmployer Certificate/Self Certification (Issued Either by the Labour Inspector or the Employer or SDO/AEE of Works Department)\nBank Passbook of the worker\neShram ID card, if any\nAge proof of concerned building worker/applicant i.e. School certificate, Certificate from the Registrar of Birth and Deaths, Certificate from the Medical Officer not below the rank of an Assistant Surgeon in Government Service, Electoral Photo Identity Card\nNomination Form duly signed by the applicant\nSelf-declaration towards non-enrolment as a member of any other welfare fund/ board\nSC/ST Certificate (if applicable)\nAny other documents as required\nEnclosures required for application of Medical Assistance:\nMBOCWWB ID Card\nMedical Certificate of disability issued by the Chief Medical Officer\nEmployer Certificate\nMedical Challans/Receipts/Bills from the Hospital concern during the Stay\nDischarge Slip\nChallan/Receipt of the last Monthly Subscription paid\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nOnline Application Portal\n\nRegistration Form\n\nApplication For Medical Benefit\n\nNomination Form\n\nFamily Members Form\n\nSDO Certificate\n\nEmployer Certificate"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20,
+    200,
+    1000,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://megbocwwb.gov.in/bocw_services/login.htm",
+      "url": "https://megbocwwb.gov.in/bocw_services/login.htm"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://megbocwwb.gov.in/bocw_services/assets/files/user-manual-workers.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megbocwwb.gov.in/enrollment"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://megbocwwb.gov.in/schemes_medical"
+    },
+    {
+      "text": "Registration Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/Registration%20Form.pdf"
+    },
+    {
+      "text": "Application For Medical Benefit",
+      "url": "https://megbocwwb.gov.in/forms/benefit/medicalbenefit.pdf"
+    },
+    {
+      "text": "Nomination Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/NominationForm.pdf"
+    },
+    {
+      "text": "Family Members Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/Familymembers.pdf"
+    },
+    {
+      "text": "SDO Certificate",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/SDOCertificate.pdf"
+    },
+    {
+      "text": "Employer Certificate",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/EmployersCertificate.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mambocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

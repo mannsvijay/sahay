@@ -1,0 +1,41 @@
+{
+  "id": "ms_amas_haryana",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. Ambedkar Medical Aid Scheme (Revised – 2009)"
+  },
+  "level": "state",
+  "state": "Haryana",
+  "categories": [
+    "health",
+    "social_welfare",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Dr. Ambedkar Medical Aid Scheme” has been revised and implemented by the Directorate of Welfare of Scheduled Caste & Backward Classes, Government of Haryana in 2009. The scheme is meant to provide medical treatment facilities to patients suffering from serious ailments requiring surgery of the Kidney, Heart, Liver, Cancer, and Brain or any other life-threatening diseases including Knee surgery and Spinal surgery to Scheduled Caste and Scheduled Tribe persons whose annual family income is less than ₹ 1,00,000/- per annum and will be implemented through the following Hospitals:\n•\tAll India Institute of Medical Sciences, New Delhi.\n•\tSanjay Gandhi Post Graduate Institute, Lucknow, Uttar Pradesh.\n•\tPatna Medical College Hospital, Patna, Bihar.\n•\tJabalpur Hospital and Research Centre, Jabalpur, Madhya Pradesh.\n•\tB. Barua Cancer Institute, Guwahati, Assam.\n•\tBirla Heart Foundation, Kolkata, West Bengal.\n•\tKalinga Hospital Ltd. Chandrashekharpur, Bhubaneswar, Orissa.\n•\tTata Cancer Research Institute, Mumbai, Maharashtra.\n•\tNizam Institute of Medical Sciences, Hyderabad, Andhra Pradesh.\n•\tThe Voluntary Health Services, Chennai.\n•\tAll CGHS-approved Hospitals as revised from time to time by the Ministry of Health & Family Welfare, Government of India.\n•\tAll State Government Medical Colleges attached Hospitals even if not included under CGHS Scheme.\n•\tAll State Hospitals.\n•\tAll Hospitals recognized by State Government.\n•\tAll Hospitals are fully funded by either the Central Government or the State Governments.\n•\tAll Government Hospitals in District Headquarters/ major towns where surgery or treatment facility for Kidney, Heart, Liver Cancer, and Brain or any other life-threatening disease including knee surgery and spinal surgery is available.\n•\tIn exceptional cases where the Chairperson is personally convinced of the genuineness and justification for the need to cover any Hospital outside the approved list, can be approached for eligible treatment.\n\nDisbursement:\n1.\t75% of the estimated cost of the treatment will be directly released to the concerned Hospital, with a maximum ceiling limit of ₹ 1,00,000/- in each case, in the form of a crossed cheque/ DD.\n2.\tThe 50% of the total admissible medical aid will be paid, in advance, directly to the Hospital before surgery as the first installment.\n3.\tThe remaining 50% amount will be released to the concerned Hospital after the surgery, on submission of the final bills duly certified by the Medical Superintendent of the said Hospital.\n4.\tFurther, medical aid from the foundation and other sources should not exceed the total estimated cost of the treatment. A certificate in this regard should be obtained from the Medical Superintendent of the concerned Hospital.\n5.\tThe Estimated Cost certificate to be submitted along with the application should contain the date fixed for the surgical operation.",
+      "benefits": "Under this scheme medical treatment facilities provide to the patients suffering from serious ailments of Scheduled Caste and Scheduled Tribe persons whose annual family income is less than ₹ 1,00,000/- p.a.\nA patient having serious ailments requiring surgery of the Kidney, Heart, Liver, Cancer, Knee, Spinal and Brain, or any other life-threatening diseases may be given treatment.",
+      "eligibility": "The applicant shall belong to Scheduled Caste and Scheduled Tribe Community.\nAnnual family income shall not exceed ₹ 1,00,000/- per annum.\nThose who are suffering from major ailments which need surgery such as kidney, heart, liver, cancer, brain or any other life-threatening disease including knee surgery and spinal surgery.",
+      "application_process": "Offline\nApplication Link: http://haryanascbc.gov.in/sites/default/files/documents/application_form_for_medical_aid.pdf\nStep 01: The applicant shall apply for medical aid in the prescribed application form, duly certified by the Medical Superintendent of the concerned Hospital. The application format is given overleaf.\nStep 02: The application must be submitted along with the caste certificate, income certificate, ration card, and estimated cost of the treatment duly certified by the Medical Superintendent of the Hospital.\nStep 03: The application shall be recommended and forwarded by the local sitting Member of Parliament (Lok Sabha or Rajya Sabha) or by the District Magistrate & Collector / Deputy Commissioner of the concerned District or the Secretary in charge of Health & Social Welfare Departments of the State/UT.\nStep 04: The duly filled-in form should reach the Director, Dr. Ambedkar Foundation, 15, Janpath, New Delhi, at least 15 days before the date of surgery. All the applications received will be processed by Dr. Ambedkar Foundation.",
+      "documents": "Original Estimated Cost certificate duly signed by the Medical Superintendent of the concerned hospital.\nOriginal or attested photocopies of the income certificate, caste certificate, and ration card of the patient.\nThe application should be recommended and forwarded either by a local sitting Member of Parliament (Lok Sabha or Rajya Sabha) or by the District Magistrate & Collectors/Deputy Commissioner of the concerned District or the Secretary in-charge of Health & Social Welfare Departments of State/UT.\nMedical aid from the Foundation and other sources should not exceed the total estimated cost of the treatment. A certificate in this regard should be obtained from the Medical Superintendent of the concerned Hospital.\nThe Estimated Cost Certificate, accompanied with the application, should contain the date fixed for the surgical operation as far as possible.\nAn attested photograph of the patient should be affixed on the Application Form.",
+      "references": "Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "http://haryanascbc.gov.in/sites/default/files/documents/application_form_for_med",
+      "url": "http://haryanascbc.gov.in/sites/default/files/documents/application_form_for_medical_aid.pdf"
+    },
+    {
+      "text": "Website",
+      "url": "http://haryanascbc.gov.in/dr-ambedkar-medical-aid-scheme-revised-2009"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/amas-haryana",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

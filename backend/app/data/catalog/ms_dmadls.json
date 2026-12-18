@@ -1,0 +1,57 @@
+{
+  "id": "ms_dmadls",
+  "tier": "catalog",
+  "name": {
+    "en": "Disable Marriage Scheme (Divyang Lagna Sahay)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "disability",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Disable Marriage Scheme\" was launched by the Director Social Defence, Department of Social Justice & Empowerment, Government of Gujarat. Under this scheme, financial assistance is provided to persons with disabilities when a person with a disability marries another person with a disability, as well as when a non-disabled person marries someone with a disability.",
+      "benefits": "Under this scheme, when two individuals with disabilities marry each other, the couple is entitled to a total assistance of ₹1,00,000/-, equating to ₹50,000/- per person.\nIf a person without disabilities marries someone with a disability, the individual with a disability is eligible to receive assistance of ₹50,000/-.",
+      "eligibility": "The age of the girl should be above 18 years and the age of the boy should be above 21 years.\nThe benefit of this scheme will be available only once (one time per couple).\nUnder this scheme, the application has to be made within two years of marriage.\nUnder this scheme, benefits are given as per the percentage of disability mentioned in the table below:\nSl. No.\tType of Disability\tPercentage of Disability\n1\tBlindness, low vision, hereditary muscular dystrophy, leprosy-cured, acid attack victims, amblyopia, cerebral palsy, dwarfism, multiple sclerosis-hardening disorder\n   40% or more\n\n2\tHearing impairment\t 71% to 100%\n3\tChronic neurological conditions, generalized trauma, malignant haemorrhage, tremor, muscular rigidity, intellectual disability, reduced hemoglobin content, chronic anemia, mental illness, special learning disabilities, speech and language impairment, neuro-developmental impairment, multiple disabilities\n    50% or more\nNote: In the case of a differently-abled applicant marrying a differently-abled woman from another state, both the differently-abled spouses will be eligible to get the benefit of this scheme on the production of the prescribed proof. Further, the District Social Defence Officer will have to obtain an undertaking from the applicant that the female beneficiary has not received disability marriage assistance from her state.",
+      "application_process": "Online\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc. and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10: Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nNote 01: In the case of marriage of a person with a disability residing in two different districts, the application for availing the benefit under the scheme has to be made by the couple in the district of permanent residence of the Divyang couple after marriage.\nNote 02: The District Social Defence Officer of the district which approved the application has to inform the District Social Defence Officer of the other district about the approval of the application.\nUser Manual",
+      "documents": "1.\tPassport-size Photograph\n2.\tCopy of Aadhaar card\n3.\tAttested copy of Disability Certificate from Civil Surgeon of girl/boy\n4.\tProof of Residence (any one of Ration Card/Electricity Bill/Driving License/Aadhaar Card/Election Card)\n5.\tProof of age of girl/boy\n6.\tWedding photographs of both together\n7.\tMarriage Registration certificate\n8.\tCopy of first page of bank passbook/cancelled cheque\n9.\tAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nScheme Details (Page No. 473)\n\nE-samaj Kalyan Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dsd/scheme/lagna-sahay-yojana"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=e+CNv1+6oej68yP1H8sZBw=="
+    },
+    {
+      "text": "Scheme Details (Page No. 473)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-23-24.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dmadls",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

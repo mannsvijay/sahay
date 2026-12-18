@@ -1,0 +1,45 @@
+{
+  "id": "ms_cfpgs",
+  "tier": "catalog",
+  "name": {
+    "en": "Cultural Function And Production Grant Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Cultural Function and Production Grant Scheme” was launched by the Ministry of Culture, Government of India. The scheme covers all ‘not-for-profit’ organizations, NGOs, Societies, Trusts, and Universities for supporting Seminars, Conference, Research, Workshops, Festivals, Exhibitions, Symposia, Drama-Theatre, Music, etc., and small research projects on different aspects of Indian Culture.\nPurpose of financial assistance:\nHolding Conferences, Seminars, Workshops, Symposia, Festivals, Exhibitions, Production of Dance, Drama Theatre, Music, etc., and undertaking small research projects, etc. on any art forms/important cultural matters.\nTo meet expenditure on activities of a development nature like the conduct of surveys, pilot projects, etc. on cultural subjects including publications thereof.\nInstallments:\nThe Grant will be released in two installments of 75% (First Installment) and 25% (Second Installment).\nMode of Payment:\nAll payments will be made only through electronic transfers.\nAccounting Procedures: Separate accounts shall be maintained in regard to the grants released by the Central Government:\nThe Accounts of the grantee organization shall be open to audit at any time by the Comptroller and Auditor General of India or his nominee at his discretion.\nThe grantee organization shall submit to the Government of India, a Statement of Accounts audited by a Chartered Accountant, stating out the expenditure incurred on the approved project and indicating the utilization of the Government grant in the preceding years. If the utilization certificate is not submitted within the prescribed period, the grantee shall arrange to refund immediately the whole amount of the grant received together with interest thereon at the prevailing borrowing rate of the Government of India unless specially exempted by the Government.\nThe grantee organization will be open to a review by the Government of India, Ministry of Culture by appointing a committee or in any other manner decided by the Government as and when deemed necessary by the Government.\nThe grantee organization shall not invite foreign delegations without obtaining permission from the Ministry of External Affairs, the application for which shall invariably be routed through the Ministry of Culture.\nIt will be subjected to such other conditions and rules as may be prescribed by the Government of India guidelines from time to time.\nOutput of the Scheme:\nThe grantee organizations are required to upload videos of their Production/Function/ Seminar etc. on Youtube and provide a link to the Youtube/Facebook/Twitter page of the Ministry of Culture.",
+      "benefits": "The grant for specific projects shall be restricted to 75% of the expenditure, subject to a maximum of ₹5.00 lakhs per project as recommended by the Expert Committee.\nThe Ministry may in exceptional circumstances, increase the assistance to any project of outstanding merit and relevance up to ₹20 Lakhs with the approval of Hon’ble Minister of Culture.",
+      "eligibility": "The applicant organizations that are voluntary organizations or NGOs, should, in order to qualify for the grant, have a properly constituted managing body with its powers, duties and responsibilities clearly defined and laid down in the form of a written constitution.\nThe Organization should have been functioning and registered under the Societies Registration Act (XXI of 1860), Trusts Act, Companies Act, or any Central or State Act for at least three years.\nThe applicant organizations that are voluntary organizations or NGOs must register themselves on the NGO Darpan Portal of NITI Aayog and obtain a Unique ID from the Portal. The organizations are required to intimate the Unique ID as obtained from the NGO Darpan Portal and PAN Number of the organization while applying under the Scheme.\nThe Organization must have tied up or planned the matching resources at least to the extent of 25 % of the project cost.\nThe Organization should have facilities, resources, personnel, and experience to take up the event/project for which a grant is required.\nNote 01: Past experience of holding such functions, as applied for, would be given preference.",
+      "exclusions": "The scheme will, however, not be applicable to such organizations or institutions which are functioning as religious institutions, or as schools/colleges.\nThe Scheme is not meant for College/University Festivals.",
+      "application_process": "Offline\nApplication Process:\nStep 01: Applications are invited for financial assistance under the scheme from Not-For-Profit Organizations including Societies, Trusts, Companies, and Universities for supporting the seminars, research, workshops, festivals, production and exhibitions, etc. organized by them on different aspects of Indian Culture.\nStep 02: Applicant Organization may send the completely documented applications, in the prescribed proforma, along with the recommendation of any of the National Academies, any culture-related organization under the Government of India, or by State Government/UT Administration/ State Academies.\nStep 03: The application should be addressed to The Director, North Central Zone Cultural Centre (NCZCC), 14, CSP Singh Marg, Allahabad-211001. Telephone No. 0532-2421855, 0532-2423698.\nNote 01: For any clarification please contact Section Officer, (S&F) Section at Telephone No. 011-24642157 and Director, North Central Zone Cultural Centre (NCZCC) at Telephone No. 0532-2421855, 0532-2423698.\nNote 02: Organizations may apply for financial assistance under the scheme throughout the year.\nMode of Selection:\nThe grant under the scheme will be considered and recommended by the Expert Committee constituted for the purpose.\nThe scrutiny of applications by the Expert Committee will be done in its meetings held from time to time throughout the year subject to the availability of funds and applications for the grant.\nThe same Expert may not be allowed to recommend the proposal of the organization of which he is the Office bearer or in any other way related to the organization.\nAll the Expert Committee Members are required to give an undertaking that he/she is neither an office-bearers nor in any other way related to any of the organizations being considered for a grant in that CFPG meeting.\nIf an Expert is found to have recommended the proposal of his/her organization, the Expert and his/her organization may be debarred from selection in that particular meeting.",
+      "documents": "Constitution of the Organization with appropriate details\nConstitution of the Board of Management or Governing Body or particulars of each member (in the case of NGOs/VOs)\nCopy of the latest available Annual Report or similar documents\nA statement of income and expenditure of the applicant organization for the previous three years and a copy of the balance sheet for the previous year certified by a Chartered Accountant or a Government Auditor\nAn Indemnity Bond in the prescribed proforma on a stamp paper of appropriate denomination\nDetails of the bank account in the prescribed proforma to enable the electronic transfer of sanctioned funds\nA detailed project report including:\nDescription of the project for which assistance is requested along with its duration and qualifications and experience of the staff to be employed for the project;\nItem-wise details of recurring and non-recurring expenditures separately, and\nthe source(s) from which counterpart funds will be obtained",
+      "references": "Guideline\n\nApplication Form\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000,
+    2000000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed proforma",
+      "url": "https://indiaculture.gov.in/sites/default/files/Schemes/Application_Form_CFPGS_03_05_2019.pdf"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://indiaculture.gov.in/sites/default/files/Schemes/CFPG_Latest_Guidelines_03_05_2019.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://indiaculture.gov.in/cultural-function-and-production-grantcfpg"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cfpgs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

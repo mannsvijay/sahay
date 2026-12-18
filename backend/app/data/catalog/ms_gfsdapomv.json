@@ -1,0 +1,64 @@
+{
+  "id": "ms_gfsdapomv",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Fuel Subsidy to Differently Abled Persons Who Are Owning Motorised Vehicles"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "disability",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant of Fuel Subsidy to Differently Abled Persons Who Are Owning Motorised Vehicles” by the Department of Social Welfare, Government of Puducherry was introduced to provide a subsidy of upto 50 % of the cost of fuel to persons with disability who own motorised vehicles. The selection is periodical and depends on the availability of funds.",
+      "benefits": "50 % of the cost of fuel subject to a maximum of 15 litres for vehicles of less than 2 Horsepower.\n50 % of the cost of fuel subject to a maximum of 25 litres for vehicles of equal to or more than 2 Horsepower.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.\nThe applicant should have an annual income not exceeding ₹75,000/- per annum.\nThe vehicle should be registered in the name of the applicant.\nThe distance between the residence of the applicant and the duty point should be greater than 6km.\nThe disability of the applicant should be 40% and above.\nThe applicant should not be should not be in receipt of transport allowance for conveyance from the Department or from any other source.",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the authorities given below:\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Deputy Director (Women Development) or the Child Development Project Officer (depending on the location), at least 30 days before the proposed marriage date.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "At the Time of Application\nAadhaar Card.\nRation Card.\nBirth Certificate.\nDisability Certificate.\nIncome Certificate.\nFinancial Assistance ID Card.\nCommunity Certificate.\nDriving License, issued by the Transport Department.\nRegistration Certificate (RC) Book.\nResidence-cum-Nativity Certificate, issued by the competent authority.\nRecent Passport-Size Photograph.\nBank Passbook.\n\nUpon Selection\nThe beneficiary should produce bills and certificates as prescribed by the Department once in every three months with the signature and the signature of the agency where the petrol /diesel is purchased.\n\nIn the absence of an Aadhaar Card; the applicant is required to provide his/her Aadhaar Enrolment ID along with ANY ONE of the following documents -\n1. Bank or Post Office Passbook with Photo.\n2. Permanent Account Number (PAN) Card.\n3. Passport.\n4. Ration Card.\n5. Voter Identity Card.\n6. MGNREGA Card.\n7. Kisan Photo Passbook.\n8. Driving license issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 of 1988).\n9. Certificate of identity having a photo of such person issued by a Gazetted Officer or a Tehsildar on an official letterhead.\n10. Any other document as specified by the Department.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us\n\nSub Offices\n\nGrievance Redressal\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    75000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/fuel-subsidy-differently-abled-persons.pdf"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/grant-fuel-subsidy-differently-abled-persons-who-are-owning-motorised-vehicles"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gfsdapomv",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

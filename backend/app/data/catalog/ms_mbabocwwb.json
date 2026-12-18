@@ -1,0 +1,44 @@
+{
+  "id": "ms_mbabocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Maternity Benefit (A.B.O.C.W.W.B)"
+  },
+  "level": "state",
+  "state": "Assam",
+  "categories": [
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Maternity Benefit” was started by the Assam Building and Other Construction Workers Welfare Board (A.B.O.C.W.W.B), Labour Welfare Department, Government of Assam. Under this scheme, financial assistance shall be given to the registered women beneficiaries as maternity benefits during the period of maternity. This benefit shall be allowed twice only.",
+      "benefits": "The registered woman beneficiary shall be given ₹20,000/- each as maternity benefit during the period of maternity.",
+      "eligibility": "The applicant should be a permanent resident of Assam.\nThe applicant should be a woman worker.\nThe applicant should be engaged in any building & other construction work.\nThe construction worker should be registered with the Assam Building and Other Construction Workers Welfare Board.\nThe applicant should have an active membership with the Board.\nThe benefit under this scheme shall be given for the birth of two children only.",
+      "application_process": "Online\nOnline - Via CSCs\nRegistration Process under Assam Building and Other Construction Workers Welfare Board:\nStep 01: The eligible building & other construction workers can submit an online application through the official website: https://abocwwb.assam.gov.in/\nStep 02: On the home page, click on ‘Construction Worker New Registration’ and a registration page will open. Fill in all the mandatory details and upload all the required documents.\nStep 03: After filling out the form, a payment option shall then prompt to allow the applicant to make the payment using UPI-based modes/Cards/net banking or even Challan.\nPost-Registration Process:\nStep 01: The registering officer shall be notified of the applications successfully submitted and the Registering officer shall scrutinize the applications.\nStep 02: The Registering Officer shall arrange for a scrutiny committee meeting every 15 days and place all applications received.\nStep 03: The committee may recommend for approval, reject, or query the application. In case of queries, an SMS shall be sent to the applicant with a brief on the query. The applicant may re-upload the requisite documents as per the query raised by the Registering officer.\nNotification to the worker through SMS; ID generation:\nApplications if approved shall be notified through SMS and ID card shall be generated automatically for approved applications.\nThe applicant shall be notified for each stage such as queries, rejection, and allied.\nApplication Process to apply under the scheme:\nStep 01: Only active registered construction workers may login in through ID No./registered phone number and apply through the portal. https://abocwwb.assam.gov.in/\nStep 02: On the home page of the portal, click on ‘Login’ and enter the Mobile Number or User ID. OTP received on the registered mobile number should be entered to complete the login.\nStep 03: The individual console of the applicant gets opened with various functions such as detail updating, Fees due, and benefits eligible.\nStep 04: Click on ‘Benefit’ and select the applicable scheme under the benefit and the portal redirects to an online application form specific to the scheme.\nStep 05: The applicant may fill up the application with all mandatory fields and upload the necessary documents.\nStep 06: The applicant submits the application form and a tracking/reference number is generated as a future reference for the applicant.\nPost-Application Process:\nStep 01: Successfully submitted applications pop up in the concerned Officers console. The officer may assign a subordinate to make verifications through the portal.\nStep 02: Subsequent to preliminary verification, the application is placed in the scrutiny committee for detailed checks.\nStep 03: Minutes of the Scrutiny Committee meeting get uploaded and Forwarded to the H.O.\nStep 04: Applications/ Pops up in the Officer’s Console of Head Office. Officer assigns to the Assistant concerned and allotted with the District concerned.\nStep 05: The assistant processes the application through PFMS. Account details get auto-verified in PFMS.\nStep 06: On successful PFMS verification, Print Advice is generated through PFMS.\nStep 07: Approving authority approves for disbursement of the benefit through PFMS.\n(User Manual)",
+      "documents": "Documents required for Registration under A.B.O.C.W.W.B:\nPassport size photograph (Applicant and Nominee)\nProof of age/DOB\nCopy of Aadhaar Card\nCopy of Voter ID card\nBank passbook first page\nExperience Certificate/Employers Certificate (90 days working record to check eligibility)\nCompletely filled Nomination Form\nAny other relevant documents\nDocuments required for Grant of Scheme:\nABOCWWB ID Card\nCopy of Pay slip of Account Pay book Showing Monthly Contribution Deposited\nMedical Certificate Width Other Related Documents in Original\nAny other relevant documents",
+      "references": "Guidelines\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "https://abocwwb.assam.gov.in/",
+      "url": "https://abocwwb.assam.gov.in/"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://abocwwb.assam.gov.in/pdf/index_notifications/1750500986_USER%20MANUAL%20(WORKER).pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://abocwwb.assam.gov.in/about/benefits"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mbabocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

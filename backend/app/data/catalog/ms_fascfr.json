@@ -1,0 +1,64 @@
+{
+  "id": "ms_fascfr",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Scheduled Castes for Funeral Rites"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance to Scheduled Castes for Funeral Rites” was introduced by the Adi Dravidar Welfare Department, Government of Puducherry. The objective of the scheme is to provide financial assistance to the Scheduled Caste family for performing funeral rites of their deceased family member in order to get rid of the immediate hardship.",
+      "benefits": "Financial assistance of ₹ 10,000/-.",
+      "eligibility": "The deceased should be from a Scheduled Caste.\nThe applicant should be from a Scheduled Caste.\nThe applicant should be a close relative of the deceased.\nThe annual family income should be less than ₹ 2,00,000/-.\nThe family members of the deceased should belong to the Union Territory of Puducherry by virtue of nativity or continuous residence of 3 years.",
+      "application_process": "Online\nStep 1: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 2: At the top right corner of the home page, click \"Login\". In the login screen, click \"Register a New Membership\".\nStep 3: On the Registration Page, fill in all the mandatory fields: Username, Password, Confirm Password, Personal Details (Full Name, First Name, Email Address, Address, Current Address, Gender, Date of Birth, Mobile Number). Agree to the declaration. Fill in the Captcha Code, and click \"Signup\".\nStep 4: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 5: At the top right corner of the home page, click \"Login\". In the login screen, provide your Username and Password, fill in the Captcha Code, and click \"Sign In\".\nStep 6: On the next screen, a list of schemes by the Government of Puducherry will be displayed Department-wise.\nStep 7: Click on the scheme you wish to apply for. You will be taken to its online application form.\nStep 8: In the application form, fill in all the mandatory fields (marked with a red asterisk) and upload all the mandatory documents (self-attest if required).\nStep 9: Tick the declaration stating \"I hereby declare that the above-mentioned details are true and correct as per the best of my Knowledge\". Submit the application and note the application number for tracking your application. The application number will also be received on your Registered Mobile Number / Registered Email ID.\n*Track Your Application here\n* Access the User Manual for Online Application here",
+      "documents": "Residence-cum-nativity Certificate.\nAadhaar Card of the Deceased.\nAadhaar Card of the Applicant.\nCaste Certificate.\nIncome Certificate.\nRation Card.\nBurial Certificate.\nDeath Certificate.\nRecent Passport-Size Photograph of the Applicant.\nVoter Card.\n\nIn the absence of an Aadhaar Card; the applicant is required to provide his/her Aadhaar Enrolment ID along with ANY ONE of the following documents -\n1. Bank or Post Office Passbook with Photo.\n2. Permanent Account Number (PAN) Card.\n3. Passport.\n4. Ration Card.\n5. Voter Identity Card.\n6. MGNREGA Card.\n7. Kisan Photo Passbook.\n8. Driving license issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 of 1988).\n9. Certificate of identity having a photo of such person issued by a Gazetted Officer or a Tehsildar on an official letterhead.\n10. Any other document as specified by the Department.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://edistrict.py.gov.in/"
+    },
+    {
+      "text": "Login",
+      "url": "https://edistrict.py.gov.in/Login.aspx"
+    },
+    {
+      "text": "Register a New Membership",
+      "url": "https://edistrict.py.gov.in/User/Registration.aspx"
+    },
+    {
+      "text": "tracking your application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    },
+    {
+      "text": "here",
+      "url": "https://edistrict.py.gov.in/Help.rar"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://adwelfare.py.gov.in/financial-assistance-scheduled-castes-funeral-rites"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://py.gov.in/sites/default/files/citizencharter-adidravidar.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://adwelfare.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fascfr",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

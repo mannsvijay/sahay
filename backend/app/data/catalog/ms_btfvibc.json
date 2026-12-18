@@ -1,0 +1,33 @@
+{
+  "id": "ms_btfvibc",
+  "tier": "catalog",
+  "name": {
+    "en": "Bus Traveling Facility For Visually Impaired/Bus Concession"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Bus Traveling Facility for Visually Impaired/Bus Concession” was started by Delhi Social Welfare Department for persons with disabilities. Under the scheme, Delhi Transport Corporation provides facility of free traveling in DTC Buses to the persons with vision impairment. Facility of concession to the escort is given to those who have not less than 100% blindness. Before applying to the concerned depot, applicant needs to get card from Sub Divisional Magistrate (SDM).",
+      "benefits": "Delhi Transport Corporation provides the facility of free traveling in DTC Buses to persons with vision impairment.\nThe applicant having 100% disability will get a 50% concession for their escort/attendant.",
+      "eligibility": "The applicant must be a resident of Delhi.\nThe applicant should have 40% and above disability.\nBefore applying to the concerned depot, the applicant needs to get the card from Sub Divisional Magistrate (SDM).\nNote: Facility of concession to the escort is given to those who have not less than 100% blindness.",
+      "application_process": "Offline\nStep 01: The eligible applicant can obtain the application form from the respective depot by paying only rupees one.\nStep 02: Filled form with all documents can be submitted at the same depot.\nStep 03: After successful verification, the bus pass will be issued to the applicant.\nNote: Before applying to the concerned depot, the applicant needs to get the card from Sub Divisional Magistrate (SDM).",
+      "documents": "Identity card i.e. Aadhaar card etc.\nCard issued by SDM\nResidential proof\nPassport-size photograph\nCopy of the disability certificate",
+      "references": "Guideline"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guideline",
+      "url": "https://discomm.delhi.gov.in/discomm/schemes-and-facilities-persons-disabilities"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/btfvibc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

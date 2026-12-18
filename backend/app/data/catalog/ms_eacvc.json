@@ -1,0 +1,55 @@
+{
+  "id": "ms_eacvc",
+  "tier": "catalog",
+  "name": {
+    "en": "Educational Assistance For Children Of Victims Of Crime"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "women_child",
+    "education",
+    "housing"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Educational Assistance for Children of Victims of Crime” was launched by the Department of Social Justice, Government of Kerala. In order to strengthen the victim support services in the State, the Government of Kerala has launched this scheme which provides educational assistance for children of survivors (victims) of crime. The dependents of survivors (victims) including children find it difficult to continue their studies due to financial constraints since the family has to meet the treatment expenses.\n    Survivors (Victims) of crime are defined as those who suffer out of a crime and for no fault of their own. Being a survivor (victim) of a crime can be a shocking and harrowing experience. The trauma of victimization can have a devastating impact on crime survivors (victims) and their loved ones; especially children. The survivors (victims) and their families go through tremendous stress and suffer financially, socially, and psychologically.",
+      "benefits": "Under the scheme, the following financial assistance will be given to the eligible applicant:\nSl. No.\tClasses/Courses\tAmount of Assistance\n1\tChildren studying in classes 1 to 5\t₹3000/- per year\n2\tChildren studying in classes 6 to 10\t₹5000/- per year\n3\tHigher Secondary\t₹7500/- per year\n4\tGraduate students\t₹10,000/- per year\n5\tPG/M.Phil course students\t₹15,000/- per year\nNote: The amount will be transferred to the joint account of the child and the current parent.",
+      "eligibility": "The applicant should be a native and resident of Kerala State.\nThe children/dependents of survivors (victims) of crime are eligible to apply under the scheme.\nThe combined annual income of the families should be less than ₹1,00,000/-.\nThe children pursuing a degree and higher education courses in government and aided institutions and admitted to merit seats in unaided institutions are eligible for financial assistance in courses from the degree level onwards.\nNote: If granted for one year, the amount can be granted in subsequent years if the head of the school or college or the head of the newly joined institution certifies that the child will continue his education.",
+      "exclusions": "Families of those killed in road accidents will not be allowed from this scheme.\nChildren who are receiving funds from the financial assistance scheme mentioned below will not be allowed again.\n       a. Sneha Purva Project of Social Security Mission\n       b. Vijnana Deepthi or Sponsorship Scheme of Integrated Child Care Scheme.\n       c. Financial assistance provided by the Department of Women and Child Development to the children of women\n           heads of households.\n       d. Educational assistance provided by the Department of Social Justice to the children of prisoners.",
+      "application_process": "Online\nOffline\nRegistration Process:\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit SUNEETHI- Online Service Application Portal\nStep 02: On the home page, click on “One time Registration”\nStep 03: Fill in the details like Name, Email ID & Mobile Number and click on ‘Register’.\nStep 04: The applicant needs to enter the verification code received on the mobile number and click on ‘Verify’.\nStep 05: Now, a form will open to create the new profile, fill in all the mandatory details and click on ‘Register’.\nLogin Application Process:\nStep 01: Once the registration process is completed, the applicant should visit SUNEETHI- Online Service Application Portal and click on “Citizen Login”.\nStep 02: Enter the user name i.e. Mobile Number and Password and click on “Sign in”.\nStep 03: Now, the applicant needs to update all their details i.e. Personal Information, Contact Details, Identity Cards & Bank Details by clicking on the 'Edit' button.\nStep 04: Once the applicant updated their profile successfully, the schemes will appear on the left side of the screen.\nStep 05: Select the scheme and click on the “Apply Now” button.\nStep 06: Fill in all the mandatory details in the application form and click on the ‘Submit’ button.",
+      "documents": "Copy of Aadhaar card\nMobile number\nEmail id\nPassport Size Photograph\nCopy of Ration Card (Submit the page containing the name of the ration card holder and the page containing the family members together)\nCertificate from the school attended by the student\nIncome Certificate\nCertificate from Ward Councillor/Member or Panchayat/Nagar Sabha Chairperson/Chairman or Local Station House Officer\nCopy of FIR\nCopy of Bank Passbook- Joint bank account details of student and parent\nOther documents, if any",
+      "references": "Official Website\n\nApplication Form\n\nOrder/Notice"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3000,
+    5000,
+    7500,
+    10000,
+    15000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "SUNEETHI- Online Service Application Portal",
+      "url": "https://suneethi.sjd.kerala.gov.in/"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTU3c1Y4dXFSI3Z5"
+    },
+    {
+      "text": "Application Form",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/30719.pdf"
+    },
+    {
+      "text": "Order/Notice",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/30693.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/eacvc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

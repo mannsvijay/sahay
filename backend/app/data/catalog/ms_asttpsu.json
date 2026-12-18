@@ -1,0 +1,49 @@
+{
+  "id": "ms_asttpsu",
+  "tier": "catalog",
+  "name": {
+    "en": "AICTE-SHORT TERM TRAINING PROGRAMME (STTP) (UT-J&K,LADAKH AND NER)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "Short Term Training Program (STTP) in North-Eastern Region (NER) and UTs of J&K and Ladakh intends to conduct faculty trainings through financial assistance from AICTE to enable faculty members in the field of technical education introspect learn techniques that can help prepare students for active and successful participants in a knowledge society.\n\nDuration of Programme:\nIt is a residential programme of six days. The approved STTP shall be conducted within six months from the date of release of funds.",
+      "benefits": "Funding to Institutions: ₹5,00,000/- to the host University/Institution for conducting the training for the academic year.\nDisbursement of the Funds:\nThe full amount of the grant sanctioned shall be released as advance to the University/Institution.\nThe amount spent by the institute on the conduct of STTP shall be adjusted on the basis of utilization certificate and detailed expenditure statement submitted by the University/Institution on the prescribed format along with other mandatory documents viz feedback form, copy of proceedings and completion report etc.\nThe above said amount of grant shall be released on the basis of the Extension of Approval (EOA) issued by AICTE to the institute for the academic year.\n\nTraining to Teachers/Staffs:  Faculty training in the field of technical education with following type:\nPedagogical Training.\nSubject related Training to teachers employed in disciplines: Engineering & Technology, Management, Pharmacy, Architecture etc.\nTraining related to Moral Values, Ethics, Behavioural Sciences & Attitude etc.\nTraining for teachers regarding orientation of newly admitted students.\nTraining for supporting technical and administrative staff including Librarian.",
+      "eligibility": "For Institution: AICTE approved institutions.\nFor Faculty: All teachers, supporting technical and administrative staff in areas of technical education.\n\nNote: Maximum 5 proposals per institute per year including sanctioned, earlier but not completed, would be considered. However, maximum 3 proposals per institute shall be approved.",
+      "application_process": "Online\nOffline\nRegistration of New Institute:\nStep 01: Visit http://portal.aicte-india.org/partnerportal_enu/start.swe and click on New Institute button.\nStep 02: After the redirected to another website, now hover the cursor on Login and select ‘Investor Login’.\nStep 03: Click on ‘Sign Up Now’ to register.\nStep 04: Enter the details and click on ‘Verify’ to receive OTP on your Email Id and Mobile Number.\nStep 05: After successful verification Click on ‘Sign Up Now’ to register.\n\nPost-Registration Process:\nStep 01: Visit http://portal.aicte-india.org/partnerportal_enu/start.swe and log in with the credentials provided by AICTE.\nStep 02: Navigate to AQIS Application Screen by clicking on ‘AQIS Application’ screen tab.\nStep 03: Institute details will auto populate in the AQIS Application.\nStep 04: Fill demographic and Bank details .\nStep 05: Only after confirming the Bank Details, the 'New' button will be enabled for adding the AQIS Application.Click on 'New' button to create AQIS Application.\nStep 06: A unique AQIS Application ID will get created.Select ‘SHORT TERM TRAINING PROGRAMME (STTP) (UT-J&K,LADAKH AND NER)’ as Scheme from the drop down List.\nStep 07: Now details to be filled for the as followed: Programme Details, Personalities Expected, Participating Industries ,Similar Events, Budget Estimate -Others, Academic Credentials of Coordinator/ PI/ Applicant, Justification, Credential of Institute / Department.\nStep 07: Once the fill out all the data in the above mentioned tab, click on ‘Validate Application’ button on the ‘AQIS Application’ tab.\nStep 08: Will get a pop up message to attach a Mandate Form  after downloading the sample form.\nStep 09: Now fill the amount in the ‘Total Funds Requested’ under label ‘Budget Estimates Others’.\nStep 10: After Validation is completed successfully, read the declaration, check it and click on Save.\nStep 10: Click on 'Submit' button to submit the application.",
+      "documents": "Submission of documents by university/institution:\nThe following mandatory relevant documents are required to be submitted by the university/institution within one month of the completion of the program:\nOriginal Statement of actual expenditure & Utilization Certificate in the prescribed proforma duly signed by the Head of the institution and countersigned by Registrar/Finance Officer/Govt. Auditor. In case of self-financing/private institutions, Statement of actual Expenditure & Utilization Certificate are required to be audited & signed and sealed by a Chartered Accountant endorsing the membership number and complete postal address.\nFeedback form in the prescribed proforma.\nCopy of the proceedings and completion report.\n\nFor the Teachers\nDuly filled application form.\nBiodata and recent photograph.\nCurriculum vitae highlighting relevant teaching experience and qualifications.\nStatement of purpose explaining your interest in the chosen STTP topic.\nRecommendation letter from the Head of Department or Principal.",
+      "faq": "What is AICTE-STTP scheme?\n\nWho manages this scheme?\n\nMention one of the main benefits of the scheme.\n\nWhat should be the criteria of the institution?\n\nWho shall assess the proposal?\n\nDoes the participant will get any certificate?\n\nIs there any restriction for the participants from the host institution?\n\nHow the application will be submitted?",
+      "references": "Guidelines\n\nFeedback Form\n\nUser Manual"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "http://portal.aicte-india.org/partnerportal_enu/start.swe",
+      "url": "http://portal.aicte-india.org/partnerportal_enu/start.swe"
+    },
+    {
+      "text": "Feedback form",
+      "url": "https://www.aicte-india.org/sites/default/files/fdc/STTP.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.aicte-india.org/sites/default/files/fdc/STTP%20Scheme%20Document%20NER%20and%20J&K%202020-21.pdf"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://www.aicte-india.org/sites/default/files/RIFD/STTP.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/asttpsu",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

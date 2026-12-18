@@ -1,0 +1,44 @@
+{
+  "id": "ms_gmgmach",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Mahatma Gandhi Memorial Award for Clean Houses"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "housing",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant of Mahatma Gandhi Memorial Award for Clean Houses” was introduced by the Adi Dravidar Welfare Department, Government of Puducherry. The objective of the scheme is to motivate the Scheduled Caste people to keep their houses neat and tidy. Incentives in the form of household articles worth ₹500/- for each selected beneficiary is being given.",
+      "benefits": "Incentives worth ₹500/- in the form of household articles.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should belong to the Union Territory of Pondicherry by virtue of birth or continuous residence of not less than 3 years.\nThe applicant should be from Scheduled Caste.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Adi Dravidar Welfare and Scheduled Tribes Welfare Department, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Residence-cum-nativity Certificate.\nAadhaar Card.\nBank Passbook.\nCaste Certificate.\nRecent passport-size photograph.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://adwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://py.gov.in/sites/default/files/adwgrant-mahatma-gandhi-memorial-award-clean-houses.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://py.gov.in/sites/default/files/citizencharter-adidravidar.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gmgmach",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

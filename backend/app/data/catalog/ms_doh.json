@@ -1,0 +1,43 @@
+{
+  "id": "ms_doh",
+  "tier": "catalog",
+  "name": {
+    "en": "DEVELOPMENT OF HANDICRAFTS"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The government of Puducherry takes the initiative to revive the vanishing crafts and restore the significance of traditional crafts.\nObjective:\n(i) To promote and develop the Handicrafts in the Union Territory of Puducherry.\n(ii) To revive the vanishing crafts and to restore the traditional Handicrafts /trades under the Viswakarma category.\n(iii)  To develop the skills in order to create better employment opportunities and to boost the livelihood of rural poor, who have contributed a significant share to exports by the U.T. of Puducherry.\n\nTraining\nObjective:\n (i) To revive the vanishing crafts and to restore the traditional Handicrafts.\n(ii) To develop the skills in order to create better employment opportunities and to boost the livelihood of rural poor, who have contributed a significant share to exports by the U.T. of Puducherry.",
+      "benefits": "To revive the vanishing crafts and to restore the traditional Handicrafts.\n\nFinancial Assistance:\n\nTo the trainee –\n(i) Stipend: Rs. 1,500 /- per month/ per trainee.\nTo the trainer –\n(i) Honorarium Rs. 300/-per month/ per trainee (maximum Rs.3, 000/- per month).\n(ii) Compensation for wastage of raw materials Rs.150 /- per month/ per trainee (maximum Rs.1,500/- per month).\n\nNote:- Period of Training: 6 months",
+      "eligibility": "Residence -Should be the native of Puducherry Union Territory (or)Should be a continuous resident for the past three years.\nProof: Birth Certificate / Education Certificate/Residence Certificate.\nAlready trained candidates are not eligible to apply.",
+      "application_process": "Offline\nThe District Industries Centre shall release an advertisement in local daily newspapers thereby inviting applications from eligible applicants.\nStep 1: Application will be called through wide publicity every year. Applicant should apply in the prescribed form to this office directly addressed to the General Manager, District Industries Centre, Pondicherry -9. Any application received through any organization or association will not be accepted.\nStep 2: Request a hard copy of the proforma from the concerned authority.\nStep 3: Applications should be duly supported by the following documents.\nA certificate from the District Collector/ Dy. Commissioner certifies the financial position of the applicant including a certificate that the applicant is not in receipt of financial assistance from any other source.\nAge certificate from the appropriate authority.\nOR\nRequired certificates in respect of income and age mentioned above can also be furnished by the craftsperson himself/ herself in the form of an affidavit declared before a First class Magistrate.\nStep 4: Submit the duly filled and signed application form along with the documents to the General Manager, District Industries Centre, Pondicherry.\n\nContact officer: The Technical Officer, Yanam.",
+      "documents": "Residence Proof -Should be a native of Puducherry Union Territory (or)Should be a continuous resident for the past three years.\nProof: Birth Certificate / Education Certificate/Residence Certificate.",
+      "references": "Guidelines\n\nSource"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3,
+    150,
+    300,
+    1500
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://yanam.gov.in/scheme/developments-of-handicrafts/"
+    },
+    {
+      "text": "Source",
+      "url": "https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2021/07/2021073077.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/doh",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

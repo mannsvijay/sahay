@@ -1,0 +1,54 @@
+{
+  "id": "ms_masglwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Maternity Assistance Scheme- Gujarat Labour Welfare Board"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "women_child",
+    "health",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Maternity Assistance Scheme” was launched by the Gujarat Labour Welfare Board, Labour, Skill Development & Employment Department, Government of Gujarat. Under the scheme, financial assistance is provided to female workers and the wives of workers to cover expenses incurred for health check-ups, medicine, nutritious diet, etc., during the maternity period.",
+      "benefits": "Under this scheme, financial assistance of ₹10,000/- is provided to female workers and the wives of workers to cover expenses incurred during the maternity period.",
+      "eligibility": "The workers who are working in the organized sector in the state of Gujarat will be eligible to get the benefit of this scheme.\nThe workers should have been working continuously with the Factory/Company/Organization for one year and his/her Labour Welfare Fund should have been deposited in the board.\nApplication has to be made within 1 (one) year from the date of delivery.\nThe benefit of this scheme is available to either female workers or the wives of workers for only one delivery.\nNote: Assistance will not be provided if there is a change in the name of the pregnant woman mentioned in the birth certificate/document and the name of the pregnant woman mentioned in the bank passbook.",
+      "application_process": "Online\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type and then enter your Labour Welfare Fund Account Number.\nStep 04: Now, click on ‘Fetch’ & verify the details.\nStep 05: Enter user details and Password.\nStep 06: After successful registration, the applicants can login through their User ID and Password.\nStep 07: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 08: Fill out the application form and upload all the relevant documents.\nStep 09: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent on the registered email ID.\nNote 01: Applications made with incomplete/wrong details will not be entertained.\nNote 02: The final decision regarding assistance will be with the Welfare Commissioner. The jurisdiction will be Ahmedabad.",
+      "documents": "1.\tPassport-size Photograph\n2.\tA copy of the identity card issued by the contractor to the worker/labour\n3.\tAadhaar Card of Labour\n4.\tLabour Welfare Fund Account Number\n5.\tProof of pregnancy/Medical report\n6.\tBirth certificate of child\n7.\tAadhaar card of the beneficiary\n8.\tBonafide certificate\n9.\tBank account details/Bank Passbook\n10.\tAny other documents as required",
+      "references": "Official Website\n\nSanman Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Bonafide certificate",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/GLWB/Bonafide.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://glwb.gujarat.gov.in/prasurti-shay-ane-bati-protsahan-yojna.htm"
+    },
+    {
+      "text": "Sanman Portal",
+      "url": "https://sanman.gujarat.gov.in/Home/GLWBScheme#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/masglwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

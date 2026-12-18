@@ -1,0 +1,49 @@
+{
+  "id": "ms_jjoaps",
+  "tier": "catalog",
+  "name": {
+    "en": "Jai Johar (Old Age Pension) Scheme"
+  },
+  "level": "state",
+  "state": "West Bengal",
+  "categories": [
+    "pension",
+    "finance_insurance",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched on 1st April 2020, “Jai Johar (Old Age Pension)” is a Social Security Scheme by the Tribal Development Department, Government of West Bengal. The scheme is aimed at the Scheduled Tribe (ST) residents of West Bengal of the age of 60 years and above who do not receive any other pension from any other authority. The amount of monthly pension of ₹ 1,000/- is transferred directly to the individual bank account of the beneficiary.",
+      "benefits": "Monthly Pension Support: Financial assistance of ₹1,000/- is provided to eligible elderly ST beneficiaries to support their basic needs.\nIncome Security: Ensures minimum financial stability for aged persons with limited livelihood options.\nSupport for Vulnerable Groups: Focus on economically weaker elderly individuals in tribal communities.\nEnhancement of Dignity: Enables beneficiaries to live with dignity and independence.\nDirect Benefit Transfer: Pension is credited directly to beneficiaries' bank accounts.\nReduction in Financial Dependency: Helps reduce dependency on family members or informal sources.\nImproved Social Welfare: Strengthens social security coverage among marginalized sections.",
+      "eligibility": "The applicant should be a permanent resident of West Bengal.\nThe applicant should belong to the Scheduled Tribe (ST) category.\nThe applicant should have attained the age of 60 years or more.\nThe applicant should not be a beneficiary under any other Social Security pension scheme.\nThe applicant should not be a recipient of Government pension or pension from any other organization.\nThe applicant should be an economically disadvantaged individual with limited or no stable income.",
+      "application_process": "Offline\nStep 1: The interested applicant should request the prescribed format of the application form free of cost from the office of Block Development Officer (BDO) / Sub Divisional Officer (SDO) / Kolkata Municipal Corporation.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at:\nOffice of the BDO in rural areas.\nOffice of the SDO in Municipalities and Notified Areas\nCommissioner Kolkata Municipal Corporation in KMC areas.\nTrack Applicant & View Payment Status: Click here.",
+      "documents": "Passport Size Photograph\nFormal Caste or Tribe Certificate (If unavailable, a Caste/Tribe certificate of any paternal relative is acceptable for the initial assessment. However, the applicant must procure their caste certificate later and submit the same subsequently)\nDigital Ration Card\nEPIC (Elector's Photo Identity Card)/Voter Card\nSelf-Attested Residential Certificate/Address Proof\nCopy of Bank Passbook\nAadhaar Card",
+      "references": "Guidelines\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "Office of the SDO",
+      "url": "https://castcertificatewb.gov.in/contact_us"
+    },
+    {
+      "text": "Click here",
+      "url": "https://samarth.wb.gov.in/track-applicant-public"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://wb.gov.in/government-schemes-details-jai-johar-old-age-pensionfor-st-communities.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://adibasikalyan.gov.in/jai-johar"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/jjoaps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

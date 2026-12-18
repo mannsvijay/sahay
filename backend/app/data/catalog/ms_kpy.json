@@ -1,0 +1,57 @@
+{
+  "id": "ms_kpy",
+  "tier": "catalog",
+  "name": {
+    "en": "Farmer Pension Scheme"
+  },
+  "level": "state",
+  "state": "Uttarakhand",
+  "categories": [
+    "agriculture",
+    "pension",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Farmer Pension Scheme\" has been launched by the Department of Social Welfare, Government of Uttarakhand. The scheme aims to provide financial support to elderly farmers residing in the state of Uttarakhand. Under this scheme, a monthly pension is provided to farmers who are above 60 years of age, own up to 2 hectares of land, and cultivate their own land.",
+      "benefits": "A pension of ₹1,200/- per month is provided to eligible farmers.",
+      "eligibility": "The applicant must be a permanent resident of Uttarakhand.\nThe applicant must be a farmer actively engaged in cultivating their own land.\nThe applicant must be above 60 years of age.\nThe applicant must own and cultivate up to 2 hectares of agricultural land.",
+      "application_process": "Online\nThe applicant can apply online either by themselves or through a Common Service Center (CSC) via the Department’s Pension Portal (https://ssp.uk.gov.in), the UMANG Mobile App, or the Apuni Sarkar Portal (https://eservices.uk.gov.in).\nThe following documents are mandatory at the time of applying: Applicant’s mobile number, Passport-size photograph (attested by Gram Pradhan / V.P.D.O. / certified by Councillor), Photocopy of Aadhaar card and Voter ID card, An attested copy of the Khatauni (land records), Permanent Residence Certificate, A ₹10/- stamp paper affidavit declaring that the applicant cultivates their own land and owns up to 2 hectares of land, or less than 2 hectares, along with the relevant land documents, CBS bank account details (linked/seeded with Aadhaar), Copy of family register (for rural areas only), Copy of the resolution passed in the open meeting of Gram Panchayat (for rural areas) / certified by Councillor (for urban areas)\nThe land ownership certificate is issued by the Revenue Officer/Assistant Agriculture Officer, who certifies it in the prescribed form/letter. There is no requirement for an income certificate.\nAll the above documents must be issued from the district where the application is being submitted.\nFor verification of the online application form in rural areas, the final decision is taken by the District Social Welfare Officer after recommendations from the Gram Panchayat Development Officer, Assistant Social Welfare Officer, and Block Development Officer, respectively. In urban areas, verification and recommendation are done by the Assistant Social Welfare Officer and Sub-District Magistrate. If the application is found correct, the District Social Welfare Officer approves it, after which the pension payment process is initiated.\nThe pension is credited to the applicant’s bank account one month after the approval of the application.",
+      "documents": "Applicant’s mobile number\nPassport-size photograph (certified by Gram Pradhan / V.P.D.O. / Councillor)\nAadhaar card\nVoter ID card\nCBS bank account linked/seeded with Aadhaar card\nAn attested copy of the Khatauni (land records)\nPermanent Residence Certificate\nA ₹10/- stamp paper affidavit declaring that the applicant cultivates their own land and owns up to 2 hectares of land, or less than 2 hectares, along with the relevant land documents\nCopy of family register (only for rural areas)\nNote 1: All the above documents must be issued from the district where the application is submitted.\nNote 2: The land ownership certificate is issued by the Revenue Officer/Assistant Agriculture Officer, who certifies it in the prescribed form/letter.",
+      "references": "Guidelines (Page No. 17)\n\nOnline Application Portal\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1200
+  ],
+  "official_links": [
+    {
+      "text": "https://ssp.uk.gov.in",
+      "url": "https://ssp.uk.gov.in/"
+    },
+    {
+      "text": "UMANG",
+      "url": "https://web.umang.gov.in/"
+    },
+    {
+      "text": "https://eservices.uk.gov.in",
+      "url": "https://eservices.uk.gov.in/"
+    },
+    {
+      "text": "Guidelines (Page No. 17)",
+      "url": "https://uk.gov.in/department92/library_file/file-04-12-2023-06-02-23.pdf"
+    },
+    {
+      "text": "Online Application Portal",
+      "url": "https://ssp.uk.gov.in/OnlineRegistration/FrmKisanOnlineApplicationForm.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://socialwelfare.uk.gov.in/service/tourist-visa/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kpy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

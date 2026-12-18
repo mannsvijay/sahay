@@ -1,0 +1,42 @@
+{
+  "id": "ms_cdpnerqucdy",
+  "tier": "catalog",
+  "name": {
+    "en": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Drying Yards"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Drying Yards\" is a Sub-Component of the Scheme \"Integrated Coffee Development Project During the Medium Term Framework (MTF) Period: Development Support to Stakeholders\" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry. This scheme aims to facilitate the improvement of the quality of coffee produced by growers by encouraging them to establish infrastructure for quality enhancement and obtain certification for their coffees, enabling them to earn better returns. This involves three main activities: supply of pulpers, construction of cement drying yards, and eco-certification of coffee holdings.",
+      "benefits": "Unit Cost and Scale of Subsidy\n\nSize of the Holding: Up to 2 hectares.\nDimension of the Unit: 10 feet x 10 feet or (100 square feet).\nUnit Cost: ₹15,000/-\nRate of Subsidy: 75% of unit cost.\n\nSize of the Holding: 2 hectares and above.\nDimension of the Unit: 20 feet x 20 feet or (400 square feet).\nUnit Cost: ₹45,000/-\nRate of Subsidy: 75% of unit cost.",
+      "eligibility": "The applicant should be a tribal grower.\nThe applicant should not have availed of the benefits during the XII plan.",
+      "application_process": "Offline\nStep 1: Submission of Required Documents\nThe beneficiary/applicant must submit the application in the prescribed format along with the necessary documents for availing of the subsidy.\nStep 2: Document Scrutiny and Field Inspection\nThe Extension Officer will scrutinize the submitted documents. A field inspection will be conducted to verify the information.\nStep 3: Application Forwarding\nThe Extension Officer will forward the application along with the verification report to the concerned Joint Director (Extension)/Deputy Director (Extension).\nStep 4: Scrutiny by Joint Director/Deputy Director\nThe Joint Director (Extension)/Deputy Director (Extension) will scrutinize the application and verification report.\nStep 5: Subsidy Release\nAfter scrutiny and satisfaction about the admissibility of the claim, the Joint Director (Extension)/Deputy Director (Extension) will release the applicable subsidy to the beneficiary through electronic fund transfer (EFT).",
+      "documents": "Application in the prescribed format (in duplicate).\nCopy of photo identity cards like Aadhaar (Unique Identification), Ration card, Passport, Election Photo Identity Card (EPIC), or Driving license, etc.\nWork completion report and expenditure statement by the applicant.\nCopy of the Bank Pass Book with account details.\nNOTE 1: The land records should be in the name of the beneficiary.\nNOTE 2: The applicant should furnish the land records/possession certificate duly certified by the Village Authority/State Government Authority/Competent Authority.",
+      "references": "Guidelines, Application And Declaration Form\n\nGrower's Registration (UMANG)\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    45000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://coffeeboard.gov.in/Schemes/ICDP_388.pdf"
+    },
+    {
+      "text": "Grower's Registration (UMANG)",
+      "url": "https://web.umang.gov.in/web_new/department?url=coffee_board%2Fservice%2F1739&dept_id=371&dept_name=Grower%20Registration&transactionId=PFCXMNL5&source=myscheme"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://coffeeboard.gov.in/contact-us.html"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cdpnerqucdy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ms_ksysa",
+  "tier": "catalog",
+  "name": {
+    "en": "Kerala State Young Scientist Awards"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Kerala State Young Scientist Awards” by the KSCSTE are intended to honour talented young Scientists in recognition of their outstanding contributions in any branch of science and technology coming within the purview of the Council. The research carried out independently in Kerala by young scientists of Indian origin with Ph.D. in any branch of Science and technology who have been working in Kerala for the last three years will be taken into consideration for the award.\n             Candidates may be nominated by Vice-Chancellors of Universities in Kerala, Directors of R & D Centres, Heads of Institutions & departments and Fellows of Academies. Nominations will be valid for 3 years or the eligibility age whichever is earlier. Selection will be through a thorough review/evaluation by an expert committee.",
+      "benefits": "Each Awardee will be presented with a certificate and a cash prize of ₹50,000/-.\nThe recipient may be considered by the Council for a research grant of ₹50 lakhs after due consideration of the research project with the help of an expert committee.\nThe Awardee, within 3 years of the receipt of the award, will be considered for a visit abroad to present the research work at a conference.",
+      "eligibility": "The applicant should be a Ph.D. holder with 3 years Post-Doctoral experience.\nThe applicant should have working experience in any R&D/Academic institution in Kerala continuously for the last 3 years.\nThe age of the applicant should not be more than 37 years as on 31st December in the notifying year.",
+      "application_process": "Offline\nNomination Procedure:\nStep 01: Applications are invited through advertisement every year.\nStep 02: Candidates may be nominated by Vice-Chancellors of Universities in Kerala, Directors of Research Institutes/ R & D Centres of Industries, Heads of University Departments, Principals of Colleges with approved centers of research, Fellows of the Indian National Science Academy, Indian Academy of Sciences, National Academy of Sciences, India, Indian National Academy of Engineering and Indian Academy of Agricultural Sciences.\nStep 03: Nominations will be valid for 3 years or the eligibility age whichever is earlier. However, a fresh nomination (only once) can be made, if the nominee has not yet crossed the age bar.\nStep 04: Nominations in the prescribed format along with all supporting documents must reach the Director, KSCSTE, Sasthra Bhavan, Pattom P.O., Thiruvananthapuram – 695004.\nNote: Nominations that are not complete or received after the due date will not be considered.\nSelection Procedure:\nStep 01: Candidates recommended by the screening committee after a rigorous criteria-based screening will be invited for the presentation of their research work.\nStep 02: The candidates will be informed of their selection for the award individually by mail.\nStep 03: The awards will be distributed during the inaugural session of the Kerala Science Congress by the Chief Minister. The Awardees have to make a presentation of the award-winning work in the Plenary Session of the Kerala Science Congress.\nContact Details:\nThe Head, Science, Technology Promotion Division,\nKerala State Council for Science, Technology and Environment (KSCSTE)\nSasthra Bhavan, Pattom, Thiruvananthapuram – 695 004\nTel: +91 471 2548214\ne-mail: stpd.kscste@kerala.gov.in",
+      "documents": "1.\tIdentity proof of candidate\n2.\tEducational qualification certificate\n3.\tPost-Doctoral experience certificate\n4.\tProof of working experience in R&D/Academic institution\n5.\tProof of age of the candidate\n6.\tCertificate of Ph.D\n7.\tDetails of Research Publications/Patent, if any\n8.\tAny other document, if required",
+      "references": "Official Website\n\nGuideline\n\nProforma & Summary Sheet\n\nNotification (English)\n\nNotification (Malayalam)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    5000000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://kscste.kerala.gov.in/kerala-state-young-scientist-awards/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/Guidlines_KSYSA_23.pdf"
+    },
+    {
+      "text": "Proforma & Summary Sheet",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/KSYSA_ProformaSummary_23.pdf"
+    },
+    {
+      "text": "Notification (English)",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/KSYSA_Advt_Eng.pdf"
+    },
+    {
+      "text": "Notification (Malayalam)",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/KSYSA_Advt_Mal.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ksysa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

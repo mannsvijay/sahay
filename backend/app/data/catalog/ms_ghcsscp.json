@@ -1,0 +1,60 @@
+{
+  "id": "ms_ghcsscp",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of House Construction Subsidy to Scheduled Caste People"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "housing",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant of House Construction Subsidy to Scheduled Caste People” was introduced by the Adi Dravidar Welfare Department, Government of Puducherry. Through this scheme, the poor Scheduled Caste people, and other Economically backward class people, who meet the eligibility criteria, are provided house construction subsidy.",
+      "benefits": "The subsidy amount of ₹4,00,000/- is granted in 3 Instalments as follows:\n                       1st Installment of ₹1,50,000/- on possession of vacant house site.\n                       2nd Installment of ₹1,50,000/-.\n                       3rd Installment of ₹1,00,000/-.\nThe building materials worth ₹1,00,000/- will also be provided.\n* The number of beneficiaries to be covered every year will be completed according to the physical target earmarked in the action Plan.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be a native or a permanent resident of the Union Territory of Pondicherry.\nThe applicant should not possess a house.\nThe applicant should be from Scheduled Caste or from Other Economically Backward Class.\n\nFor Scheduled Caste\nThe applicant should have a house site of an area of 450 sq.ft to build the house.\nThe annual income of the applicant should not exceed ₹2,00,000/-.\n\nFor Other Economically Backward Class\nThe applicant should have a house site granted by Adi Dravidar Welfare Department.\nThe annual income of the applicant should not exceed ₹24,000/-.",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Adi Dravidar Welfare and Scheduled Tribes Welfare Department, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Residence-cum-nativity Certificate.\nAadhar Card.\nBank Pass Book.\nCaste Certificate.\nEncumbrance Certificate.\nIncome Certificate.\nParent Document.\nPhotocopy of Plot / Vacant Land.\nPlot proof.\nRation Card.\nRecent passport-size photograph.\nSite Map/ Land Mark.\nVoter Card.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nGrievance Redressal\n\nTrack Application Status"
+    }
+  },
+  "amounts_mentioned_inr": [
+    24000,
+    100000,
+    150000,
+    200000,
+    400000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://adwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://adwelfare.py.gov.in/sites/default/files/house-construction-subsidy-app.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://adwelfare.py.gov.in/grant-house-construction-subsidy-scheduled-caste-people"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://py.gov.in/sites/default/files/citizencharter-adidravidar.pdf"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://wcd.py.gov.in/ta/central-public-grievance-redress-and-monitoring-system"
+    },
+    {
+      "text": "Track Application Status",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ghcsscp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

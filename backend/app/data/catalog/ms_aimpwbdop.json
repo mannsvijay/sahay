@@ -1,0 +1,44 @@
+{
+  "id": "ms_aimpwbdop",
+  "tier": "catalog",
+  "name": {
+    "en": "Award Of Incentive For Marriage Between Persons With Benchmark Disabilities & Other Person"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "categories": [
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Award of Incentive for Marriage between Persons with Benchmark Disabilities & Other Person\" is a scheme introduced in 2018 by the Department of Social Security & Empowerment of Persons with Disabilities, Government of Odisha. The scheme's goal is to help people with disabilities live normal and dignified lives and to encourage others to marry people with disabilities. The government introduced this scheme to facilitate and fulfill mandates under Rights of Persons with Disabilities Act, 2016 and the National Trust for the Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999.",
+      "benefits": "The amount of incentive is fixed at ₹ 2,50,000/- and shall be disbursed to the couple through IFMS.\nThe amount of incentive shall be locked in for 3 years.\nWithdrawal is allowed in three phases with the withdrawal of 10% of the funds after 6 months, the next 10% after one year, and the balance of 80% of the funds after the successful completion of 3 years of the marriage.\nThe couple can withdraw under the joint signature.",
+      "eligibility": "The bridegroom and the bride must have completed 21 years and 18 years of age respectively at the time of the marriage.\nBoth of the spouses should be residents of Odisha State.\nThe cash incentive award can be given to either of the spouses with a benchmark disability if another person marries a Person with a Benchmark Disability (Disability Percentage of 40% or above).\nThe said marriage should be dowry free.\nNeither of the spouses should have availed of the incentive award under this scheme earlier.\nThe beneficiary qualifying for the incentive of both the Departments i.e. ST & SC Development, Minorities, and Backward Class Welfare Department, and the Department of SSEPD will be left to opt to avail the benefit under one Department to avoid duplication.",
+      "exclusions": "Applicants who fraudulently avail or attempt even after having availed once benefits of the scheme shall be punishable with imprisonment for a term which may extend to two years or with fine which may extend to Rs. 1,00,000/- or with both as prescribed under section 91 of Rights of Persons with Disabilities Act, 2016. In such cases, the Collector & District Magistrate, who is the sanctioning authority, shall initiate action accordingly, besides recovery of disbursed amount with 12% interest.\nIn the event of divorce or dissolution of the marriage taking place within the time period 3 (three) years to 5 (five) years calculated from the date of receipt of the first installment of the incentive (i.e. 10% of the incentive), the spouse (either husband or wife) without disability, shall be liable to refund 50% of total amount as arrear of land revenue within one year of the occurrence failing which the principal amount with annual interest of 6.5% will be charged from him/her.",
+      "application_process": "Online\nVisit the official website of the department i.e https://ssepd.odisha.gov.in/\n\nIn the \"Beneficiary Services\" section, click \"Marriage Incentive\".\n\nYou will be redirected to the Online Application Form.\nFill in the application form including UDID Certificate Number, upload the signature of your spouse and yourself, and click \"Submit\".\nThe applicants may take printout of the system-generated application on complete documentation for his/her record.",
+      "documents": "Disability Certificate (issued by District Medical Board as notified by the Government)\nMarriage Registration Certificate (issued by the competent registration authority of marriages)\nSelf-attested Post Card Size Joint Photograph of the couple.\nResidential certificate issued by the Tahsildar or any other authentic Proof of residence.\nAadhaar linked joint bank account of husband & wife along with Bank authorization for e-transfer of the fund through IFMS.\nNote:\nIn case an applicant without Aadhaar seeks marriage incentive, the person will have to submit proof of his/her application for Aadhaar.\nAadhaar seeding in such cases will be expedited at the Department level and thereafter incentive requests will be considered for sanction.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    250000
+  ],
+  "official_links": [
+    {
+      "text": "https://ssepd.odisha.gov.in/",
+      "url": "https://ssepd.odisha.gov.in/"
+    },
+    {
+      "text": "Online Application Form",
+      "url": "https://ssepd.gov.in:8443/swp/applyMarriageIncentiveScheme.htm"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://ssepd.odisha.gov.in/sites/default/files/2022-05/1613-compressed.pdf.8a9e70c914a93fec1e53659996d879ae.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aimpwbdop",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

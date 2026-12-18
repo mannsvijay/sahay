@@ -1,0 +1,51 @@
+{
+  "id": "ms_fapfpfoobm",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance for Purchase of Fuel (Petrol) to the Fishermen for Operation of Out Board Motors"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance for Purchase of Fuel (Petrol) to the Fishermen for Operation of Out Board Motors” is a scheme by the Department of Fisheries, Government of Goa. Through this scheme, a subsidy of ₹ 30 per Litre on a maximum consumption of 1000 Litre of Petrol is provided to the fishermen.",
+      "benefits": "Subsidy of ₹ 30 per Litre on a maximum consumption of 1000 Litre of Petrol.\nFor SC/ST, a Subsidy of ₹ 30 per Litre on a maximum consumption of 1100 Litre of Petrol.\nThe benefits can be availed every year.",
+      "eligibility": "The applicant should be a traditional fisherman by birth or profession.\nThe applicant should be a resident of Goa.\nThe applicant's fishing canoe should be registered under the Merchant Shipping Act, of 1958 and the rules framed there under.\nThe applicant should be a member of the Registered Fisheries Co-operative Societies/ Association or Individual.\nThe applicant should not be a defaulter of the Directorate of Fisheries.\nThe applicant should not be a violator of the Goa Daman & Diu Marine Fishing Regulation Act,1980 (Act No.3 of 1981).\nPetrol OBM (Out Board Motors) having 10HP or below should be incorporated on the Fishing Vessel/Canoe.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at the Department of Fisheries, Dayanand Bandodkar Marg, Patto Colony, Panaji Goa - 403 521, or to the official posted at BDO Office/ Sub-Offices of the Department of Fisheries.\n\nGrievance Redressal\nAny dissatisfaction or complaint about any service or its standards can be registered with the Department's Grievance Redressal Officer. The grievance can also be lodged on the link dir-fish.goa@nic.in. All complaints will be acknowledged by us and final action taken will be communicated within 30 days.",
+      "documents": "Certificate of Vessel Registration, with OBM (Out Board Motors) incorporated on it, issued by the Directorate of Fisheries, Government of Goa, under the Merchant Shipping Act 1958.\nFishing Vessel License Certificate, issued under the Goa, Daman & Diu Marine Fishing Regulation Rules 1982.\nFishing Net License Certificate, issued under the Goa Fisheries Rule 1981.\nCaste Certificate, if applicable.\nAadhaar Card.\nECS Mandate Form.\nSelf Declaration.\nOriginal bill (may be submitted by the owner of the petrol pump).\nPetrol Consumption Passbook maintained by Registered Fisheries Cooperative Societies/ Association/ Individuals.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/01/F.R.P.-Application-forms.pdf"
+    },
+    {
+      "text": "BDO Office/ Sub-Offices",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.goa.gov.in/schemes-services/"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/07/CitizenCharter-2.pdf"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/11/Applications-Forms-5-Schemes.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fapfpfoobm",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

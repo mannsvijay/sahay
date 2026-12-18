@@ -1,0 +1,47 @@
+{
+  "id": "ms_cssrbl",
+  "tier": "catalog",
+  "name": {
+    "en": "Central Sector Scheme for Rehabilitation of Bonded Labourer"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "women_child",
+    "finance_insurance",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Central Sector Scheme for Rehabilitation of Bonded Labourer-2021, effective from January 27, 2022, is a crucial initiative led by the Ministry of Labour & Employment, Government of India that addresses eradicating bonded labour in India. It introduces varying rehabilitation assistance amounts based on beneficiary categories, such as adults, children, women, and extreme cases, with provisions for annuity schemes and Direct Benefit Transfer. The scheme also facilitates surveys, awareness programs, and evaluatory studies to combat bonded labour, with financial support. It emphasizes skill development, socio-economic assistance, and monitoring mechanisms, all aimed at offering comprehensive support to eradicate the bonded labour system in the country.",
+      "benefits": "For Adult Male Beneficiaries\nThe rehabilitation assistance shall be ₹1,00,000 (One Lakh Rupees) per adult male beneficiary.\nBeneficiaries have the option to deposit the assistance in an annuity scheme or receive it as a cash grant.\nThe District Administration will assess the cash requirement of the beneficiary and, with their consent, place the money in an annuity scheme.\nSpecial Category Beneficiaries (Children, Women)\nRehabilitation assistance for special category beneficiaries, such as children, including orphans, or those rescued from forced labour, and women, shall be ₹2,00,000/-.\nAt least ₹1,25,000/- shall be deposited in an annuity scheme in each beneficiary's name.\nThe remaining amount shall be transferred to the beneficiary's account via Direct Benefit Transfer (DBT).\nExtreme Cases of Bonded or Forced Labor\nIn cases of extreme deprivation, such as transgender individuals, women, and children rescued from sexual exploitation, or trafficking, the rehabilitation assistance shall be ₹3,00,000/-.\nAt least ₹2,00,000/- shall be deposited in an annuity scheme in each beneficiary's name.\n₹1,00,000/- shall be transferred to the beneficiary's account via DBT.\nBonded Labour Rehabilitation Fund:\nEach state shall create a Bonded Labour Rehabilitation Fund at the district level with a permanent corpus of at least ₹10,00,000 (Ten Lakhs Rupees) at the disposal of the District Magistrate.\nPenalties recovered from convicted perpetrators of bonded labour may be deposited in this corpus.\nImmediate Financial Assistance\nThe District Administration shall provide immediate financial assistance up to ₹30,000/- to rescued individuals from the District Bonded Labour Rehabilitation Fund.\nThe District Magistrate may disburse higher amounts if required but limited to the maximum entitlement prescribed under this scheme.\nState Government Responsibilities\nProviding a safe and secure environment for capacity building of child-bonded labourers.\nAddressing the special needs of female freed bonded labourers, including financial support for marriage.\nOffering special care for disabled individuals, in line with the national policy for disabled people.\nProviding employable skill development training for adult bonded labourers who do not fall into the above categories.",
+      "eligibility": "The beneficiary should be a rescued bonded labour.",
+      "application_process": "Online\nStep 1: Submission of Proposal\nThe District Magistrate/Administration forwards the proposal for financial support to the relevant State Ministry/Department dealing with the Bonded Labour Rehabilitation Scheme (BLR).\nThe State/UT Government submits each proposal for immediate cash assistance and rehabilitation assistance.\nStep 2: Release of Funds\nThe eligible reimbursements are disbursed directly by the M/oLE to the State/UT Government.\nThe State/UT Government transfers the allocated funds to the concerned District Magistrate/Collector to support the implementation of BLR.\nStep 3: Disbursement of Benefits\nThe District Administration will assess the cash requirement of the beneficiary and exercise its best judgment if the amount should be put under an annuity scheme or transferred to the beneficiary account through Direct Benefit Transfer (DBT).\n\nApply Now",
+      "documents": "To be submitted by the State/UT Government to the Ministry of Labour and Employment\nFor Immediate Financial Assistance\nDuly filled Release Certificates for each rescued bonded labourer (Annexure —A).\nFor Rehabilitation Assistance\nDuly filled Release Certificates for each rescued Bonded Labor (Annexure-A).\nDetails of each rescued bonded labourer in the prescribed format (Annexure —B).\nConsolidated information about bonded labourers for the release of Rehabilitation Assistance (Annexure-C).",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    100000,
+    125000,
+    200000,
+    300000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "Annexure —A",
+      "url": "https://tndistricts.nic.in/bonded-labour-abolition/related_government_orders/Central-Sector-Scheme-Revised-2021.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://master-labour.digifootprint.gov.in/static/uploads/2025/06/41b7bebf501983358b1c4867dff8082a.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cssrbl",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

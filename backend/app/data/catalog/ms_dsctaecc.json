@@ -1,0 +1,42 @@
+{
+  "id": "ms_dsctaecc",
+  "tier": "catalog",
+  "name": {
+    "en": "Development Support for Coffee in Traditional Areas: Eco-certification of Coffee"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance",
+    "agriculture",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Development Support for Coffee in Traditional Areas: Eco-certification of Coffee\" is a Sub-Component of the Scheme \"Integrated Coffee Development Project During the Medium Term Framework (MTF) Period: Development Support to Stakeholders\" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry. The objective of this scheme is to encourage coffee growers to access high-value specialty markets through production of eco-certified coffees so as to realize higher returns by adhering to a set of standards which help in communication of quality, traceability, social, environmental and financial conditions surrounding the production of coffee.",
+      "benefits": "Extent of Support/ Subsidy\nCertification Support: 50% of the certification cost, subject to a maximum of ₹50,000 (Rupees 50,000) per individual grower/grower groups. In the case of Organic certification, spread over a period of 3 years or the conversion period, whichever is less; in the case of other certificates, one year, during the Mission for Integrated Development of Horticulture (MIDH) period.\nAdditional Support for SC/ST Community: Individual coffee growers belonging to the Scheduled Caste/Scheduled Tribe (SC/ST) community with a coffee holding size of up to 4.00 hectares are eligible for an additional 10% of the certification cost, subject to a maximum of ₹55,000 (Rupees 55,000) per grower during the MIDH period.",
+      "eligibility": "Individual Growers: Individual growers owning up to 10 hectares of coffee holding and groups of small growers (SHGs, collectives) who obtain certification of their plantations for various sustainability and quality standards are eligible.\nSubsidy Limit: A grower who has availed subsidy under one activity/component is not eligible to avail subsidy for the same activity/component during the Mission for Integrated Development of Horticulture (MIDH) period unless new beneficiaries are covered.\nCertification Support: Support is available for certification of estates as per Organic, Fair Trade, Rainforest Alliance, UTZ Certified, Bird Friendly/Shade Grown coffee standards, or any other certification programs equivalent to the above programs.\nOrganic Certification: Those claiming support for organic certification should have been certified as per the National Programme for Organic Production (NPOP) standards, even if they are certified as per various international standards like EU Regulation, NOP (National Organic Program of USA), JAS (Japanese Agriculture Standards), etc.\nCertification Agencies: The certificate should be obtained only from the Certification Agencies accredited by the respective Certification Programs.\nNon-Traditional Areas: Non-tribal coffee growers in Non-Traditional Areas with coffee holding sizes of up to 10 hectares are also eligible.",
+      "application_process": "Offline\nProcedure for Claiming Subsidy\nStep 1: Application Submission: After obtaining certification from an accredited certification body/agency, the grower/grower groups must submit their application along with a copy of the certificate and other relevant documents to the concerned jurisdictional Coffee Board office during the same financial year as the completion of the activity, as far as possible.\nStep 2: Document Scrutiny: The concerned office will scrutinize the documents and conduct field inspections to verify books and records.\nStep 3: Forwarding the Claim: The Joint Liaison Officer (JLO) / State Liaison Officer (SLO) shall forward the claim along with the Physical Verification Report and other relevant records to the concerned Deputy Director (Extn).\nStep 4: Subsidy Release: The Deputy Director (Extn.), after scrutinizing the claim and records and confirming the admissibility of the claim in all respects, will release the subsidy amount to the beneficiary's bank account through National Electronic Funds Transfer (NEFT).\nNOTE: This incentive provides backend support only to those who obtain certification for their estates.\nApply Now",
+      "documents": "For Claiming Subsidy\n\nApplication\nApplication in the prescribed format (in duplicate).\nProof of Identity and Registration\nProof of identity of the grower/registration certificate in the case of the growers' group.\nCertification Documents\nCopy of the certificate issued by the accredited Certification Agency.\nLand Ownership Documents\nAny of the following:\nCopy of Patta/Khatha Extract along with Record of Rights (RTC) for all Survey Numbers having coffee in possession of the applicant/applicants in respect of Karnataka.\nCopy of Land Possession Certificate issued from the competent Revenue authority (Atalji Kendra) / Central Record Center (CRC) along with RTCs for all Survey Numbers having multiple names in the RTCs of the applicant/applicants in respect of Kodagu District in Karnataka.\nCopy of Chitta & Adangal of the applicant/applicants in respect of Tamil Nadu.\nCopy of Land Possession Certificate of the applicant/applicants issued by the competent Revenue authority of Kerala. In case the applicant is a GPA holder, provide an attested copy of the registered GPA.\nAttested Documents\nAn attested copy of the Certificate issued by the accredited Certification Agency.\nOriginal invoice/bill towards the cost of certification/proof of payment of certification costs.\nCopy of the Bank Pass Book containing the details, such as the name of the account holder, account number, name of the bank, branch, IFSC code, etc., preferably Aadhaar seeded.\nIn case the applicant is a GPA holder, provide an attested copy of the registered GPA.\nIn case of SC/ST category grower applying individually, provide a caste/community certificate issued by the competent authority.",
+      "references": "Guidelines & Application Form\n\nGrower's Registration (UMANG)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    55000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://coffeeboard.gov.in/Schemes/TA_ICDP_MTF.pdf"
+    },
+    {
+      "text": "Grower's Registration (UMANG)",
+      "url": "https://web.umang.gov.in/web_new/department?url=coffee_board%2Fservice%2F1739&dept_id=371&dept_name=Grower%20Registration&transactionId=PFCXMNL5&source=myscheme"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dsctaecc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

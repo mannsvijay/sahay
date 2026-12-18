@@ -1,0 +1,54 @@
+{
+  "id": "ms_wbrupashree",
+  "tier": "catalog",
+  "name": {
+    "en": "Rupashree Prakalpa"
+  },
+  "level": "state",
+  "state": "West Bengal",
+  "categories": [
+    "finance_insurance",
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Rupashree Prakalpa\" scheme was launched by the Department of Women and Child Development and Social Welfare, Government of West Bengal, on 1st April 2018. The scheme aims to mitigate the financial difficulties faced by poor families in bearing the expenses of their daughters’ marriages, for which they often have to borrow money at very high interest rates. Under this scheme, a one-time financial grant of ₹25,000/- is provided to economically stressed families at the time of their adult daughters’ marriages. The scheme is being implemented across all districts of West Bengal.",
+      "benefits": "Under this scheme, a one-time financial grant of ₹25,000/- is provided to economically stressed families at the time of their adult daughters’ marriages.\nNote:\nThe scheme’s financial benefit will be paid by direct bank transfer to a bank account held singly in the name of the applicant.\nThe sanctioned grant is transferred through IFMS (Integrated Financial Management System) to the bank account of the applicant. The fund transfer must be executed at least five days before the date of the proposed marriage.",
+      "eligibility": "The applicant should be a woman who proposes to be married.\nThe applicant should have attained the age of 18 years.\nThe applicant should be unmarried on the date of submitting her application.\nThe proposed marriage should be her first marriage.\nThe applicant should have been born in West Bengal, OR she should have been a resident of West Bengal for the last 5 years, OR her parents should be permanent residents of West Bengal.\nThe applicant's family income should not be more than ₹1,50,000/- per annum.\nHer prospective groom should have attained the age of 21 years.\nThe applicant should have an active bank account for which she is the sole account-holder. The bank account should be in a bank that has an IFSC (Indian Financial System Code) and a MICR (Magnetic Ink Character Recognition) code and transacts e-payments through NEFT (National Electronic Funds Transfer).",
+      "application_process": "Offline\nStep 1: Obtaining Application Form:\nThe application forms will be free of cost and will be available at all Block, Sub-Divisional and Municipal Corporation Offices around the year. Applicants may also download the application form from the official portal using the following link: Click Here\nStep 2: Submission of Application Forms and Supporting Documents:\nThe submission of application forms, verification of supporting documents, and registration of the same will be done by the Block, Sub-Divisional, or Municipal Corporation Office under which the applicant's residence is located.\nNotes:\nThe application should be submitted 30-60 days before the proposed marriage date.\nEach application will be assigned to an Enquiry Officer who will conduct field verification and submit an Enquiry Report. The verification process varies based on the applicant's location (rural/municipal/municipal corporation area).\nThe Sanctioning Officer (BDO/SDO/Commissioner) shall sanction all applications that have been successfully verified, and reject those that have a negative report or are ineligible. The applicant whose application is rejected will be informed about such rejection.\nThe Drawing and Disbursing Officer will transfer the sanctioned grant through IFMS to the bank account of the applicant. The fund transfer must be executed at least 5 days before the date of proposed marriage.",
+      "documents": "Aadhaar Card\nProof of Applicant's Age: Self-attested photo-copy of any one of the following: Birth Certificate / Voter ID Card / PAN (Permanent Account Number) Card / Madhyamik Admit Card / AADHAR Card / Primary School Leaving Certificate\nNever-Married Status: Self-declaration on application form\nFamily Income: Self-declaration certified by a Competent Authority\nProof of Residence: Self-declaration certified by a Competent Authority\nBank Account: Self-attested photo-copy of a page of bank book which provides complete details of the account holder's name, account number, bank address, IFSC (Indian Financial System Code) code and other details\nProof of Proposed Marriage: Any one of the following: Marriage Invitation Card / Notice for Registration of Marriage\nProof of Prospective Groom's Age: Photocopy of any one of the following: Birth Certificate / Voter ID Card / PAN (Permanent Account Number) Card / Madhyamik Admit Card / AADHAR Card / Primary School Leaving Certificate (attested by prospective spouse)\nColoured Passport Size Photographs of the applicant and the prospective groom",
+      "references": "Official Website\n\nGuidelines\n\nTrack Your Application\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "Click Here",
+      "url": "https://wbrupashree.gov.in/admin/searchapplicant_public/User_manual/rp_application_form"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://wcdsw.wb.gov.in/schemes/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://drive.google.com/file/d/10aQHIOr_vR_r3whEdj49j6z5KOtDqD2s/view"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://rupashree.wb.gov.in/search-applicant/search-by-applicant"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://wcdsw.wb.gov.in/notice_pdf/view/TXpBPQ=="
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/wbrupashree",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

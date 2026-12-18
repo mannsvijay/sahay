@@ -1,0 +1,52 @@
+{
+  "id": "ms_atpm",
+  "tier": "catalog",
+  "name": {
+    "en": "Assistance to Traditional Pottery Makers"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Certain communities among the Other Backward Classes are engaged in traditional occupations including pottery. Traditional pottery workers are following conventional methods for manufacturing products and face tough competition in the market. In this circumstance, this traditional industry has to be revived by imparting training to pottery workers on modern methods/techniques of production and also by providing financial assistance to mechanize and modernize the sector.\nIn view of the above, the scheme “Assistance to Traditional Pottery Makers” is launched by the Backword Classes Development Department, Government of Kerala. Under the scheme, financial assistance will be provided to Traditional Pottery makers belonging to the state OBC category for the purchase of modern machinery for job modernization.",
+      "benefits": "The financial assistance of ₹25,000/- will be provided to the Traditional Pottery Makers for upgrading the occupation and purchasing machinery.",
+      "eligibility": "1.\tThe applicant should be a permanent resident of the Kerala State.\n2.\tThe applicant should belong to the State Backward Community of Kerala State.\n3.\tThe applicant should be currently engaged in a traditional pottery-making occupation.\n4.\tThe annual family income of the applicant should be ₹1,00,000/-.",
+      "application_process": "Offline\nThe completely filled Application Form along with all the relevant documents should be submitted before the Regional Deputy Director at the following addresses:\nApplicants From Trivandrum to Trissur:\nRegional Deputy Director, Backward Classes Development Department\nCivil station, Kakkanad, Ernakulam- 682030, Kerala\nApplicants From Palakkad to Kasargode:\nRegional Deputy Director, Backward Classes Development Department\nCivil Station, Kozhikode- 673020, Kerala",
+      "documents": "1.\tCopy of the Identity proof\n2.\tCopy of Aadhaar card\n3.\tPhoto of the applicant\n4.\tCopy of the ration card\n5.\tCaste Certificate\n6.\tIncome Certificate\n7.\tResidence proof\n8.\tPhotocopy of bank passbook\n9.\tPhysical Disability Certificate, if applicable\n10.\tAny other document, if required",
+      "references": "Official Website\n\nGovernment Orders\n\nNotification\n\nApplication Form\n\nAgreement Model"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Application Form",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2021/07/Assistance-to-Traditional-Pottery-Makers-Application-Form-1.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://bcdd.kerala.gov.in/en/schemes/development-schemes/assistance-to-traditional-pottery-makers/"
+    },
+    {
+      "text": "Government Orders",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2018/12/10-01.pdf"
+    },
+    {
+      "text": "Notification",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2021/07/Assistance-to-Traditional-Pottery-Makers-Notification.pdf"
+    },
+    {
+      "text": "Agreement Model",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2018/12/10-04.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/atpm",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

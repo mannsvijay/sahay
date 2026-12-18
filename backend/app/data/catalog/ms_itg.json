@@ -1,0 +1,47 @@
+{
+  "id": "ms_itg",
+  "tier": "catalog",
+  "name": {
+    "en": "Incentive To Girls"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "education",
+    "agriculture",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Rajasthan State government initiated a scheme \"Incentive for Girls\" to provide financial assistance. Under this scheme, to the all those girls students who are pursuing Senior Secondary, Graduation in Agriculture and Post Graduation in Agriculture, financial support will be provided.",
+      "benefits": "₹15,000/- per annum: To the girl students studying in senior secondary by taking agriculture subjects in 11th and 12th classes\n₹25,000/- per annum: To girl students studying in Agricultural graduate education like Horticulture, Dairy, Agricultural Engineering, Food Processing and Shri Karan Narendra Business Management College, Jobner in 4/5 years course\n₹25,000/- per annum: To the girl students studying in Post Graduate Agriculture (M.Sc. Agriculture) in the 2-year course.\n₹40,000/- per annum: To the girl students studying for a maximum of 3 years PhD.",
+      "eligibility": "The student should be a native of Rajasthan.\nSchools, Colleges, and Universities are recognized by the state and state government.\nGirl Students should not have failed in the last year.\nThe incentive amount is not payable to the girl students who leave school, college, or university in the middle of the class session.",
+      "application_process": "Online\nApplicants have to visit official portal.\nClick on login.\nOn new page applicant can login with their Jan-Aadhaar Number OR\nApplicants can also login with their SSO ID on sso portal.\n\nNow students can log in with their Jan-Aadhaar ID.\nFill out the application form.\nAttach the required documents.\nSubmit.",
+      "documents": "Jan-Aadhaar.\nApplicant Photograph.\nAge and Address Proof.\nCopy of Education Qualification Marksheet/Certificate: Certificate of HOD\nCopy of Educational Qualification Marksheet/Certificate: Final Examination. pass mark sheet.\nCopy of Bank Passbook.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    25000,
+    40000
+  ],
+  "official_links": [
+    {
+      "text": "official portal.",
+      "url": "https://rajkisan.rajasthan.gov.in/"
+    },
+    {
+      "text": "sso portal.",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://schemes.rajasthan.gov.in/scheme/detail/488"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/itg",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

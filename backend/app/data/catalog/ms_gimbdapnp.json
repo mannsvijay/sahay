@@ -1,0 +1,64 @@
+{
+  "id": "ms_gimbdapnp",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant Of Incentive For Marriage Between Differently Abled Person And Normal Persons"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "disability",
+    "health",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant Of Incentive For Marriage Between Differently Abled Person And Normal Persons” by the Department of Social Welfare, Government of Puducherry was introduced to encourage and support marriages between differently-abled individuals and those without disabilities. Through this scheme, an incentive of ₹1,00,000/- is provided, comprising ₹20,000 in cash and ₹80,000/- in the form of National Savings Certificate (NSC).",
+      "benefits": "An incentive of ₹1,00,000/- (₹20,000 in cash and ₹80,000/- in NSC).",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry.\nThe applicant should have an annual income not exceeding ₹75,000/- per annum.\nThe bride should be above 18 years of age.\nThe bridegroom should be above 21 years of age.\nThe disability of the applicant should be 40% and above.\nThe marriage should be the first marriage between the bride and the groom.\nThe marriage should have been registered.\nThe application should be submitted within 120 days after marriage.",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Deputy Director (Women Development) or the Child Development Project Officer (depending on the location), at least 30 days before the proposed marriage date.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Residence-cum-Nativity Certificate, issued by the competent authority.\nRecent Passport-Size Photograph.\nBank Passbook.\nAadhaar Card 1st Applicant.\nAadhaar Card 2nd Applicant.\nAnganwadi Certificate 1st Applicant.\nAnganwadi Certificate 2nd Applicant if From Pondicherry (Mandatory for Differently Abled Person).\nBirth Certificate 1st Applicant.\nBirth Certificate 2nd Applicant.\nCommunity Certificate 1st Applicant.\nDisability Financial Assistance Card 1st Applicant.\nDisability Financial Assistance Card 2nd Applicant (Mandatory for Differently Abled Person).\nIncome Certificate 1st Applicant.\nMarriage Certificate.\nMarriage Invitation.\nMarriage Joint Photo.\nMedical Certificate 1st Applicant.\nMedical Certificate 2nd Applicant (Mandatory for Differently Abled Person).\nNOC 2nd Applicant if from other state (Mandatory for Differently Abled Person).\nRation Card 1st Applicant.\nRation Card 2nd Applicant.\nResidence Certificate 1st Applicant.\nVoter Card 1st Applicant.\nVoter Card 2nd Applicant.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    75000,
+    80000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/grant-incentive-marriage-between-differently-abled-person-and-normal-persons"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gimbdapnp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

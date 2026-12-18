@@ -1,0 +1,65 @@
+{
+  "id": "ms_e_yuvasbiraciffpga",
+  "tier": "catalog",
+  "name": {
+    "en": "E-YUVA Scheme: BIRAC’s Innovation Fellows (for post graduates and above)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "business",
+    "agriculture",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Empowering Youth for Undertaking Value Added Innovative Translational Research (E-YUVA)” was started by the Biotechnology Industry Research Assistance Council (BIRAC) to promote a culture of applied research and need-oriented (societal or industry) entrepreneurial innovation among young students and researchers. The scheme provides funding support (through fellowship and research grant), technical and business mentoring, exposure to bio incubation model, orientation to an entrepreneurial culture, etc. to students at various levels including undergraduates, post-graduates, and post-doctoral.\nThe scheme provides support under the following two categories:\nBIRAC’s Innovation Fellows (for post graduates and above)\nBIRAC’s E-YUVA Fellows (for under graduate students)\nBIRAC’s Innovation Fellows (for post graduates and above):\nBIRAC’s Innovation fellows shall apply as an individuals and are required to work full-time at EYC. BIRAC’s Innovation Fellows are expected to initiate biotech startups. Hence, only proposals with the potential to commercialize innovative products and technologies will be considered for support.\nAreas covered:\nBIRAC Innovation Fellowship proposals can be submitted in any domain including Healthcare, Lifesciences, Diagnostics, Medical Devices, Drugs, Vaccines, Drug Formulations and delivery systems, Industrial Biotechnology, Bioinformatics, Agriculture, Secondary agriculture, Waste Management, Sanitation, Clean Energy and Artificial Intelligence/IoT/ Automation with application in any of these areas. BIRAC encourages interdisciplinary proposals from any stream that can help the conversion of innovative ideas into biotech products and technologies in any of the above fields.\nNature of Proposals supported:\nTranslational research proposals to develop innovative products and technologies with the potential to address unmet needs.\nBIRAC’s Innovation Fellows are expected to initiate biotech startups. Hence, only proposals with the potential to commercialize innovative products and technologies will be considered for support.\nNumber and Duration of Fellowship:\nEach EYC can have 3 Innovation Fellows at any given time.\nFellowship is provided for a period of 18 months with a provision of 6 months extension only for deserving cases.\nExpected Deliverable:\nThe scheme’s mandate is to promote and encourage young students to embrace translational research to develop innovative products and technologies addressing unmet needs. The work supported through BIRAC’s Innovation Fellows are expected to work towards\nIndividual to Company(I to C) conversion\nIP creation",
+      "benefits": "BIRAC’s Innovation Fellows will receive fellowship grants and annual research grants as mentioned below:\nFellowship grant:\nINR 30,000/- per month for Post-graduate fellow\nINR 50,000/- per month for Post-doctoral fellow\nAnnual research grant:\nINR 3,00,000/- per year for Post-graduate fellow\nINR 5,00,000/- per year for Post-doctoral fellow\nNote: EYCs and BIRAC provide continuous mentoring support to fellows, including but not limited to Technical Mentoring, IP Support, Legal Support, Networking, and Outreach, Training, Regulatory Advice, Business Mentoring and Fundraising.",
+      "eligibility": "Post Graduate Fellow:\nAn Indian Student who has completed a Master's degree in any field of science is eligible to apply for this fellowship.\nThe fellow should apply within 3 years of completion of the degree (Females are exempted from this condition).\nPost-Doctoral Fellow:\nAn Indian student who has completed a Ph.D. in any field of science is eligible to apply for this fellowship.\nThe fellow should apply within 2 years of completion of the degree (Females are exempted from this condition).\nOther requirements:\nBIRAC’s Innovation fellows are required to work full-time at EYC.\nStudents pursuing PhD cannot be considered for fellowship grants.\nSelected fellows cannot pursue PhD during the fellowship tenure.",
+      "application_process": "Online\nApplication Process:\nStep 01: The applications for fellowships will be invited at the national level through advertisements in national dailies/website/ suitable magazines.\nStep 02: Online application submission needs to be done through the BIRAC website. (https://birac.nic.in/)\nStep 03: Applicants need to create a user account on BIRAC’s website followed by filling up of online application form. Click here for a step-by-step guide for the application\nNote: In the application form, the applicant will be asked to indicate up to 3 choices for E-Yuva Centres. Click here for E-YUVA Centers contact details\n\nSelection Process:\nStep 01: The Centre-wise list of applicants will be created and sent to E-cells/respective Centre for eligibility check and further evaluation.\nStep 02: The shortlisted applicants/teams will be called for a presentation before a Technical Expert Committee along with BIRAC nominees at respective EYCs.\nStep 03: The selected applicants will be called as BIRAC’s Innovation Fellows and will enter into an agreement with EYC.",
+      "documents": "1.\tIdentity proof i.e. Aadhaar Card, PAN Card etc.\n2.\tEducational Qualification Certificates\n3.\tOther relevant documents",
+      "references": "Guidelines\n\nOfficial Website\n\nScheme Details\n\nWebsite- India Science, Technology & Innovation"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    50000,
+    300000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "https://birac.nic.in",
+      "url": "https://birac.nic.in/e_yuva.php"
+    },
+    {
+      "text": "Click here for a step-by-step guide for the application",
+      "url": "https://www.birac.nic.in/webcontent/1643877161_Step_by_step_guide_for_E_YUVA_application.pdf"
+    },
+    {
+      "text": "Click here for E-YUVA Centers contact details",
+      "url": "https://www.birac.nic.in/webcontent/1643177697_EYC_contact_details.pdf"
+    },
+    {
+      "text": "birac.nic.in",
+      "url": "https://birac.nic.in/webcontent/1643177697_EYC_contact_details.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://birac.nic.in/webcontent/1658838527_EYUVA_Guideline_Version_1.1.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://birac.nic.in/cfp_view.php?id=71&scheme_type=41"
+    },
+    {
+      "text": "Website- India Science, Technology & Innovation",
+      "url": "https://www.indiascienceandtechnology.gov.in/programme-schemes/e-yuva-encouraging-youth-undertaking-innovative-research-through-vibrant-acceleration-0"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/e-yuvasbiraciffpga",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

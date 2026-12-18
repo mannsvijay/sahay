@@ -1,0 +1,63 @@
+{
+  "id": "ms_ipr",
+  "tier": "catalog",
+  "name": {
+    "en": "Intellectual Property Right Scheme Under MSME Innovative Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched by the Ministry of Micro, Small & Medium Enterprises , Intellectual Property Right Scheme offers legal and intellectual property filing support including patents, trademarks, copyrights, designs, geographical indications (GI) etc. The programme also provides IP advisory, consultation, Patentability Searches, Technology Gap Analyses and IP commercialisation through the establishment of Intellectual Property Facilitation Centres (IPFCs) across the country.\nObjective:\nThe objective of the scheme is to improve the IP culture in India with the following interventions:\n• To enhance the awareness of Intellectual Property Rights (IPRs) amongst the MSMEs and to encourage creative intellectual endeavour in Indian economy;\n• To take suitable measures for the protection of ideas, technological innovation and knowledge-driven business strategies developed by the MSMEs for their commercialization and effective utilization of IPR tools.\nActivities:\n• Establishment of Intellectual Property Facilitation Centres (IPFCs).\n• Reimbursement for registration of Patent, Trademark, Geographical Indications (G.I.), Design through IPFCs.",
+      "benefits": "A Grant of up to ₹ 1,00,00,000/- would be provided to an IPFC in milestone-based (three or more) instalments.\nReimbursement for registration of Patent, Trademark, Geographical Indications (G.I.), and Design: The maximum financial assistance to the eligible applicants under the IPR component is as follows:\nS. No.\tItem\tMaximum Financial Assistance\n1.\tForeign Patent\t₹ 5,000,00/-\n2.\tDomestic Patent\t₹ 1,000,00/-\n3.\tGI Registration\t₹ 2,000,00/-\n4.\tDesign Registration\t₹ 15,000/-",
+      "eligibility": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises.\nShould have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate.",
+      "application_process": "Online\nRegistration Process:\nStep 01: After opening the website https://innovative.msme.gov.in/ , click on Intellectual Property Rights (IPR).\nStep 02: On the next window ,scroll down click on For registration as IPFC.\nStep 03: Fill all the required details and click on Submit.\nStep 04: Click on Validate.",
+      "documents": "Udyog Aadhaar Memorandum (UAM) or Udyam Registration (UR) certificate.\nUAM Registered mobile number.",
+      "references": "Guidelines\n\nFAQs\n\nReimbursement For Patent\n\nReimbursement For GI\n\nReimbursement For Trademark\n\nReimbursement For Design Patent"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    100000,
+    200000,
+    500000,
+    10000000
+  ],
+  "official_links": [
+    {
+      "text": "https://innovative.msme.gov.in/",
+      "url": "https://innovative.msme.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://innovative.msme.gov.in/Home/IprIndex"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://innovative.msme.gov.in/Documents/MSME_InnovativeFAQ.pdf"
+    },
+    {
+      "text": "Reimbursement For Patent",
+      "url": "https://my.msme.gov.in/MyMsme/Reg/COM_IprGopAppForm.aspx"
+    },
+    {
+      "text": "Reimbursement For GI",
+      "url": "https://my.msme.gov.in/MyMsme/COM_GiAppRegistration.aspx"
+    },
+    {
+      "text": "Reimbursement For Trademark",
+      "url": "https://my.msme.gov.in/MyMsme/Reg/COM_IprTradeAppForm.aspx"
+    },
+    {
+      "text": "Reimbursement For Design Patent",
+      "url": "https://my.msme.gov.in/MyMsme/Reg/COM_IprDesignAppForm.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ipr",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

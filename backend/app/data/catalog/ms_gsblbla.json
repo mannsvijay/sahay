@@ -1,0 +1,43 @@
+{
+  "id": "ms_gsblbla",
+  "tier": "catalog",
+  "name": {
+    "en": "Goa State Best Library and Best Librarian Award"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Goa State Best Library and Best Librarian Award\" has been designed by the Directorate of Art and Culture, Government of Goa envisaging grant of awards for one meritorious Library and one Librarian serving either in any Government or Government–aided Libraries in the State of Goa, which include the Public/Academic/Special/Research Libraries every year.\n\nObjective\nTo recognize the hard work put in by the management of the Libraries and the Librarians and to give an impetus and encouragement to them by conferring awards on them for their contribution in the field of library movement.",
+      "benefits": "Nature and Quantum of Assistance\n\nGoa State Best Library Award\nA cash prize of ₹ 50,000/-, a Memento, a Citation and a Certificate.\n\nGoa State Best Librarian Award\nA cash prize of ₹ 25,000/-, a Memento, a Citation and a Certificate.\n\nNumber of Awards\nEvery year one Library and one Librarian will be selected for the award.",
+      "eligibility": "For Library\nThe library should be in existence for a minimum period of 15 years.\nThe library should have a minimum of 100 registered members for the last 5 years.\nThe library should have in possession a minimum of 2500 books, periodicals etc., in readable condition.\nThe library should have a proper infrastructure with retrieval facilities.\nThe library should be spacious, having a minimum area of 40 sq. mts. and with proper ventilation.\nThe library should have conducted regular programmes etc. for the members/public to enhance\ntheir reading habits and knowledge.\nThe library should have maintained all the library records properly and up to date.\nThe award shall be conferred to only one well-stacked library from the State of Goa.\n\nFor Librarian\nThe Librarian should be born in the State of Goa or should be a resident of the State of Goa for a minimum period of 15 years.\nThe Librarian should have a minimum of 10 years of continuous service as a Librarian/Section-In-Charge of a reputed library from the State of Goa.\nThe Librarian should have taken up initiatives for library development/inculcating reading culture in his/her area of work.\nThe award shall not be conferred posthumously. However, in the event of death of the individual after recommendation of his/her name for the award by the Award Committee, the award shall be conferred posthumously. Further, any illustrious service of any individual in the field of library movement shall also be recognized and considered for the award not beyond one year of death or retirement of the individual.\nThe award shall be conferred on one meritorious librarian i.e. serving in any Government, Government-aided Libraries in the State of Goa which include the Public/Academic/Special/Research Libraries etc.\n\nNOTE: In the event of no suitable person of the desired standard being found, no award shall be conferred for that year.",
+      "exclusions": "The award shall not be conferred posthumously. However, in the event of death of the individual after recommendation of his/her name for the award by the Award Committee, the award shall be conferred posthumously. Further, any illustrious service of any individual in the field of library movement shall also be recognized and considered for the award not beyond one year of death or retirement of the individual.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Goa State Central Library.\nStep 2: Take a print of the proforma of the application form, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the Curator, Goa State Central Library, Patto, Panaji – Goa. Ph. No. 0832-2437947, Email: lib-cent.goa@nic.in, Website: https://www.artandculture.goa.gov.in",
+      "documents": "For Library\nPhotograph of Library Front view.\nCollection details of Library (Library which is being recommended).\nA Few Photographs of the Library with the Collection.\n\nFor Librarian\nContribution of Librarian.",
+      "references": "Citizen's Charter\n\nApplication Form\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2021/07/Form-for-Best-Library-Award.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Chitizen-Charter-2022-2023-art-and-culture.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.artandculture.goa.gov.in/en/schemes-programmesawards/goa-state-best-library-and-best-librarian-award"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gsblbla",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

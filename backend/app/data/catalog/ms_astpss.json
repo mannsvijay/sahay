@@ -1,0 +1,41 @@
+{
+  "id": "ms_astpss",
+  "tier": "catalog",
+  "name": {
+    "en": "AICTE SHORT TERM TRAINING PROGRAMME-SFURTI SCHEME"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "business",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Short Term Training Programme-SFURTI Program, launched by the All India Council for Technical Education (AICTE), aims to provide financial assistance to the institutions for conducting faculty and student trainings to enable faculty members and students in the field of technical education and to introspect and learn techniques that can help prepare faculty and students to impart their research work in the development of small-scale business for the nation.\nAll India Council For Technical Education (AICTE) and Indian Micro Enterprises Development Foundation (IMEDF) is conducting STTP-SFURTI Program .This is a special purpose vehicle for developing alternatives group that accelerates the development of micro-enterprises. IMEDF is also the nodal agency of Ministry of Micro, Small and Medium Enterprises, Government of India for the development of clusters under STTP-SFURTI (Scheme of Fund for Regeneration of Traditional Industries.\n\nObjectives:\nTo understand the Scheme of Fund for Regeneration of Traditional Industries (SFURTI).\nTo train the students and faculty in identifying and presenting a project proposal.\nTo enhance and sharpen their skills to develop a viable detailed project report.\nTo understand resource management for building a project with technological and social innovations.\nTo develop an in depth understanding of project management, resolve challenges faced in sustainable rural economic development and derive lessons on social, economic and environmental impacts.",
+      "benefits": "Financial Assistance: Limit of funding ₹ 4,00,000/- to the institution.\nDisbursement of the Fund:\nThe full amount of the grant sanctioned shall be released after successful conduct of the program to Indian Micro Enterprises Development Foundation (IMEDF).\nThe amount spent by the institute on the conduct of STTP-SFURTI shall be adjusted on the basis of utilization certificate and detailed expenditure statement submitted by the IMEDF on the prescribed format along with other mandatory documents viz feedback form, copy of proceedings and completion report etc",
+      "eligibility": "The institution should be AICTE approved.",
+      "application_process": "Online\nRegistration of New Institute:\nStep 01: Visit the official portal and click on 'New Institute' button.\nStep 02: Users will be redirected to another website. Hover the cursor on Login and select ‘Investor Login’.\nStep 03: New users need to click on ‘Sign Up Now’ to register.\nStep 04: Enter the details and click on ‘Verify’ to receive OTP on your Email Id and Mobile Number.\nStep 05: After successful verification Click on ‘Sign Up Now’ to register.\nPost-Registration Process:\nStep 01: Visit official portal and log in with the credentials provided by AICTE.\nStep 02: Navigate to AQIS Application Screen by clicking on ‘AQIS Application’ screen tab.\nStep 03: Institute details will auto populate in the AQIS Application.\nStep 04: Fill demographic and Bank details .\nStep 05: Only after confirming the Bank Details, the 'New' button will be enabled for adding the AQIS Application. Click on 'New' button to create AQIS Application.\nStep 06: A unique AQIS Application ID will get created. Select the Scheme from the drop down List.\nStep 07: Now details to be filled for the as followed: Program Details, Personalities Expected, Participating Industries ,Similar Events, Budget Estimate -Others, Academic Credentials of Coordinator/ PI/ Applicant, Justification, Credential of Institute / Department.\nStep 08: Once the user has filled all the data in the above mentioned tab, user should click on ‘Validate Application’ button on the ‘AQIS Application’ tab.\nStep 09: User will get a pop up message to attach a Mandate Form after downloading the sample form.\nStep 10: Now fill the amount in the ‘Total Funds Requested’ under label ‘Budget Estimates Others’.\nStep 11: After Validation is completed successfully, read the declaration, check it and click on Save.\nStep 12: Click on “Submit” button to submit the application.",
+      "documents": "Feedback Form\nCopy of Proceedings\nCompletion Report",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    400000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://portal.aicte.gov.in/aicte/app/partnerportal/enu?SWECmd=GotoView&SWEView=Home+Page+View+CX&SWERF=1&SWEHo=&SWEBU=1&SWEApplet0=Signin+Applet+(CX+Partner+Portal)&SWERowId0=VRId-0"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.aicte.gov.in/node/2995"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/astpss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

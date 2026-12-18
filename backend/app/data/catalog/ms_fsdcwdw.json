@@ -1,0 +1,53 @@
+{
+  "id": "ms_fsdcwdw",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Dependent Children Of Widows And Destitute Women"
+  },
+  "level": "state",
+  "state": "Chandigarh",
+  "categories": [
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Financial Assistance To Dependent Children of Widows And Destitute Women\" is a Social Welfare scheme by the Department of Social Welfare, Women & Child Development, Govt. of Chandigarh. The objective of the scheme is to extend financial assistance to such children who are fatherless or whose parents (both mother and father) have died. The scheme is applicable to all the children of widow/destitute women under 18 years of age who have been deprived of parental no support or care after their parent's death or continued absence from home. The applicant should be a resident of UT of Chandigarh for more than 3 years. ₹ 1000/- per month per child is provided for upto two children in a family to meet the cost of maintenance and education.",
+      "benefits": "₹ 1000/- per month per child is provided for up to two children in a family to meet the cost of maintenance and education.",
+      "eligibility": "The applicant should be a widow/destitute woman or with a dependent child/children. OR the legal guardian of the child/children who have been deprived of parental support or care after their parent's death or continued absence from home.\nThe age of the child/children should be less than or equal to 18 years.\nIf parents of the child/children have died, the assistance will be provided to the legal guardian.\nThe widow/destitute woman or the legal guardian should be a resident of the UT of Chandigarh for more than 3 years.\nThe child should not be in receipt of family pension from any State/Central Govt.\n\nNOTE: Children who have been given institutional care by government/NGO shall not be eligible for financial assistance.",
+      "exclusions": "Children who have been given institutional care by government/NGO shall not be eligible for financial assistance.",
+      "application_process": "Online\nStep 1: Register on the ServicePlus portal. Verify your Email ID and Mobile Number via OTP.\nStep 2: Login to the ServicePlus portal using the Username and Password received over your registered Email ID.\nStep 3: Select State as \"Chandigarh\", and scroll down to the section titled \"Find a Report of Your Interest\". Click \"List Of Services Offered Across The Country\". You will be shown a list of all the schemes by the Govt. of Chandigarh.\nStep 4: From the list, select \"Financial Assistance To Dependent Children of Widows And Destitute Women\".\nStep 5: You will be directed to the application form. Fill in all the mandatory fields (highlighted in a red asterisk):\nDetails of the Applicant; Details of the Dependent; Reference Details of 2 Responsible Persons; Bank Details; Declaration.\nStep 6: Click \"Submit\".",
+      "documents": "Applicant's Photo.\nBirth Certificate of the Child (issued by the Registrar of Births & Deaths)\nBank Passbook.\nDeath Certificate of Child's Father.\nResidence Proof of last three years (Voter Card, Ration Card, Electricity Bill etc.) of the Mother or the Legal Guardian (in case the child is an orphan).\nIdentity Proof (Voter Card/ Ration Card/Aadhar Card) of Widow Mother or Legal Guardian.",
+      "references": "Guidelines\n\nApplication Form (Offline)\n\nApplication Form (Online)\n\nGuidelines (PDF)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "ServicePlus",
+      "url": "https://serviceonline.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://chdsw.gov.in/index.php/scheme/the-financial-assistance-to-dependent-children-of-widows-and-destitute-women"
+    },
+    {
+      "text": "Application Form (Offline)",
+      "url": "https://chdsw.gov.in/uploads/media/1604739785-THE_FINANCIAL_ASSISTANCE_TO_DEPENDENT_CHILDREN_OF_WIDOWS_AND_DESTITUTE_WOMEN.pdf"
+    },
+    {
+      "text": "Application Form (Online)",
+      "url": "https://serviceonline.gov.in/dbt/viewServiceApplicationForm.do?serviceId=14280002&tempId=4993&templStatus=243&state=4&backButtonUrl="
+    },
+    {
+      "text": "Guidelines (PDF)",
+      "url": "https://chdsw.gov.in/uploads/media/1604649291-Notification_regarding_THE_FINANCIAL_ASSISTANCE_TO_DEPENDENT_CHILDREN_OF_WIDOWS_AND_DESTITUTE_WOMEN_.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fsdcwdw",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

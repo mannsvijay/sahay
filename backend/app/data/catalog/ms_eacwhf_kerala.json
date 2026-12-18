@@ -1,0 +1,49 @@
+{
+  "id": "ms_eacwhf_kerala",
+  "tier": "catalog",
+  "name": {
+    "en": "Educational Assistance to Children of Women Headed Families"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "women_child",
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Educational Assistance to Children of Women Headed Families” was launched by the Social Justice Department, Government of Kerala. The number of women-headed families in Kerala is very high. The majority of these families are living in deplorable conditions. The scheme proposes to extend a helping hand to these families by providing financial assistance for children's education. The women belong to Below Poverty Line (BPL) families/Priority families (Children of HIV/AIDS affected persons, socially discriminated persons, war widows, etc. are eligible irrespective of their BPL status). A family in which the husband of a woman is bedridden and unable to cover livelihood, due to stroke/or spinal injury can also get benefits under this scheme.",
+      "benefits": "1.\tCategory I - Children below 5 years and between 1st to 5th standard: ₹300/- per month\n2.\tCategory II - Between 6th to 10th standard: ₹500/- per month\n3.\tCategory III - Plus one (11th Standard) & Plus two (12th Standard): ₹750/- per month\n4.\tCategory IV - Degree and above: ₹1000/- per month",
+      "eligibility": "The applicant should be a resident of Kerala State.\nThe applicant should belong to the Below Poverty Line Family.\nHIV/AIDS-affected persons, socially discriminated persons, war widows, etc. are eligible irrespective of their BPL status.\nA family in which the husband of the woman is bedridden and not able to cover livelihood, due to stroke/or spinal injury is eligible to apply under the scheme.\nOnly two children’s per family are eligible for this scheme.\nThe child should study in Government or Government aided School or College.",
+      "exclusions": "The child who avails of any other scholarship is not eligible for the assistance. A certificate for this has to be obtained from the head of the educational institution where the child studies.",
+      "application_process": "Offline\nStep 01: The applicant should visit the nearest Anganwadi, Child Development Project Office, or social justice office in Kerala state. Application Form\nStep 02: The application form can collected from the Child Development Project Officer through Anganwadi Workers or it can be downloaded from the Official Website of the Social Justice Department, Kerala.\nStep 03: The duly filled application form along with the documents prescribed will be forwarded to the concerned District Social Justice Office, Kerala.",
+      "documents": "Identity proof i.e. Aadhaar card etc.\nPassport-size photograph\nBelow Poverty Line (BPL) card\nResidence proof\nRation card\nEducational details of the child (previous exam mark sheet and bonafide certificate)\nBank account details\nA certificate from the head of the educational institution where the child studies that the child is not availing of any other scholarship.",
+      "references": "Scheme Details\n\nApplication Form\n\nOrder"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    500,
+    750,
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "Application Form",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/12014.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=IDg0c1Y4dXFSI3Z5#"
+    },
+    {
+      "text": "Order",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/12013.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/eacwhf-kerala",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

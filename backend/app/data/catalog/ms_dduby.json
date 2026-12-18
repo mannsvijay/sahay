@@ -1,0 +1,36 @@
+{
+  "id": "ms_dduby",
+  "tier": "catalog",
+  "name": {
+    "en": "Deen Dayal Upadhyaya Bunkar Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "finance_insurance",
+    "women_child",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Deen Dayal Upadhyaya Bunkar Yojana (DDUBY) is a scheme launched by the Government of Arunachal Pradesh to empower women weavers by facilitating their access to affordable credit from banks. The scheme aims to provide financial support to women engaged in weaving activities, encouraging entrepreneurship and sustainable livelihoods.\nUnder this scheme, women weavers can avail themselves of a 7% interest subvention on short-term credit, cash credit limit, working capital limit, weavers' credit card, and Swarojgar credit card obtained from commercial banks and regional rural banks. The scheme covers loans disbursed during the current financial year, subject to a maximum period of one year.",
+      "benefits": "7% interest subvention on short-term loans and working capital requirements.\nAccess to affordable credit for women weavers.\nEncouragement of entrepreneurship and sustainable livelihoods.\nFinancial support for working capital needs.\nInclusion of all categories of women weavers, regardless of unit size or number of looms.\nIntegration with the Pradhan Mantri Mudra Yojana.\nPromotion of timely loan repayment through education and awareness.",
+      "eligibility": "Gender: The scheme is exclusively for women weavers.\nWeaving Activity: Applicants should be engaged in weaving activities as their primary occupation.\nOwnership of Working Loom(s): Applicants must possess or have ownership of a working loom(s).\nIndividual or Group: Both individual women weavers and groups of women weavers are eligible to apply. Companies and partnership firms are not eligible.\nUnit Size and Number of Looms: There is no restriction based on unit size or the number of looms. Weavers of all categories and scales are eligible to apply.",
+      "exclusions": "Term loans and other loans extended by commercial banks, regional rural banks, and cooperative banks to weavers are not covered under the scheme.\nCompanies and partnership firms are not eligible; only individual women weavers or groups of women weavers can apply.\nLoans availed before 01.04.2017 are not eligible for the interest subvention.",
+      "application_process": "Offline\nStep 1: Download the application form or access the online form from the official website of the scheme.\nStep 2: Fill in the required details accurately, including personal information, details of weaving activities, and loan requirements.\nStep 3: Attach the necessary documents as specified in the document details section (mentioned below).\nStep 4: Submit the completed application form along with the supporting documents to the designated bank branch or through the Circle Officer.\nStep 5: Follow up with the bank or authorities for updates on the application status.",
+      "documents": "Completed application form\nProof of identity (such as Aadhaar card, voter ID, or PAN card)\nProof of address (such as ration card, utility bill, or driving license)\nProof of ownership or possession of working loom(s) certified by the Circle Officer\nBank account details\nAny other documents specified by the bank or authorities",
+      "references": "Official Notification"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Notification",
+      "url": "https://westkameng.nic.in/scheme/deen-dayal-upadhyaya-bunkar-yojana/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dduby",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

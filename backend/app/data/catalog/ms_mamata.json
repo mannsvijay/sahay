@@ -1,0 +1,39 @@
+{
+  "id": "ms_mamata",
+  "tier": "catalog",
+  "name": {
+    "en": "Mamata Scheme"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "categories": [
+    "women_child",
+    "health",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "In order to improve the process in curbing the high rate of mortality and infant mortality rate, the Department of Women and Child Development, Government of Odisha introduced a scheme named \"MAMATA\" - a conditional cash transfer maternity benefit scheme in 2011.\nAim of the scheme:\nContribute in reducing the maternal and infant mortality.\nImprove the health and nutrition status of pregnant and lactating mother and their infants.\nObjectives of the scheme:\nTo provide partial wage loss compensation for the pregnant and nursing mothers with the aim to provide complete rest before and after the child birth.\nIncrease in utilization of child health services especially immunization.\nImprove mother and child care practices.",
+      "benefits": "Rs.3,000 shall be given during the third trimester of the pregnancy of the mother till delivery on completing the following 5 conditions:\nPregnancy registered at AWC/Mini AWC\nReceived at least 2 antenatal checkup (ANC)\nReceived IFA and calcium tablets.\nReceived at least 1 TT vaccination (out of optimal 2)\nReceived at least 1 counselling session at AWC/Village Health/ Home Visit.\nThe first 4 conditions shall be verified from MCP Card. On completing the above requirements first instalment shall be released.\nRs.2,000 shall be after completion of 10 months after delivery on fulfilment of following conditions:\nChild birth is registered at AWC or HSC.\nChild has received BCG vaccination.\nChild has received Pentavalent 1 & 2 & 3 vaccinations.\nChild has received Polio 1 & 2 & 3 vaccinations.\nChild has received Rotavirus 1 & 2 & 3 vaccinations.\nChild has received Measles vaccine before attaining 1 year of age.\nChild has received Vitamin-A first dose before attaining 1 year of age\nMother has attended at least six Growth Monitoring and IYCF counselling sessions after delivery till 9 months\nChild has been exclusively breastfed for first six months (self-certification by the beneficiary)\nChild has been introduced to complementary food on completion of six months of age (self- certification by the beneficiary)\nChild is being fed age-appropriate complementary feeding and continuing (self- certification by the beneficiary)\nNote: Overall, Rs.5,000 in two instalments as incentive is provided to mothers.",
+      "eligibility": "The applicant must be a resident of Odisha.\nThe scheme is primarily aimed at pregnant women.\nPregnant & Lactating women of 19 years of age and above for the first two live births, except all Government/Public Sector Undertakings (Central and State) employees and their wives will be covered.",
+      "application_process": "Online\nOffline\nMAMATA mobile Application may be downloaded using URL: https://play.google.com/store/apps/details?id=com.emamata.odisha&hl=en_IN&pli=1\nThe beneficiary may also log in on the department portal to apply for the scheme. URL: https://emamata.odisha.gov.in/login\nIn case the beneficiary has forgotten the password, the same can be reset by visiting URL : https://emamata.odisha.gov.in/public/forgot/password",
+      "documents": "Proof of Identity (any 1 of the following):\nAadhar Card\nVoter ID\nPassport\nPAN Card\nProof of Residence (any 1 of the following):\nRation Card\nUtility Bill (Electricity, Water, Gas)\nRent Agreement or Property Tax Receipt\nProof of Pregnancy:\nMedical Certificate or Pregnancy Record from a government health center or Anganwadi center\nIncome Certificate:\nCertificate issued by a government authority proving your family's income (if income criteria apply)\nBank Account Details:\nBank passbook or a recent bank statement for the account where the financial assistance will be credited\nAadhaar Enrollment Slip or Acknowledgement (if Aadhaar card is not yet received)\nPhotographs:\nRecent passport-sized photographs of the applicant\nMaternity Record:\nMaternity registration record or any relevant documents from health services.\nPrevious Beneficiary Status (if applicable):\nAny documentation if you have received benefits from similar schemes previously.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000,
+    3000,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://wcd.odisha.gov.in/sites/default/files/2022-09/Mamata%20Guidelines-English.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mamata",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

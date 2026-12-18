@@ -1,0 +1,41 @@
+{
+  "id": "ms_fmuifdsgc",
+  "tier": "catalog",
+  "name": {
+    "en": "Fodder Minikits under Integrated Fodder Development Scheme (General Category)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Fodder Minikits under Integrated Fodder Development Scheme” is implemented by the Directorate of Animal Husbandry, Agriculture, Farmers Welfare and Co-operation Department, Government of Gujarat.  Under this scheme, improved varieties of fodder seeds are provided to beneficiaries for widespread publicity, demonstration, and adaptation by farmers.",
+      "benefits": "Under this scheme, the fodder seed minikit of 3 Kg, 7 Kg, or 10 Kg is given to the eligible beneficiary.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat.\nAny beneficiary of the General category can avail the benefits under the scheme.\nThe beneficiary should possess 10 Guntha of land to his or her name.",
+      "application_process": "Offline\nTo avail the benefits of the scheme, the beneficiary may contact a nearby Veterinary dispensary or First Aid Veterinary Centre.",
+      "documents": "Identity proof\nProof of Residence\nProof of possessing10 Guntha of land\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Veterinary dispensary",
+      "url": "https://farmer.gov.in/vetcentres.aspx?scode=04"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://doah.gujarat.gov.in/fodder-development.htm"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://doah.gujarat.gov.in/Images/animalhusbandary/pdf/1-fooder-eng-1818.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fmuifdsgc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

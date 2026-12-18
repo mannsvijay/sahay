@@ -1,0 +1,57 @@
+{
+  "id": "ms_apmcy",
+  "tier": "catalog",
+  "name": {
+    "en": "Alpasankhyak Post-Maitrik Chhaatravrtti Yojana"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Alpasankhyak Post-Matric Scholarship Scheme under the Higher Education Department of the Madhya Pradesh goverment provides financial assistance to students from minority communities in Madhya Pradesh pursuing post-secondary education. This scheme aims to alleviate the financial burden on economically disadvantaged minority students, enabling them to access quality education and pursue higher studies. By offering scholarships for tuition fees, maintenance allowances, and other educational expenses, it seeks to promote inclusive growth and empower minority communities through education.",
+      "benefits": "Tuition fee of ₹3,000/- per year for graduate and postgraduate students.\nMaintenance allowance of ₹570/- per month for undergraduate and postgraduate hostel students.\nMaintenance allowance of ₹300/- per month for non-hostel students\nMaintenance allowance M.Phil. And Ph.D. ₹1,200/- per month to hostel students.\nMaintenance allowance of ₹550/- per month for non-hostel students\nMaintenance allowance will be payable for 10 months.",
+      "eligibility": "The applicant should be a native of the minority category of Madhya Pradesh.\nThe total annual income of the applicant's parents and guardian should not exceed ₹2,00,000/-.\nNot less than 50 percent marks in the last qualifying examination.",
+      "application_process": "Online\nRegistration\nStep1: Go to the official website of \"The National Scholarship Portal\" (NSP) using a web browser.\nStep2: Look for the option that says \"New Registration\" on the homepage and click on it.\nStep3: Read the registration guidelines carefully before proceeding. then click Continue.\nStep4:Now Select your Aadhaar Category\n          - Enter Mobile Number\n          - Enter OTP\n          - Enter Captcha Code, click Verify\nStep5: Fill in the required details accurately in the registration form. This typically includes personal information such as\n           - Scholarship Category\n           - State\n           -  Name\n           -  Date of birth\n           -  Gender\n            -  Contact details, etc.\nStep6:Click submit Register and you get your Student application ID.\n\nApply\nStep1: Go to the official website of \"the National Scholarship Portal\" (NSP) using a web browser.\nStep2:  click on Login \"Fresh Application\"\nStep3:  After that enter you\n              - Application ID.\n              - Password\n              - Captcha\nStep4: Click Login",
+      "documents": "Aadhar card.\nBank account statement.\nMark sheet.\nAddress proof.\nproof of income.\nPassport-size photograph.\nmobile number.",
+      "references": "Guidelines\n\nRegistration\n\nLogin"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    550,
+    570,
+    1200,
+    3000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "The National Scholarship Portal",
+      "url": "https://scholarships.gov.in/"
+    },
+    {
+      "text": "New Registration",
+      "url": "https://scholarships.gov.in/registrations/#/registration-page"
+    },
+    {
+      "text": "\"Fresh Application\"",
+      "url": "https://scholarships.gov.in/fresh/loginPage"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://highereducation.mp.gov.in/?page=SF2Fyv4OVHlghtRd63MGiQ%3D%3D&leftid=ZnGWU%2BxYVl5%2BNBOUmwU4dg%3D%3D"
+    },
+    {
+      "text": "Registration",
+      "url": "https://scholarships.gov.in/registrations/#/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/apmcy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

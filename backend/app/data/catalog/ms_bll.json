@@ -1,0 +1,44 @@
+{
+  "id": "ms_bll",
+  "tier": "catalog",
+  "name": {
+    "en": "Bidya Lakshmi Loan"
+  },
+  "level": "state",
+  "state": "Assam",
+  "categories": [
+    "finance_insurance",
+    "education",
+    "women_child",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in 2016-17, the scheme \"Bidya Lakshmi\" by the Finance (Audit & Fund) Department, Government of Assam aims to provide higher education loans for the children of regular State Government employees in Assam under the Uecha Siksha Hitoishona Achani (USHA) for Karmachari. The scheme offers loans ranging from ₹5,00,000/- to ₹10,00,000/- at an interest rate of 4%, with additional benefits for employees under the Credit Linked Subsidy Scheme (CLSS). Eligible courses include professional and technical programs in India and abroad, such as Engineering, Medical, Management, and Doctorate programs. The scheme is implemented by the State Bank of India (SBI), with designated branches across all districts and civil sub-divisions.",
+      "benefits": "The State Government provides a loan of ₹5,00,000/- to ₹10,00,000/- at an interest rate of 4%.\nEmployees with an annual salary income exceeding ₹4,50,000/- can avail up to ₹10,00,000/- at 4% interest after State Government interest subvention.\nEmployees with annual income up to ₹4,50,000/- are eligible under the Credit Linked Subsidy Scheme (CLSS), with 100% subsidy during the moratorium period (course period plus one year). Post-moratorium, the effective interest rate is 4%.\nLoans can be used for course fees, books, computers, educational equipment, and travel expenses (for studies abroad).\nNo collateral security or third-party guarantee is required for loans up to ₹10,00,000/-.\nLife insurance policy option available to cover the loan amount.\nTax rebate under Section 80(E) of the Indian Income Tax Act.\nMode of Disbursement\nThe loan amount is transferred directly to the educational institution’s account (not to the parent/student). It covers Tuition fees, books, computers, equipment, and travel (for abroad studies). The amount is disbursed in lump sum or installments, as per the institution’s fee structure.\nFrequency of Disbursement\nInterest is charged monthly, and subsidy amounts are credited back to the individual account upon claim clearance.\nConditions for Disbursement\nThe utilization certificate must be submitted at the end of the financial year.",
+      "eligibility": "For the Parent\nThe parent should be a regular, in-service State Government Employee of Assam.\nThe parent should have at least 5 years of residual pensionable service.\nThe employees with annual income exceeding ₹4,50,000/- can avail up to ₹10,00,000/-.\nThe employees with annual income up to ₹4,50,000/- are eligible under CLSS.\nThe employee must have a salary account with check-off facility (for EMI deductions).\nThe employee must be a co-borrower in the loan application. The employee’s name must be included in the loan application alongside the child (the student).\nFor the Child\nThe child must be admitted to a technical/higher educational institution recognized by UGC (University Grants Commission)/ AICTE (All India Council for Technical Education)/ Government-approved colleges/universities in Assam or anywhere in India/ Premier institutions (for studies abroad).\nThe child must be pursuing one of the following approved courses:\nIn India: Engineering, Medical, Agriculture, Veterinary, Law, Dental, Management, Computer Science, Chartered Accountancy (CA), Cost and Management Accountancy (ICWA), Chartered Financial Analyst (CFA), Master of Computer Applications (MCA), Master of Science (MS), Graduation in professional/technical courses, Doctorate (PhD).\nAbroad: Courses conducted by premier institutions like CIMA (Chartered Institute of Management Accountants, London) or CPA (Certified Public Accountant, USA).\nThe child must be a co-borrower in the loan application. The child’s name must be included in the loan application alongside the parent (government employee).",
+      "application_process": "Offline\nStep 1: The eligible employee should take a print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields and attach copies of all the mandatory documents (self-attest them, if required).\nStep 3: Submit the duly filled and signed application form along with the documents, within the prescribed period (if any), to the respective Drawing and Disbursing Officer (DDO). Furnish a written undertaking for EMI deduction from salary.\nStep 4: The DDO sends the application package (form, documents, and check-off letter) to the designated SBI branch in the district or civil sub-division.\nPost-Application Processes\nStep 1: The bank reviews the application, confirms eligibility, and approves the loan if all criteria are met. The loan amount is then disbursed directly to the educational institution.\nStep 2: Once repayment begins, SBI automatically deducts the Equated Monthly Installments (EMIs) from the applicant’s salary account using the check-off facility.",
+      "documents": "To Be Submitted By The Student\nPassport Size Photograph (3 copies).\nCopy of PAN Card (Identity Proof).\nElectricity Bill/ Landline Telephone Bill Aadhar Card/ Driving License/ Passport (Address Proof).\nMark sheets and Pass Certificates up to the last qualifying examinations (Matric onwards).\nOffer letter/Bonafide certificate from the institution.\nProspectus of the Course and Approval copy AICTE/UGC or Governing Body for the Course.\nDetailed Fee Structure of the course on the letterhead of the institution.\nScore sheet of Entrance Tests like JEE/PMT.\nAny other documents if necessary.\nAdditional Documents for Studies Abroad\nPassport.\nUnconditional Offer Letter.\nAny other documents if necessary.\nTo Be Submitted By The Parent(s)\nPassport Size Photograph (3 copies).\nCopy of PAN Card (Identity Proof).\nElectricity Bill Landline Telephone Bill; Aadhar Card/ Driving License/ Passport (Address Proof).\nCopy of Bank Passbook or Bank account statement.\nForm 16/ Income Tax Return/ Income Certificate from the appropriate authority (Income Proof).\nAny other documents if necessary.",
+      "references": "Guidelines\n\nApplication Form\n\nList Of Premier Institutions\n\nDesignated Branches For Sanction Of Loan"
+    }
+  },
+  "amounts_mentioned_inr": [
+    450000,
+    500000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://finance.assam.gov.in/sites/default/files/Application%20Form%20for%20Education%20Loan-ilovepdf-compressed.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://finance.assam.gov.in/documents-detail/bidya-lakshmi-loan-for-higher-education-of-the-children-of-regular-state-government"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bll",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ms_cecdcs",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Conducting of Exhibitions\" Component of the \"Development of Coir\" Scheme"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The \"Conducting of Exhibitions\" Component of the \"Development of Coir\" Scheme by the Department of Industries and Commerce, Union Territory of Puducherry, aims to enhance awareness of diverse coir products and promote their market presence. It extends financial support, including a daily allowance of ₹150 per participant and travel reimbursements, to both local and outstation participants. The initiative emphasizes the eco-friendly nature of coir products.",
+      "benefits": "Participants receive a daily allowance of ₹150 during the exhibition.\nTravel expenses, in 2nd sleeper class, are provided for the journey from production units to the exhibition venue and back.\nActual transportation charges for transferring coir products from industrial units to the exhibition site are covered.\nFree stall space is allocated to participants during the exhibition.",
+      "eligibility": "Participants receive a daily allowance of ₹150 during the exhibition.\nTravel expenses, in 2nd sleeper class, are provided for the journey from production units to the exhibition venue and back.\nActual transportation charges for transferring coir products from industrial units to the exhibition site are covered.\nFree stall space is allocated to participants during the exhibition.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should visit (on a working day, and during office hours) the Project Manager (Cottage Industries) of the District Industries Centre (Thattanchavady, Puducherry - 605 009), and submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: On receipt of the application, necessary entries will be made in the application receipt register and a unique number is assigned to the applicant for identifying each applicant which shall be used for all further references and also as acknowledgement for the receipt of the application.",
+      "documents": "Proof of Possession of an Industrial Unit for Coir Products.\nTravel Receipts (for Reimbursement).\nInvoices or Receipts (for Transportation Expenses).\nAny additional documentation required by the Department.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    150
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://dic.py.gov.in/application-forms-download-area"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://dic.py.gov.in/development-of-coir"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://dic.py.gov.in/sites/default/files/citizencharter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://dic.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://industry.py.gov.in/grievance-redressal-mechanism"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cecdcs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

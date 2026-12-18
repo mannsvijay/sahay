@@ -1,0 +1,47 @@
+{
+  "id": "ms_facbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Funeral Assistance (CBOCWWB)"
+  },
+  "level": "state",
+  "state": "Chandigarh",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Funeral Assistance” was started by the Chandigarh Building and Other Construction Workers Welfare Board (CBOCWWB), Labour Department, Chandigarh. Under this scheme, financial assistance shall be given to the legal heirs, in case of death of registered workers under the CBOCWWB.",
+      "benefits": "Financial assistance of ₹5000/- shall be given to the legal heirs, in case of death of registered beneficiary.",
+      "eligibility": "The deceased worker should have been working at the establishment, registered under Punjab Labour Welfare Fund Act, 1965 and his contributions to the labour welfare fund should have been regularly received by the board.\nAny legal heirs of the deceased worker would be eligible to avail the benefit of this scheme only if the deceased worker was a member of the Board for at least the last six months.\nThe financial assistance will be given on the production of the death certificate issued by the competent authority.\nThe applicant should apply for Funeral Assistance within three months from the date of death.",
+      "application_process": "Online\nStep 01: Applicants need to visit the official website of Labour Department Chandigarh: http://labour.chd.gov.in/\nStep 02: On the home page, select the scheme ‘FUNERAL ASSISTANCE’ under the Grant of Welfare Schemes to the workers of Chandigarh Labour Welfare Board.\nStep 03: Read details of the scheme and on the bottom of the page, click on ‘Click here to Apply/Register’. (The applicant may also read the user manual by clicking on the ‘Click here for User Manual’.)\nStep 04: If the applicant not register, click on ‘register yourself’. A ‘ServicePlus’ window/page will open and fill in all the details to register.\nStep 05: Now, to apply for the scheme, click on ‘Apply for Service’ and use ‘ServicePlus’ credentials to Login i.e. ‘User ID’ & ‘Password’.\nStep 06: After successful Login, the applicant will be redirected automatically to the online application page by clicking on the ‘Apply for Service’ tab.\nStep 07: In the application form, fill in Applicant's Personal Details, select the scheme (Funeral Assistance) & Work Place Details. After furnishing all the mandatory details click on ‘Self-Declaration’ and fill in additional details.\nStep 08: Enter the verification code/Captcha and click on the ‘Submit’ button.\nStep 09: Preview all the filled details and click on ‘Attach Annexure’.\nStep 10: Upload all the mandatory documents and click on ‘Save Annexure’.\nStep 11: After verifying all the details, click on the ‘Submit’ button.\nStep 12: Take a printout of the generated ‘Acknowledgement Receipt’ for future reference.\nStep 13: To track the application status, the applicant can visit the official website of the Labour Department and login through their ‘User ID’ & ‘Password’.\nStep 14: Click on ‘Track Application Status’ and fill in all the details. Now click on ‘Get Data’ to know the status of your application.",
+      "documents": "1.\tPassport-size photograph\n2.\tCopy of the Aadhaar card of the deceased registered worker\n3.\tDeath Certificate issued by a Competent Authority\n4.\tCopy of the BOCW Card of the deceased worker\n5.\tBank account details/Bank Passbook\n6.\tA copy of the salary slip of the deceased registered worker\n7.\tAny other relevant documents",
+      "references": "Official Website\n\nApplication Portal\n\nUser Manual"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "http://labour.chd.gov.in/",
+      "url": "http://labour.chd.gov.in/"
+    },
+    {
+      "text": "Click here to Apply/Register",
+      "url": "https://serviceonline.gov.in/serviceLinkHome.html?serviceToken=H2qU46F5a8&newLink=N&%3Ccsrf:token%20uri=%27serviceLinkHome.html%27/%3E"
+    },
+    {
+      "text": "Click here for User Manual",
+      "url": "http://labour.chd.gov.in/pdf/LWB.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://labour.chd.gov.in/PublicPages/funeral-assistance.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/facbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

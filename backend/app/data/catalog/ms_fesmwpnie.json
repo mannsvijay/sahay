@@ -1,0 +1,44 @@
+{
+  "id": "ms_fesmwpnie",
+  "tier": "catalog",
+  "name": {
+    "en": "Free Education For Sports Medal Winners / Participants Of National/ International Events"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Free Education for Sports Medal Winners / Participants of National/ International Events\", introduced by the University Grants Commission, Ministry of Education, aims to assist medal-winning sportspersons pursuing higher education and motivate them to achieve excellence in sports and academics. Applicable to national medalists and international participants, it ensures their holistic development.",
+      "benefits": "Medals at Olympics, World Championship (more than 20 countries)\nTuition Fee and Other Funds: Bachelor's degree: Actual; PG: Actual; Diploma: Actual; PG Degree: Actual; M. Phil: ₹ 7500/- per month + Actual; Ph.D.: As per with JRF scale (UGC); MBA or\nother professional courses (*): ₹ 7500/- per month + Actual.\nHostel Facilities (Boarding and Lodging): Actual\nAllowances for special courses abroad: As per Govt of India’s norms\nKit: ₹ 15000 per annum\n\nParticipations at Olympics, World Championship (more than 20 countries); Medal at Common Wealth, Asian, Afro-Asian Games\nTuition Fee and Other Funds: Bachelor's degree: Actual; PG: Actual; Diploma: Actual; PG Degree: Actual; M. Phil: ₹ 7500/- per month + Actual; Ph.D.: As per with JRF scale (UGC); MBA or\nother professional courses (*): ₹ 7500/- per month + Actual.\nHostel Facilities (Boarding and Lodging): Actual\nAllowances for special courses abroad: As per Govt of India’s norms\nKit: ₹15000 per annum\n\nParticipation at World Championship (less than 20 countries), CommonWealth, Asian, and Afro-Asian, Games; Medal at Asian Championship (excluding Asian games)\nTuition Fee and Other Funds: Bachelor's degree: Actual; PG: Actual; Diploma: Actual; PG Degree: Actual; M. Phil: ₹7500/- per month + Actual; Ph.D.: As per with JRF scale (UGC); MBA or\nother professional courses (*): ₹ 7500/- per month + Actual.\nHostel Facilities (Boarding and Lodging): Actual\nAllowances for special courses abroad: As per Govt of India’s norms\nKit: ₹ 10000 per annum\n\nParticipation at Asian Championship, World university games; Medal at SAF Games\nTuition Fee and Other Funds: Bachelor's degree: Actual; PG: Actual; Diploma: Actual; PG Degree: Actual; M. Phil:₹7500/- per month + Actual; Ph.D.: As per with JRF scale (UGC); MBA or\nother professional courses (*): ₹ 7500/- per month + Actual.\nHostel Facilities (Boarding and Lodging): Actual\nAllowances for special courses abroad: As per Govt of India’s norms\nKit: ₹7500 per annum\n\nParticipation at SAF Games; Medal at National level Competitions\nTuition Fee and Other Funds: Bachelor's degree: 75% of Actual; PG: 75% of Actual; Diploma: 75% of Actual; PG Degree: 75% of Actual; M. Phil: ₹ 5000/- per month + Actual; Ph.D.: Rs. 7500/- per month + Actual; MBA or other professional courses (*): ₹. 5000/- per month + Actual.\nHostel Facilities (Boarding and Lodging): Actual\nAllowances for special courses abroad: As per Govt of India’s norms\nKit: ₹ 6000 per annum\n\n(i) The pattern of assistance will be as per the chart mentioned above depending upon the level of performance of the concerned sportsperson.\n(ii) The financial assistance depending upon the eligibility will be reimbursed by the UGC to the university concerned. The university will be responsible for submitting all relevant documents as per the guidelines and the proformas of the scheme.\n(iii) For the loss of the classes of the concerned sports persons because of their engagement in sporting activity, the university concerned will make special efforts in terms of completion of syllabus and attendance.",
+      "eligibility": "(i) The Scholarship will be provided to the Medal winners of National games and participants in recognized international sporting events recognized by the World University Service, International Olympic Committee, and Olympic Committee of Asia (OCA) who have taken admitted to the Universities/Colleges/Institutions as indicated below:\nUniversities/Institutions/Colleges included under sections 2(f) and 12(b) of the UGC Act, 1956.\nDeemed to be Universities under section 3 of the UGC Act, 1956 which are eligible to receive grants\nin aid from UGC.\nUniversities/Institutions/Colleges funded by Central/ State Govt.\nInstitutes of National Importance.\n(ii) In the subsequent years this scholarship shall depend on their subsequent sports performance.",
+      "exclusions": "CANCELLATION OF SCHOLARSHIP\nUGC may terminate the scholarship of any student in the case of the:\n(i) Misconduct of the candidate, if any, reported by the University/College/Institution.\n(ii) Unsatisfactory progress report i.e. if the candidate frequently fails in his/her examination will not be given further assistance.\n(iii) The scholarship may be terminated by the Commission, on the recommendation of the University at\nanytime during the tenure and the decision of the Commission will be final and binding.",
+      "application_process": "Online\nStep 1: Download the prescribed application form (Refer Page No. 5 ).\nStep 2: Fill in the application form with accurate details.\nStep 3: Attach a certificate of participation or medal-winning as proof of eligibility, attested by the Registrar or Principal of your institution.\nStep 4: Verify the form and attached documents for completeness and accuracy.\nStep 5: Submit the completed application form and required documents to the designated authority.",
+      "documents": "To Be Submitted by the Candidate through University/College -\n1. The candidate is required to submit an application in the prescribed format for availing of the scholarship.\n2. A Certificate of the participation/medal winner as per the eligibility mentioned above as proof (Attested By Registrar/Principal).\n\nTo Be Submitted by the concerned University/College/Institution to the UGC -\nEvery year University/Institution will submit a complete statement of the following:\n1. Statement giving the names of the students selected for the scholarship along with their receipt of the scholarship amount.\n2. Progress Report to be submitted after the completion of the first year in terms of sports performance and academics.\n3. Utilization certificate for the previous grant released.\n4. A certificate giving justification for the continuance of the scholarship issued by the Director/Head of the Department duly forwarded by the Registrar/Principal.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    6000,
+    7500,
+    10000,
+    15000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://www.ugc.gov.in/oldpdf/xiiplanpdf/medal-winners-guidelines.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.ugc.ac.in/oldpdf/xiiplanpdf/medal-winners-guidelines.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fesmwpnie",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

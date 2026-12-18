@@ -1,0 +1,49 @@
+{
+  "id": "ms_icwf",
+  "tier": "catalog",
+  "name": {
+    "en": "Indian Community Welfare Fund"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "education",
+    "health",
+    "housing"
+  ],
+  "sections": {
+    "en": {
+      "details": "A scheme by Ministry of External Affairs (MEA) for the welfare of Overseas Indians; assisting them in distress situations.\n\nICWF has also been a critical support in emergency evacuation of Indian nationals from conflict zones, countries affected by natural disasters and other challenging situations. In view of its immense utility, ICWF stands extended to all Indian Missions and Posts abroad.\n\nThe ICWF guidelines have been revised further to make them more broad-based and expand the scope of welfare measures that can be extended through the Fund. They are expected to provide Indian Missions and Posts abroad greater flexibility in swiftly addressing to requests for assistance by Overseas Indian nationals.",
+      "benefits": "Assisting Overseas Indian nationals in distress situations:\n\nTransportation of Mortal Remains and expenditure on incidentals of deceased Indian national to India or local cremation/burial of deceased in such cases where the employer, sponsor or insurance company is unable or unwilling to do so as per the contract and the family is unable to meet the cost.\nBoarding and lodging for deserving distressed Indian nationals abroad on a means tested basis in budget category or shelters run by Mission/Post or NGOs empanelled with Mission.\nAir passage to India to stranded Overseas Indian nationals\nLegal Assistance on a means tested basis to deserving overseas Indian nationals who have committed minor crimes, offences or have been falsely implicated by their employer and put in jails; fishermen/seamen/sailors/Indian students in distress;\nPayment for small fines and penalties in respect of Indian nationals for minor offences/crimes; for illegal stay in the host country where prima facie the worker is not at fault, and to enable release of Indian nationals from jail/detention center\nEmergency Medical Care on means tested basis to overseas Indians who are involved in an accident (with serious life threatening injuries) have life-threatening medical conditions or suffer a serious disability.\n\nSupport for Community Welfare activities:\n\nTo promote Indian Culture by organizing cultural programmes by recognized Indian Diaspora organizations at major Indian Festivals, National Days of India; Indian culture Programs by recognized local artists or Indian artists based in India etc.\nPayment of honorarium for teachers/faculty teaching Indian languages, art forms.\nWelfare activities for Indian students towards organizing Annual Day for Indian students at Universities/educational institutions to discuss problems, issues faced by Indian students, including their visa, residence status, work permit, financial, welfare and other issues with participation of students.\n\nImprovement in Consular services:\n\nHiring of limited additional staff for rendering various consular services\nHiring vehicles on a need basis for visits to jails, police stations; detention centres; labour camps; welfare camps; shelters for distressed Indians; prisons; hospitals; morgues and to airports for deportation/repatriation of distressed Indian nationals.\nHiring of local interpreters on a case-to-case basis for consular visits.\nDesign, publication, translation costs of pamphlets by Mission/Post about local labour laws, regulations, norms, dos & don’ts, welfare measures pertaining to overseas employment in the host country.\nOrganizing labour camps / consular camps for interacting with Indian migrant workers and informing them about issues related to overseas employment; labour laws; welfare and protection measures of the government.\nSetting up 24 x 7 toll-free helplines, walk-in resource centres for providing information, advise, guidance on problems faced by distressed Indian nationals; and helping them register their grievance with the Mission/Post.\nDevelopment of e-Governance solutions, applications to address Consular/ welfare matters.",
+      "eligibility": "The applicant must be an Overseas Indian.\nThe applicant must be in a distress situation (as defined under scheme benefits).",
+      "exclusions": "Persons of Indian Origin aren’t covered under ICWF.\nThe “Overseas Citizens of India (OCI) Card Holders” are not eligible for individual financial assistance from ICWF.",
+      "application_process": "Online\nCompensation Claims for Indian Nationals who died Abroad:\n\nThe application process and the documents required for the compensation claims varies from nation to nation. The nation-wise detailed information can be found at the following link:\nhttps://www.mea.gov.in/images/pdf/compendium.pdf\n\nSample Application Forms for Seeking Financial Assistance under ICWF -\n\nEmbassy of India, Kuwait:\nhttps://indembkwt.gov.in/pdf/Application%20for%20seeking%20financial%20assistance%20from%20ICWF.pdf\n\nEmbassy of India, Jeddah:\n\nhttps://www.cgijeddah.gov.in/web_files/779810210-Form%20for%20ICWF%20assitaance.pdf",
+      "documents": "For filing Compensation Claims for Indian Nationals who died Abroad:\n(varies from nation to nation)\n\nDeath Certificate\nBank details of the deceased\nInsurance Number of the deceased\nMarriage Certificate (spouse) and Birth Certificate (of children)\nOriginal Passport of the deceased along with a photocopy\nPower of attorney from next-of-kin in the name of Embassy or any individual residing in Austria whom the deceased’s family would like to appoint.\nLegal Heir Certificate, to be obtained by the next-of-kin through the concerned Taluk/Thasildar or through the District Civil Court of the concerned area in India.\nAny other document that seem relevant depending upon the death case, such as police report (from the local police), medical report (from the hospital)\nNOC from other Heirs (in case of multiple heirs)\n\nSource - https://www.mea.gov.in/images/pdf/compendium.pdf",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "https://indembkwt.gov.in/pdf/Application%20for%20seeking%20financial%20assistanc",
+      "url": "https://indembkwt.gov.in/pdf/Application%20for%20seeking%20financial%20assistance%20from%20ICWF.pdf"
+    },
+    {
+      "text": "https://www.cgijeddah.gov.in/web_files/779810210-Form%20for%20ICWF%20assitaance.",
+      "url": "https://www.cgijeddah.gov.in/web_files/779810210-Form%20for%20ICWF%20assitaance.pdf"
+    },
+    {
+      "text": "https://www.mea.gov.in/images/pdf/compendium.pdf",
+      "url": "https://www.mea.gov.in/images/pdf/compendium.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.mea.gov.in/icwf.htm"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/icwf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

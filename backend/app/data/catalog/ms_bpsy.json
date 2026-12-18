@@ -1,0 +1,57 @@
+{
+  "id": "ms_bpsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Minimata Mahtari Jatan Yojana"
+  },
+  "level": "state",
+  "state": "Chhattisgarh",
+  "categories": [
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Labor Department of Chhattisgarh introduced the \"Minimata Mahtari Jatan Yojana\" on March 4, 2010, through the \"Building and Construction Workers Welfare Board.\" This initiative is designed to provide benefits to registered female construction workers during pregnancy. The scheme applies to both male and female beneficiaries who are registered and possess a beneficiary identity card at least 90 days before the scheme application date.\n\nNote: The name of this scheme was changed from \"Bhagini Prasuti Sahayata Yojana\" to  \"Minimata Mahtari Jatan Yojana\" on May 12, 2022.",
+      "benefits": "A lump sum amount of ₹20,000/- will be provided to the registered female construction worker after the birth of the child.",
+      "eligibility": "The applicant should be a permanent resident of Chhattisgarh.\nThe applicant should be a woman worker.\nThe applicant should be registered  Building & Other Construction Workers Welfare Board.\nThe benefit will only be provided for only first two children.\nThe applicant should be registered as a construction worker 90 days in advance.\n\nNote: In case of the death of the beneficiary female worker during delivery, the payment of the Assistance Scheme will be payable to her husband (full amount).",
+      "exclusions": "Spouses of construction workers employed by public or government institutions.\nConstruction worker beneficiaries who lack valid membership with the Board.",
+      "application_process": "Online\nRegistration of a Construction Worker Under CBOCWWB\nStep-1: All the applicant have to visit the official website Chhattisgarh Labour Department.\nStep-2: On the home page click on \"Apply\" under \"Chhattisgarh Building and Other Construction Workers Welfare Board\".\nStep-3: Enter the following details\nSelect : \"Building and Other Construction Workers Welfare Board\".\nSelect Service : \"Labour Registration\".\nWhat do you want to do : \"Registration Application\".\nClick Proceed.\nStep-4: Now enter your details :Name\nFather name.\nAadhaar card.\nD.O.B.\nAge.\nStep-5: Click on submit only after uploading all the important information and documents given in Part 1, Part 2, Part 3.\nStep-6: When you click on submit, your registration ID will be sent to your mobile and email.\n\nApply\nStep-1: All the applicant have to visit the official website Chhattisgarh Labour Department.\nStep-2: On the home page click on \"Apply\" under \"Chhattisgarh Building and Other Construction Workers Welfare Board\nStep-3:  Enter the following details\nSelect : \"Building and Other Construction Workers Welfare Board\".\nSelect Service : Scheme\nWhat do you want to do : \"Application\".\nClick Proceed.\nStep-4: Select your district name and provide old/new registration number and click proceed.\nStep-5: When you enter the district and registration number, an OTP will be sent to your mobile for verification.\nStep-6: After this, a dashboard will open in front of you, containing information about your name, address, age, and caste etc.\nStep-7: After that, you select your Yojana and upload your important documents and basic information.\nStep-8: Click \"Submit\" to register yourself for this scheme.",
+      "documents": "Certificate issued by self or Maternal and Child Card issued by ANM\nBank passbook photocopies\nBirth certificate\nRegistration Certificate\nSelf-declaration certificate\nAadhaar Card\nSelf-declaration certificate in the prescribed form issued by the government in respect of the employer.",
+      "references": "Guidelines\n\nRegistration\n\nApply\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "Chhattisgarh Labour Department",
+      "url": "https://cglabour.nic.in/"
+    },
+    {
+      "text": "Apply",
+      "url": "https://cglabour.nic.in/EngPages/Departments.aspx?id=3"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://cglabour.nic.in/BOCW/BOCADHISUCHNA/194939_10_05_2019.pdf"
+    },
+    {
+      "text": "Registration",
+      "url": "https://cglabour.nic.in/Public/ApplicationBOC_public.aspx"
+    },
+    {
+      "text": "Apply",
+      "url": "https://cglabour.nic.in/userlogin.aspx"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://cglabour.nic.in/schemes.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bpsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

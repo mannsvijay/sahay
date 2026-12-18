@@ -1,0 +1,72 @@
+{
+  "id": "ms_mbbsgbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Mukhyamantri Bhagyalaxmi Bond Scheme (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Mukhyamantri Bhagyalaxmi Bond Scheme” is implemented by the Gujarat Building and Other Construction Worker’s Welfare Board (GBOCWWB), Labour, Skill Development & Employment Department, Government of Gujarat. The scheme has been implemented with the objective of \"Beti Bachao Beti Padhao\" to prevent female foeticide and to meet the education and marriage expenses of the daughter of a construction worker. Under the scheme, a bond is provided in the name of the first girl child, of age up to 1 year of age, of the registered Building and Other Construction Workers.",
+      "benefits": "Under the scheme, a bond of ₹25,000/- or of the amount as resolved from time to time, with maturity at 18 year of the age of the girl child, upto one girl is given to the registered Building and other Construction workers.\nThe amount can be withdrawn by the daughter after completing 18 years of age.",
+      "eligibility": "The construction workers registered with the Gujarat Building and Other Construction Worker’s Welfare Board will be eligible to get the benefit of this scheme.\nThe construction workers are eligible to avail the benefits of the scheme in the event of the birth of a girl child.\nThe benefit of the scheme is given upto one girl child.\nThe application form should be made within 12 months from birth.",
+      "application_process": "Online\nOffline\nApplication Process for ‘E-Nirman Card’ under the GBOCWWB:\nStep 01: The applicant may visit the e-Nirman Portal: https://enirmanbocw.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Login to Portal’, click on ‘Please Register Here’.\nStep 03: Enter all the mandatory information and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, update your profile by entering all the necessary details as required and click on ‘Update’.\nStep 06: Select the ‘Construction Works Form’ and fill out all the mandatory information in the form.\nStep 07: Upload all the relevant documents, agree with the terms & conditions, and submit the form.\nStep 08: Once the application has been submitted, an application Number is generated which can be kept for future reference.\nProcess to track Application Status:\nStep 01: The applicant may visit the e-Nirman Portal: https://enirmanbocw.gujarat.gov.in/\nStep 02: On the home page, click on ‘View Citizen Application Status’.\nStep 03: Enter Application Number and Date of Birth.\nStep 04: Now click on ‘View Status’\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type, and then enter your E-Nirman Card Number.\nStep 04: Now, click on ‘Fetch’ & submit the details.\nStep 05: After successful registration, the applicants can login through their User ID and Password.\nStep 06: Now, select the scheme and read the rules carefully for the selected scheme.\nStep 07: Fill out the application form and upload all the relevant documents.\nStep 08: Agree with the Rules & Regulations and submit the application form. A confirmation email with the Application Number will be sent to the registered email ID.",
+      "documents": "Documents required for ‘E-Nirman Card’ under the GBOCWWB:\nPhotograph of the worker\nAadhaar Card\nRation Card\nCaste Category certificate, if applicable\nProof of age (Birth certificate/Driving Licence/PAN Card/Voter ID Card)\nSelf-declaration certificate\nEmployer Certificate\nBank Passbook\nAny other documents as required\nDocuments required for Scheme Benefit:\nIdentity card of construction worker\nPassport size photograph\nBirth certificate\nAadhaar card of the beneficiary\nBank form for obtaining the bond\nBank Passbook of the beneficiary\nRation Card/Voter ID Card/PAN Card\nBonafide Certificate\nAny other documents as required",
+      "references": "Official Website\n\nSanman Portal\n\nE-Nirman Portal\n\nApplication Form\n\nBank Form\n\nNotification"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000
+  ],
+  "official_links": [
+    {
+      "text": "https://enirmanbocw.gujarat.gov.in/",
+      "url": "https://enirmanbocw.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://Registration: https://enirmanbocw.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Self-declaration certificate",
+      "url": "https://enirmanbocw.gujarat.gov.in/ApplicationDocuments/SelfCertificateLatest.pdf"
+    },
+    {
+      "text": "Bank form",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/BOCW/BPSY/BOCW_BPSY_BANK-BOND-FORM.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sanman.gujarat.gov.in/Home/BOCWScheme#"
+    },
+    {
+      "text": "E-Nirman Portal",
+      "url": "https://enirmanbocw.gujarat.gov.in/Index.aspx"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://sanman.gujarat.gov.in/ApplicationForm/BOCW/BPSY/ApplicationForm.pdf"
+    },
+    {
+      "text": "Notification",
+      "url": "https://labour.gujarat.gov.in/Portal/News/1199_1_Noti-M3-CWA-132016-643493_2_Dt._05.02.2024.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mbbsgbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

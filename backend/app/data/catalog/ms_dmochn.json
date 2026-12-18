@@ -1,0 +1,42 @@
+{
+  "id": "ms_dmochn",
+  "tier": "catalog",
+  "name": {
+    "en": "Development and Maintenance of Orchard Cum Horti Nurseries"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Development and Maintenance of Orchard Cum Horti Nurseries” was launched by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya for the production and multiplication of good, high-yielding, diseased free planting materials in the Government farms for distribution to farmers through District Horticulture Officer.",
+      "benefits": "Pattern of Assistance:\nTraining, awareness program, extension, technology support.\nType of Assistance:\nProduction and multiplication of good, high-yielding, diseased free planting materials for sale.\nIntroduction of new high-yielding varieties of mother plants, suitable to the different areas of the State.",
+      "eligibility": "The applicant should be a permanent resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.\nThe applicant/farmer should own or lease land of at least 200 sq.ms.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible bonafide farmer can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the documents at your nearest office of the Horticulture Development Officer of a CD Block/Horticulture Circle.\nMode of Selection of Beneficiary(s):\nThe eligible bonafide farmers shall be selected on a first come first serve basis.\nWhom to Contact: Below officials can be contacted for any concerns or queries:\nDistrict Horticulture Officer\nHorticulture Development Officer",
+      "documents": "Passport-size photograph\nIdentity Proof\nBank passbook/account details\nDocuments proof of possessing own or leased land\nAny other document as required",
+      "references": "Official Website\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "District Horticulture Officer",
+      "url": "https://megagriculture.gov.in/PUBLIC/contacts_horticulture.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesH.aspx?schid=103"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONHORTICULTURESCHEMES.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dmochn",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

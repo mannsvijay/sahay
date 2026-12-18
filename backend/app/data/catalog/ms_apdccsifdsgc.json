@@ -1,0 +1,48 @@
+{
+  "id": "ms_apdccsifdsgc",
+  "tier": "catalog",
+  "name": {
+    "en": "Assistance for Power Driven Chaff Cutter Scheme under Integrated Fodder Development Scheme (General Category)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Assistance for Power Driven Chaff Cutter Scheme under Integrated Fodder Development Scheme (General Category)” is implemented by the Directorate of Animal Husbandry, Agriculture, Farmers Welfare and Co-operation Department, Government of Gujarat. Under this scheme, financial assistance is given to dairy farmers belonging to the General Caste category on purchase of electric powered chaff cutters. By using power driven chaff cutter, dairy farmers can reduce wastage of green and dry fodder which is economically important for their profitable dairy farming.",
+      "benefits": "Under the scheme, financial assistance up to 75% of the purchase cost of powered chaff cutter or ₹18,000/-, whichever is less, is given to beneficiaries belonging to General category.\nNote: The amount of assistance will be deposited in bank account of the beneficiary.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat.\nThe beneficiary should belong to the General Caste category.\nThe beneficiary should have a minimum of five (5) animals of his/her own.",
+      "application_process": "Online\nStep 01: The applicant may visit and apply online at I-Khedut Portal: https://ikhedut.gujarat.gov.in/\nStep 02: On the home page, click on ‘Schemes’ and then click on ‘Animal Husbandry Schemes’.\nStep 03: Now select the scheme, click on the ‘Apply’ button and an application page will open.\nStep 04: Click on \"Apply New\" button and submit a new application.\nStep 05: Click on the \"Update Application\" button to add corrections to the application.\nStep 06: Once the application is done, confirm it.\nStep 07: Take a print out of the confirmed application.\nStep 08: Applicant can also check their Application Status/View/Print/Upload Application details from the below link: https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx\nNote: After sanctioning application through I-Khedut Portal, beneficiary has to purchase Chaff Cutter from government approved empanelled vendor and has to produce the bill for claim submission of subsidy.",
+      "documents": "1.\tIdentity proof of the applicant i.e. Aadhaar Card\n2.\tProof of residence\n3.\tProof of possessing necessary animals\n4.\tBank account details of beneficiary\n5.\tAny other documents as required",
+      "references": "Official Website\n\nGuidelines (page No. 6)\n\nI-Khedut Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    18000
+  ],
+  "official_links": [
+    {
+      "text": "https://ikhedut.gujarat.gov.in/",
+      "url": "https://ikhedut.gujarat.gov.in/"
+    },
+    {
+      "text": "https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx",
+      "url": "https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://doah.gujarat.gov.in/fodder-development-guj.htm"
+    },
+    {
+      "text": "Guidelines (page No. 6)",
+      "url": "https://doah.gujarat.gov.in/Images/animalhusbandary/pdf/English-for-Fodder-Development.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/apdccsifdsgc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

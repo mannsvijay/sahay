@@ -1,0 +1,42 @@
+{
+  "id": "ms_batcs",
+  "tier": "catalog",
+  "name": {
+    "en": "Basic Agriculture Training Centre Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture",
+    "employment",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Basic Agriculture Training Centre Scheme” is a State Plan Scheme, which is implemented by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya. The objective of the scheme is to provide short-term vocational training for rural educated unemployed youths in agriculture and allied sectors to develop entrepreneurship skills and employment generation.",
+      "benefits": "Pattern of Assistance:\nFree short-term training to educated unemployed rural youths.\nType of Assistance and Entitlement (If Any):\nTraining and capacity building.\nStipend @ ₹500/- per participant per month.\nSeed money @ ₹10,000/- per participant.",
+      "eligibility": "The applicant should be a permanent resident of Meghalaya.\nThe applicant should be an unemployed rural youth.\nThe applicant should have passed Class X.\nThe applicant should be interested in starting farm-based activities.\nThe applicant should have owned or leased agricultural land.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible Educated Rural Youths can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the relevant documents at the office of the Principal, Basic Agricultural Training Centre (BATC).\nMode of Selection of Beneficiary(s):\nThe selection procedure is based on merit and on the condition that applicants own agricultural land on which they can start their farm-based activities.\nWhom to Contact:\nDistrict Agriculture Officers of the concerned districts.\nSub-Divisional Agricultural Officers of the concerned sub-divisions.\nDistrict Training Officers, Tura/Shillong.\nAgricultural Development Officers of the concerned Community and Rural Development Blocks.",
+      "documents": "Residential certificate from competent authority\nEducational Qualification (SSLC) Certificate\nST/SC Certificate, if applicable\nBirth Certificate\nEPIC\nBank Pass Book, copy of the first page of the trainee's own functional Bank Savings Account\nTwo (2) Number of Passport size photographs & 1(one) Stamp Size photograph.\nLand Document\nMedical fitness certificate from respective PHC/CHC (Original)\nUnemployment Certificate\nNote 01: The unemployment status of a candidate may be included in a Recommendation letter issued by the respective District Level Officers of the Department of Agriculture and Farmers' Welfare. Alternatively, a self-certification by a candidate duly endorsed by any Gazetted Officer may also be accepted.\nNote 02: All the documents should be self-attested by the applicant.\nNote 03: If Applicant opts for Non-Farm Agri-business/activities, the Land document is not mandatory, but has to indicate \"Non-Farm\" in this column.",
+      "references": "Official Website\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=57"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONAGRICULTURESCHEMES.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/batcs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

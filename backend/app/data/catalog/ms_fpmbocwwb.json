@@ -1,0 +1,53 @@
+{
+  "id": "ms_fpmbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Family Pension (MBOCWWB)"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "pension",
+    "employment",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Family Pension” is a social security scheme, implemented by the Meghalaya Building and Other Construction Workers Welfare Board (MBOCWWB), Labour Department, Government of Meghalaya. Under the scheme, in the event of the death of a pensioner who was receiving a pension from the Board, a family pension shall be given to the surviving spouse by the Board.",
+      "benefits": "In the event of the death of the pensioner, a family pension shall be given to the surviving spouse.\nThe amount of pension will be 50% of the pension received by the pensioner or ₹100/- whichever is higher.",
+      "eligibility": "The beneficiary should be a resident of Meghalaya.\nThe deceased individual/worker should have been receiving a pension from the Meghalaya Building & Other Construction Workers Welfare Board.\nIn the event of the death of the pensioner, the surviving spouse shall be eligible for the family pension.\nThe spouse of the pensioner should not be receiving any pension from the Government/Semi-Government/Private Organization.\nThe spouse of the pensioner should not be receiving any salary from the Government/Semi-Government/Private Organization.",
+      "application_process": "Online\nOffline\nOnline Registration Process (Portal):\nStep 01: The applicants may visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: The applicant can register by creating a new account, on the home page click on the ‘Worker’ button and enter all the mandatory information.\nStep 03: After filling in all the details, click on ‘Register’.\nStep 04: After successful registration, the applicant will see the message “Registered Successfully”.\nApplication Process for Family Pension:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on the “Family Pension” scheme from the Dashboard.\nStep 04: Fill in all the required information and necessary enclosures.\nStep 05: Click ‘Submit’ to apply for benefits.\nApplication Process to Track/Update:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: From the menu, click on ‘Track Application Status’.\nStep 04: Click on ‘View Details’ to view your application.\nStep 05: Click on ‘Application History’ to view the application history.\nStep 06: Click on ‘Update’ to update your application.\nNote: Once your application is under process or processed, you cannot update it.\n(Worker’s User Manual)",
+      "documents": "Identity proof of the applicant\nMBOCWWB ID Card of the pensioner/worker\nMedical Death Certificate of the Beneficiary by Chief Medical Officer\nOfficer's Certificate showing the relationship between the applicant and the worker\nOfficer's Certificate stating that the applicant is not receiving any pension from the Government/ Semi-Government/Private Organization\nOfficer's Certificate stating that the applicant is not receiving any salary from the Government/ Semi-Government/Private Organization\nChallan/Receipt of All of the Monthly Subscriptions paid\nBank account details/Bank Passbook\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nOnline Application Portal\n\nApplication Form For Family Pension"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100
+  ],
+  "official_links": [
+    {
+      "text": "https://megbocwwb.gov.in/bocw_services/login.htm",
+      "url": "https://megbocwwb.gov.in/bocw_services/login.htm"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://megbocwwb.gov.in/bocw_services/assets/files/user-manual-workers.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megbocwwb.gov.in/enrollment"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://megbocwwb.gov.in/schemes_family_pension"
+    },
+    {
+      "text": "Application Form For Family Pension",
+      "url": "https://megbocwwb.gov.in/forms/benefit/familypension.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fpmbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

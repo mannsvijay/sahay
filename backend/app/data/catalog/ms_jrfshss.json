@@ -1,0 +1,50 @@
+{
+  "id": "ms_jrfshss",
+  "tier": "catalog",
+  "name": {
+    "en": "Junior Research Fellowship In Sciences, Humanities, And Social Sciences"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "women_child",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Junior Research Fellowship (JRF) scheme of the University Grants Commission (UGC) is open to candidates who qualify for the National Eligibility Test-Junior Research Fellowship(NET-JRF) of the UGC and the UGC-Council of Scientific and Industrial Research (UGC-CSIR) joint test. However, please note that these are qualifying tests only and do not bestow a fellowship upon the candidate.\n\nOBJECTIVES\nThe objective of the JRF scheme is to provide opportunities to NET-JRF qualified candidates to undertake advanced studies and research leading to M.Phil/Ph.D. Degrees in Humanities and Social Sciences including Languages and Sciences.",
+      "benefits": "Fellowship Amount:\nJunior Research Fellowship (JRF): ₹37,000 per month for 2 years\nSenior Research Fellowship (SRF): ₹42,000 per month for the remaining period\n\nContingency A (for Humanities & Social Sciences):\n₹10,000 per annum for JRF\n₹20,500 per annum for SRF\n\nContingency B (for Science Scholars):\n₹12,000 per annum for JRF\n₹25,000 per annum for SRF\n\nHousing Rent Allowance (HRA)\n(HRA is provided as per the categorization of cities by the Government of India.)\nHostel Accommodation:\nIf suitable single-seated hostel accommodation is provided by the institution, the fellow is eligible to receive only hostel fees (excluding mess, electricity, water charges, etc.).\nA certificate confirming this must be furnished through the Registrar/Director/Principal.\nHRA is not permissible for fellows staying in hostel accommodation.\nAlternative Accommodation:\nIf hostel accommodation is not available, the fellow may be provided with single accommodation by the host institution.\nIn such cases, rent paid by the fellow may be reimbursed on an actual basis, subject to the HRA ceiling set by the Government of India.\nSelf-Arranged Accommodation:\nIf the fellow arranges her own accommodation, she is entitled to HRA as per the Government of India's city categorization norms.\nMedical Facilities\nNo separate or fixed medical assistance is provided under the fellowship.\nHowever, the fellow may avail of the medical facilities available at the institution, university, or college.\nLeave Policy\nGeneral Leave:\nFellows are entitled to a maximum of 30 days of leave per year, in addition to public holidays.\nThey are not entitled to any additional vacations.\nMaternity/Paternity Leave:\nMaternity/Paternity leave is granted as per Government of India norms, at full fellowship rates, once during the tenure of the fellowship.\nIntermittent Break (For Women Candidates Only):\nWomen candidates may avail an intermittent break of up to one year (maximum three times during the fellowship).\nThe total break period must not exceed one year.\nThis period will not be counted toward the tenure of the fellowship, ensuring that the fellowship duration remains the same.\nAcademic Leave:\nAcademic leave without fellowship is permissible for one year during the fellowship tenure.\nThis leave can be availed for academic assignments, teaching, or foreign visits related to research work.\nThe period of leave without fellowship will be counted towards the tenure.\nExpenditure for foreign visits related to research work cannot be claimed from UGC.\n\nTenure of Fellowship:\nThese are integrated five-year fellowships for M.Phil. and Ph.D. subject academic criteria in force for selection of Ph.D. program. The duration of the fellowship is as under:\n\nM.Phil. + Ph.D.\nMaximum duration (Years): 5\nAdmissibility of JRF (Years): 2\nAdmissibility of SRF (Years): 3\n\nPh.D.\nMaximum duration (Years): 5\nAdmissibility of JRF (Years): 2\nAdmissibility of SRF (Years): 3",
+      "eligibility": "The candidates must have qualified NET-JRF or the UGC-CSIR Joint Test.\nThe candidates must register for M.Phil/Ph.D. in a recognized University/Institution/College within two years from:\nThe date of declaration of the result, or\nThe date of issue of the award letter, or\nThe date of joining the fellowship.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the  universities/institutions/colleges recognized u, and request the hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents, within the prescribed period (if any), to the authority.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nNOTE: Ensure that the application is submitted within the prescribed period, if any.",
+      "documents": "Aadhaar Number\nDuly Filled Application Form\nScore Card of NET-JRF or the UGC-CSIR Joint Test\nProof of Address\nProof of educational qualifications (mark sheets, certificates, diplomas, etc.)\nPhysical disability certificate (if applicable)\nBank Details\nAfter receiving the Award letter student has to verify the document from the Dept. office and then submit it to the Academic office which will be further uploaded on the UGC Canara bank portal:\nJoining report, HRA form, UGC award letter, Last qualifying degree certificate.\nThe student has to submit half yearly progress report after every six months to the Academic office,\nfor sending it to the UGC for release of fellowship in continuation.\nAfter completion of two years of the program, the student has to submit Three member\nAssessment committee report for upgradation from JRF to SRF to Academic office for\nuploading on the UGC portal.\nContingency and HRA form: Students have to get it signed personally by the Academic office and\nDirectly deposit it to the Accounts section. No softcopy will be accepted.",
+      "references": "Guidelines (Plan XII)\n\nGuidelines (Plan XI)\n\nWebsite"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    12000,
+    20500,
+    25000,
+    37000,
+    42000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines (Plan XII)",
+      "url": "https://www.ugc.ac.in/pdfnews/8821047_revised-JRF.pdf"
+    },
+    {
+      "text": "Guidelines (Plan XI)",
+      "url": "https://www.ugc.gov.in/oldpdf/xiplanpdf/jrfsciencehumanities.pdf"
+    },
+    {
+      "text": "Website",
+      "url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship1"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/jrfshss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

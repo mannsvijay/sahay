@@ -1,0 +1,53 @@
+{
+  "id": "ms_aillam",
+  "tier": "catalog",
+  "name": {
+    "en": "Aravanaippu Illam"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "health",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Aravanaippu Illam\" was launched by the Department of Social Welfare, Government of Puducherry. The objective of this scheme is to take care of persons who are lacking basic needs & proper care in society, and to maintain them in a safe living condition.",
+      "benefits": "Free Shelter and Food.\nFree Supply of 4 Sets of Dresses and Other Daily Living Needs.\nFree Medical Treatment (Referred to Nearby PHC).\nTraining in Korai & Coir Mat Weaving.\nLabour Charges of ₹ 20/- Per Mat for the Work of Mat Weaving as and When Carried Out.\n₹ 5/- Per Day as Daily Pocket Money.\nRecreation Like Radio, TV, Library, Besides Local Trips to Places of Interest and Temples.\nAnnual Tour to Places of Interest.\nAnnual Day, Conducted Every Year in Order to Exhibit Their Talents and for Prize Distribution.\nNOTE: Contact the authorities below in case of delay in disbursal of benefits:\nPuducherry: The Director, Directorate of Social Welfare, Saradhambal Nagar, Ellaipillaichavadhy, Puducherry.\nKaraikal: The Collector, Karaikal.\nMahe/Yanam: The Regional Administrator, Mahe/Yanam.",
+      "eligibility": "The applicant should be lacking basic needs and proper care in society.\nThe applicant should be 20 years or above in age.\nThe applicant should not be suffering from communicable disease.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nVoter ID.\nAddress Proof.\nRation Card.\nAge Proof.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5,
+    20
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/aravanaippu-illam-puducherry"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aillam",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

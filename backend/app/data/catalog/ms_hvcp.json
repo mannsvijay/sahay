@@ -1,0 +1,53 @@
+{
+  "id": "ms_hvcp",
+  "tier": "catalog",
+  "name": {
+    "en": "Home for Visually Challenged Person"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "housing",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Home for Visually challenged Person\" was launched by the Department of Social Welfare, Government of Puducherry. The objective of this scheme is to take care of the male persons who are visually impaired and who lack care and protection in society and are deprived of basic needs like food, shelter, clothes.",
+      "benefits": "Free Food and Shelter.\nFree Supply of Daily Living Needs.\nPocket Money of ₹ 5/-.\nVocational Training Such as Korai & Coir Mat Weaving, According to Their Interest.\nLabour Charges of ₹ 20 /- for Mat.\nRecreations Such as TV, Radio, Musical Instrument, Besides Local Trips to Places of Interest and Temples.\nAnnual Tour to Places of Interest.\nNOTE: Contact the authorities below in case of delay in disbursal of benefits:\nPuducherry: The Director, Directorate of Social Welfare, Saradhambal Nagar, Ellaipillaichavadhy, Puducherry.\nKaraikal: The Collector, Karaikal.\nMahe/Yanam: The Regional Administrator, Mahe/Yanam.",
+      "eligibility": "The applicant should have a total absence of sight.\nThe applicant should have a visual acuity not exceeding 6/60 or 20/200 in the better eye with correcting lenses.\nThe applicant should have a limitation of field of vision sub standing an angle of 20 degree.\nThe applicant should be above 20 years of age.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nVoter ID.\nAddress Proof.\nRation Card.\nAge Proof.\nDisability Certificate.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5,
+    20
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/home-visually-challenged-person-puducherry"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hvcp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

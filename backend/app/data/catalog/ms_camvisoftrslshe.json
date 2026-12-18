@@ -1,0 +1,54 @@
+{
+  "id": "ms_camvisoftrslshe",
+  "tier": "catalog",
+  "name": {
+    "en": "Cash Award to the Meritorious Visually Impaired Students Obtaining First Three Ranks at the State Level in the SSLC and HSC Examination"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "education",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Cash Award to the Meritorious Visually Impaired Students Obtaining First Three Ranks at the State Level in the SSLC and HSC Examination\" was launched by the Department of Social Welfare, Government of Puducherry. The objective of this scheme is to award cash prizes to meritorious differently-abled persons (visually challenged students) who are studying in government and private schools of Puducherry and secure first, second and third rank concerning total marks in the Secondary School Leaving Certificate (SSLC) and the Higher Secondary Certificate (HSC) examinations.",
+      "benefits": "A cash award of ₹20,000/-, ₹15,000/- and ₹10,000/- to the first, second, and third rank holders respectively.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.\nThe percentage of the disability of the applicant should be 100% and above.\nThe applicant should have studied in Tamil or English Medium.\nThe applicant should have passed the qualifying SSLC & HSC Examination respectively.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nResidence-cum-nativity Certificate, Issued by the Competent Authority.\nRecent Passport-size Photograph.\nBank Passbook.\nAddress Proof.\nAge Proof.\nRation Card.\nDisability Certificate.\nStudy Certificate.",
+      "references": "Citizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    15000,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/49-cash-award-meritorious-blind-students-obtaining-first-three-ranks-2007.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/camvisoftrslshe",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

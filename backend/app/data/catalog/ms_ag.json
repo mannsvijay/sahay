@@ -1,0 +1,48 @@
+{
+  "id": "ms_ag",
+  "tier": "catalog",
+  "name": {
+    "en": "Advocate Grant"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Scheme “Advocate Grant” was launched by the Backward Classes Development Department, Government of Kerala during the year 2012-13. Under the scheme, the grant will be provided to law graduates belonging to backward classes facing financial difficulties for starting practice as advocates. The scheme aims to ensure adequate representation of OBC’s in the judiciary.",
+      "benefits": "1.\tThe grant of ₹12000/- per year will be provided to law graduates who enrolled before the Bar Council.\n2.\tThe grant will be provided for 3 consecutive years.",
+      "eligibility": "1.\tThe applicant should be a permanent resident of the Kerala State.\n2.\tThe applicant should belong to the State Backward Community of Kerala State.\n3.\tThe applicant should be a Law Graduate.\n4.\tThe applicant should be enrolled as an Advocate in the Bar Council (Kerala).\n5.\tThe applicant should be started practice as an Advocate within the state shall alone be considered.\n6.\tThe annual family income of the applicant should be ₹1,00,000/-.\nNote 01: Preference will be given to Below Poverty Line (BPL) candidates.\nNote 02: Preference will be given to the applicant whose annual family income is less.\nNote 03: If there is any tie, such cases shall be determined on the basis of the percentage of marks of the Law Degree.\nNote 04: If still there is any tie, preference shall be given to the candidates who have obtained degrees in law from the Universities in Kerala.",
+      "application_process": "Offline\nStep 01: The Director, Backward Communities Development Department is permitted to invite applications from the eligible candidates after giving wide publicity through media (through press Release).\nStep 02: The duly filled application form along with all the relevant documents should be submitted at the following addresses:\nApplicants From Trivandrum to Ernakulam:\nRegional Deputy Director, Backward Classes Development Department,\nCivil Station, 2nd Floor,\nKakkanad, Ernakulam- 682030, Kerala\nApplicants From Thrissur to Kasargode:\nRegional Deputy Director, Backward Classes Development Department\nCivil Station, Kozhikode- 673020, Kerala",
+      "documents": "1.\tCopy of the Identity proof\n2.\tCopy of Aadhaar card\n3.\tPhoto of the applicant\n4.\tCopy of the ration card\n5.\tCaste Certificate\n6.\tIncome Certificate\n7.\tResidence proof\n8.\tPhysical Disability Certificate, if applicable\n9.\tEnrollment Certificate\n10.\tCertificate from the Senior Advocate\n11.\tCopy of Bank Passbook\n12.\tAny other document, if required",
+      "references": "Official Website\n\nGovernment Orders\n\nNotification\n\nApplication Form\n\nAgreement Model"
+    }
+  },
+  "amounts_mentioned_inr": [
+    12000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2021/07/pdf-3.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://bcdd.kerala.gov.in/en/schemes/development-schemes/advocate-grant/"
+    },
+    {
+      "text": "Government Orders",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2018/11/12-01.pdf"
+    },
+    {
+      "text": "Notification",
+      "url": "https://bcdd.kerala.gov.in/wp-content/uploads/2021/07/pdf-2.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ag",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

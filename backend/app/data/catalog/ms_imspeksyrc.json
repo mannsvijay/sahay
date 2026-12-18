@@ -1,0 +1,47 @@
+{
+  "id": "ms_imspeksyrc",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Mahila Shakti Prashikshan Evam Kaushal Sanvardhan Yojna -RS-CIT"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "women_child",
+    "employment",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "Indira Mahila Shakti Prashikshan Evam Kaushal Sanvardhan Yojna Started on 20-12-2020 under the Women and Child Development Department Rajasthan State Government is to make the girls and women of the state empower in the field of computers by providing free computer courses to them. As we all know, in the present times, the use of computers is increasing rapidly. In most of the departments, all the work in government and private companies is being done digitally.\nIn such a situation, this decision of the  Rajasthan government is very important for the girls and women of the state. According to this scheme, women get computer knowledge for free. By doing this, they can become self-reliant and empowered, thus their future will also be bright, this has been the main objective of the Rajasthan Government under the Indira Mahila Shakti Prashikshan Kaushal Samvardhan Yojana.\n\nOut of the allotted seats, Scheduled Caste candidates will be selected on 18% seats and Scheduled Tribe candidates will be selected on 14% seats. In case of non-availability in the concerned category, it can be filled by others.",
+      "benefits": "Free basic computer training for women and girls, general information about MS Word, MS Excel, MS PowerPoint, email, etc. is given. Training will be given through RKCL ( Rajasthan Knowledge Corporation Limited).",
+      "eligibility": "The applicant is a native citizen of Rajasthan.\nOnly women of the state will be considered eligible for the scheme.\nOnly girls and women between the ages of 16 years to 40 years will be considered eligible for the scheme.\nWidow/divorced/abandoned women suffering from violence be given priority.\nThe applicant trainees who have passed class 10th from a government school and are graduates.\nThe applicant  Anganwadi worker must be a Graduate.",
+      "application_process": "Online\nRegistration\nStep-1: Applicants have to visit the official portal.\nStep-2: Now enter your Mobile number and enter the Code.\nStep-3: Click send OTP, and Enter OTP to confirm.\nStep-4: Now you will come to a new page, and read all the instructions before processing.\nStep-5: Now \"Click here to apply online for RS-CIT Course\".\nStep-6: Enter your details like\n           - District .\n           - Tehsil.\n           - Preference 1 or 2.\n           - Your Name.\n           - Father Name .\n           - Upload required documents etc.\nStep-7: After uploading all your important information and documents, click on submit\nStep-8: After applying, an application ID will be received on your mobile or email.\n\nLogin\nStep-1: Applicants have to visit the official portal.\nStep-2: Now Click on Login\nStep-3: Now enter your application ID\n            - Application Name\n            - Father Name\n            -  Date of Birth\nStep-4: Click on login.",
+      "documents": "Aadhar card\nIdentity card\nIncome certificate\nAge certificate\nAddress proof\nClass 10th mark sheet\nCopy of the FIR in the case of a woman victim of violence / Domestic Incident Report under the Protection / Copy of the document for registering the case at Women's Safety and Advice Center / Aparajita.\nCaste certificate in case of Scheduled Castes and Tribes.\nDeath certificate of husband in case of widow/talaq deed in case of divorcee/affidavit of desertion in case of deserter.",
+      "references": "Guidelines\n\nScheme Details\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "official portal.",
+      "url": "https://www.myrkcl.com/wcdnew"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://jankalyanfile.rajasthan.gov.in//Content/UploadFolder/Scheme/W_CD/RSCIT/DOC_696_6e94af70-f6f5-4882-bcee-af379e75a7ac.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://schemes.rajasthan.gov.in/scheme/detail/696"
+    },
+    {
+      "text": "Registration",
+      "url": "https://sso.rajasthan.gov.in/register"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/imspeksyrc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ms_ggssnc_goa",
+  "tier": "catalog",
+  "name": {
+    "en": "Government of Goa State Scholarship to NDA Cadets"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"State Scholarship to NDA Cadets\" is a Scholarship Scheme by the Directorate of Higher Education, Government of Goa. The objective of the scheme is to support NDA cadets from humble financial backgrounds undergoing training at the National Defence Academy, Khadakwasla, Pune. The scheme provides financial assistance to the underprivileged cadets hailing from Goa who have opted to serve the country by joining the Defence Services. The scheme aims to attract cadets from economically disadvantaged sections of society opting to serve the country by taking up such challenging jobs/training.",
+      "benefits": "Scholarship of ₹ 1,000/- per month during the period of training (subject to a maximum of 24 months or duration of the course whichever is less).\nOne Time Outfit Allowance of ₹ 12,000/-.",
+      "eligibility": "The cadet should have been born in Goa and/or domiciled in Goa for a period of at least 15 years.\nThe income limit of the cadet’s parents/ guardians shall not exceed ₹ 15,000/- per month (₹ 1,80,000 per annum).\nIn case the cadet is SC/ST/OBC, the income limit of the cadet’s parents/ guardians shall not exceed ₹ 37,500/- per month (₹ 4,50,000 per annum).\nThe cadet should not be receiving financial assistance/scholarship/freeship from any other source.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Directorate of Higher Education, Government of Goa, DTE Building, Alto-Porvorim, Bardez, Goa 403521.\nStep 2: Take a print of the proforma of the application form, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the concerned authority.",
+      "documents": "Passport Sized Photograph\nID Proof of National Defence Academy (NDA)\nBirth Certificate / Domicile Certificate\nCaste Certificate (if applicable)\nIncome Certificate",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    12000,
+    15000,
+    37500,
+    180000,
+    450000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/12/Scheme-to-GSS-to-NDA-CAdets.doc"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ggssnc-goa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ms_fc_giapswb",
+  "tier": "catalog",
+  "name": {
+    "en": "“Family Counseling\" under Grant-in-Aid to Pondicherry State Social Welfare Board"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The sub-scheme “Family Counseling\" under the umbrella scheme \"Grant-in-Aid to Pondicherry State Social Welfare Board\" was launched by the Department of Social Welfare, Government of Puducherry. Through this scheme, the residents of Puducherry are provided with counselling, rehabilitative and referral services.",
+      "benefits": "Counselling, rehabilitative and referral services are provided in the centres for the victims of social problems.\nPsychological, Social, Educational and Economic issues of the individuals are also dealt with.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Secretary, State Social Welfare Board,17, Deivasigamani Nagar, Sanjay Gandhi Nagar, Ilango Nagar, Puducherry, 605013, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form and the documents to The Secretary, State Social Welfare Board.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nResidence-cum-Nativity Certificate, issued by the competent authority.",
+      "references": "Citizen's Charter\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fc-giapswb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

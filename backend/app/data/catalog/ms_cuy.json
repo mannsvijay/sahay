@@ -1,0 +1,37 @@
+{
+  "id": "ms_cuy",
+  "tier": "catalog",
+  "name": {
+    "en": "Coir Udyami Yojana"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "Coir Udyami Yojana is a credit-linked subsidy scheme for setting up coir units with a project cost up to ₹10,00,000/- plus one cycle of working capital, which shall not exceed 25% of the project cost. Working capital will not be considered for subsidy. Coir Udyami Yojana is a Central Sector Scheme to be administered by the Ministry of Micro, Small and Medium Enterprises. The Scheme will be implemented by the Coir Board a statutory organization under the Ministry of MSME, as the Nodal Agency at the national level.\nFinancial Institutions providing loan under CUY\nAll the Scheduled Commercial Banks listed in the 2nd schedule of the RBI Act\nAll Regional Rural Banks\nCo-operative Banks that are Member Lending Institutions (MLIs) of the Credit Guarantee Trust Fund for MSME, as well as through SC/ST/OBC Finance and Development Corporations.",
+      "benefits": "Beneficiary’s contribution (of Project Cost): 5%\nBank credit: 55%\nRate of Subsidy (of project cost): 40%\nNote:\nThe maximum admissible cost of the project is ₹10,00,000/- plus working capital. Working capital shall not exceed 25% of the project cost. Subsidy will be computed excluding the working capital component.\nThe Bank will sanction 95% of the project cost after adjusting 5% beneficiary contribution deposited and disburse the full amount of the project cost, including the beneficiary contribution, in installments for setting up the project.",
+      "eligibility": "Eligibility conditions of the Beneficiaries:\nThe applicant must be an individual above 18 years of age with Indian Citizenship.\nThe applicant will not be subject to any income ceiling for receiving assistance under the scheme.\nThe applicant must set up a project related to the production of coir fibre, yarn, or products under the coir sector.\nThe applicant may be an individual, a Company, Self self-help group (SHG), a Non-Governmental Organization (NGO), Institution registered under the Societies Registration Act, 1860, a Production Co-operative Society, a Joint Liability Group, or a Charitable Trust.\nThe applicant must not have already availed a government subsidy under any other scheme of the Government of India or the State Government for the same purpose.\nOther eligibility conditions:\nThe applicant belonging to special categories must produce a certified copy of the caste/community certificate issued by the competent authority.\nThe applicant, if applying as an institution, must submit a certified copy of the bylaws wherever applicable.\nThe applicant must ensure that the project cost includes capital expenditure such as building and machinery.\nThe applicant may include one cycle of working capital in the project proposal, but it will not be considered for subsidy. The loan for working capital will only be sanctioned and released after the unit is set up, and the working capital must not exceed 25% of the total project cost.\nThe applicant, if already owning a work shed, will have the cost of only the required machinery considered as the project cost under the scheme.\nNote :\nSpecial focus on SC/ST and beneficiaries from the North Eastern Region (NER).\nThe scheme encourages women and youth participation in rural areas.",
+      "exclusions": "The units that have already availed Govt. subsidy under any other Scheme of the Govt. of India or the State Govt. for the same purpose are not eligible to claim a subsidy under the scheme.\n Working capital will not be considered for subsidy.\nCases of inflated costing on machinery/building, and other elements of a project to avail a higher amount of subsidy will not be allowed, and such applications will be summarily rejected, or the committee will have the authority to consider such applications by reducing the cost of the project.",
+      "application_process": "Offline\nThe applicant must fill out the prescribed application form and attach all required documents.\nApply to the nearest Field Office of the Coir Board.\nUndergo a mandatory 5-day Entrepreneurship Development Programme (EDP) before or after submission, but before bank recommendation.\nThe application is scrutinized and forwarded to the Regional Level Selection Committee.\nThe committee evaluates and forwards approved cases to the bank.\nOn bank approval, the applicant deposits 5% beneficiary contribution within 30 days.\nCoir Board deposits a subsidy (40%) with the bank.\nThe bank disburses a term loan within 30 days of the subsidy deposit.\nThe project must be completed within 6 months.\nCoir Board and the bank conduct physical verification before final subsidy adjustment.",
+      "documents": "Prescribed Application Form for Scheme assistance\nCopy of the Title Deed of the property on which the unit is proposed to be set up/already located\nProof of Coir Industry experience\nProof of training availed from the Coir Board\nMachinery is proposed to be purchased along with the Invoice\nIndustrial Establishment Certificate issued by the District Industries Centre (DIC)\nPlan & Estimate for the construction of a workshed duly certified by a Chartered Engineer\nProject Profile of the proposed project\nIn case of SC/ST, a copy of the Caste Certificate\nAny other supporting documents",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "http://coirboard.gov.in/wp-content/uploads/2015/06/OperationalGuidelines_CUY.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cuy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

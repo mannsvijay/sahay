@@ -1,0 +1,50 @@
+{
+  "id": "ms_aipps_mesifai_vi",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Assistance for Intellectual Property Protection Support\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries - Various Incentives\""
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "business",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Assistance for Intellectual Property Protection Support\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries - Various Incentives\" is a scheme by the Industries and Commerce Department, Union Territory of Puducherry. The scheme came into force with effect from 1st April 2017 and is in operation in the whole of the UT of Puducherry. Through this scheme, assistance of 50% is provided subject to a maximum of ₹2,00,000/- for the expenditure for obtaining domestic patent (₹5,00,000/- for international patent). The applications are accepted offline in the prescribed form available on the Official Website of the Department.",
+      "benefits": "Assistance @ 50% subject to a maximum of ₹2,00,000/- for the expenditure for obtaining domestic patent (₹5,00,000/- for international patent).\nTime of Disbursement\nAfter the publication/notification of the patent.\nNumber of Installments\nIn single or multiple instalments, depending on the availability of funds.\nMode of Disbursement\nThe subsidy amount shall be disbursed through the financial institutions/banks only, if the unit is financed by them, towards the adjustment against the loan availed by the entrepreneurs or for the creation of additional fixed assets or for working capital purposes.\nIn the case of self-financed units, the subsidy shall be disbursed directly to the entrepreneur/unit.\n*The financial institution shall mean and include PIPDIC or any other Government Corporation, Scheduled Banks including Co-operative Banks.",
+      "eligibility": "All the Micro, Small, Medium and Large Industries are eligible.\nThe Unit should have made the investment on or after 1st April 2017.\nThe unit should provide at least 60% of employment to the people of the Union territory of Puducherry of the total employment strength of the industrial units. This 60% of the local employment will have to be maintained by the industrial unit during the period specified in the Affidavit.\nThe fees paid to patent attorney, patent service centre and patent registration will be eligible as cost/expenditure (excluding travel, hotel charges) for any patent registration.\nThe industrial unit shall not transfer or dispose of the fixed asset including plant and machinery in any manner till the completion of 5 years from the date of submitting the application/disbursement of the subsidy whichever is later.\nThe additional investments made by the new/existing industrial units after availing the first claim are also eligible for subsidy up to the ceiling limit.\n*The date of commencement as admitted by the entrepreneurs shall be reckoned after due verification by the officials of the Industries Department.\nSpecial Cases\nIf, two or more industrial undertakings are set up by the same person as proprietor, common partners, common Board of Directors/shareholders, such units are eligible for subsidy as separate entity provided the location of the unit are different and licenses /clearances/ registrations are obtained separately for the enterprises.",
+      "application_process": "Offline\nStep 1: The industrial unit should register the claim for the grant of incentive/subsidy in the prescribed form available on the Official Website of the Directorate of Industries and Commerce, Puducherry.\nStep 2: In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The unit should submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application form has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nPost-Application Process\nStep 1: The applications shall be scrutinized by the Directorate of the Industries on merit basis for the grant of incentives/subsidies/assistances to determine the quantum of amount admissible will be placed before the State Level Committee.\nStep 2: The State Level Committee will go into the merits of each case to decide whether the unit qualifies for the grant of incentive/subsidy and will recommend the quantum of incentive/subsidy admissible to the unit.\nApplication Deadline\nWithin 1 year from the date of publication/notification of the patent.",
+      "documents": "Entrepreneurs Memorandum Part-2 (UAM/ PMT) Registration/ Commencement of Production Certificate.\nChartered Accountant Certificate for Payment Made to Quality Certifying Agency/ Patent Attorney/ Technical Providing Institution & Agency.\nApproval from the Quality Council of India for the Certifying Agency.\nQuality Certificates.\nReceipt for Payment to the Quality Certifying Agency (if Applicable).\nPatent (if Applicable).\nReceipt for Payment to the Patent Attorney (if Applicable).\nRegistration Certificate of Membership with Export Promotion Council / Federation of Indian Export Organisation (FIEO).\nPrior Approval of the Director of Industries and Commerce for Participation in the Exhibition/Trade Fair.\nReceipt for Payment to the Exhibition Organiser for Rent/Space.\nBill/Invoices for Printing Charges of Literature and Display Material.\nChartered Accountant Certificate for Payment Made to the Exhibition Organiser, Literature, and Display Material.\nOriginal Copy of the Catalogue/Printing Material Prepared for Exhibition/Trade Fair.\nBrochure/Catalogue of Exhibition/Trade Fair.\nPhotographs of the Applicant's Stall in the Exhibition/Trade Fair.\nRecognition/Accreditation for Energy/Water Auditing Institution/Consultant (if Applicable).\nEnergy/Water Audit Report.\nChartered Accountant Certificate for Payment Made to the Energy/Water Audit Institution/Agency.\nReceipt for Payment to the Energy/Water Institution/Agency.\n*The industrial unit shall have to furnish the details of production, employment and other information every year and from time to time as sought by the Industries and Commerce Department.",
+      "references": "Guidelines\n\nApplication Form & Documents Required\n\nGrievance Redressal\n\nHelpline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed form",
+      "url": "https://industry.py.gov.in/common-application-subsidies"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://industry.py.gov.in/sites/default/files/indsubsidy-g.o.pdf"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://industry.py.gov.in/grievance-redressal-mechanism"
+    },
+    {
+      "text": "Helpline",
+      "url": "https://industry.py.gov.in/state-helpline"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aipps-mesifai-vi",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

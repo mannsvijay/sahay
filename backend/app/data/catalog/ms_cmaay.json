@@ -1,0 +1,63 @@
+{
+  "id": "ms_cmaay",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister Arogya Arunachal Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "health",
+    "employment",
+    "social_welfare",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched on 15th August 2018, \"Chief Minister Arogya Arunachal Yojana\" is a flagship program of the Department of Health and Family Welfare, Government of Arunachal Pradesh. The scheme aims to accord quality and cashless healthcare services to the indigenous people of the state and government employees and reduce out-of-pocket (OOP) expenses during major illness and hospitalization, thereby envisaging universal healthcare for all sections of society.\nObjectives\nTo reduce the financial hardship on people in the state due to disease and hospitalization.\nTo equitably ensure assured access to quality health care for all bonafide citizens of the state.\nTo provide quality health care benefits for state government employees and their dependents.\nTo make the public health system efficient, effective, and self-reliant by receipt of claim refunds into the individual government hospital accounts.\nTo fulfill the secondary and tertiary health care gap in the state.",
+      "benefits": "1. Coverage of up to ₹5,00,000 per family per year.\n2. Cashless treatments during hospitalization.\n3. Pre-existing diseases are inclusively covered.\n4. The scheme encompasses expenses for pre-hospitalization for up to 3 days.\n5. Post-hospitalization expenses for up to 10 days are covered.\n6. Hospitalization expenses include:\nRegistration Charges, Bed Charges (General Ward), Nursing and Boarding Charges, Surgeons, Anaesthetists, Medical Practitioners, Consultants Fees, etc..\nAnaesthesia, Blood Transfusion, Oxygen, Operating Theatre (OT) Charges, Cost of Surgical Appliances, etc., Medicines and Drugs, Cost of Prosthetic Devices, Implants, etc., Pathology and Radiology Tests: Radiology to Include but Not Be Limited to X-ray, Magnetic Resonance Imaging (MRI), Computed Tomography (CT) Scan, etc., Diagnosis and Tests, etc., Food for the Patient.\n7. Pre and Post-hospitalization expenses encompass costs incurred for consultation, diagnostic tests, and medicines before the patient's admission to the hospital. Additionally, it covers the cost of diagnostic tests and medicines up to 10 days post-discharge for the same ailment/surgery.\n8. All other expenses related to the patient's treatment within the hospital are also covered.\nNOTE: In the case the applicant has employment with the state government, the insurance program’s benefits are also available to their dependents.",
+      "eligibility": "The applicant should belong to one of the tribal communities that are recognized by the state of Arunachal Pradesh.\nThe applicant should be legally residing in the Changlang, Lohit, or Namsai Districts of Arunachal Pradesh.\nThe applicant should be a member of one of the backward communities.\nThe people who are enrolled in the Arunachal Pradesh Scheduled Tribe (APST) are directly eligible.\nIn the case the applicant has employment with the state government, the insurance program’s benefits are also available to their dependents.",
+      "exclusions": "Conditions That Do Not Require Hospitalization\nHospitalization primarily for evaluation / diagnostic purposes\nAny dental treatment or surgery which is corrective, cosmetic or of aesthetic procedure, filling of cavity, root canal including wear and tear etc. unless arising from disease, illness or injury and which requires hospitalization for treatment.\nCongenital external diseases\nFertility related procedures\nDrugs and Alcohol Induced illness\nVaccination\nSuicide\nPersistent Vegetative State",
+      "application_process": "Online\nStep 1: Visit the Official Portal of CMAAY.\nStep 2: Scroll down to the bottom of the homepage. In the \"Enrollment\" section, click 'Apply Online'.\nStep 3: In the enrollment form, fill in all the mandatory fields, upload all the mandatory documents, and click \"Submit\".\nStep 4: Upon successful enrollment, the beneficiary can download the e-Card.\nCheck Application Status\nStep 1: Visit official website and scroll down to bottom.\nStep 2: Enter your URN / Aadhaar Number. Click \"Search\".",
+      "documents": "Aadhaar Card.\nBirth Certificate in case of children under 5 years.\nRation Card.\nFor APST (Arunachal Pradesh Scheduled Tribe) - An APST Certificate is mandatory.\nFor Non-APST - A Resident Certificate is mandatory.\nFor Government Employees - A Government ID Card is mandatory.\nPermanent Land Holding Documents.\nApproved Enrollment Form.",
+      "references": "Guidelines\n\nFAQs\n\nEligibility Criteria\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "CMAAY",
+      "url": "https://cmaay.arunachal.gov.in/CMAAY_home.aspx"
+    },
+    {
+      "text": "enrollment form",
+      "url": "https://cmaay.com/NewEnrollment.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://cmaay.arunachal.gov.in/CMAAYscheme.aspx"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://cmaay.arunachal.gov.in/CMAAYFAQ.aspx"
+    },
+    {
+      "text": "Eligibility Criteria",
+      "url": "https://cmaay.arunachal.gov.in/CMAAYeligibility.aspx"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://cmaay.arunachal.gov.in/MSP.aspx"
+    },
+    {
+      "text": "Benefits",
+      "url": "https://cmaay.arunachal.gov.in/Hospitalization.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmaay",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

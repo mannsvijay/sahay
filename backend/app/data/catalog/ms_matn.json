@@ -1,0 +1,40 @@
+{
+  "id": "ms_matn",
+  "tier": "catalog",
+  "name": {
+    "en": "Marriage Assistance"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Government of Tamil Nadu introduced \"Marriage Assistance\"  with a sum of Rs.10,000/- for both male and female is given as Marriage Assistance to employees or their Son/Daughter who legally attain the age of marriage.",
+      "benefits": "A sum of Rs.10,000/- for both male and female is given as Marriage Assistance to employees or their Son/Daughter who legally attain the age of marriage.",
+      "eligibility": "Should have contributed to Labour Welfare Fund.\nEmployee’s monthly salary not exceeding Rs.25,000/- (Basic pay + DA).",
+      "application_process": "Offline\nApplicants who require the application form in person or self-addressed Rs.- Postage\nIt can be obtained through the enclosed envelope.\n\nAddress to apply.- Secretary, Tamil Nadu Professional Welfare Board, PO Box No. 718, T.M.S. Campus, Thenampet, Chennai-600 006.",
+      "documents": "Marriage Invitation Original.\nSchool Transfer Certificate(TC) for both Bride and Groom attested by Government gazette officers\nThe Receipt of the Marriage Hall / Temple / Register Marriage Certificate Xerox with Government gazette officers attestation.\nAadhar card and Ration card Xerox with Government gazette officers attestation.\nSalary slip of the Employee.\nLabour Welfare Fund contribution Receipt Xerox.\nName list of the paid Labour Welfare Fund.\nBank passbook front page – 2 copies.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    25000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://www.lwb.tn.gov.in/forms/Marriage_assistance.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.arunachalpwd.org/pdf/AP%20BUILDING%20AND%20OTHER%20CONSTRUCTION%20WORKERS%20welfare%20board.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/matn",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

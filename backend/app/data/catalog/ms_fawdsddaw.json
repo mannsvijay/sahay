@@ -1,0 +1,54 @@
+{
+  "id": "ms_fawdsddaw",
+  "tier": "catalog",
+  "name": {
+    "en": "Widow Daughter Marriage Scheme"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Department of WCD, Delhi Government is implementing various Financial Assistance Schemes for the benefit of different sections of the society through Financial Assistance Cell. Department of Women and Child Development is running Widow’s Daughter Marriage(WDM) Scheme for the benefit of widows/women in distress.\nAIMS AND OBJECTIVE\nTo provide financial assistance to the poor widows for performing the marriage of their daughters(up to two daughters).\nTo provide financial assistance to the guardians including Homes/Institutions or foster parents of an orphan girl for her marriage.\nThis is a one-time grant.",
+      "benefits": "The Quantum of assistance for this scheme is ₹30,000/- only.",
+      "eligibility": "The financial assistance can be granted for performing marriage up to two daughters only.\nResidence of a minimum of 5 years in Delhi before the date of application.\nThe income of the applicant should be less than Rs 1,00,000/-Per year from all sources (including rent, interest/dividends on savings & investments, earnings from the farm, property sale proceeds, etc.) of the applicant.\nApplicant should have an Aadhar number.\nThe Applicant should have a single-operated Aadhaar-linked account with any bank in the National Capital Territory (NCT) of Delhi only.\nThe applicant should not be in receipt of any assistance from the discretionary fund of the Lt. Governor or the Chief Minister of Delhi for the same purpose.\nThe girl for whose marriage the Financial Assistance is sought, should be major on the date of marriage i.e., above 18 years of age.\nThe application must be submitted within a period of sixty days, before or after the date of marriage being solemnized.\nThe applicant should not be receiving any pension from Central Govt./State Govt./MCD and/or NDMC or any other source for this purpose.",
+      "application_process": "Online\nLog on to the Official Website https://edistrict.delhigovt.nic.in/Account/Login.\nA citizen may first register on this website.\nAfter registration, Click on Registered User Login.\nEnter given login ID and Password.\nEnter Captcha and Click on Login.\nGo to Main Page (Main Page) will open click on apply online.\nDrop Box apply for services will open – click.\nList of Departments providing online services shall open.\nSelect on Department of Women & Child Development.\nTwo Financial Assistance Schemes will be shown. Choose and Click on Apply.\nCheck the basic/personal details form and click on Continue.\nForm will open fill up all required fields & uploads all required documents as per requirement of scheme selected.\nThen click next and upload photograph.\nThen click on finish. One OTP will be received on registered mobile number. Enter OTP and Submit.\nAcknowledgement of successful submission shall be generated.",
+      "documents": "Widow as an applicant want to apply for marriage of her girl under the scheme, then Aadhaar card of widow as applicant is mandatory and Aadhaar card of girl whose marriage is being performed is optional.\n Orphan Girl as applicant want to apply for her marriage under the scheme then Aadhaar card of orphan girl as applicant is mandatory.\nProof of Identify (anyone of the following):-\nVoter ID card.\nPan card.\nDriving License.\nAadhar Card.\nPassport.\nInsurance Policy Documents.\nElectricity Bill/ Water Bill/ Telephone Bill/ Gas Connection receipt.\nBank passbook.\nCaste Certificate issued in Delhi.\nService identify card of public/private sector company/established concerned.\nProperty Document.\nAny other document which clearly shows at least 5 years of residence in Delhi.",
+      "faq": "What is Financial Assistance for the Marriage of Daughters of Poor Widows and Orphan Girls (WDM)?\n\nWhat are the documents required to avail WDM benefits?\n\nIs Aadhaar number necessary for applying for WDM?\n\nWhat are documents required for proof of Age for Girl whose Marriage is being Performed?\n\nCan an applicant apply for financial assistance under WDM who is not resident of Delhi?\n\nIs there any annual income limit for getting financial assistance WDM Scheme?\n\nWhat is the quantum of financial assistance under WDM Scheme?\n\nIs any recommendation or attestation required?\n\nWhat is procedure to change address? If applicant shifted within Delhi.\n\nIs there any provision of punishment? If anyone try to get Financial Assistance through forged documents\n\nWhat is the Prescribed Timeline of acceptance/ rejection and sanctioning for payment of application form?\n\nIs there any verification required before getting WDM scheme benefits?\n\nWhat is the procedure to change the bank account details?",
+      "references": "Guidelines\n\nSelf Declaration\n\nFAQ"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://edistrict.delhigovt.nic.in/"
+    },
+    {
+      "text": "https://edistrict.delhigovt.nic.in/Account/Login",
+      "url": "https://edistrict.delhigovt.nic.in/Account/Login"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://wcd.delhi.gov.in/wcd/delhi-pension-scheme-women-distress-widows-divorced-separated-destitute-abandoned-women#:~:text=2)%20WIDOW%2DDAUGHTER%20MARRIAGE%20SCHEME&text=Quantum%20of%20Assistance%20is%20Rs.%2030%2C000%2F%2D%20only.&text=(i)%20She%20has%20been%20residing,One%20Lakh)."
+    },
+    {
+      "text": "Self Declaration",
+      "url": "https://wcd.delhi.gov.in/sites/default/files/WCD/circulars-orders/selfdecleration-wdmscheme.pdf"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://edistrict.delhigovt.nic.in/eDownload/FaqForm/Faq_2605.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fawdsddaw",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

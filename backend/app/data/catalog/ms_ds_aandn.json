@@ -1,0 +1,49 @@
+{
+  "id": "ms_ds_aandn",
+  "tier": "catalog",
+  "name": {
+    "en": "Dulari Scheme"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "women_child",
+    "education",
+    "finance_insurance",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Dulari Scheme” was launched by the Health Department, Union Territory of Andaman and Nicobar Islands on 26th January, 2013 to give incentives to newborn baby girls and girl children on passing VIII, X & XII standards. As per the present scheme, the girl child born on or after 26.01.2013 will be eligible to get the benefit under the scheme for birth incentives and the girl children who are below 13 years of age not registered under the Planned family scheme (old scheme) will also get the benefit of this scheme.",
+      "benefits": "As per the scheme, the following benefits are given to the girl child whose parents are domicile of Andaman & Nicobar Islands:\n\nSl. No.\tDescriptions\tAmount of Assistance\n1\tBenefits at Birth- Institution deliver\t₹8,000/-\n2\tBenefits at Birth- Home delivery\t₹5,000/-\n3\tBenefits on passing VIII Standard\t₹5,000/-\n4\tBenefits on passing X Standard\t₹10,000/-\n5\tBenefits on passing XII Standard\t₹10,000/-\n6\tBenefits on getting married at the age of 21 years\t₹5,000/-\n7\tBenefits on getting married after age of 25 years\t₹10,000/-\n\nNote- The incentive amount will be fixed in a bank account and must not be withdrawn before the girl attains 18 years of age, unless permitted by the A&N Administration.",
+      "eligibility": "The applicant must be a domicile of the Union Territory of Andaman & Nicobar Islands.\nThe applicant must be a woman or a girl child to avail benefits under the scheme.\nThe applicant must be born on or after 01.10.2013 to receive full benefits.\nGirl children between 0–13 years, born before 01.10.2013 and not covered under the Planned Family Scheme, should be eligible only for educational incentives after passing Class VIII.",
+      "exclusions": "Benefits will cease if:\nThe applicant or her parents provide false or concealed information.\nThe girl gets married before attaining 21 years of age.\nThe girl drops out of school (as further education-based incentives will not be granted).\nIn case of the girl’s death before reaching the eligible disbursal age, the Directorate of Health Services may permit premature closure of the deposit, and the applicable amount may be released to the parents.",
+      "application_process": "Online\nRegistration on Portal:\nStep 01: Visit official Portal\n.\nStep 02: On the home page, click on ‘Register’ and fill in all the mandatory details.\nStep 03: Click on the ‘Submit’ button and validate your Email ID & Mobile Number using OTP received.\nStep 04: After successful validation, the applicant will be registered.\n\nRegistration for Dulari:\nStep 01: Applicant can login on official portal through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for ‘Dulari’ and click on ‘Dulari Registration’.\nStep 06: Fill in all the mandatory details, preview the form, and click on ‘Submit’.\nStep 07: After successful registration, the applicant will receive a registration ID.",
+      "documents": "Identity proof of parent (s) i.e. Aadhaar Card\nPassport-size photograph of parent (s)\nBirth Certificate of child\nLocal certificate/domicile certificate/permanent resident certificate\nRation Card of Family\nAddress proof of the parent(s)\nMark sheet of Class XIII/X/XII, if applicable\nBonafide certificate from the school or school leaving certificate, if applicable\nMarriage registration certificate, if applicable\nBank account details/Copy of passbook\nAny other document as required",
+      "references": "Official Website\n\nApplication Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    8000,
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "official Portal .",
+      "url": "https://serviceonline.gov.in/login.do"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://anieseva.andaman.gov.in/services_list_depart.php?cateid=MQ%3D%3D&id=MTE%3D&utm_source=chatgpt.com"
+    },
+    {
+      "text": "Application Portal",
+      "url": "https://serviceonline.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ds-aandn",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

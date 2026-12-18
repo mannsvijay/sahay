@@ -1,0 +1,33 @@
+{
+  "id": "ms_cmst_sfapinf",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Ministergi Artistesinggi Tengbang (CMAT) – Scheme Of Festival Assistance For Participating In International & National Festival"
+  },
+  "level": "state",
+  "state": "Manipur",
+  "categories": [
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Chief Ministergi Artistesinggi Tengbang (CMAT) – Scheme of Festival Assistance for Participating in International & National Festival\" is a scheme by the Dept. of Art and Culture, Govt. of Manipur. Through this scheme, the artists will be extended a sum of financial assistance to meet their travel costs and journey costs when they are invited to participate in International Festivals abroad with conditions that they have to bear international travel costs, visa fees, performance remuneration, etc.",
+      "benefits": "The expenditure will be reimbursed to the applicant through DBT after receipt of all bill / vouchers / tickets / Boarding Pass etc in original.\n\nFor International Festival:\n1. Individual artiste (3 Nos.) once a year will be supported.\n2. Group Artistes (3 Nos. of the registered cultural group) once a year will be supported.\n\nFor National Festival:\n1. Individual artiste (3 Nos.) once a year will be supported.\n2. Group Artistes (3 Nos. of the registered cultural group) once a year will be supported.",
+      "eligibility": "For International Festival Assistance:\nThe applicant should be a resident/domicile of the State of Manipur.\nThe applicant should be an Artist.\nThe individual artists or groups should have already given a performance/show in at least 2/3 of the National Festival recognized by the National Academies / Zonal Cultural Centres / Ministry of Culture, Government of India / Culture Department of State Government.\nThe individual artists or groups should have participated in 3/4 of the State Level Programme.\nThe applicant individual or group should not have been sponsored wholly by any individual or institution for the same purpose.\n\nFor National Festival Assistance:\nThe applicant should be a resident/domicile of the State of Manipur.\nThe applicant should be an Artist.\nThe individual artists or groups should have already given a performance/show in at least 3/4 of recognized National Festivals.\nThe individual artists or groups should have participated in 3/4 State Level Programmes.\nThe applicant individual or group should not have been sponsored wholly by any individual or institution for the same purpose.\n\nMethod of Selection:\nThe selection of artists/groups will be done by a Screening / Selection Committee constituted by the Government. This Committee will also decide whether a festival/event is to be considered an International or National Festival.",
+      "application_process": "Offline\nStep 1: The applicant should take print of the format of the application form provided in the scheme guidelines.\nStep 2: The applicant should fill in all the mandatory fields and attach all the (self-attested) required documents.\nStep 3: The duly filled-in application form should be submitted to the Directorate of Art & Culture, Government of Manipur office at Palace Compound, Imphal along with a cover letter addressed to the Director (Art & Culture) latest by a month before the travel schedule.",
+      "documents": "Residential/Domicile Certificate.\nInvitation Letter in Original.\nTicket Copies (both Bus / Train / Air) with the list of Artistes.\nBank Account Detail (for Individual / Registered group).\nBio-Data of the individual artiste or activities report of the group with relevant supporting documents.\nReceipt of all bills / vouchers / tickets / Boarding Pass etc in original.",
+      "references": "Guidelines\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://artnculturemanipur.gov.in/media/filer_public/e6/d1/e6d13c2f-4f81-4036-b634-0f1a89e470d5/application_form_for_international__national_festival_participation.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmst-sfapinf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

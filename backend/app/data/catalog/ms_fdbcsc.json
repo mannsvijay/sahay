@@ -1,0 +1,61 @@
+{
+  "id": "ms_fdbcsc",
+  "tier": "catalog",
+  "name": {
+    "en": "Free Distribution of Blankets and Chappals to Senior Citizen"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Free Distribution of Blankets and Chappals to Senior Citizen\" was launched by the Department of Social Welfare, Government of Puducherry. The objective of this scheme is to enable the poor senior citizens, aged 60 years and above and residing in Puducherry, to receive blankets and chappals. The applicant should be a recipient of Old Age Pension.",
+      "benefits": "One Blanket and One Pair of Chappals Every Year.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry.\nThe age of the applicant should be 60 years or above.\nThe applicant should be a recipient of Old Age Pension.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nResidence-cum-nativity Certificate, Issued by the Competent Authority.\nRecent Passport-size Photograph.\nBank Passbook.\nAddress Proof.\nAge Proof.\nRation Card.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://socwelfare.py.gov.in/senior-citizen-download-forms"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/free-distribution-blankets-and-chappals-senior-citizensabove-60-years"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fdbcsc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

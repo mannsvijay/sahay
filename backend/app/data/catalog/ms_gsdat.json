@@ -1,0 +1,47 @@
+{
+  "id": "ms_gsdat",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Stipend to Differently Abled Trainees"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Grant of Stipend to Differently Abled Trainees\" by the Department of Social Welfare, Government of Puducherry was introduced to provide financial assistance to differently abled individuals undergoing technical or professional training. The objective is to enable them to successfully complete their training, empowering them to earn a livelihood and contribute as valuable members of society.",
+      "benefits": "A monthly stipend of ₹1,000/-.",
+      "eligibility": "The applicant should have undertaken a full-time vocational training course in any recognized vocational training centre, workshop, ITI, or any other institution sanctioned by the Central/State Government, local body, or voluntary organization.\nThe applicant's age should be 5 years and above.\nThe applicant should be differently abled.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Medical Certificate.\nApplicant's photo.\nAadhaar Card.\nFinancial Assistance ID Card.\nAttendance of trainees along with a completed certificate.",
+      "references": "Citizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gsdat",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ms_famapbandocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance For Marriage (APB&OCWWB)"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance for Marriage” was started by the Department of Labour and Employment, Govt. of Arunachal Pradesh for registered workers of Arunachal Pradesh Building & Other Construction Workers Welfare Board (APB&OCWWB). The state government has proposed and implemented this scheme through the APB&OCWWB for providing financial assistance for marriage of two children of the registered workers.",
+      "benefits": "1. Under this scheme, the cash assistance of ₹10,000/- will be given to the registered workers.",
+      "eligibility": "1.\tThe applicant should be a permanent resident of Arunachal Pradesh.\n2.\tThe applicant must be employed in the Building and Other Construction works.\n3.\tThe applicant should be registered with Labour Welfare Board (APB&OCWWB).\n4.\tThe applicant’s membership must be active at the time of application for availing marriage assistance of his/her children.\n5.\tThe age of applicant’s children should be above 18 and 21 years of age for female and male respectively.",
+      "application_process": "Offline\nRegistration Process:\nStep 01: The applicant needs to be register as the Labour/Worker under the Arunachal Pradesh Building & Other Construction Workers Welfare Board (APB&OCWWB).\nStep 02: The applicant can obtain the application form from Registered Office, APB&OCWWB of respective District and can also be downloaded from the official website of Department of Labour and Employment. https://cdn.s3waas.gov.in/s39b70e8fe62e40c570a322f1b0b659098/uploads/2018/08/2018083084.pdf\nStep 03: The applicant must ensure that the filled information should be correct before submitting the application form to concerned office.\nStep 04: After successful verification, the applicant will be registered as a worker/labour under Board and an Identity Card to be issued to him/her.\nApplication Process:\nStep 01: For taking benefits of this scheme, the applicant needs to contact Registering Officers, APB&OCWWB of respective District.\nStep 02: Application in prescribed format may be received from concerned office.\nStep 03: The applicant need to fill the application form completely and attach all the relevant documents. Thereafter, the applicant may submit the application form in the concerned office.\nStep 04: After successful verification, the applicant can avail the benefit of the scheme.",
+      "documents": "Identity proof i.e. Aadhaar Card, Voter ID card etc.\nXerox copy of the registration card of the worker\nApplication form\nBank Account number/ front page of the passbook\nPassport size photographs\nBirth certificate as age proof of children\nAddress proof",
+      "references": "Official Website\n\nGuideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "https://cdn.s3waas.gov.in/s39b70e8fe62e40c570a322f1b0b659098/uploads/2018/08/201",
+      "url": "https://cdn.s3waas.gov.in/s39b70e8fe62e40c570a322f1b0b659098/uploads/2018/08/2018083084.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://tawang.nic.in/labour-welfare-board/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://ahvdd.arunachal.gov.in/pdf/eBook/Government%20Scheme%20Handbook.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/famapbandocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

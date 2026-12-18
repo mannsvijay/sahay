@@ -1,0 +1,54 @@
+{
+  "id": "ms_brfsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Bihar Rajya Fasal Sahayata Yojna"
+  },
+  "level": "state",
+  "state": "Bihar",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "Bihar State Crop Assistance Scheme has been started by the State Government of Bihar to protect the crops of farmers cultivating in Bihar from natural calamities such as floods, drought, etc. Is. Under this Bihar State Crop Assistance Scheme, if there is any damage to the farming of farmers due to any natural calamity, then they will be provided financial assistance by the Government of Bihar under the Bihar State Crop Assistance Scheme.\nCovered crop:\nAghani paddy crop: is notified in all gram panchayats of a total of 527 (except Navgachia, Bihpur, Gopalpur, Narayanpur, Ismailpur, Rangrachowk and Kharik circles of Bhagalpur) in 38 districts of the state.\nBhadai - Maize crop:  is notified in all gram panchayats of a total of 534 of 38 districts of the state.\nThe soybean crop is notified as a district-level crop for Begusarai, Samastipur, and Khagaria districts.\nClauses (1) and (2) are also notified in the Nagar Panchayat and Nagar Parishad located in the concerned district.",
+      "benefits": "In case of a reduction in the actual yield rate by 20% as compared to the threshold yield rate, total assistance of Rs. 15,000 is estimated at the rate of Rs. 7,500 per hectare up to a maximum of two (02) hectares.\nIn the event of more than a 20% reduction in the actual yield rate as compared to the threshold yield rate, total assistance of Rs. 20,000 is estimated at the rate of Rs. 10,000 per hectare up to a maximum of two (02) hectares.",
+      "eligibility": "All such farmers cultivate their own land.\nAll such farmers cultivate the land of others.\nSuch farmers do farming on their own land as well as on the land of others.",
+      "application_process": "Online\nFarmers need to apply on the official portal.\nFirst Farmers need to log in with their registration details.\nIf Farmes does have a registration number then they have to complete the registration process on https://dbtagriculture.bihar.gov.in/\nAfter the registration, farmers can get/search for their Registration Number on https://pacsonline.bih.nic.in/fsy/Register.aspx\nAfter login on Official Portal,  a new form will open.\nHere applicants have to enter the required information.\nAnd submit the application.",
+      "documents": "Land Possession Certificate / Revenue Receipt of land should be after 31-03-2022.\nSelf-declaration certificate should be attested by ward member/farmer advisor.\nAadhaar card.\nBank passbook.\nFarmland papers.\nThe applicant applying should have a mobile number.\nPassport-size photo.",
+      "references": "Guidelines\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    7500,
+    10000,
+    15000,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "official portal.",
+      "url": "https://pacsonline.bih.nic.in/fsy/Login.aspx"
+    },
+    {
+      "text": "https://dbtagriculture.bihar.gov.in/",
+      "url": "https://dbtagriculture.bihar.gov.in/"
+    },
+    {
+      "text": "https://pacsonline.bih.nic.in/fsy/Register.aspx",
+      "url": "https://pacsonline.bih.nic.in/fsy/Register.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://govtschemes.in/sites/default/files/2023-02/Bihar%20Rajya%20Fasal%20Sahayta%20Yojana%20Guidelines.pdf"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://pacsonline.bih.nic.in/fsy/Public/BothSelfDeclaration_rabi.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/brfsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ms_affdf",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance For Procuring Mobility Equipment To Disabled Ex-Servicemen (All Ranks)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Financial Assistance For Procuring Mobility Equipment To Disabled Ex-Servicemen(All Ranks)\" by the Department of Ex-Servicemen Welfare of the Ministry of Defence, provide financial assistance for the procurement of modified scooter for those Ex-Servicemen (ESM), who are disabled after their retirement from service with disability of 50% or more. After their retirement, most of the ESMs continue to be engaged in physically challenging activities/work. Some of them unfortunately become handicapped due to accidents etc after their retirement and need mobility equipment such as modified scooters, crutches and wheelchairs to carry on with their life. To procure mobility requirements, the Kendriya Sainik Board (KSB) provides financial assistance to disabled ESMs from the Armed Forces Flag Day Fund (AFFDF).",
+      "benefits": "A financial assistance of a maximum of ₹ 1,00,000.\nThe beneficiary can re-apply for new mobility equipment after the lapse of 10 years from the date of purchase of the previous equipment.",
+      "eligibility": "The applicant should be an Ex-Serviceman.\nThe applicant should be disabled after retirement from the service.\nThe percentage of the disability should be 50% or more.\nThe applicant should not be covered under a similar scheme of the Army/Navy/Air Force.\nThe application of the applicant should be recommended by the respective Zila Sainik Board (ZSB).\nThe applicant should be capable of personally utilizing the mobility equipment provided.",
+      "application_process": "Offline\nStep 1: In the Registration Form, fill in all the mandatory fields and upload the required documents.\nStep 2: Fill in the verification code, and click \"Submit\" to complete your registration.\nStep 3: Take a print of the submitted registration form, attach the self-attested copies of the required documents, and submit the same at the respective ZSB.\n\nPost-Application Processes\nStep 1: The Zila Sainik Welfare Office (ZSWO) will scrutinize the application, and if found correct in all respects, will forward it directly to Kendriya Sainik Board (KSB) Secretariat for payment.\nStep 2: On receipt at the KSB Secretariat, the Welfare Section-in-Charge will assign the application to a particular clerk who will enter desired data from the applications into the computer. Another clerk will be designated to check the correctness of the entries.\nStep 3: The Section-in-Charge will verify the same and put up the case in the relevant file for processing to JD(Welfare) who will obtain the approval of the Secretary, KSB.\nStep 4: After approval at KSB, the application will be processed for payment.\n\nTrack Application Status\nStep 1: Visit the Official Website of the Kendriya Sainik Board (KSB) and click the “Status of Application”.\nStep 2: Enter your DAK ID and the verification code. Click on the “Search” button to check the status of your application.",
+      "documents": "Copies of the following documents duly attested by concerned ZSWO\nComplete Discharge Book/Document/Certificate.\nESM Identity Card.\nDocumentary evidence showing the nature of activity in which disabled.\nDisability Certificate issued by Armed Forces Medical Authority, indicating nature of disability and recommended procurement of mobility equipment.\nFinancial estimate for a modified scooter from an authorized dealer indicating type, make and specifications of the mobility equipment.\nDetails of Bank A/c No (in PNB/SBI only) and IFS Code.",
+      "references": "Guidelines\n\nSample Application Form\n\nApplication Authorization Flow\n\nCheck Application Status"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Registration Form",
+      "url": "https://164.100.158.73/registration.htm"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://ksb.gov.in/"
+    },
+    {
+      "text": "Status of Application",
+      "url": "https://ksb.gov.in/status-of-application.htm"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://ksb.gov.in/procuring-mobility-equipment.htm"
+    },
+    {
+      "text": "Sample Application Form",
+      "url": "https://ksb.gov.in/writereaddata/DownLoad/M-1.pdf"
+    },
+    {
+      "text": "Application Authorization Flow",
+      "url": "https://ksb.gov.in/writereaddata/DownLoad/Welfare_Application_Authorization_Flow.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/affdf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

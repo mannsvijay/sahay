@@ -1,0 +1,42 @@
+{
+  "id": "ms_gwpss",
+  "tier": "catalog",
+  "name": {
+    "en": "Goa Welfare / Pension Scheme For Seafarers"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "pension",
+    "health",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Goa Welfare / Pension Scheme for Seafarers\" by the Home Department, Government of Goa, provides financial assistance in the form of a Gross Pension of ₹ 2,500/- per month to the beneficiaries. The applicant should be a retired seaman. The age of the retired seaman should be 60 years or above.",
+      "benefits": "Financial Assistance in the form of a Gross Pension of ₹ 2,500/- per month.\nNOTE: If the applicant is in receipt of a monthly pension under the Dayanand Social Security Scheme / Griha Aadhaar Scheme / Kala Samman Scheme, the amount whereof is less than the Gross Pension available under these schemes, then he/she will be entitled to receive only the difference, between the amounts of Gross Pension available under the above schemes.",
+      "eligibility": "The applicant should be a Citizen of India.\nThe applicant should be a retired seaman, i.e. seaman who was employed on board the ship and retired.\nThe seaman invalidated from sea service on medical grounds before retirement are also eligible.\nThe age of the retired seaman should be 60 years or above.\nThe widow of a deceased Seaman can also be eligible on compassionate grounds, provided that she has been a resident of Goa for 15 years and that her annual income from all sources does not exceed ₹ 1,20,000/-.\nThe beneficiary should be a bonafide resident of Goa by birth and if not, the said birth should have been registered in Goa or at least either of the parents of the beneficiary should have been born in Goa.\nThe retired seaman should have rendered a total of 120 months of actual service on board the ship. A break in service up to the period of 6 months shall be condoned while computing the total period of service.\nNOTE: The limit of 120 months of actual service shall not apply to beneficiaries invalidated from sea service on medical grounds before retirement and the widow of a deceased beneficiary on compassionate grounds.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the NRI Commission.\nStep 2: Take a print of the proforma of the application form, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the concerned authority.",
+      "documents": "Continuous Discharge Certificate (CDC) / Seafarers Identity Document showing the record of service issued by the competent authority.\nBirth Certificate issued by the competent authority or School Leaving Certificate in proof of age of the Seaman / deceased Seaman.\nMedical Certificate issued by the competent authority in proof of invalidation from sea service on medical grounds.\nDeath Certificate issued by the competent authority in proof of death of seamen (applicable for widows only).\nMarriage Certificate issued by the competent authority in proof of being spouse of the deceased seamen (applicable for widows only).\f\nIncome Certificate issued by the competent authority.\nResidence Certificate issued by the competent authority.\nLife Certificate issued by any Gazetted Officer (The Life Certificate should be submitted along with the application to the\nOffice of the Commissioner for NRI Affairs, and after that every year before 31st March to the bank through which the beneficiary shall draw the pension).\nAffidavit on ₹ 50/- Non-Judicial Stamp Paper duly sworn before the competent authority.\nVoter Identity Card issued by the competent authority.\nAadhaar Card issued by the competent authority.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    120000
+  ],
+  "official_links": [
+    {
+      "text": "NRI Commission",
+      "url": "https://www.goa.gov.in/department/nri-commission/"
+    },
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/04/seafarers-scheme_compressed-1.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gwpss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

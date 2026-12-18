@@ -1,0 +1,48 @@
+{
+  "id": "ms_csssscspscc",
+  "tier": "catalog",
+  "name": {
+    "en": "Cattle Shed Subsidy Scheme under Scheduled Castes Sub Plan (SC Category)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "social_welfare",
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Cattle Shed Subsidy Scheme under Scheduled Castes Sub Plan (SCSP)” is implemented by the Directorate of Animal Husbandry, Agriculture, Farmers Welfare and Co-operation Department, Government of Gujarat. Under this scheme, the financial assistance is given to Scheduled Caste beneficiaries for construction of Cattle Shed for 2 animals.",
+      "benefits": "Under the scheme, financial assistance of either ₹30,000/- or 50% of the cost of the cattle shed, whichever is less, is provided to Scheduled Caste beneficiaries for the construction of a cattle shed for two animals.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat.\nThe beneficiary should belong to the Scheduled Caste category.\nThe beneficiary should possess the necessary land to his or her name or he/she should borrowed land on rent either up to ten year (10) or for more than ten year as well as necessary animals.\nOnly those beneficiaries of scheduled castes keeping at least 2 (two) animals can only get the benefit of this scheme.",
+      "application_process": "Online\nStep 01: The applicant may visit and apply online at I-Khedut Portal: https://ikhedut.gujarat.gov.in/\nStep 02: On the home page, click on ‘Schemes’ and then click on ‘Animal Husbandry Schemes’.\nStep 03: Now select the scheme, click on the ‘Apply’ button and an application page will open.\nStep 04: Click on \"Apply New\" button and submit a new application.\nStep 05: Click on the \"Update Application\" button to add corrections to the application.\nStep 06: Once the application is done, confirm it.\nStep 07: Take a print out of the confirmed application.\nStep 08: Applicant can also check their Application Status/View/Print/Upload Application details from the below link: https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx",
+      "documents": "1.\tIdentity proof of the applicant i.e. Aadhaar Card\n2.\tProof of possessing necessary land\n3.\tRation card\n4.\tScheduled Caste Certificate\n5.\tBank account details of beneficiary\n6.\tAny other documents as required",
+      "references": "Official Website\n\nScheme Details (Page No. 5)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000
+  ],
+  "official_links": [
+    {
+      "text": "https://ikhedut.gujarat.gov.in/",
+      "url": "https://ikhedut.gujarat.gov.in/"
+    },
+    {
+      "text": "https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx",
+      "url": "https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://doah.gujarat.gov.in/cattle-shed-under-scheduled-caste-guj.htm"
+    },
+    {
+      "text": "Scheme Details (Page No. 5)",
+      "url": "https://doah.gujarat.gov.in/Images/animalhusbandary/pdf/English-for-Fodder-Development.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/csssscspscc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

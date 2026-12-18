@@ -1,0 +1,50 @@
+{
+  "id": "ms_cvy_emps",
+  "tier": "catalog",
+  "name": {
+    "en": "Coir Vikas Yojana- Export Market Promotion Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "Coir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improving the export performance of the Indian Coir Sector through various export market promotion activities such as sponsoring delegations, participation in seminars and conferences, organizing participation in international fairs, undertaking generic publicity abroad, extending financial assistance to Micro, Small and Medium Enterprises and Exporters, presenting Coir Industry Awards on an annual basis to recognize the outstanding performance in the areas of export, domestic trade, R&D, functioning of units & societies etc. The programmes are implemented in accordance with the approved Export Market Promotion Guidelines.",
+      "benefits": "Delegation, Consultancy & Information Sourcing\nParticipation in International seminars and conferences and organizing capacity-building programmes in export-related areas\nParticipation in international fairs/product promotion programmes, catalogue shows and organizing exclusive international fairs and buyer-seller meets for coir\nPublicity abroad\nExternal Market Development Assistance\nCoir Industry Awards\nFinancial assistance includes assistance for participation in International Exhibitions/Trade Fairs/Buyer seller Meets held in foreign countries:\n100% of the space rent subject to a maximum of ₹1.00 lakh or actual rent paid in the case of foreign countries, whichever is lower per exporter/enterprise.\n100% of the economy class airfare subject to a maximum of ₹1.50 lakh/ and ₹1 Lakh in India or actual fare paid, whichever is lower to one representative of the exporter.\nFreight charges- Actual subject to a maximum of ₹25,000/- in foreign countries and ₹20,000/- in India- per exporter/enterprise.",
+      "eligibility": "Manufacturers, Entrepreneurs, and Exporters of Coir are eligible to apply under the scheme.\nExporters and micro, small & medium enterprises of coir and coir products should be registered with the Coir Board, and would be eligible for assistance under the scheme, provided they have not availed the facility from any other source for the same purpose.\nThe Enterprise/exporter shall not have been charged/debarred/ prosecuted/ blacklisted under the Foreign Trade Policy of the Government of India or by the Coir Board.\nNote: If any other financial assistance has been received from the Coir Board for the same purpose, the assistance already received will be deducted from the eligible amount of assistance and the balance alone shall be paid.",
+      "application_process": "Online\nExport Market Promotion Scheme has Two Parts:\n1. Exporter & RCMC Registration\n2. Export Market Development Assistance (EMDA)\nThe applicant may fill up the Online Application through the Board online.\nExporter & RCMC Registration:\nStage 1 - New Login Registration:\nStep 01: Click on the link \"New Login Registration\" in the Login.\nStep 02: Enter Name, PAN Number, email, and Mobile Phone Number as per the format given on the screen\nStep 03: PAN number, email, and Mobile Phone Number once entered cannot be changed later in the application form.\nStep 04: Now, the applicant should select a secret question from the drop-down menu and then type the answer in the next Column.\nStep 05: Applicant should now choose your User Name (Please refer to the User Name Policy provided).\nStep 06: Enter the Given Security PIN displayed on the screen.\nStep 07: Applicant can now finalize the above details by clicking the CONFIRM Button. Please note that the email ID, as well as the Mobile Number provided, should be that of your own as all correspondences in the future will be through email and SMS.\nStep 08: Applicant will receive your username and password by email as well as by SMS.\nStage-2 Login to the Portal:\nStep 01: In the login section of the login page, type your username and password received through email/SMS and click \"Sign In\"\nStep 02: Immediately applicant will be asked to change your password. Here applicant should set a new password as per the password policy of the site and confirm. Applicants will be automatically asked to re-login with new credentials.\nStep 03: After successful login, Applicant will be redirected to your Home Page.\nStage -3 Submit Online Application\nStep 01: From The Left side Menu, Expand the Menu item +Registration\nStep 02: Further Expand the Menu item + Exporter and Select the Link - Registration\nStep 03: Give All the Details and Submit the Form\nStep 04: For RCMC Registration Repeat the same steps by selecting the + RCMC Menu Item and -Registration Link\nStep 05: Give all the details and submit the Application for RCMC.\nStep 06: Take the Print Out of Exporter Registration and RCMC Registration submitted application form from the Portal, and send it to Coir Board along with the Demand draft.\nApplication status:\nApplicants can check and verify the status of the application on the website by login to your Home Page with their Username and Password.\nBeneficiary/Applicant should visit respective home pages of www.coirservices.gov.in for the latest developments against your application.\nExport Market Development Assistance (EMDA):\nStage 1 - New Login Registration\nThe applicant may follow the same steps as for Exporter & RCMC Registration.\nStage-2 Login to the Portal\nThe applicant may follow the same steps as for Exporter & RCMC Registration.\nStage-3 Submit Beneficiary Registration (Part - A)\nStep 01: An Application for EMDA contains two Parts. Part -A consists of common details related to the beneficiary and is called the Beneficiary Registration form. PART-A is common to All Coir Beneficiary schemes.\nStep 02: Expand the link +Beneficiary Registration by clicking on the + symbol, the applicant will get the link Registration Part-A\nStep 03: After completing Beneficiary registration (Part-A), the beneficiary will get a beneficiary registration Number.\nStage-3: Submit EMDA Application\nStep 01: Expand the Link +Export Market Development Assistance by clicking the mouse on the + symbol,\nStep 02: Applicant will get the Link - Online application\nStep 03: Fill up the Details and submit the Form.\nStep 04: Applicant can check Application status at any time by Login to your Home Page and Select the Application Status Link under the + Export Market Development Assistance Menu Item\nStage -4: Submit Claim\nStep 01: If the Application is approved by the Coir Board, the applicant can submit the Claim details as soon as the applicant comes back from the Exhibition.\nStep 02: Under the EMDA Menu Select the Submit Claim link and fill in the details and submit the claim.",
+      "documents": "MSME Registration Certificate\nDetails of Registration under Coir Board\nA copy of IE Code\nA copy of the Signed Purchase Order, if applicable\nA bank Certificate showing the financial status of your account\nA copy of PAN Card - Both Side\nA copy of the SSI Certificate/ Coir Board Industrial Establishment Certificate\nA copy of the Partnership deed - Self Attested\nA Limited Company (Memorandum Article of Association)\nAn Affidavit/Declaration in your Company letterhead for submitting the export details to the Coir Board every month without fail\nAny other document, as required",
+      "references": "Official Website\n\nGuidelines\n\nApplication Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    25000,
+    100000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "online",
+      "url": "https://www.coirservices.gov.in/frm_login.aspx"
+    },
+    {
+      "text": "New Login Registration",
+      "url": "https://www.coirservices.gov.in/Forgetpassword.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://coirboard.gov.in/?page_id=221"
+    },
+    {
+      "text": "Guidelines",
+      "url": "http://coirboard.gov.in/wp-content/uploads/2018/03/emp.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cvy-emps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

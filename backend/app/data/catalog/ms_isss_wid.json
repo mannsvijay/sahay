@@ -1,0 +1,47 @@
+{
+  "id": "ms_isss_wid",
+  "tier": "catalog",
+  "name": {
+    "en": "Integrated Social Security Scheme - Women In Distress"
+  },
+  "level": "state",
+  "state": "Jammu and Kashmir",
+  "categories": [
+    "pension",
+    "women_child",
+    "finance_insurance",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in 1995, ISSS (Integrated Social Security Scheme) is a State Sponsored Scheme by the Social Welfare Department of the Govt. of Jammu and Kashmir where financial assistance is provided to Old Age Persons, Widows, Divorcees, Women in Distress, Transgenders, and Physically Handicapped Persons. The scheme is funded through Plan and Non-Plan on the basis of a 50:50 sharing pattern.\n\nThe scheme has the following components -\na)  Pension for Old Age Person\nb)  Pension for Women in Distress\nc)  Pension for Physically Challenged Person\nd)  Pension to Transgenders\n\nUnder the \"Women in Distress\" component of ISSS, a pension of ₹1,000 per pensioner per month is deposited directly into their Bank Account through DBT mode. The aim of the scheme is to provide monthly financial assistance to destitute widows/divorced/deserted women with no source of income.",
+      "benefits": "A pension of ₹1,000 per pensioner per month is deposited directly into their Bank Account through DBT mode.",
+      "eligibility": "The applicant should be a destitute widow/divorced/deserted woman.\nThe income of the applicant should be less than ₹ 75,000/- per annum or the applicant should be from the \"Below Poverty Line (BPL)\" Category.\nThe age of the applicant should be between 40 and 79 years.",
+      "application_process": "Offline\nStep 1: The application forms are available with DSWO/TSWO free of cost. The applicant shall submit the duly filled and signed application form (https://jkdswdj.jk.gov.in/pdf/FORMISSS1.pdf).along with the required documents reg. the age, income, status, and address, to the concerned Tehsil Social Welfare Officer against proper receipt.\n\nStep 2: The concerned Tehsil Social Welfare Officer (TSWO) consolidates the list of eligible applicants under the scheme and forwards it to the concerned District Social Welfare Officer for the arrangement of funds and accord of sanction by a designated District level Sanctioning Committee headed by the Director General, Social welfare Department, Kashmir.\n\nStep 3: The amount is disbursed to the beneficiaries through bank advice/money orders.",
+      "documents": "Proof of Residence (Ration Card / Voter Card, etc.)\nDeath Certificate of the Husband in case of Widow\nIncome Certificate (of less than ₹ 75,000/- per annum or BPL Category)\nCopy of Aadhaar Card\nCopy of Bank Passbook\nPassport Sized Photograph",
+      "references": "Guidelines (PDF)\n\nApplication Form & Documents Required\n\nGuidelines (Dept. Of Social Welfare)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    75000
+  ],
+  "official_links": [
+    {
+      "text": "https://jkdswdj.jk.gov.in/pdf/FORMISSS1.pdf",
+      "url": "https://jkdswdj.jk.gov.in/pdf/FORMISSS1.pdf"
+    },
+    {
+      "text": "Guidelines (PDF)",
+      "url": "https://jkdswdj.jk.gov.in/welfareSchemes/PensionSchemes.pdf"
+    },
+    {
+      "text": "Guidelines (Dept. Of Social Welfare)",
+      "url": "https://socialwelfarekashmir.jk.gov.in/WID.html"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/isss-wid",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

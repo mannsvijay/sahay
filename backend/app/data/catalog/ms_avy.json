@@ -1,0 +1,40 @@
+{
+  "id": "ms_avy",
+  "tier": "catalog",
+  "name": {
+    "en": "Awasiya Vidyala Yojana"
+  },
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "categories": [
+    "education",
+    "women_child",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "It is often seen that children of construction workers stay with their parents at the work site. Due to poverty and lack of resources of the parents, such children are not able to take admission in any school or are not able to continue their education after taking admission.\nRealizing the need to start residential schools for such children of construction workers, a residential school scheme has been proposed. The objective of the scheme is to provide quality education to the children of registered construction workers in the age group of 6 to 14 years by providing them the facilities of primary, junior high school and secondary education.\n\nScope of the plan:\nInitially, residential school scheme will be operated in districts Etawah, Bhadohi, Kannauj, Moradabad, Firozabad, Lalitpur, Bahraich, Ghaziabad, Kanpur, Azamgarh, Agra and Meerut. Later, based on the experiences and needs gained, this scheme will be expanded to other districts.",
+      "benefits": "Free residential education for all registered construction workers' sons/daughters.\nFree accommodation, clothing, food and other facilities available.",
+      "eligibility": "Parent must be registered construction workers.\nChild must be fall within the range of 6 to 14 years.",
+      "application_process": "Offline\nHow to get register and apply for the scheme\nApplicant must visit the below offices\nNearest labor office.\nTehsildar of the concerned tehsil.\nBlock Development Officer of the concerned development block.\nGet the application form and fill out the completely.\nAttach required documents in the prescribed format.\nSubmit the application form in the same office.",
+      "documents": "Photocopy of registration certificate.\nProof of deposit of contribution.",
+      "faq": "What is this scheme about ?\n\nWhat is the scheme benefits ?\n\nWho can get the scheme benefits?\n\nWhat is the age eligibility of the child?\n\nWhat is the application process ?\n\nWhat documents are required to get the benefits ?\n\nIs there any charges for the registration and application process?\n\nIs there any educational fee need to be submit at the Atal Awasiya Vidyala\n\nHow to get the application form ?",
+      "references": "Guideline\n\nDetail"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guideline",
+      "url": "https://www.upbocw.in/pdf/adhisuchna/awasiye%20vidyalay.pdf"
+    },
+    {
+      "text": "Detail",
+      "url": "https://www.upbocw.in/StaticPages/schemes.aspx#tab4"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/avy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ms_cklpr",
+  "tier": "catalog",
+  "name": {
+    "en": "Chhatraon Ke Liye Protsahan Rashi"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "education",
+    "agriculture",
+    "women_child",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Chhaatron Ke Liye Protsahan Rashi\" scheme Under the Agriculture Department of the Rajasthan government provides financial assistance to economically disadvantaged students who may face challenges in accessing education due to financial constraints. Studying agriculture aims to equip individuals with the knowledge and skills necessary to enhance agricultural productivity sustainably.\nThis includes learning about innovative farming techniques, crop management practices, breeding strategies, and technological advancements that can increase yields and efficiency in agricultural production. Students learn about food safety standards, quality control measures, food processing techniques, and foodborne pathogens to ensure the safety and integrity of the food supply.",
+      "benefits": "Senior Secondary Level:\nGirls studying agriculture in 11th and 12th standard will receive a scholarship of ₹15,000 per year.\nUndergraduate Level:\nGirls enrolled in undergraduate agricultural programs (4/5 years) like Horticulture, Dairy, Agricultural Engineering, Food Processing, and Shri Karna Narendra Business School, Jobner will receive a scholarship of ₹25,000 per year.\nPostgraduate Level:\nGirls pursuing M.Sc. Agriculture (2 years) will receive a scholarship of ₹25,000 per year.\nPhD Level:\nGirls pursuing PhD in Agriculture (maximum 3 years) will receive a scholarship of ₹40,000 per year.",
+      "eligibility": "The applicant should be a Girl.\nThe applicant should be a native of Rajasthan\nThe applicant should be studying in schools, colleges, and universities recognized by the government and state government.",
+      "exclusions": "The incentive amount will not be payable to them:\nOn taking admission again in the same class as the students who failed in the previous year.\nGirl students who have taken re-admission in the same class for category improvement.\nGirls who leave school/college/university in the middle of the session",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on new SSO link.\nSSO id will appear on screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Complete the registration process.\n\nApply\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Citizen\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah Family ID\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on get details.\nStep-8: Provide the required details.\n- Pensioner Details.\n- Bank Details.\n- Disability Details.\n- Verification Details.\n- Upload Documents.\nStep-9: Submit.",
+      "documents": "Address proof.\nlast year's mark sheet.\nBank account.\nPassport size photo.\nMobile number.",
+      "references": "Guidelines\n\nRegistration\n\nLog In\n\nRegistration Video Tutorial"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    25000,
+    40000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "dashboard",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://rajkisan.rajasthan.gov.in/Rajkisanweb/"
+    },
+    {
+      "text": "Registration Video Tutorial",
+      "url": "https://rajkisan.rajasthan.gov.in/Video/Citizen%20Login%20process%20manual.mp4"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cklpr",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

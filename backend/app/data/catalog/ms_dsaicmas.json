@@ -1,0 +1,66 @@
+{
+  "id": "ms_dsaicmas",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. Savitaben Ambedkar Inter Caste Marriage Assistance Scheme"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "women_child",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Dr. Savitaben Ambedkar Inter Caste Marriage Assistance Scheme” is implemented by the Director Scheduled Caste Welfare, Department of Social Justice & Empowerment, Government of Gujarat. The scheme has been implemented as part of social empowerment by addressing inequality through marriages between individuals from Scheduled Castes of Hinduism and those from castes other than Scheduled Castes of Hinduism. Under the scheme, the couple is to be provided financial assistance of ₹2,50,000/- to encourage inter-caste marriages between Scheduled Castes and other Hindus. This scheme is a centrally sponsored initiative with a 50% contribution from both the state and central governments.",
+      "benefits": "The scale of assistance provided to the couple in the case of inter-caste marriage under the scheme is as follows:\nAn assistance of ₹1,00,000/- is provided to the couple for domestic expenses, for purchasing household appliances.\nAn assistance of ₹1,50,000/- is provided in the form of National Savings Certificates in the joint name of the married couple.\nA total financial assistance of ₹2,50,000/- will be provided to the couple under the scheme.",
+      "eligibility": "One person of the inter-caste marriage couple should be a native of Gujarat.\nOne person of the inter-caste marriage couple should belong to Scheduled Caste Category.\nSuch marriages have to be registered and applications for assistance under the scheme have to be made within two years of the marriage.\nThe parents of the inter-caste marriage couple should have been residing in the state of Gujarat for five years.\nAny person other than a Scheduled Caste who is a migrant shall be required to furnish a certificate to the effect that he is not an untouchable in that Province or State and that he practices the Hindu religion.\nIf a widower or a widow who does not have children remarries, assistance will be available under this scheme.\nThere is no income limit.",
+      "application_process": "Online\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc., and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10: Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Passport-size Photograph\nAadhaar Card of the applicant\nCaste Certificate\nDocuments regarding when the applicant got divorced (if the applicant was married at the time of marriage)\nProof of death (if the applicant was a widower/widow at the time of marriage)\nProof of divorce (if the man/woman was married at the time of marriage)\nProof of death (if the young / woman was a widower/widow at the time of marriage)\nSchool Leaving Certificate of the applicant\nProof of Residence (Any one of Electricity Bill/Licence/Lease Agreement/Electoral Card/Ration Card)\nCertificate of marriage registration\nCopy of First Page of Bank Passbook /Cancelled Cheque (in the name of the applicant)\nDeclaration Form to be submitted at the time of receipt of Marriage Registration Certificate (Marriage Statement Form)\nAny other documents as required\nApplication Attachments",
+      "references": "Official Website\n\nScheme Details (Page No. 88)\n\nScheme Details (Page No. 469)\n\nScheme Details\n\nE-Samaj Kalyan Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000,
+    150000,
+    250000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Application Attachments",
+      "url": "https://esamajkalyan.gujarat.gov.in/ApplicationDocuments//SC/ICMApplicationDocument.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/1610?lang=Gujarati"
+    },
+    {
+      "text": "Scheme Details (Page No. 88)",
+      "url": "https://sje.gujarat.gov.in/assets/downloads/SCSP_202021_09072021.pdf"
+    },
+    {
+      "text": "Scheme Details (Page No. 469)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-23-24.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=F346tpHtKWIL27Mpkoh97w=="
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dsaicmas",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

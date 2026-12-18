@@ -1,0 +1,41 @@
+{
+  "id": "ms_cmfccs",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister’s Free Cancer Chemotherapy Scheme"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "health",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Chief Minister’s Free Cancer Chemotherapy Scheme” was launched by the Department of Health & Family Welfare, Government of Arunachal Pradesh on 1st of August 2017 to tackle the growing incidences of cancer in the state. Under this scheme, cancer patients will be provided the commonly used medicines for the treatment of the disease free of cost with a ceiling of ₹10.00 lakh per person per year.\nObjective:\nTo reduce the burden of high expenditure on cancer patients.\nTo provide free chemotherapy for all types of cancer at any stage.\nImportant Features:\nA Memorandum of Understanding (MoU) has been signed with TATA Memorial Hospital Mumbai for procurement of all the medicines at a concessional rate which will be provided to an upper limit of 1000 patients per year.",
+      "benefits": "Medicine worth ₹10.00 lakhs per person per annum (₹5.00 lakh for 6 months).\nFree Consultation\nFree counseling\nThe benefit of the scheme can be availed during the period of the entire treatment.",
+      "eligibility": "1. Regular State Government Employees and their dependents are eligible for the scheme.",
+      "application_process": "Offline\nStep 01: The applicant may visit the nearest State Tertiary Cancer Centre and also contact the Nodal Officer for the scheme.\n\nStep 02: Application in the prescribed format may be received from the concerned State Tertiary Cancer Centre.\n\nStep 03: The applicant must ensure that the filled information should be correct before submitting the application form to the concerned department.\n\nStep 04: After successful verification, the applicant can avail the benefit of the scheme.",
+      "documents": "Identity proof i.e. Aadhaar Card, Voter ID card, etc.\nSchedule Tribe Certificate for APST patients\nTwo passport-size photographs\nAddress proof",
+      "references": "Guideline\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "Guideline",
+      "url": "https://ahvdd.arunachal.gov.in/pdf/eBook/Government%20Scheme%20Handbook.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://health.arunachal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmfccs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

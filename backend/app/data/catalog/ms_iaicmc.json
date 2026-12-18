@@ -1,0 +1,69 @@
+{
+  "id": "ms_iaicmc",
+  "tier": "catalog",
+  "name": {
+    "en": "Incentive Award to Inter-Caste Married Couples"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Incentive Award to Inter-Caste Married Couples” was introduced by the Adi Dravidar Welfare Department, Government of Puducherry. The objective of the scheme is to reduce the effect of untouchability and as a step towards bringing about a casteless society.",
+      "benefits": "An award with a value of ₹ 50,000/- (₹ 20,000/ - in cash, and ₹ 30,000/- in the form of a National Saving Certificate).",
+      "eligibility": "The bride and groom should be citizens of India.\nThe marriage should be performed between Scheduled Caste and other communities.\nThe marriage should be registered.\nThe marriage should be taking place for the first time between the bride and groom.\nBoth bride and groom or either of them should be a native of Puducherry.\nThe application should be submitted within 60 days from the date of performance of marriage.",
+      "application_process": "Online\nOffline\nStep 1: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 2: At the top right corner of the home page, click \"Login\". In the login screen, click \"Register a New Membership\".\nStep 3: On the Registration Page, fill in all the mandatory fields: Username, Password, Confirm Password, Personal Details (Full Name, First Name, Email Address, Address, Current Address, Gender, Date of Birth, Mobile Number). Agree to the declaration. Fill in the Captcha Code, and click \"Signup\".\nStep 4: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 5: At the top right corner of the home page, click \"Login\". In the login screen, provide your Username and Password, fill in the Captcha Code, and click \"Sign In\".\nStep 6: On the next screen, a list of schemes by the Government of Puducherry will be displayed Department-wise.\nStep 7: Click on the scheme you wish to apply for. You will be taken to its online application form.\nStep 8: In the application form, fill in all the mandatory fields (marked with a red asterisk) and upload all the mandatory documents (self-attest if required).\nStep 9: Tick the declaration stating \"I hereby declare that the above-mentioned details are true and correct as per the best of my Knowledge\". Submit the application and note the application number for tracking your application. The application number will also be received on your Registered Mobile Number / Registered Email ID.\n*Track Your Application here\n* Access the User Manual for Online Application here",
+      "documents": "Residence-cum-nativity Certificate.\nAadhaar Card of the Bride.\nAadhaar Card of the Bridegroom.\nBank Pass Book of the Joint A/C.\nBirth Certificate or TC of the Bride.\nBirth Certificate or TC of the Bridegroom.\nCaste Certificate of the Bride.\nCaste Certificate of the Bridegroom.\nFirst Marriage Certificate obtained from MLA/MP.\nMarriage Registration Certificate.\nNOC from the State Government.\nRecent passport-size photograph of the Applicant.\nVoter Card of the Bride.\nVoter Card of the Bridegroom.\n\nIn the absence of an Aadhaar Card; the applicant is required to provide his/her Aadhaar Enrolment ID along with ANY ONE of the following documents -\n1. Bank or Post Office Passbook with Photo.\n2. Permanent Account Number (PAN) Card.\n3. Passport.\n4. Ration Card.\n5. Voter Identity Card.\n6. MGNREGA Card.\n7. Kisan Photo Passbook.\n8. Driving license issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 of 1988).\n9. Certificate of identity having a photo of such person issued by a Gazetted Officer or a Tehsildar on an official letterhead.\n10. Any other document as specified by the Department.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nGrievance Redressal\n\nTrack Application Status"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    30000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://edistrict.py.gov.in/"
+    },
+    {
+      "text": "Login",
+      "url": "https://edistrict.py.gov.in/Login.aspx"
+    },
+    {
+      "text": "Register a New Membership",
+      "url": "https://edistrict.py.gov.in/User/Registration.aspx"
+    },
+    {
+      "text": "tracking your application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    },
+    {
+      "text": "here",
+      "url": "https://edistrict.py.gov.in/Help.rar"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://py.gov.in/sites/default/files/adwincentive-award-inter-caste-married-couples.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://py.gov.in/sites/default/files/citizencharter-adidravidar.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://adwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://wcd.py.gov.in/ta/central-public-grievance-redress-and-monitoring-system"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/iaicmc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

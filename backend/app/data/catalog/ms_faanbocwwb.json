@@ -1,0 +1,55 @@
+{
+  "id": "ms_faanbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Funeral Assistance (ANBOCWWB)"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Funeral Assistance” was started by the Andaman & Nicobar Islands Building and Other Construction Workers Welfare Board (ANBOCWWB), Department of Labour, Employment & Training, Andaman & Nicobar Administration. Under this scheme, financial assistance shall be provided to the nominees or dependents of deceased workers who were registered under the A&N Islands Building and Other Construction Workers Welfare Board, towards their funeral expenses.",
+      "benefits": "Under the scheme, an amount of ₹5,000/- may be given to the nominees/dependents of deceased registered workers, towards funeral expenses.",
+      "eligibility": "The applicant should be a legal nominee or dependent of the deceased worker.\nThe deceased worker should have been a resident of the Union Territory of Andaman & Nicobar Islands.\nThe deceased worker should have been engaged in any building or other construction work.\nThe deceased worker should have been registered under the Andaman & Nicobar Islands Building and Other Construction Workers Welfare Board.\nThe deceased worker should have had an active membership with the Board.",
+      "application_process": "Online\nOffline\nPortal Registration Process:\nStep 01: Visit online Portal: https://serviceonline.gov.in/login.do\nStep 02: On the home page, click on ‘Register’ and fill in all the mandatory details.\nStep 03: Click on the ‘Submit’ button and validate your Email ID & Mobile Number using OTP received.\nStep 04: After successful validation, the applicant will be registered.\nApplication Process for Funeral Financial Assistance:\nStep 01: Now, to avail the benefits of the scheme, the applicants can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for ‘Funeral Financial Assistance’ and click on the scheme to proceed to fill out the application form.\nStep 06: Fill in all the mandatory details and upload all the mandatory documents.\nStep 07: Preview the application form and click on ‘Submit’.\nApplication Tracking:\nStep 01: To track the application status, the applicant can visit the online Portal and login through their ‘User ID’ & ‘Password’.\nStep 02: On the home page, click on “View Application Status’ and then click on ‘Track Application Status’.\nStep 03: Enter the Application Reference Number and click on ‘Get Data’ to know the status of your application.",
+      "documents": "Copy of the death certificate\nCopy of the nomination/legal heir certificate\nRegistration ID Card of deceased worker\nIdentity proof of nominee or dependent i.e. Aadhaar Card\nLatest Subscription Receipt\nCaste certificate, if any\nAddress proof\nBank Details of Nominee\nAny other document as required",
+      "references": "Official Website\n\nApplication Portal\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://serviceonline.gov.in/login.do",
+      "url": "https://serviceonline.gov.in/login.do"
+    },
+    {
+      "text": "Register",
+      "url": "https://serviceonline.gov.in/citizenRegistration.html"
+    },
+    {
+      "text": "login",
+      "url": "https://serviceonline.gov.in/loginWindow.do"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://labour.and.nic.in/webPages/welfareboard.html#:~:text=Pension%20Benefit%3A%20%2D%20Registered%20construction%20worker,Rs%201000%2F%2Dper%20month.&text=MBBS%2FBE%2FProfessional%20Course%20the,a%20case%20to%20case%20basis."
+    },
+    {
+      "text": "Application Portal",
+      "url": "https://serviceonline.gov.in/"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://labour.and.nic.in/webPages/forms/fur.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/faanbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

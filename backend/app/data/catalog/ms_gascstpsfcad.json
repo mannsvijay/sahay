@@ -1,0 +1,35 @@
+{
+  "id": "ms_gascstpsfcad",
+  "tier": "catalog",
+  "name": {
+    "en": "Grants In Aid To SC/ST Patients Suffering From Cancer And Other Malignant Diseases"
+  },
+  "level": "state",
+  "state": "Assam",
+  "categories": [
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "Special provisions have been enshrined in the Constitution for the welfare of SC / ST people in every sphere of their life. There are a number of SC / ST people suffering from cancer and other malignant diseases who are unable to carry forward the treatment of their diseases due to the economic hardships faced by them. The government has decided to bring some help to such patients by making available some financial assistance in the form of grants in Aid to SC/ST patients suffering from cancer and other malignant diseases.\n\nSC / ST patients who are suffering from cancer and other malignant diseases are unable to afford advanced treatment due to their Socioeconomic condition prevalent in the community. So financial assistance in the form of grants in Aid is proposed to be provided to such patients through a scheme namely \"Grants in Aid to SC / ST patients suffering from cancer and other malignant diseases\". Under the scheme, such SC / ST patients will be given a one-time, fixed financial assistance of Rs. 50,000/- (Rupees Fifty thousand) only.",
+      "benefits": "Under the scheme, such SC / ST patients will be given a one-time, fixed financial assistance of Rs. 50,000/- (Rupees Fifty thousand)",
+      "eligibility": "1)\tThe applicant must belong to an SC / ST community of Assam.\n2)\tPerson suffering from cancer or other malignant diseases may apply.\n3)\tNo person shall be eligible to claim this financial aid more than once.",
+      "application_process": "Offline\nCollect your application form from the concerned department. Applications may be made online as and when the Official Website of the Directorate of Welfare of Scheduled Castes, Assam, / Directorate of Welfare of Plain Tribe and Backward Classes, Assam starts to be fully functional.\nApplicants should apply as per the eligibility criteria.\nAttach all the required documents and submit the form.",
+      "documents": "1)\tCaste Certificate in prescribed Performa of applicant suffering from Cancer or other malignant diseases issued by the concerned authority.\n2)\tMedical certificate of the applicant and relevant documents.\n3)\tPassport size Photograph of the applicant\n4)\tBank Account No. along with IFSC of the applicant.(copy of Front Page of Bank Pass Book )",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://wptbc.assam.gov.in/sites/default/files/swf_utility_folder/departments/wpt_uneecopscloud_com_oid_3/menu/document/guideline_for_fin_grant-in-aid_to_sc-st_patients_suffering_from_cancer_and_other_malignant_diseases.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gascstpsfcad",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

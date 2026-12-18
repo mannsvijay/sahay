@@ -1,0 +1,43 @@
+{
+  "id": "ms_hpsitc",
+  "tier": "catalog",
+  "name": {
+    "en": "Honorarium for Pradhan Samajpatis of Indigenous Tribal Community"
+  },
+  "level": "state",
+  "state": "Tripura",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Honorarium for Pradhan Samajpatis of Indigenous Tribal Community\" was launched by the Directorate of Social Welfare and Social Education, Government of Tripura on 1st July 2021 to provide financial assistance to the Pradhan Samajpatis (Chief Community Headman) of indigenous tribal communities in Tripura.",
+      "benefits": "Honorarium of ₹2000/- per month.",
+      "eligibility": "The applicant should be a resident of Tripura.\nThe applicant should belong to a tribal community of Tripura.\nThe applicant should be a Pradhan Samajpati (Chief Community Headman) of the tribal community.",
+      "application_process": "Offline\nStep 1: Visit the Office of the District Magistrate or the District Collector during office hours.\nStep 2: Submit the application on plain paper along with copies of the mandatory documents (self-attest, if required) to the District Magistrate or the District Collector.\nStep 3: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Address Proof.\nAge Proof.\nAadhaar card.\nBank Details (Bank name, branch, account number, IFSC code).\nDisability Certificate, if applicable.\nAny other relevant documents, as required.",
+      "references": "Guidelines\n\nDefinitions"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000
+  ],
+  "official_links": [
+    {
+      "text": "District Collector",
+      "url": "https://dit.tripura.gov.in/sites/default/files/all_degs_0.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socialwelfare.tripura.gov.in/sites/default/files/Honorarium%20for%20Pradhan%20Samajpatis%20of%20Indigenous%20Tribal%20Community_0%20%281%29.pdf"
+    },
+    {
+      "text": "Definitions",
+      "url": "https://twd.tripura.gov.in/sites/default/files/Notification-Tribal-Welfare-03-10-2020.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hpsitc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

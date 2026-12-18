@@ -1,0 +1,39 @@
+{
+  "id": "ms_doits",
+  "tier": "catalog",
+  "name": {
+    "en": "Development of Industrie-Training Scheme"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Government of Puducherry introduced the Scheme Development Of Industries-Training Scheme for the candidates to develop their skills to enable them to start their own ventures or to get suitable employment opportunity by sponsoring to selected short term trades  offered by the Training Institution situated in the neighboring states of India.\nUnder the scheme, training is given with stipend in various trades to the educated unemployed youths to create more employment opportunities or to start own venture.\nTo motivate entrepreneurship among the youth of Union territory of Puducherry.\nPeriod of Training: One year.",
+      "benefits": "The pattern of assistance:\nFor Trainees-Stipend\n(i) SSLC/ITI/H.S.C. – Rs.1,500 /- per month.\n(ii) Graduate in Arts and Science/ Diploma in Engineering or equivalent – Rs. 2,500 /- per month.\n(iii) Degree in Engineering & PG – Rs.3,000 /- per month  (the stipend will be paid based on the minimum qualification fixed for the trades concerned).\nTo the Training Institutions :\nFor Industries –\nTowards wastage of raw material – Rs.300 /-per trainee per month.",
+      "eligibility": "Residence should be the native of Puducherry Union Territory (or) should have a continuous residence of 3 years in the U.T. of Puducherry.\nProof: Birth certificate/Education certificate/Residence certificate.\nAlready trained candidates in various Govt. Schemes are not eligible to apply.",
+      "application_process": "Offline\nThe District Industries Centre shall release an advertisement in local daily newspapers thereby inviting applications from eligible applicants.\nStep 1: Application will be called through wide publicity every year. Applicant should apply in the prescribed form to this office directly addressed to the General Manager, District Industries Centre, Pondicherry -9. Any application received through any organization or association will not be accepted.\nStep 2: Request a hard copy of the proforma from the concerned authority.\nStep 3: Applications should be duly supported by the following documents.\nA certificate from the District Collector/ Dy. Commissioner certifies the financial position of the applicant including a certificate that the applicant is not in receipt of financial assistance from any other source.\nAge certificate from the appropriate authority.\nOR\nRequired certificates in respect of income and age mentioned above can also be furnished by the craftsperson himself/ herself in the form of an affidavit declared before a First class Magistrate.\nStep 4: Submit the duly filled and signed application form along with the documents to the General Manager, District Industries Centre, Pondicherry.\nContact officer: The Technical Officer, Yanam.",
+      "documents": "Residence Proof -Should be a native of Puducherry Union Territory (or)Should be a continuous resident for the past three years.\nProof: Birth Certificate / Education Certificate/Residence Certificate.\nEducational Certificate\nSecondary School Leaving Certificate",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    1500,
+    2500,
+    3000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2021/07/2021073089.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/doits",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

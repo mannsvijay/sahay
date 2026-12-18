@@ -1,0 +1,40 @@
+{
+  "id": "ms_gaoah",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant In Aid To Old Age Home"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "pension",
+    "women_child",
+    "disability",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Grant in Aid to Old Age Home\" is a scheme by the Department of Social Justice & Special Assistance, Govt. of Maharashtra. In this scheme, grants are provided to the NGOs for accommodating old men and women, destitute, and disabled victims, into Old age Homes, and providing them with facilities such as food, accommodation, resort, Free lodging & Boarding & Medical Assistance, etc. Only citizens who are permanent residents of the state of Maharashtra are eligible to apply for this scheme. This scheme is 100% funded by the Govt. of Maharashtra.",
+      "benefits": "In this scheme, grants are provided to the NGOs for accommodating old men and women, destitute, and disabled victims, into Old age Homes, and providing them with facilities such as food, accommodation, resort, Free lodging & Boarding & Medical Assistance, etc.",
+      "eligibility": "The applicant should be a registered Non-Governmental Organization (NGO).\nThe applicant should only accommodate old/destitute/disabled victims.\nIn the case of old men, the age should be 60 years and above. In the case of old women, the age should be 55 years and above.\nThe old age person should be a citizen of India.\nThe old age person should be a permanent resident of the state of Maharashtra.",
+      "application_process": "Offline\nStep 1: Visit the District Social Welfare Office, and request a hard copy of the format of the application form for the scheme from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach all the (self-attested) mandatory documents.\nStep 3: Submit the duly filled and signed application form along with the documents to the Assistant Commissioner, District Social Welfare Office.\nStep 4: Acquire the receipt/acknowledgment of the successful submission of the application form from the District Social Welfare Office.",
+      "documents": "Aadhaar Card.\n2-Passport Sized Photograph (Signed Across).\nResidential Certificate / Domicile Certificate of the State of Maharashtra.\nDetails of the Bank Account (Bank Name, Branch Name, Address, IFSC, etc).\nProof of Age (Birth Certificate, etc).\nAny other document required by the District Social Welfare Office.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "District Social Welfare Office",
+      "url": "https://sjsa.maharashtra.gov.in/en/contacts"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme-category/disability-welfare"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gaoah",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

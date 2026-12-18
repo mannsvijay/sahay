@@ -1,0 +1,42 @@
+{
+  "id": "ms_fatpomo2t5ffttfc",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Purchase Outboard Motor of 2HP to 5 HP for Fitting to the Fishing Canoe"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "“Financial Assistance to Purchase Outboard Motor of 2HP to 5 HP for Fitting to the Fishing Canoe” is a scheme by the Department of Fisheries, Government of Goa. This Scheme has been introduced to grant financial assistance in the form of a subsidy on the purchase of an outboard motor of 2HP to 5 HP for the operation of the fishing canoe below 26 feet. The applications are accepted only in offline mode.",
+      "benefits": "For General Category\n50% subsidy, limited to ₹30,000 on a unit cost of ₹60,000 (excluding GST).\nFor SC/ST/Woman Category\n60% subsidy, limited to ₹36,000 on a unit cost of ₹60,000 (excluding GST).\nNOTE 1: The financial assistance is provided for only 01 Outboard Motor for fitting to the fishing canoe of below 26 feet.\nNOTE 2: The beneficiary can avail of the scheme every 5 years.",
+      "eligibility": "The applicant should be a traditional fisherman by birth or profession.\nThe applicant should be a resident of Goa.\nThe applicant's Fishing Canoe should be registered with the Department of Captain of Ports, Government of Goa.",
+      "application_process": "Offline\nStep 1: The interested applicant should request the prescribed format of the application form from the department by paying ₹50/-.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at the Department of Fisheries, Dayanand Bandodkar Marg, Patto Colony, Panaji Goa - 403 521, or to the official posted at BDO Office/ Sub-Offices of the Department of Fisheries.\n\nGrievance Redressal\nAny dissatisfaction or complaint about any service or its standards can be registered with the Department's Grievance Redressal Officer. The grievance can also be lodged on the link dir-fish.goa@nic.in. All complaints will be acknowledged by us and final action taken will be communicated within 30 days.",
+      "documents": "Vessel Registration Certificate (VRC) issued by the Captain of Ports or the Directorate of Fisheries, Government of Goa, duly incorporating the details of the Outboard Motor purchased.\nRiver Gill Net Registration Certificate (RGNC) and License Certificate (LC) issued by the Department of Fisheries.\nUndertaking as per proforma.\nCopy of Aadhaar Card.\nScheduled Tribe/Scheduled Caste Certificate (ST/SC Certificate) (if applicable).\nMandate Form along with Bank Passbook.\nCaste Certificate/Professional Certificate.\nOriginal Invoice from the Authorized Dealer towards the purchase of the Outboard Motor of 2HP to 5HP.",
+      "references": "Guidelines\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    36000,
+    60000
+  ],
+  "official_links": [
+    {
+      "text": "BDO Office/ Sub-Offices",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/07/CitizenCharter-2.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fatpomo2t5ffttfc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

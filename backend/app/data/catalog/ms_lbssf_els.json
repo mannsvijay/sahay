@@ -1,0 +1,46 @@
+{
+  "id": "ms_lbssf_els",
+  "tier": "catalog",
+  "name": {
+    "en": "Loan Based Schemes For Safai Karamchari - Education Loan Scheme (ELS)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "finance_insurance",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "An Education Loan scheme by the Ministry of Social justice and Empowerment for Safai Karamchari, Manual Scavengers, and their dependents aged 18 years and above.\n\nUnder this scheme, term loans are extended through State Channelising Agencies (SCA), Regional Rural Banks(RRBs) and Nationalised Banks to the target group.\n\nEducational Loan Upto 90% of the unit cost with a maximum unit cost of Rs.10.00 lacs for study in India and Rs.20.00 lacs to  study abroad  at interest rate of 4%\n0.5% per annum rebate for women in case of study in India\nPromoters’ contribution: 10% to be arranged by the student/CAs\nLoans are extended through Channelizing Agencies (CAs) i.e. State Channelizing Agencies (SCAs), Regional Rural Banks (RRBs) and Public Sector Banks (PSBs) to the target group.\n\nNote: The interest on Education Loan (for study in India) is reimbursable under the scheme of Ministry of Education , Government of India to the beneficiaries whose family annual income is upto 4.50 lac per annum .",
+      "benefits": "Educational Loan:\n Upto 90% of the unit cost with a maximum unit cost of Rs.10.00 lacs for study in India and Rs.20.00 lacs to  study abroad  at interest rate of 4%\n0.5% per annum rebate for women in case of study in India\n\nRepayment period:\n 5 years after co-termination of course. However, the interest is payable on a quarterly basis from the disbursement of the loan.\n\nMoratorium period:\n1 Year\n\nCoverage :\nEducation loan may cover the following:-\nAdmission Fees & Tuition Fee.\nBooks, Stationery and other instruments required for the course.\nExamination Fee.\nBoarding and lodging expenses.\nInsurance premium for policy.",
+      "eligibility": "The following person(s)/entities shall be considered eligible for availing of financial assistance under the various schemes of NSKFDC:-\n Safai Karamcharis (including Waste pickers), identified Manual Scavengers and their dependents.\nRegistered co-operative societies of the target group.\n Legally constituted association/firm promoted by the target group, and\n Persons, who produce a certificate from local Revenue Officer/local Municipal Officer/Cantonment Executive Officer/ Railway Officer, Head of the Govt. Departments (i.e. Schools, Colleges, Forest, Health, Education, Animal Husbandry) having rank not less than Gazetted Officer, Elected Members of the Municipal Body, Pradhan of Gram Panchayats, and Regional Managers of Regional Rural Banks (RRBs)/Public Sector Banks (PSBs). However, under the MS Act, 2013, a person identified as a Manual Scavenger in a survey, need not provide any certificate once his/her name appeared in the final list of Manual Scavengers prepared by State Governments/Union Territory Administration .\nMukhia/ Sarpanch/ President or any other authority equivalent to Pradhan of Gram Panchayat for the issue of Occupation Certificate to Safai Karamcharis/ dependents; and In case of Municipal Bodies without Gazetted Officers, the head of such Municipal Bodies, maybe the Competent Authority.",
+      "application_process": "Offline\nLoan applications are submitted by the applicants to the district offices of SCAs of NSKFDC of RRBs and Nationalised Banks.\nThese applications are then sent to the head offices where the project proposal is appraised by SCA/RRBs/Nationalised Banks and the projects are sent back to NSKFDC along with recommendations.\nThe Project Appraisal Committee of NSKFDC then appraises the proposals and after finding them in order places it in front of their board of directors for their approval.\nOnce the board of directors approves the project, the letter of sanction is issued by SCAs/ RRBs/Nationalised Banks.\nOnce all the terms and conditions have been accepted, the necessary documents and funds are then released to the concerned beneficiaries.\n NSKFDC released the funds with the receipt of demand being made from the SCAs/ RRBs/Nationalised Banks after taking into consideration all the parameters of release as per the Lending Policies & Guidelines (LPG) of NSKFDC",
+      "documents": "Indicative Documents\nAadhaar Card\nIncome certificate\nCaste certificate\nBank account statement\nEducational Certificates",
+      "references": "Scheme Guidelines\n\nAdditional Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000000,
+    2000000
+  ],
+  "official_links": [
+    {
+      "text": "https://nskfdc.nic.in",
+      "url": "https://nskfdc.nic.in/"
+    },
+    {
+      "text": "Scheme Guidelines",
+      "url": "https://nskfdc.nic.in/writereaddata/files/LPGBROCHURE.pdf"
+    },
+    {
+      "text": "Additional Guidelines",
+      "url": "https://nskfdc.nic.in/en/content/schemes-programmes/education-loan-el"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lbssf-els",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ms_fasetdp",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Self-Employment For Trained Disabled Persons"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "disability",
+    "employment",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Financial Assistance to Self-Employment for Trained Disabled Persons\" is a scheme by the Department of Social Justice & Special Assistance, Govt. of Maharashtra. The objective of this scheme is to provide financial assistance to facilitate the purchase of equipment for those disabled persons who are completing vocational training from government institutions or recognize institution to start their own businesses. Only citizens who are permanent residents of the state of Maharashtra are eligible to apply for this scheme. This scheme is 100% funded by the Govt. of Maharashtra.",
+      "benefits": "A Financial Assistance of ₹1,000/- for the Purchase of Tool Kits/Equipment to Start Their Own Business.",
+      "eligibility": "The applicant should have completed their Vocational Training in a Government or Government Recognized Institution.\nThe applicant should be a citizen of India.\nThe applicant should be a permanent resident of Maharashtra State.\nThe applicant should be a Person with Disability (Visually Handicapped, Low Vision, Hearing Impaired, Orthopedically Handicapped, etc).\nThe percentage of the disability should be 40% or above.",
+      "application_process": "Offline\nStep 1: Visit the District Social Welfare Office, and request a hard copy of the format of the application form for the scheme from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach all the (self-attested) mandatory documents.\nStep 3: Submit the duly filled and signed application form along with the documents to the Assistant Commissioner, District Social Welfare Office.\nStep 4: Acquire the receipt/acknowledgment of the successful submission of the application form from the District Social Welfare Office.",
+      "documents": "A proposal along with the proposed project cost.\nProof reg. the completion of Vocational Training in a Government or Government Recognized Institution.\nAadhaar Card.\nProof of Age (Birth Certificate, Marksheet of Class 10th/12th, etc).\n2-Passport Sized Photograph (Signed Across).\nResidential Certificate / Domicile Certificate of the State of Maharashtra.\nDisability Certificate.\nDetails of the Bank Account (Bank Name, Branch Name, Address, IFSC, etc).\nAny other document required by the District Social Welfare Office.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "District Social Welfare Office",
+      "url": "https://sjsa.maharashtra.gov.in/en/contacts"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme-category/disability-welfare"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fasetdp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

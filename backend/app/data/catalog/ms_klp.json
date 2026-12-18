@@ -1,0 +1,57 @@
+{
+  "id": "ms_klp",
+  "tier": "catalog",
+  "name": {
+    "en": "Kalyana Lakshmi Pathakam"
+  },
+  "level": "state",
+  "state": "Telangana",
+  "categories": [
+    "women_child",
+    "disability",
+    "finance_insurance",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Kalyana Lakshmi Pathakam\" was launched in 2014 by the Backward Classes Welfare Department, Government of Telangana, aims to alleviate financial distress in SC/ST and minority families by providing financial assistance to unmarried girls at the time of marriage. this scheme, a one-time financial assistance of ₹1,00,116 (₹1,25,145 for disabled girls) is provided to eligible girls at the time of marriage.",
+      "benefits": "One-time financial assistance of ₹1,00,116/- for unmarried SC/ST and minority girls at the time of marriage.\nOne-time financial assistance of ₹1,25,145/- for disabled girls, irrespective of caste, under the Rights of Persons with Disabilities Act, 2016.\nThe amount is directly credited to the bride’s bank account.\nOnly one-time assistance is allowed in a lifetime.",
+      "eligibility": "The applicant should be an unmarried girl belonging to the SC/ST/BC/EBC community.\nThe applicant should be a resident of Telangana.\nThe applicant should be 18 years of age at the time of marriage.\nThe applicant's marriage should be scheduled on or after October 2, 2014.\nThe applicant’s parental income should not exceed ₹2,00,000/- per annum.\nNote: Enhanced financial support is available for disabled girls under Section 24(1) of the Rights of Persons with Disabilities Act, 2016.",
+      "exclusions": "Applicants who have already availed the benefit once are not eligible.",
+      "application_process": "Online\nStep 1: Visit the official ePASS website at https://telanganaepass.cgg.gov.in/ .\nStep 2: Select \"Kalyana Lakshmi Pathakam\" scheme.\nStep 3: Fill in the bride’s personal, caste, income, and address details.\nStep 4: Upload scanned documents including Aadhaar, caste/income certificates, bank passbook, marriage certificate/photo, etc.\nStep 5: Apply online.\nStep 6: A unique application number will be generated.\nStep 7: Await verification from the Welfare Department.\nStep 8: Upon approval, the sanctioned amount will be credited to the bride’s bank account.\nStep 9: Save acknowledgment/receipt for future reference.",
+      "documents": "Date of Birth Certificate (issued through Meeseva)\nCaste Certificate (issued through Meeseva)\nIncome Certificate (latest, issued within 6 months of the marriage date)\nAadhaar Cards of the bride and groom (scanned and uploaded)\nBank Passbook (first page, bride’s photo, account details in her name)\nWedding Card (if available)\nWedding Photograph\nLetter by Gram Panchayat/Church/Mosque/Marriage Institution (certifying marriage)\nSSC Hall Ticket Number and Year of Passing (optional, where applicable)",
+      "references": "Official Website\n\nGuidelines\n\nFinancial Enhancement Order\n\nApplication Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100116,
+    125145,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "https://telanganaepass.cgg.gov.in/",
+      "url": "https://telanganaepass.cgg.gov.in/"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://rajannasircilla.telangana.gov.in/scheme/kalyana-lakshmi-shaadi-mubarak/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://cdma.cgg.gov.in/cdma/Files/Circulars/2619-2014-K3630000979.pdf"
+    },
+    {
+      "text": "Financial Enhancement Order",
+      "url": "https://wdsc.telangana.gov.in/PwD/GOs/GO.Ms.No.04%20PwD%20Kalyana%20Lashmi%20Pathakam.PDF?"
+    },
+    {
+      "text": "Application Portal",
+      "url": "https://telanganaepass.cgg.gov.in/KalyanaLakshmiLinks.do"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/klp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

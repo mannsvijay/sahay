@@ -1,0 +1,64 @@
+{
+  "id": "ms_fampscb",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance for Marriage of Poor Scheduled Caste Brides"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance for Marriage of Poor Scheduled Caste Brides” was introduced by the Adi Dravidar Welfare Department, Government of Puducherry. The objective of the scheme is to provide financial assistance to poor parents from Scheduled Castes for performing the marriage of their daughters. The financial assistance is given at the rate of ₹15,000/- in each case for the marriage of their two daughters.",
+      "benefits": "Financial Assistance of ₹15,000/- in each case for the marriage of their two daughters.",
+      "eligibility": "The Parent/Guardian of the bride should be a citizen of India.\nThe Parent/Guardian of the bride should be from a Scheduled Caste.\nThe Parent/Guardian of the bride should be a native of Puducherry.\nThe assistance is provided for the first marriage alone.\nThe marriage should be registered.\nThe assistance is available only for two daughters in a family.\nThe application should be submitted 30 days prior to the date of marriage.\nThe annual income of the parent/guardian should not exceed ₹2,00,000.\nThe applicant should not be receiving financial assistance from other sources.\nThe marriage should be performed in accordance with the law.\nThe bride should have attained the age of 18 years.\nThe bridegroom should have attained the age of 21 years.",
+      "application_process": "Online\nStep 1: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 2: At the top right corner of the home page, click \"Login\". In the login screen, click \"Register a New Membership\".\nStep 3: On the Registration Page, fill in all the mandatory fields: Username, Password, Confirm Password, Personal Details (Full Name, First Name, Email Address, Address, Current Address, Gender, Date of Birth, Mobile Number). Agree to the declaration. Fill in the Captcha Code, and click \"Signup\".\nStep 4: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 5: At the top right corner of the home page, click \"Login\". In the login screen, provide your Username and Password, fill in the Captcha Code, and click \"Sign In\".\nStep 6: On the next screen, a list of schemes by the Government of Puducherry will be displayed Department-wise.\nStep 7: Click on the scheme you wish to apply for. You will be taken to its online application form.\nStep 8: In the application form, fill in all the mandatory fields (marked with a red asterisk) and upload all the mandatory documents (self-attest if required).\nStep 9: Tick the declaration stating \"I hereby declare that the above-mentioned details are true and correct as per the best of my Knowledge\". Submit the application and note the application number for tracking your application. The application number will also be received on your Registered Mobile Number / Registered Email ID.\n*Track Your Application here\n* Access the User Manual for Online Application here",
+      "documents": "Residence-cum-nativity Certificate.\nAadhaar Card.\nBirth Certificate or TC of the Bride.\nBirth Certificate or TC of the Bridegroom.\nCaste Certificate.\nIncome Certificate.\nMarriage Invitation.\nMarriage Registration.\nRation Card.\nRecent passport-size photograph of the Bride.\nRecent passport-size photograph of the Bridegroom.\nVoter Card.\nFirst-time Marriage Certificate obtained from MP/MLA/Commissioner of Municipality/Commune Panchayat.\nBank Account details of the applicant.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://edistrict.py.gov.in/"
+    },
+    {
+      "text": "Login",
+      "url": "https://edistrict.py.gov.in/Login.aspx"
+    },
+    {
+      "text": "Register a New Membership",
+      "url": "https://edistrict.py.gov.in/User/Registration.aspx"
+    },
+    {
+      "text": "tracking your application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    },
+    {
+      "text": "here",
+      "url": "https://edistrict.py.gov.in/Help.rar"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://adwelfare.py.gov.in/financial-assistance-marriage-poor-sc-brides"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://py.gov.in/sites/default/files/citizencharter-adidravidar.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://adwelfare.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fampscb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

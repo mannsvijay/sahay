@@ -1,0 +1,58 @@
+{
+  "id": "ms_lkdss",
+  "tier": "catalog",
+  "name": {
+    "en": "Lakshadweep Scholarship Scheme"
+  },
+  "level": "state",
+  "state": "Lakshadweep",
+  "categories": [
+    "education",
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Lakshadweep Scholarship Scheme an initiative by the Department of Education under the Ministry of Human Resource Development, aims to provide financial assistance to students from the Lakshadweep union territory. This program will alleviate financial burdens and empower students to pursue their educational aspirations.",
+      "benefits": "Name of the Courses\tScholarship Amount\nPre-degree courses, Post Matric certificate courses, Post Matric Diploma courses, Degree Courses in Arts, Science, commerce, B.Ed., LLB etc.\tRate of monthly scholarship ₹ 1,800/-, Rate of lump sum grant ₹ 1,500/-\nPost Graduate course in Arts, Science, Commerce, Law etc.\tRate of monthly scholarship ₹ 2,100/-, Rate of lump sum grant ₹ 1,800/-\nMBBS, BDS, Engineering Degree, MBA, BVSC, BSC(Agriculture) etc.\tRate of monthly scholarship ₹  2,100/-, Rate of lump sum grant ₹ 3,600/-\nPost Graduate Course in Medicine, Engineering and Veterinary Science, Agriculture etc. and Research Studies like Ph.D.\tRate of monthly scholarship ₹ 3,000/- , Rate of lump sum grant ₹ 9,000/-\nHigh school courses or equivalent.\t₹ 1,200/- per month\nPrimary school courses (1 to VIII) \t₹ 600/- per month\nSecondary school courses (VIII to X)\t₹ 200/- per month\nPlus two students to whom course facilities are available in the island of which the student is native\t₹ 450/- per month\nStudents of Bitra Island studying in Secondary Std. in other Island\t₹ 450/- per month\nStudents of Plus 2 courses who belong to other islands than where the Institutions is situated and staying outside hostel for want of hostel accommodation\t₹ 750/- per month\n Students of high school staying outside hostel for want of accommodation in the hostel\t₹ 600/- per month",
+      "eligibility": "Both parents and the student must be born in Lakshadweep or have one parent from Lakshadweep.\nThe student and the Islander parent must reside in the Islands.\nScholars cannot receive other scholarships, must surrender any awards, and repay funds received.\nRetention of concessions granted by the institution or administration is allowed.\nScholars can pursue courses in Arts, Science, Engineering, Medicine, Agriculture, Law, or Commerce in recognized Indian institutions.\nEducational concessions on the mainland are only for studies not available in the Islands.\nStipends may be granted or renewed for health reasons or disability.",
+      "application_process": "Online\nThe applications are invited on the National Scholarship Portal (NSP) (https://scholarships.gov.in/) in the month of April every year.\nRegistration for New Applicant\nOpen the official NSP website and click on New Registration under Applicant Corner.\nRead the Instruction /Guidelines, provide the under taking by click on Check box and click on Continue.\nStart the registration by Mobile OTP and get the Registration ID.\nSubmit required document.\n\nRegistered Applicant\nOpen the official NSP website and click on Fresh Application under Applicant Corner\nLogin with application ID & password.\nSelect the Scholarship.\nFill out the applicant form.\nUpload the required documents.\nSubmit.\nFor future reference, a system-generated registration number is sent to the students.",
+      "documents": "Domicile Certificate.\nIncome Certificate.\nEducational Certificate.\nCaste Certificate.\nAadhaar Card.\nBank Passbook.\nPassport Size Photograph.",
+      "references": "Guidelines\n\nNation Scholarship Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200,
+    450,
+    600,
+    750,
+    1200,
+    1500,
+    1800,
+    2100,
+    3000,
+    3600,
+    9000
+  ],
+  "official_links": [
+    {
+      "text": "https://scholarships.gov.in/",
+      "url": "https://scholarships.gov.in/"
+    },
+    {
+      "text": "New Registration",
+      "url": "https://scholarships.gov.in/registrations/#/"
+    },
+    {
+      "text": "Fresh Application",
+      "url": "https://scholarships.gov.in/fresh/loginPage"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Lakshadweep/Lakshadweep_3024_G.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lkdss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

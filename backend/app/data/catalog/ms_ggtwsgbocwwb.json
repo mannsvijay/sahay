@@ -1,0 +1,44 @@
+{
+  "id": "ms_ggtwsgbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Go-Green Three Wheelers Scheme (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Go-Green Three Wheelers Scheme” is implemented by the Gujarat Building and Other Construction Worker’s Welfare Board (GBOCWWB), Labour, Skill Development & Employment Department, Government of Gujarat. Under the scheme, a one-time subsidy will be provided on the purchase of battery-operated tricycle (e-rickshaw) vehicles to registered construction disabled workers.\nObjective:\nIf a registered construction worker becomes disabled or incapacitated due to an accident while working at a construction site, the income of the construction worker ceases. So the construction worker is permanently financially unable to support the family. In such a situation, the use of three-wheelers is intended to help the construction workers as a source of income so that they can find other employment and support their families.",
+      "benefits": "Under this scheme, a one-time subsidy will be available to the extent of 50% of the Ex-Showroom Price or ₹48,000/- whichever is less.\nThe assistance will also be available for the amount of Registration Fee and Road Tax paid for the first time of the new Three-Wheeler. (RTO Tax and Road Tax would be reimbursed as well.)\nNote 01: The cost of the motor vehicle tax amount of the new three-wheeler, fixed by the State Government and at the prevailing rate applicable to persons with disabilities, will be borne by the registered disabled construction worker here.\nNote 02: This additional subsidy will be provided in addition to the subsidy available under the electric vehicle-related schemes of Government.",
+      "eligibility": "The construction workers should be registered with the Gujarat Building and Other Construction Worker’s Welfare Board.\nThe registered construction workers who become disabled or incapacitated due to an accident while working at a construction site will be eligible to get the benefit of this scheme.\nThe registered construction disabled worker (Shramyogi) should have purchased a lithium-ion battery-operated vehicle in his own name.\nThe registered construction disabled worker (Shramyogi) should hold a tri-cycle license to operate a tri-cycle.\nThe benefit of this scheme will be available once per registered construction disabled worker.",
+      "application_process": "Offline\nApplication Process:\nStep 01: To avail of the benefits under the scheme, the applicants need to visit the nearest district office of the Gujarat Building and Other Construction Worker’s Welfare Board.\nStep 02: Collect the application form and fill in all the details as required.\nStep 03: Attach all the required documents and submit the application form to the concerned official at the district office.\nPost-Application Process:\nStep 01: The application form will be approved by District Nirikshak.\nStep 02: Then it will be submitted to the State Project Manager of the Head office.\nStep 03: It will then be approved by the Head Office Govt. Labour officer and then Member Secretary subsequently.\nStep 04: After checking the online application made by the dealer approval of the Accounts Officer and Hon’ble Member Secretary, reimbursed amount.",
+      "documents": "Aadhaar card\ne-Nirman Card\nRTO of the registered construction worker\nCopy of valid three-wheeler license\nCertificate of incapacity from the Certifying Civil Surgeon\nAny other documents as required",
+      "references": "Official Website\n\nGuidelines\n\nScheme Details (Page No. 375)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    48000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://bocwwb.gujarat.gov.in/schemes.htm"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://bocwwb.gujarat.gov.in/Portal/Document/10_372_1_GO_GREEN_THREE_WHEELERS_SCHEME.pdf"
+    },
+    {
+      "text": "Scheme Details (Page No. 375)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-22-23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ggtwsgbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

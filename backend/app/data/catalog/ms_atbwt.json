@@ -1,0 +1,52 @@
+{
+  "id": "ms_atbwt",
+  "tier": "catalog",
+  "name": {
+    "en": "AICTE-Technical Book Writing & Translation Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "AICTE-Technical Book Writing & Translation scheme has been launched by the All India Council for Technical Education (AICTE) to promote the use of 'Scheduled Regional Language' in Technical Education for creating knowledge base in local language and to encourage creation of treasure of latest technical knowledge incorporating the newest developments by grant of financial support to the distinguished faculty/writers/translators.\nObjectives:\nTo encourage, promote and support maximum number of writers to write and publish the technical subject books in Indian scheduled regional language including Hindi.\nList of (12) Scheduled Regional Languages included in Technical Book Writing Scheme of AICTE:\nHindi.\nAssamese.\nBengali.\nGujarati.\nKannada.\nMalayalam.\nMarathi.\nOdia.\nPunjabi.\nTamil.\nTelugu.\nUrdu.",
+      "benefits": "Maximum funding for translation work and for original Technical Book Writing (Funding will be shared in case of multiple authors) shall be limited to :\nOriginal book writer for UG : ₹ 2,00,000/-\nOriginal book writer for Diploma : ₹ 1,50,000/-\nReviewer for UG: ₹ 40,000/-\nReviewer for Diploma: ₹ 30,000/-\nTranslator for UG & Diploma: ₹ 1,00,000/-\nReviewer of translated books in regional languages for UG & Diploma: ₹  20,000/- (In case of an author & co-author for one book, the amount will be split between the both).",
+      "eligibility": "The Faculty- retired or working in AICTE approved institutions (Degree/Diploma/Pharmacy/Management/Architecture etc.) or researchers of suchinstitutions.\nThe proposed author(s) to be of reputed with command over the subject and the language chosen for writing.\nThe proposed author(s) should have a proven academic record of brilliance.\nThe proposed author(s) should have been recognized in the similar nature work earlier.",
+      "application_process": "Offline\nKindly visit AICTE Website > Schemes > Staff Development Schemes > Technical Book Writing and Translation or visit https://www.aicteindia.org/schemes/staff-development-schemes\nClick and download the Application for Technical Book Writing and Translation.\nFill in the required information.\nVerify that every page of the application form has signature and stamp of the Institute’s Head.\nAttach all the essential documents along with the filled application form.\nKindly ensure all the information is correct and then send the Application form along with all the essential documents through registered post/ speed post to:\nProf. Dileep N Malkhede,\nAdviser RIFD\nAll India Council for Technical Education,\nNelson Madela Marg, Vasant Kunj, New Delhi - 110070",
+      "documents": "Required details and documents:\nInstitute Details.\nDetails of the Writer of the book/Translator.\nDetails of the Book to be Evaluated.\nAcademic credentials of the book writer.\nPurpose/Benefits of writing/translating the book.\nMandate Form (For Institutes / Colleges).",
+      "references": "Guidelines\n\nApplication Form\n\nProcedure To Apply"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    30000,
+    40000,
+    100000,
+    150000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "https://www.aicteindia.org/schemes/staff-development-schemes",
+      "url": "https://www.aicte-india.org/schemes/staff-development-schemes"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.aicte-india.org/sites/default/files/fdc/DEC%202021%20TBW%20SCHEME%20DOCUMENT.pdf"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://www.aicte-india.org/sites/default/files/technical%20book%20writing%20form%20%281%29.pdf"
+    },
+    {
+      "text": "Procedure To Apply",
+      "url": "https://www.aicte-india.org/sites/default/files/STEPS%20TO%20APPLY%20FOR%20TBW.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/atbwt",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

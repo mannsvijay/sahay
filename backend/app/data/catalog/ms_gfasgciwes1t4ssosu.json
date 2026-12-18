@@ -1,0 +1,48 @@
+{
+  "id": "ms_gfasgciwes1t4ssosu",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Financial Assistance to the School Going Children of Industrial Workers/Employees Studying in 1st to 4th Standard for Supply of One Set of Uniform"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "employment",
+    "women_child",
+    "education",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Grant of Financial Assistance to the School Going Children of Industrial Workers/Employees Studying in 1st to 4th Standard for Supply of One Set of Uniform\" by the Goa Labour Welfare Board, Department of Labour and Employment, Goa, aims to provide financial assistance for the purchase of one set of uniform to school-going children of industrial workers/employees studying in 1st to 4th standard. Through this scheme, assistance is extended to alleviate the financial burden associated with uniform procurement for eligible beneficiaries.",
+      "benefits": "Financial Assistance of ₹1,600/- per student per annum, intended for the purchase of one set of uniforms (shorts/trousers and shirts for male children, and frock for female children).",
+      "eligibility": "The applicant should be an industrial worker/employee.\nThe applicant should be registered with the Goa Labour Welfare Board.\nThe applicant should have a minimum of 6 months of continuous service to the Board at the time of application.\nThe monthly salary of the applicant should not exceed ₹20,000/-.\nThe age of the child of the applicant should be between 5 to 10 years.\nThe child of the applicant should be studying in 1st to 4th standard.\nThe child of the applicant should be enrolled in a recognized, aided, or private school.\nPreference is given to workers with no more than two children.",
+      "exclusions": "The children studying in Government schools who are already being supplied with uniforms by the Government of Goa every year are not eligible.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form for the scheme from the Official Website of the Department of Labour and Employment, Goa.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should submit the duly filled and signed application form and the documents through their employers or through the Heads of Educational Institutions where their child is studying, to the Secretary, Goa Labour Welfare Board, 4th floor, Shram Shakti Bhavan, Patto Centre, Panaji, Goa - 403 001.\n*The application should reach the Secretary on or before 30th Sept of the current year.",
+      "documents": "Proof of Regular Employment and Service Duration.\nSalary Statement/Income Certificate of the Worker.\nSchool Admission Proof.\nStudent's Identity Document.\nBirth Certificate of the Child (Proof of Age).\nDisability Certificate of the Student, if applicable, issued by the Medical Officer in the Directorate of Health Service or the Goa Medical College.\nCaste Certificate, if applicable, issued by the competent authority.\nBonafide Certificate from the Institution.\nStatement from the Worker on the duration of Continuous Service to the Board.\nAny Other Relevant Documents Specified in the Application Form.",
+      "references": "Guidelines & Application Form\n\nCitizen's Charter\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1600,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://labour.goa.gov.in/wp-content/uploads/2020/07/SCHEME-2-converted.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/05/Citizen-Charter-Labour-Depatment-DATED-16032016.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.goa.gov.in/department/commissioner-labour-and-employment/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gfasgciwes1t4ssosu",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

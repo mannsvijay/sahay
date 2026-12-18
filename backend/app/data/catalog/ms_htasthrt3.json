@@ -1,0 +1,50 @@
+{
+  "id": "ms_htasthrt3",
+  "tier": "catalog",
+  "name": {
+    "en": "Harvesting Tools Assistance for Scheduled Tribes (HRT-3)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Harvesting Tools Assistance for Scheduled Tribes (HRT-3)” is implemented by the Directorate of Horticulture, Agriculture, Farmers Welfare and Co-operation Department, Government of Gujarat. Under the scheme, financial assistance is provided to farmers belonging to the Scheduled Tribes category as well as to FPOs (Farmers Producer Organizations), FPCs (Farmers Producer Companies), FIGs (Farmer Interest Groups), SHGs (Self-Help Groups), and Cooperative Societies for purchasing harvesting tools.",
+      "benefits": "The Scheduled Tribes farmers will be eligible for assistance up to 50% of the cost of the harvesting tool or ₹1,00,000/-, whichever is less.\nFPO/FPC/FIG/SHG/ Cooperative Society will be eligible for assistance of 75% of the cost of the harvesting tool or ₹1,50,000/-, whichever is less.\nNote: Unit Cost of harvesting tool should be up to ₹2,00,000/-.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat.\nThe beneficiary should belong to the Scheduled Tribe category.\nThe individual farmer or FPO/FPC/FIG/SHG/Co-operative society is eligible to avail of benefits under the scheme.\nThe assistance will be available once in five years.\nEquipment certified by ISO/BIS/ISI/Government-Recognized organizations should be purchased through an authorized dealer of that company or imported equipment.",
+      "application_process": "Online\nApplication Procedure:\nStep 01: The applicant may visit and apply online at I-Khedut Portal: https://ikhedut.gujarat.gov.in/\nStep 02: On the home page, click on ‘Schemes’ and then click on ‘Horticulture Schemes’.\nStep 03: Now select the scheme ‘Harvesting Tools’ and then read the instructions for HRT-3.\nStep 04: Click on the ‘Apply’ button and an application page will open.\nStep 05: Click on the \"Apply New\" button and submit a new application.\nStep 06: Click on the \"Update Application\" button to add corrections to the application.\nStep 07: Once the application is done, confirm it.\nStep 08: Take a printout of the confirmed application.\nStep 09: Take a printout of the online application and submit it to the office/office address mentioned on the application along with the necessary documents. Or after applying Khedut online on the iKhedut Portal, take a print of the signature/ fingerprint and scan it, and upload it by clicking on the \"Upload Signed Copy of Application Print\" menu on the portal.\nNote 01: The facility to upload a scanned copy of the caste certificate is also enabled in the \"Other Document Upload\" menu wherever applicable.\nNote 02: There is no need for the farmer to submit the application in person at the office.\nNote 03: Scanned copy uploaded in PDF format should not exceed 200 KB in size.\nApplication Tracking:\nApplicant can also check their Application Status/View/Print/Upload Application details from the below link: https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx",
+      "documents": "Scheduled Tribes certificate issued  by competent authority\nDisability Certificate from Competent Authority (only for PWDs) (if applicable)\nCopy of land details 7/12 and 8-A\nCopy of Aadhaar Card\nCopy of bank passbook or cancelled cheque\nCopy of Forest Rights letter (if applicable)\nSamanti Form (for partners holding land in joint name) (if applicable)\nIn case of FPO/FPC, Co-operative Society, documents relating to registration purpose, activities, constitution, members, etc., and audit report of the last one year of the auditable entity (if applicable)\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details (Page No. 167)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000,
+    150000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "https://ikhedut.gujarat.gov.in/",
+      "url": "https://ikhedut.gujarat.gov.in/"
+    },
+    {
+      "text": "https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx",
+      "url": "https://ikhedut.gujarat.gov.in/public/frm_Applicant_Corner.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_IndividualGhatakDetails.aspx"
+    },
+    {
+      "text": "Scheme Details (Page No. 167)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-23-24.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/htasthrt3",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

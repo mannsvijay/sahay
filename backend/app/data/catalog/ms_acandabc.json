@@ -1,0 +1,53 @@
+{
+  "id": "ms_acandabc",
+  "tier": "catalog",
+  "name": {
+    "en": "Agri-Clinics And Agri-Business Centres Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "agriculture",
+    "business",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "A welfare scheme by the Ministry of Agriculture and Farmers' Welfare was launched in 2002. AC&ABC aims at agricultural development by supplementing the efforts of public extension by providing extension and other services to farmers either on a payment basis or free of cost as per the business model of agri-preneur, local needs, and affordability of the target group of farmers. AC&ABC creates gainful self-employment opportunities for unemployed agricultural graduates, agricultural diploma holders, intermediate in agriculture, and biological science graduates with PG in agri-related courses.\nNABARD is acting as a subsidy channelizing agency for this scheme.\n\nCommitted to this program, the Government is now also providing start-up training to graduates in Agriculture, or any subject allied to Agriculture like Horticulture, Sericulture, Veterinary Sciences, Forestry, Dairy, Poultry Farming, Fisheries, etc. Those completing the training can apply for special start-up loans for ventures.",
+      "benefits": "Agri-Clinics -\nAgri-Clinics are envisaged to provide expert advice and services to farmers on various aspects to enhance the productivity of crops/animals and increase the incomes of farmers. Agri-Clinics provide support in the following areas:\nSoil health\nCropping practices\nPlant protection\nCrop insurance post-harvest technology clinical services for animals, feed and fodder management prices of various crops in the market, etc.\n\nAgri-Business Centres -\nAgri-Business Centres are commercial units of agri-ventures established by trained agriculture professionals. These ventures may include maintenance and custom hiring of farm equipment, sale of inputs, and other services in agriculture and allied areas, including post-harvest management and market linkages for income generation and entrepreneurship development.\n\nThe scheme covers full financial support for training and handholding, provision of loans, and credit-linked back-end composite subsidy.\n\nProject activities -\nExtension consultancy services\nSoil and water quality cum inputs testing laboratories (with Atomic Absorption Spectrophotometers)\nPest surveillance, diagnostic and control services\nMaintenance, repairs, and custom hiring of agricultural implements and machinery including micro-irrigation systems (sprinkler and drip)\nAgri Service Centres include the three activities mentioned above (Group Activity).\nSeed Processing Units\nMicro-propagation through Plant Tissue Culture Labs and Hardening Units\nSetting up of Vermiculture units, production of bio-fertilizers, bio-pesticides, and bio-control agents.\nSetting up of Apiaries (bee-keeping) and honey & bee products' processing units\nProvision of Extension Consultancy Services\nHatcheries and production of fish fingerlings for aquaculture\nProvision of livestock health cover, setting up veterinary dispensaries & services including frozen semen banks and liquid nitrogen supply\nSetting up of Information Technology Kiosks in rural areas for access to various agriculture-related portals\nFeed Processing and testing units\nValue Addition Centres\nSetting up of Cool Chain from the farm level onwards (Group Activity)\nRetail marketing outlets for processed agri-products\nRural marketing dealerships of farm inputs and outputs",
+      "eligibility": "The age of the applicant must be between 18 and 60 years.\nThe applicant must qualify as one of the following -\nGraduates in agriculture and allied subjects from SAUs/ Central Agricultural Universities/ Universities recognized by ICAR/ UGC. Degree in Agriculture and allied subjects offered by other agencies are also considered subject to the approval of the Department of Agriculture & Cooperation, Government of India on the recommendation of the State Government.\nDiploma (with at least 50% marks)/ Post Graduate Diploma holders in Agriculture and allied subjects from State Agricultural Universities, State Agriculture and Allied Departments, and State Department of Technical Education.\nDiplomas in Agriculture and allied subjects offered by other agencies are also considered subject to the approval of the Department of Agriculture & Cooperation, Government of India on the recommendation of the State Government.\nBiological Science Graduates with Post Graduation in Agriculture & allied subjects.\nDegree courses recognized by UGC have more than 60 percent of the course content in Agriculture and allied subjects.\nDiploma/Post-graduate Diploma courses with more than 60 percent of course content in Agriculture and allied subjects, after B.Sc. with Biological Sciences, from recognized colleges and universities.\nAgriculture-related courses at intermediate (i.e. plus two) level, with at least 55% marks.",
+      "exclusions": "Retired Employees Getting Pensionary Benefits Are Not Eligible For Subsidy. However, They Can Undergo Training And Establish Self Financed Projects.",
+      "application_process": "Online\nStep 1: Visit on the Official Website\n\nStep 2: Fill in the mandatory fields correctly. Upload the required documents in the said format and size.\nStep 3: Click \"Submit\" to complete the application process.\n\nThe applicant can check his/her application status by visiting this link.",
+      "documents": "1. Applicant Aadhaar Number.\n2. Email ID.\n3. Latest Educational Qualification.\n4. Applicant's Bank Account Details.\n5. Applicant photo\n\nTill such time as Aadhaar is assigned to an individual, she/he can avail the benefit of the scheme on the production of the following documents:\nAadhaar enrolment ID slip/ Copy of request for Aadhaar enrolment and Voter Identity Card/ PAN/ Passport/ Ration Card/ Employee Government ID/ Passbook of Bank or Post Office/ MGNREGS Card/ Kisan Photo Passport/ Driving Licenses/ any other document as specified by State/ UT.",
+      "references": "Guidelines\n\nScheme Brief By NABARD\n\nList Of Nodal Institutes"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://acabcmis.gov.in/ApplicantReg.aspx"
+    },
+    {
+      "text": "link",
+      "url": "https://acabcmis.gov.in/ApplicationStatus_new.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://agricoop.nic.in/sites/default/files/ACABC.pdf"
+    },
+    {
+      "text": "Scheme Brief By NABARD",
+      "url": "https://www.nabard.org/auth/writereaddata/File/ACABC%20-%20Revised%20guidelines.pdf"
+    },
+    {
+      "text": "List Of Nodal Institutes",
+      "url": "https://acabcmis.gov.in/Institute.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/acandabc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

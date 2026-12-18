@@ -1,0 +1,45 @@
+{
+  "id": "ms_aniwps",
+  "tier": "catalog",
+  "name": {
+    "en": "The Andaman & Nicobar Islands Widow Pension Scheme"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “The Andaman & Nicobar Islands Widow Pension Scheme” is implemented by the Directorate of Social Welfare, Union Territory of Andaman and Nicobar Islands to provide financial assistance to poor and destitute widows in the Andaman and Nicobar Islands. The beneficiary shall cease to receive the assistance if she gets remarried or becomes financially independent afterward, which may be divulged by due enquiry or through records.",
+      "benefits": "The quantum of Widow Allowance shall be ₹2500/- per month subject to eligibility.\nPayment of allowance shall be made through the Bank Account on a monthly basis.",
+      "eligibility": "The applicant should be a permanent resident of the Union Territory of Andaman and Nicobar Islands or have resided in the Union Territory of Andaman and Nicobar Islands for more than 10 years at the time of making the application.\nThe applicant should be a poor widow.\nThe household income of the applicant does not exceed ₹4000/- per month.\nThe applicant should not be availing of any other financial assistance or grant from the government or any other source.\nThe applicant shall cease to receive the assistance if she gets remarried or becomes financially independent afterward, which may be divulged by due enquiry or through records.",
+      "application_process": "Offline\nStep 01: The application form shall be available free of cost at the Directorate of Social Welfare, Port Blair, and the sub-divisional offices of Child Development Project Officers (CDPOs). Also, the application form can be downloaded from the official website.\nStep 02: The completely filled application form along with all the relevant documents shall be submitted in the office of the concerned Child Development Project Officer.",
+      "documents": "1.\tPassport-size photograph\n2.\tIdentity proof i.e. Aadhaar Card\n3.\tDeath certificate of the Husband\n4.\tLocal certificate/domicile certificate\n5.\tCategory/community certificate, if applicable\n6.\tBank account details/Copy of passbook\n7.\tProof of income issued by the competent authority\n8.\tAny other document as required",
+      "references": "Official Website\n\nNotification\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    4000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "http://andssw1.and.nic.in/socialwelfare/pdf/allowances_form.pdf"
+    },
+    {
+      "text": "official website",
+      "url": "http://andssw1.and.nic.in/socialwelfare/"
+    },
+    {
+      "text": "Notification",
+      "url": "http://andssw1.and.nic.in/socialwelfare/pdf/widownotif.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aniwps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

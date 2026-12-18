@@ -1,0 +1,37 @@
+{
+  "id": "ms_hea",
+  "tier": "catalog",
+  "name": {
+    "en": "Handicrafts Export Award"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The \"Handicrafts Export Award\" scheme was launched by the Handlooms, Handicrafts, Textiles, and Khadi Dept, Government of Tamil Nadu. This award is given to encourage the exporters of handicraft items with a cash prize of ₹40,000/-, 4 gm gold medal, Thamirapattiram & a certificate. The exporter can apply offline for this award through Poompucar Sales and Manufacturing Plant Managers.",
+      "benefits": "Cash Prize of ₹40,000/-.\n4gm Gold Medal.\nThamirapattiram.\nCertificate.",
+      "eligibility": "The applicant should be a native of Tamil Nadu.\nThe applicant should be a manufacturer of handicrafts in Tamil Nadu.\nThe applicant should be an exporter of Tamil Nadu Handicrafts.\nThe applicant should be a direct exporter.\nThe exporter should not be banned by Govt.",
+      "application_process": "Offline\nAdvertisements are released in June every year.\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents (during office hours) to the Head Office only through Poompucar Sales and Manufacturing Plant Managers.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Passport-size Photograph.\nAadhaar Card.\nAddress Proof.\nFront Page of Bank Passbook.\nProof of Direct Exporter.\nAddress Proof of Tamil Nadu Craftsman.\nCopy of Purchase Order Letter.\nExport/Import License Copy.\nRegistration Copy of Export Development Corporation of Handicrafts (EPCH)/Development Commissioner (Handicrafts)/Districts Industrial Center.\nPhotocopies of Export Documents of the Craftsman (last 3 years).\nCraftsman's Self-Attestation Affidavit of ₹20/- Stamp Paper.",
+      "references": "Citizen Charter (2021)\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    40000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://poompuhar.com/tnhdc/downloads/16355860722104819521.pdf"
+    },
+    {
+      "text": "Citizen Charter (2021)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/tnhdc_e_cc_2021_22.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hea",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

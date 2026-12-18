@@ -1,0 +1,37 @@
+{
+  "id": "ms_gfaffeoadp",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant Of Financial Assistance For The Funeral Expenses Of Old Age/ Destitute Pensioner"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "pension",
+    "women_child",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Government of Puducherry introduced the Grant Of Financial Assistance For The Funeral Expenses Of Old Age/Destitute Pensioner Scheme to extend a helping hand by way of monthly financial assistance of ₹.500/- to Old Age/Destitute Pensioners who are suffering from T.B./Cancer to meet out the medical expenses.",
+      "benefits": "₹ Rs.500/- pm in addition to the old age pension amount.",
+      "eligibility": "Old Age and Destitute pensioners suffering from T.B./Cancer.",
+      "application_process": "Offline\nWhom to Apply\nPuducherry: The Deputy Director (Social Defence), Old Age Pension Section, Department of Women and Child Development, Puducherry.\nKaraikal: The Child Development Project Officer, Karaikal.\nMahe/Yanam: The Welfare Officer, Mahe/ Yanam.\nProcessing Time\nDepending upon arising of vacancy in the Old Age Pension beneficiaries due to death and other reasons.\nIn case of delay whom to contact?\nPuducherry: The Director, Department of Women and Child Development, Sithankudi, Puducherry.\nKaraikal: The Collector, Karaikal.\nMahe/Yanam: The Regional Administrator, Mahe/Yanam.",
+      "documents": "Aadhar Card\nResidential Certificate\nMedical Certificate from the Medical Authority of the Government Hospital or Institution.\nPhotocopy of the old age pension book.",
+      "references": "Source"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500
+  ],
+  "official_links": [
+    {
+      "text": "Source",
+      "url": "https://oaps.py.gov.in/Home/MedicalAllowace.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gfaffeoadp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

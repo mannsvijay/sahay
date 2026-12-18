@@ -1,0 +1,58 @@
+{
+  "id": "ms_ftstbdp",
+  "tier": "catalog",
+  "name": {
+    "en": "Free Travel in S.T Bus to the Disabled Persons"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "disability",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Free Travel in S.T Bus to the Disabled Persons\" was launched by the Director Social Defence, Department of Social Justice & Empowerment, Government of Gujarat. Under this scheme, the benefit of free travel in all types of busses of the Gujarat State Road Transport Corporation is provided to Persons with Disabilities in all state routes and also provides the benefit of travel to the last route out of state. The scheme is fully funded by the state government.",
+      "benefits": "Under this scheme, a free traveling facility is provided to Persons with Disabilities in all types of buses of Gujarat State Road Transport Corporation.\nThe benefit of free travel is also provided up to the final/last station of the bus route in the case of travel outside the state of Gujarat.\nA card is also issued by the District Social Defense Officer after the approval of the application.",
+      "eligibility": "The applicant should be a resident of Gujarat.\nThe applicant should have a disability of 40% or more in order to avail of the benefits under the scheme.",
+      "application_process": "Online\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc., and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10: Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Passport-size Photograph\nCopy of Aadhaar card\nProof of Residence (Ration Card/Electricity Bill/Driving License/Aaadhar Card/Election Card)\nProof of Age (School Leaving Certificate/Medical Certificate/Birth Certificate)\nDisability Medical Certificate from the District Civil Surgeon/Medical Superintendent showing the percentage of disability of the applicant\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nScheme Details (Page No. 79)\n\nScheme Details (Page No. 475)\n\nE-samaj Kalyan Portal"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dsd/scheme/bas-mafat-mushafari-scheme"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=4Knq/yv4myIuizl5SAX4aA=="
+    },
+    {
+      "text": "Scheme Details (Page No. 79)",
+      "url": "https://sje.gujarat.gov.in/assets/downloads/SCSP_202021_09072021.pdf"
+    },
+    {
+      "text": "Scheme Details (Page No. 475)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-23-24.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ftstbdp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

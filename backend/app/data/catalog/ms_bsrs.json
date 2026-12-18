@@ -1,0 +1,50 @@
+{
+  "id": "ms_bsrs",
+  "tier": "catalog",
+  "name": {
+    "en": "UGC-BSR Faculty Fellowship Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “UGC-BSR Faculty Fellowship Scheme” has been implemented by the University Grants Commission (UGC), Ministry of Education, Government of India. The scheme aims to strengthen basic science research in universities by engaging talented faculty nearing superannuation. Through this scheme, financial assistance and research grants are provided to enable senior professors to continue their research and guide young Ph.D. scholars. The scheme is implemented by the UGC under its Basic Scientific Research (BSR) Programme. It helps retain experienced faculty in research and mentorship roles, ensuring continuity in high-quality research output and guidance for emerging scholars.\nObjectives\nTo facilitate talented teachers in Science and Technology at the verge of superannuation to continue their productive research for an additional period of THREE YEARS after superannuation.\nTo play a research mentorship role for young researchers and Ph.D students.",
+      "benefits": "Financial assistance under the scheme shall be: ₹50,000/- per month (exclusive of the pension and / or other retirement benefits), and a research grant of ₹5,00,000/- per annum.\nThe Research can be utilized for purchase equipment, computer / laptop, printer, chemicals glassware and consumables, contingency, hiring project/technical assistant, field work, travel (within India), etc.\nThe grant cannot be utilized for International travel and purchase of furniture.\nThe recipient can decide the quantum of funds under these heads depending on his / her needs.\nTenure of fellowship for Three years / 68 year whichever is earlier.\nThe awardee shall execute the undertaking to UGC along with the university for joining the fellowship and to abide by the norms and guidelines of UGC pertaining to this fellowship from time to time and to send the bi-annual progress report and UC/annual audited statement of accounts.\nMode of Disbursement:\nFellowships and grants are disbursed directly to the awardee’s bank account through UGC-designated banks.\nFrequency of Disbursement:\nA Continuation Certificate is required every 3 months for the release of the next instalment.\nValidity:\nValid for 3 years or until the awardee reaches 68 years, whichever is earlier",
+      "eligibility": "The applicant should be a Reader/Associate Professor/Professor in the Science and Technology departments of a university.\nThe applicant should have successfully supervised:\n15 Ph.D. dissertations in Basic Sciences, or\n10 Ph.D. dissertations in Engineering and Technology.\nAt least 5 candidates must have received their degrees in the preceding 10 years.\nThe cumulative impact factor of the published papers by the applicant should be > 50 (according to the Journal citation Reports of Thomson Reuters).\nThe applicant must have handled, as Principal Investigator, at least 3 sponsored research projects funded by national / international agencies, in the last 10 years.\nThe applicant must apply within one year of the date of superannuation in the University.\nThe applicant shall not hold any administrative responsibility during tenure of the fellowship which would be from the date of superannuation.\nThe Department / School / University shall have to provide an undertaking in the application that the applicant would be provided:\nwith the required laboratory infrastructure and administrative assistance for undertaking the fellowship work and\nwith permission to take a minimum of Two stipendiary candidates for Ph.D. under the applicant, if selected for the UGC-BSR Faculty Fellowship Award.",
+      "exclusions": "The applicant cannot hold administrative responsibilities during the fellowship period.",
+      "application_process": "Online\nThe scheme is open throughout the year.\nThere is a designated website: http://ugcfrps.ac.in/uohyd/the-ugc-bsr-faculty-fellowship/ to apply for the fellowship. The National Coordinator of this Programme goes through the applications, evaluates them and makes recommendations.\nThe Empowered Committee for Basic Scientific Research (BSR) in Indian Universities goes through the recommendations of the National Coordinator of the Programme and takes the final decision.",
+      "documents": "Award Letter (issued by UGC)\nJoining Report with:\nName of Fellow\nAward Letter Number and Date\nPhotograph, Address, and Contact Number\nBank Account Details (Bank Name, Account Number, IFSC, MICR Code)\nAadhaar Card\nCertification from the University/College/Institute confirming facilities and superannuation date\nUniversity Undertaking Form confirming availability of physical facilities and willingness to abide by UGC rules.\nAny other supporting documents as required",
+      "references": "Guidelines\n\nScheme Details\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "http://ugcfrps.ac.in/uohyd/the-ugc-bsr-faculty-fellowship/",
+      "url": "https://frg.ugc.ac.in/"
+    },
+    {
+      "text": "ugc.gov.in",
+      "url": "https://www.ugc.gov.in/pdfnews/1621072_BSR-Faculty-Fellowship-new.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://www.indiascienceandtechnology.gov.in/funding-opportunities/research-grants/individual/ugc-bsr-faculty-fellowship"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://www.ugc.gov.in/Bureaus/bureaus_details?jL6AVwP8wnHhK1YwEAHZU81wvUmvfuszbDVoS8%2F64XIj4gvn%2Fn59wzVIUimbNGglFCh%2FQbpZ9vm94sN42G7pNg%3D%3D"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bsrs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

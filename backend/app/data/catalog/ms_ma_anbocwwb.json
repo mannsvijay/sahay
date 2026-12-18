@@ -1,0 +1,57 @@
+{
+  "id": "ms_ma_anbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Marriage Assistance (ANBOCWWB)"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "employment",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Marriage Assistance” was started by the Andaman & Nicobar Islands Building and Other Construction Workers Welfare Board (ANBOCWWB), Department of Labour, Employment & Training, Andaman & Nicobar Administration. Under this scheme, registered construction workers will receive a financial allowance to cover either their own marriage expenses or those of their two dependent children.",
+      "benefits": "Under this scheme, registered construction workers will receive financial assistance of ₹20,000/- to cover either their own marriage expenses or those of their two dependent children.",
+      "eligibility": "The beneficiary should be a resident of the Union territory of Andaman & Nicobar Islands.\nThe beneficiary should be engaged in any building & other construction work.\nThe beneficiary should be registered under the A&N Islands Building and Other Construction Workers Welfare Board.\nThe beneficiary should have an active membership of the Board.\nThe assistance shall be given to meet the marriage expenses of the worker or his/her two dependent children.\nNote: Marriage assistance is limited for two children only.",
+      "application_process": "Online\nOffline\nPortal Registration Process:\nStep 01: Visit online Portal: https://serviceonline.gov.in/login.do\nStep 02: On the home page, click on ‘Register’ and fill in all the mandatory details.\nStep 03: Click on the ‘Submit’ button and validate your Email ID & Mobile Number using OTP received.\nStep 04: After successful validation, the applicant will be registered.\nRegistration Process of Construction Workers under A&N Islands Building & Other Construction Workers Welfare Board:\nStep 01: Applicant can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the “Registration of Construction Workers in AN BOCWWB” and then click to proceed registration process.\nStep 06: Fill in all the mandatory details and upload all the relevant documents.\nStep 07: Preview the form and click on ‘Submit’.\nStep 08: After successful registration, the applicant will receive a registration ID.\nApplication Process for Marriage Financial Assistance:\nStep 01: Now, to avail the benefits of the scheme, the applicants can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the ‘Marriage Financial Assistance’ and click on the scheme to proceed to fill out the application form.\nStep 06: Fill in all the mandatory details and upload all the mandatory documents.\nStep 07: Preview the application form and click on ‘Submit’.\nApplication Tracking:\nStep 01: To track the application status, the applicant can visit the online Portal and login through their ‘User ID’ & ‘Password’.\nStep 02: On the home page, click on “View Application Status’ and then click on ‘Track Application Status’.\nStep 03: Enter the Application Reference Number and click on ‘Get Data’ to know the status of your application.",
+      "documents": "Documents required for registration:\nPassport size photograph\nProof of age\nIdentity proof\nDetails of EPF, if any\nProof of address\n90 Days Work Duration Certificate issued by the competent authority\nBank account details\nAny other document as required\nDocuments required for Marriage Assistance Scheme:\nRegistration ID Card of Worker\nIdentity proof of worker i.e. Aadhaar Card\nLatest Subscription Receipt\nAddress proof\nBank account details of worker/Copy of passbook\nIdentity proof of Son/Daughter for whose marriage assistance is sought\nAny other document as required",
+      "references": "Official Website\n\nApplication Portal\n\nApplication Form For Marriage Assistance\n\nApplication Form For Registration As A Beneficiary"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "https://serviceonline.gov.in/login.do",
+      "url": "https://serviceonline.gov.in/login.do"
+    },
+    {
+      "text": "login",
+      "url": "https://serviceonline.gov.in/loginWindow.do"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://labour.and.nic.in/webPages/welfareboard.html"
+    },
+    {
+      "text": "Application Portal",
+      "url": "https://serviceonline.gov.in/"
+    },
+    {
+      "text": "Application Form For Marriage Assistance",
+      "url": "https://labour.and.nic.in/webPages/forms/Marr.pdf"
+    },
+    {
+      "text": "Application Form For Registration As A Beneficiary",
+      "url": "https://labour.and.nic.in/webPages/forms/welfareboard.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ma-anbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

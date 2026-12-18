@@ -1,0 +1,58 @@
+{
+  "id": "ms_dbmbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Death Benefit (MBOCWWB)"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Death Benefit” is a social security scheme, implemented by the Meghalaya Building and Other Construction Workers Welfare Board (MBOCWWB), Labour Department, Government of Meghalaya. Under the scheme, financial assistance shall be provided to the nominees or dependents of registered construction workers in the event of their natural or accidental death during the course of employment.",
+      "benefits": "Under the scheme, an amount of ₹2,00,000/- shall be given to the nominees or dependents of registered construction workers towards death benefit, in case of natural death.\nIf the death is due to an accident during the course of employment, the nominee or dependent of registered construction workers shall be given ₹3,00,000/- towards death benefit.\nThe amount of ₹2,00,000/- for Natural Death & ₹5,00,000/- for Accidental Death shall be given to the nominees or dependents of registered construction workers who are not covered under any insurance scheme.\nThere shall be no bar for the nominee to claim any other death or accidental death benefit under any insurance scheme covering the beneficiaries (i.e. PMJJBY/PMSBY/etc.).",
+      "eligibility": "The applicant should be a legal nominee or dependent of the deceased worker.\nThe deceased worker should have been a resident of the Meghalaya.\nThe deceased worker should have been engaged in any building or other construction work.\nThe deceased worker should have been registered under the Meghalaya Building & Other Construction Workers Welfare Board.\nThe financial assistance shall be given to the nominees or dependents of deceased registered workers in the event of their natural or accidental death during their course of employment.",
+      "application_process": "Online\nOffline\nOnline Worker Registration Process (Portal):\nStep 01: The applicants may visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: The applicant can register by creating a new account, on the home page click on the ‘Worker’ button and enter all the mandatory information.\nStep 03: After filling in all the details, click on ‘Register’.\nStep 04: After successful registration, the applicant will see the message “Registered Successfully”.\nApplication Process for Death Benefit:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on the “Death Benefit” scheme from the Dashboard.\nStep 04: Fill in all the required information and necessary enclosures.\nStep 05: Click ‘Submit’ to apply for benefits.\nApplication Process to Track/Update:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: From the menu, click on ‘Track Application Status’.\nStep 04: Click on ‘View Details’ to view your application.\nStep 05: Click on ‘Application History’ to view the application history.\nStep 06: Click on ‘Update’ to update your application.\nNote: Once your application is under process or processed, you cannot update it.\n(Worker’s User Manual)",
+      "documents": "MBOCWWB ID Card of worker\nDeath Certificate\nChallan/Receipt of the Monthly Subscription paid\nNominee's ID Proof may be Voter ID, Licence or others\nBank Passbook\nApplicant Address Proof\nMedical Certificate\nNominee’s Consent Letters\nGuardian Certificate (in case Applicant is Minor)\nAny other documents as required",
+      "references": "Scheme Details\n\nAmendment Notification-2017\n\nAmendment Notification-2019\n\nOnline Application Portal\n\nApplication Form For Death Benefit"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000,
+    300000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "https://megbocwwb.gov.in/bocw_services/login.htm",
+      "url": "https://megbocwwb.gov.in/bocw_services/login.htm"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://megbocwwb.gov.in/bocw_services/assets/files/user-manual-workers.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://megbocwwb.gov.in/schemes_death"
+    },
+    {
+      "text": "Amendment Notification-2017",
+      "url": "https://meglc.gov.in/acts/MBOCW%20Amendment%20Rules%202017.pdf"
+    },
+    {
+      "text": "Amendment Notification-2019",
+      "url": "https://meglc.gov.in/acts/Amendment%20-rules-bocw-2018.pdf"
+    },
+    {
+      "text": "Application Form For Death Benefit",
+      "url": "https://megbocwwb.gov.in/forms/benefit/deathbenefit.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dbmbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

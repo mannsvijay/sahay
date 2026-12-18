@@ -1,0 +1,64 @@
+{
+  "id": "ms_gtadap",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Transport Allowance to Differently Abled Persons"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant of Transport Allowance to Differently Abled Persons\" was launched by the Department of Social Welfare, Government of Puducherry. In this scheme, a fixed sum ₹ 300/- per month shall be paid as Transport Allowance to the differently abled individuals.",
+      "benefits": "₹ 300/- per month shall be paid through Anganwadi Centres as Transport Allowance.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.\nThe applicant should have orthopaedic disability of 40% or above.\nThe annual income of the applicant should not exceed ₹ 75,000/-.\nThe applicant should not be in receipt of any other financial assistance for conveyance purpose from the department or any other source.\nThe age of the applicant should be 5 years and above.\nThe applicant should not have a formal education qualification.\nIf the applicant possess a free bus pass, then the same should be surrendered to the Directorate of Social Welfare.",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nResidence-cum-nativity Certificate, Issued by the Competent Authority.\nRecent Passport-size Photograph.\nBank Passbook.\nDisability Certificate / Medical Certificate.\nCommunity Certificate.\nFinancial Assistance ID Card of Deceased.\nElectoral Voter Identity Card.\nDeclaration.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us\n\nSub Offices\n\nGrievance Redressal\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    75000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/transport-allowance-differently-abled-persons.pdf"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/grant-transport-allowance-differently-abled-persons"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gtadap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

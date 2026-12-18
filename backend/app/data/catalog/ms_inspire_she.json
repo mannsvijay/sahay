@@ -1,0 +1,41 @@
+{
+  "id": "ms_inspire_she",
+  "tier": "catalog",
+  "name": {
+    "en": "Innovation in Science Pursuit for Inspired Research – Scholarship for Higher Education (INSPIRE-SHE)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Innovation in Science Pursuit for Inspired Research – Scholarship for Higher Education (INSPIRE-SHE)\" by the Department of Science and Technology, Ministry of Science and Technology, Government of India aims to attract meritorious students to study basic and natural sciences at college and university level. It also aims to encourage them towards research careers in basic and applied sciences, including engineering, medicine, agriculture and veterinary sciences.\nSubjects Covered (Undergraduate Level)\nPhysics, Chemistry, Mathematics, Biology, Statistics, Geology, Astrophysics, Astronomy, Electronics, Botany, Zoology, Biochemistry, Anthropology, Microbiology, Geophysics, Geochemistry, Atmospheric Sciences, Oceanic Sciences, Environmental Science, Biotechnology, Bioinformatics, Biostatistics, System Biology, Data Science, Materials Science, Nanoscience, Life Sciences and Earth Sciences.\nSubjects Covered (Postgraduate Level)\nAll undergraduate subjects listed above.\nIn addition: Remote Sensing and Geographic Information System, Bio-Physics, Ecology, Marine Biology, Genetics, Geoinformatics/Geospatial Science and Plant Molecular Biology.",
+      "benefits": "Scholarship\nThe scholar gets ₹5,000 per month, which is ₹60,000 per year.\nThe scholarship is for undergraduate study and continues up to postgraduate study.\nThe course must be in natural and basic sciences: B.Sc., B.S., B.Sc. with Research (4 years), or Integrated M.Sc./M.S.\nMentorship Grant\nThe scholar will receive a mentorship grant of ₹20,000 per year, provided for a duration of two years in the 3rd and 4th years of the scholarship.\nMode of Disbursement\nThe scholarship and mentorship grant are paid into the scholar's bank account through Direct Benefit Transfer.",
+      "eligibility": "The applicant should be between 17 and 22 years of age.\nThe applicant should have passed class 12th in 2025. Students who passed in any other year are not considered.\nThe applicant should be pursuing a natural or basic science course in a recognised college, university or academic institution in India.\nThe course should be a B.Sc., B.S., B.Sc. with Research (4 years) or Integrated M.Sc./M.S.\nThe subject should be one of the subjects listed under Benefits.\nFirst preference goes to students in Integrated M.Sc. and BS-MS programmes who are in the top 1% of their board.\nSecond preference goes to students with a rank within 10,000 in the Joint Entrance Examination (Main and Advanced) or the National Eligibility cum Entrance Test. It also covers National Talent Search Examination scholars, Jagadish Bose National Science Talent Search scholars and International Olympiad medallists. These students must be enrolled in B.Sc. General, B.Sc. (Honours), B.S., Integrated M.Sc. or Integrated M.S., and they are selected within their board's quota.\nThird preference goes to students in B.Sc. General, B.Sc. (Honours) or B.S. who are in the top 1% of their board, within the allocated quota.",
+      "application_process": "Online\nStep 01: The interested candidate visit the INSPIRE web portal (https://www.online-inspire.gov.in).\nStep 02: Register on the portal with your own valid email address. Do not use a third-party email, such as a cyber café's.\nStep 03: Download the Endorsement Form from the portal and get it signed by the Principal, Director or Registrar of your institution.\nStep 04: Scan the required documents and save each one as a separate file in the stated format and size.\nStep 05: Fill in the online application and upload the documents.\nStep 06: Submit the application and take a printout of the submitted application for your records. Do not post the application or any documents.\nStep 07: Check your application status by logging into your registered account on the INSPIRE portal.",
+      "documents": "Passport Size Photograph (JPEG, Maximum 50 KB) (Mandatory)\nClass 10th Mark Sheet or Certificate as Proof of Date of Birth (PDF, Maximum 1 MB) (Mandatory)\nClass 12th Mark Sheet (PDF, Maximum 1 MB) (Mandatory)\nEndorsement Form Signed by the Principal of the College/Director of the Institute/Registrar of the University (PDF, Maximum 1 MB) (Mandatory)\nEligibility Note/Advisory Note (PDF, Maximum 1 MB) (If Provided by the State/Central Board; Not Mandatory)\nCertificate Showing Rank or Award (PDF, Maximum 1 MB) (For Applicants with a Rank within 10,000 in the Joint Entrance Examination or the National Eligibility cum Entrance Test, Jagadish Bose National Science Talent Search Scholars, National Talent Search Examination Scholars and International Olympiad Medallists)\nAny Other Supporting Documents (PDF, Maximum 1 MB) (If Applicable)",
+      "references": "Guidelines\n\nOfficial Portal\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    20000,
+    60000
+  ],
+  "official_links": [
+    {
+      "text": "https://www.online-inspire.gov.in",
+      "url": "https://www.online-inspire.gov.in/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/inspire-she",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

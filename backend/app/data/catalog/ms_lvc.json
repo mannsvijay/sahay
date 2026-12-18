@@ -1,0 +1,48 @@
+{
+  "id": "ms_lvc",
+  "tier": "catalog",
+  "name": {
+    "en": "Ladies Vocational Centres"
+  },
+  "level": "state",
+  "state": "Jammu and Kashmir",
+  "categories": [
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Ladies Vocational Centres” was started by the Department of Social Welfare, Government of Jammu & Kashmir. The Department of Social Welfare runs a number of Vocational Training Centres in Srinagar and Jammu. In these Vocational Centres, the trainees are provided training in the trades like cutting and tailoring, leather works, machine embroidery, stenography, and Croshia work. The duration of the Training is 11 months and the trainees are provided a monthly stipend @₹100/- per month to encourage them to come to the Centres. The Department also provides training to the trainees under the Cottage Industry Centre in the trade of Carpentry, leather work, and weaving. The intake capacity of the \"Ladies Vocational Centre\" located at Chand Nagar Jammu is 75 trainees and 25 trainees in each Social Welfare Centre. These Centres are operated under the UT Sponsored Scheme run by the department.\nObjective:\nThe main objective of the \"Ladies Vocational Centers\" is to impart training in various trades i.e. cutting, embroidery, knitting as well as stenography to the female folk to enable them to start their income-generating units.",
+      "benefits": "The training is provided in the trades like Cutting and Tailoring, Leather-work, Machine Embroidery, Stenography, and Croshia work.\nThe stipend @₹100/- per month is given to the candidates under training.\nThe training is also provided under the Cottage Industry Centre in the trade of Carpentry, Leather-work, and Weaving.",
+      "eligibility": "1.\tThe applicant should be a permanent resident of the Union Territory, Jammu & Kashmir.\n2. The applicant should be a woman/girl.\n3.\tThe women & girls are all eligible between the ages 14-40 years with a Middle pass for Craft.\n4.\tThe women & girls are all eligible between the ages 16-25 years with a 10+2 class pass for Stenography.\nNote 01: The duration of the training will be 11 months.\nNote 02: The intake capacity of the “Ladies Vocational Centre” located at Chand Nagar Jammu is 75 trainees and 25 trainees in each Social Welfare Centre.",
+      "application_process": "Offline\nStep 01: The applicant may apply and take admission every April of the year in the \"Ladies Vocational Centre\".\nStep 02: The applicant needs to contact District Social Welfare Officer, upon the publishing of the advertisement.\nStep 03: The applicant needs to fill the application form completely and attach all the relevant documents. Thereafter, the applicant may submit the application form to the concerned office.\nStep 04: After successful verification, the applicant can take admission in the \"Ladies Vocational Centre\".",
+      "documents": "Identity proof i.e. Aadhaar Card, Voter ID Card\nEducational Certificate\nProof of age\nPassport-size photos\nBank Details\nResidence Proof",
+      "references": "Guideline\n\nOfficial Website\n\nGuideline\n\nOfficial Notification"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100
+  ],
+  "official_links": [
+    {
+      "text": "Guideline",
+      "url": "https://jksocialwelfare.nic.in/schemes/Schemes.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://jksocialwelfare.nic.in/schemes.html"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://www.jkslsa.gov.in/pdf/sch.pdf"
+    },
+    {
+      "text": "Official Notification",
+      "url": "https://jksocialwelfare.nic.in/welfareIns/LadiesVocationalCenters.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lvc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

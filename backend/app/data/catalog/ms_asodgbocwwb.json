@@ -1,0 +1,75 @@
+{
+  "id": "ms_asodgbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Assistance Scheme for Occupational Diseases (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "health",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Assistance Scheme for Occupational Diseases” is implemented by the Gujarat Building and Other Construction Worker’s Welfare Board (GBOCWWB), Labour, Skill Development & Employment Department, Government of Gujarat. Under the scheme, financial assistance is given to registered construction workers for 15 types of occupational diseases and 23 types of serious injuries.",
+      "benefits": "Free medical treatment and monthly assistance of ₹1500/- shall be provided to the registered construction worker under normal circumstances in case of less than 90% disability.\nFree medical treatment and monthly assistance of ₹3000/- shall be provided to the registered construction worker in case of 90 to 100% disability.\nThe above assistance shall be provided up to a maximum limit of ₹3,00,000/-.\nFinancial assistance is provided to the registered construction workers for 15 types of occupational diseases and 23 types of serious injuries.\nTerms and Conditions:\nLabourers falling under the category of construction workers as determined by the State Government from time to time, who should be registered with the Board as construction workers, shall be treated free of cost in a hospital approved by the State Government.",
+      "eligibility": "The construction workers registered with the Gujarat Building and Other Construction Worker’s Welfare Board will be eligible to get the benefit of this scheme.\nThe registered worker who has any type of disability due to an occupational disease or any serious injuries can avail of the benefits under this scheme.",
+      "application_process": "Online\nOffline\nApplication Process for ‘E-Nirman Card’ under the GBOCWWB:\nStep 01: The applicant may visit the e-Nirman Portal: https://enirmanbocw.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Login to Portal’, click on ‘Please Register Here’.\nStep 03: Enter all the mandatory information and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, update your profile by entering all the necessary details as required and click on ‘Update’.\nStep 06: Select the ‘Construction Works Form’ and fill out all the mandatory information in the form.\nStep 07: Upload all the relevant documents, agree with the terms & conditions, and submit the form.\nStep 08: Once the application has been submitted, an application Number is generated which can be kept for future reference.\nProcess to track Application Status:\nStep 01: The applicant may visit the e-Nirman Portal: https://enirmanbocw.gujarat.gov.in/\nStep 02: On the home page, click on ‘View Citizen Application Status’.\nStep 03: Enter the Application Number and Date of Birth.\nStep 04: Now click on ‘View Status’.\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type, and then enter E-Nirman Card Number.\nStep 04: Now, click on ‘Fetch’ & submit the details.\nStep 05: After successful registration, the applicants can login through their User ID and Password.\nStep 06: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 07: Fill out the application form and upload all the relevant documents.\nStep 08: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent to the registered email ID.",
+      "documents": "Documents required for ‘E-Nirman Card’ under the GBOCWWB:\nPhotograph of the worker\nAadhaar Card\nRation Card\nCaste Category certificate, if applicable\nProof of age (Birth certificate/Driving Licence/PAN Card/Voter ID Card)\nSelf-declaration certificate\nEmployer Certificate\nBank Passbook/cancelled Cheque\nAny other documents as required\nDocuments required for Scheme Benefit:\ne-Nirman Card of the worker\nPassport-size photograph\nHospital discharge certificate\nCopy of bank account passbook\nCopy of ration card\nLife Certificate (at the end of six months)\nCertificate with a percentage of disability with the signature of the certifying surgeon\nAny other documents as required",
+      "references": "Official Website\n\nGuidelines\n\nSanman Portal\n\nE-Nirman Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500,
+    3000,
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "https://enirmanbocw.gujarat.gov.in/",
+      "url": "https://enirmanbocw.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://enirmanbocw.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Self-declaration",
+      "url": "https://enirmanbocw.gujarat.gov.in/ApplicationDocuments/SelfCertificateLatest.pdf"
+    },
+    {
+      "text": "Life Certificate",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/BOCW/Survivalcertificate.pdf"
+    },
+    {
+      "text": "Certificate",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/BOCW/DoctorCertificate.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sanman.gujarat.gov.in/Home/BOCWScheme#"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://bocwwb.gujarat.gov.in/Portal/Document/10_370_1_Assistance_Scheme_in_Occupational_Diseases.pdf"
+    },
+    {
+      "text": "E-Nirman Portal",
+      "url": "https://enirmanbocw.gujarat.gov.in/Index.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/asodgbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ms_fpktnk",
+  "tier": "catalog",
+  "name": {
+    "en": "Farm Pond (Khet Talai) Nirman Karyakram"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Farm Pond Construction Program, initiated on April 1, 2020, by the Rajasthan Agriculture Department, offers a solution to addressing a critical challenge of water scarcity for Rajasthan's farmers . This program allows farmers to establish farm ponds, essentially rainwater collection structures, for irrigation purposes. Recognizing the program's significance, the state government provides subsidies to facilitate farm pond construction. This enables farmers to effectively utilize rainwater and irrigate their fields.",
+      "benefits": "Subsidy breakdown:\nRaw farm pond: 50% of the construction cost (capped at ₹52,500)\nPlastic lined farm pond: 50% of the construction cost with lining (capped at ₹75,000)\nAdditional subsidy:\nRaw farm pond: Up to 60% of the total cost (capped at ₹63,000)\nPlastic lined farm pond: Up to 60% of the total cost (capped at ₹90,000)",
+      "eligibility": "The applicant should be a native of Rajasthan.\nAll categories of farmers are eligible.\nThe applicant farmer should have a minimum cultivable land of 0.5 hectares at one place on his name.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on new SSO link.\nSSO id will appear on screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Complete the registration process.\n\nApply\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Citizen\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah Family ID\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on Get details.\nStep-8: Provide the required details.\n            - Pensioner Details.\n            - Bank Details.\n            - Disability Details.\n            - Verification Details.\n            - Upload Documents.\nStep-9: Submit.",
+      "documents": "Aadhar Card.\nBank Passbook.\nLand Proof.",
+      "references": "Guidelines\n\nScheme Details\n\nRegistration\n\nLogin"
+    }
+  },
+  "amounts_mentioned_inr": [
+    52500,
+    63000,
+    75000,
+    90000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "sso.rajasthan.gov.in",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://jankalyanfile.rajasthan.gov.in//Content/UploadFolder/Scheme/AGRI_/PMKSY/DOC_208_6afd23b6-69ec-497e-9da1-7add5f37e0df.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://schemes.rajasthan.gov.in/scheme/detail/208"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fpktnk",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

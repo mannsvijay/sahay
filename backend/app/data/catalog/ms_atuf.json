@@ -1,0 +1,46 @@
+{
+  "id": "ms_atuf",
+  "tier": "catalog",
+  "name": {
+    "en": "Amended Technology Upgradation Fund"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance",
+    "business",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Ministry of Textiles introduced the Amended Technology Upgradation Fund Scheme (ATUFS). This scheme aims to facilitate investment, employment, productivity, quality, and import and export substitution in the textile industry. It also indirectly promotes investments in the manufacturing of machinery for textiles. It is a credit-linked subsidy scheme for capital investment in textile manufacturing under the Government of India’s Make in India and Zero Defect and Zero Effect initiatives.\n\nObjectives\nExport and employment generation, especially to women, by encouraging the garment and apparel industry and increasing India’s share in global exports.\nPromotion of technical textiles for export and employment.\nPromotion of converting existing looms to better technology looms to improve quality and productivity.\nEncourage better quality in the processing industry and check the need for the import of fabrics by the garment sector.",
+      "benefits": "ATUFS benefit is available for investment in benchmarked machinery in the following segments:\nWeaving, weaving preparatory, and knitting\nProcessing of fibres, yarns, fabrics, garments, and made-ups\nTechnical textiles\nGarment/made-up manufacturing\nHandloom sector\nSilk sector\nJute sector\n\nCapital Investment Subsidy (CIS) is provided as per segment and rates below:\nS. No\tSegment\tCIS Rate\tCIS Cap per Entity\n1\tGarmenting, Technical Textiles\t15% on eligible machines\t₹30 crore\n2\tWeaving (Shuttle-less looms, preparatory, Jute, Silk, Handloom)\t10% on eligible machines\t₹20 crore\n3(a)\tComposite units (Garmenting + Technical Textiles) > 50% investment in those segments\t15%\t₹30 crore\n3(b)\tComposite units with < 50% investment in Garmenting & Technical Textiles\t10%\t₹20 crore",
+      "eligibility": "Eligible Entities\nUnits must be registered under the Companies Act or as per MSME definitions.\nUnits must have an acknowledgment of IEM (Industrial Entrepreneur Memorandum) or be registered with the respective State Directorate.\nBoth existing and new units are eligible, subject to overall subsidy caps.\nIf a unit has availed benefits under previous schemes like RRTUFS, only the remaining subsidy amount under ATUFS will be available.\n\nEligible Machinery\nOnly new benchmarked machinery from notified manufacturers or their authorized agents is eligible.\nA list of eligible machines is updated every year on April 1st by the Textile Commissioner.\nSecond-hand machinery is not permitted.\nAccessories, attachments, and sample machines up to 20% of the machine cost are also eligible.\nMachines may be eligible for multiple segments unless restricted.\nOther essential machinery may be included later upon recommendation.\nUIDs (Unique Identification Numbers) are required for all eligible machines.\nMachinery must be purchased directly from authorized manufacturers or agents; certain cases of domestic purchases from authorized stockists may also qualify.\nThe purchase date is determined by the commercial invoice date.\nMachine Identification Code (MIC) must be visibly inscribed on machines.\n\nEligibility for Assistance\nUnits must be registered and must be producing textiles as per the registered product line.\nMachinery must be verified during Joint Inspection Team (JIT) visits to claim benefits.",
+      "application_process": "Online\nStep 1: A unit/applicant can apply for ATUFS after the machinery is installed for undergoing a joint inspection.\nStep 2: The applicant can submit the ATUFS application online on the iTUFS online portal.\nStep 3: Once the application is submitted, it will be forwarded to different stakeholders for verification.\nStep 4: A Unique Identification Number (UID) is generated and provided to the applicants.\nStep 5: Applicants can track the application online and can opt to get SMS/e-Mail updates about the application status through the UID.\nStep 6: After the stakeholders approve, the Ministry of Textiles will release the funds.",
+      "documents": "Company Registration & Eligibility\nCertificate of Incorporation under Companies Act or MSME Registration (Udyam Certificate).\nIEM (Industrial Entrepreneur Memorandum), if applicable.\nRegistration with State Textile Department (if required).\nMachinery Details\nPurchase invoice(s) of benchmarked machinery (must show commercial invoice date).\nProof of payment for machinery (bank statement, payment receipt).\nMachinery should bear the Machine Identification Code (MIC) issued by Textile Commissioner.\nManufacturer’s authorization certificate (if purchased via authorized agent or stockist).\nInstallation certificate or commissioning report.\nLoan-Related Documents\nSanction letter of term loan from a notified lending agency.\nProof of disbursement of the term loan.\nUndertaking that machinery was purchased after loan sanction.\nTerm loan account statement from the lending agency.\nUID and i-TUFS Portal\nApplication form submitted through i-TUFS portal: https://itufs.texmin.gov.in.\nAll eligible machinery must be registered and allotted a Unique Identification Number (UID).\nJoint Inspection Documents\nRequest for Joint Inspection Team (JIT) visit after installation.\nComplete set of machinery photographs (with MIC visible).\nJIT verification report (to be filled by the inspection team).\nDeclarations and Undertakings\nDeclaration that machinery is new and unused.\nDeclaration that no benefit is being claimed under any other Central Government scheme for the same machinery.\nAny other prescribed declaration format (e.g., Annexure-A for prior term loans, Annexure-B for merged companies).",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000000,
+    300000000
+  ],
+  "official_links": [
+    {
+      "text": "iTUFS online portal.",
+      "url": "https://itufstxcindia.gov.in/Login.aspx?ReturnUrl=%2f"
+    },
+    {
+      "text": "iTUFS portal",
+      "url": "https://ipowertexindia.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://ministryoftextiles.gov.in/sites/default/files/Resolution_ATUFS_22112016.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/atuf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

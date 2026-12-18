@@ -1,0 +1,57 @@
+{
+  "id": "ms_yuvasree",
+  "tier": "catalog",
+  "name": {
+    "en": "Yuvasree Prakalpa"
+  },
+  "level": "state",
+  "state": "West Bengal",
+  "categories": [
+    "employment",
+    "education",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "'Yuvasree' (earlier named as \"Yuva Utsaha Prakalpa\") was launched by the Labour Department, Govt. of West Bengal, with effect from 1st October 2013. The objective of the scheme is to provide unemployment assistance to the enrolled jobseekers of the Employment Bank to enable them to upgrade their level of skill in order to make them employable or suitable for setting up of self-employment ventures.",
+      "benefits": "Cash Benefits: Subject to fulfillment of the aforesaid eligibility criteria an individual may receive unemployment assistance under the scheme ₹ 1500/- per month.\nJob Seeking: By registering in Employment Bank, beneficiaries can search and apply for jobs per their skills.\nTraining Program: The recipient can upgrade his/her skill subsequently under any of the Skill Development programs of the state government / private training institutes and increase his/her employability. The training program shall include soft skills training, basic IT training, basic communication training, and other skill as per the need or the interest of the beneficiary.\nPlacement Support: Assistance in placing the candidate in a Government or Private organization.",
+      "eligibility": "The applicant should be a resident of West Bengal.\nThe applicant must be unemployed.\nThe applicant should be enrolled with the Employment Bank as a ‘job seeker’.\nThe applicant should be class 8th pass and above.\nThe applicant should be between 18-45 years of age on the 1st day of April of the year in which he/she is considered under the scheme.\nThe applicant had not to availed financial assistance /loan under any state/central government sponsored Self-Employment scheme.\nOnly one member of a family is eligible to receive assistance under the scheme.",
+      "application_process": "Online\nRegistration Process :\nApplicant first visit the official website https://www.employmentbankwb.gov.in/\nClick on \"New Enrolment Job Seeker\" on the portal and accept the \"Terms and Condition\".\nOn the new Enrolment page applicant need to full fill the following details\nPersonal Information :\nContact Information :\nEducation Details\nLanguage\nPhysical Measurement\nExperience Details :\nAdditional Information :\nUpload Photo / CV\nAfter provide the above details, click on submit and applicant will  receive the Username and Password only after validation of his/he Enrolment by Employment Exchange.\n\nPost-Registration Process:\nAfter receiving the Username and Password, the applicant needs to visit their nearest Employment Exchange office along with the required documents ( Annexure -I on page no 7 & Annexure - II on page 8).",
+      "documents": "Annexure I ( Application Form).\nAnnexure -II (Unemployment Certificate from a Group-A Officer).\nAnnexure - III ( Self-Declaration)\nProof of Age and Identification ( 10th Admit Card / 10th Certificate / Transfer Certificate or Birth Certificate).\nProof of Residence (Aadhaar Card).\nCaste - Caste Certificate (if in case other than General caste).\nPH Certificate of Govt. Hospital with minimum 40% disability (if in case Differently abled).\nLatest Educational certificate (Marksheet/Certificate).\nPhotocopy of Ration Card or Voter ID Card.",
+      "references": "Guidelines\n\nAmendments\n\nFAQ\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500
+  ],
+  "official_links": [
+    {
+      "text": "ttps://www.employmentbankwb.gov.in/",
+      "url": "https://www.employmentbankwb.gov.in/"
+    },
+    {
+      "text": "New Enrolment Job Seeker",
+      "url": "https://www.employmentbankwb.gov.in/accept.php?type=1"
+    },
+    {
+      "text": "accept",
+      "url": "https://www.employmentbankwb.gov.in/jobseeker.php"
+    },
+    {
+      "text": "( Annexure -I on page no 7 & Annexure - II on page 8).",
+      "url": "https://www.employmentbankwb.gov.in/force_download.php?file=V1hWMllWOVZkSE5oYUdGZlVISmhhMkZzY0dGZk1qQXhNeTV3WkdZPQ=="
+    },
+    {
+      "text": "Amendments",
+      "url": "https://employmentbankwb.gov.in/force_download.php?file=V1ZWV1FWTlNSVVZmUVUxTlJVNUVUVVZPVkM1d1pHWT0="
+    },
+    {
+      "text": "FAQ",
+      "url": "https://employmentbankwb.gov.in/faq.php"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/yuvasree",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ms_easukbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Son/Daughter Education Assistance (UKBOCWWB)"
+  },
+  "level": "state",
+  "state": "Uttarakhand",
+  "categories": [
+    "employment",
+    "education",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Son/Daughter Education Assistance” scheme is implemented by the Uttarakhand Building and Other Construction Workers Welfare Board (UKBOCWWB) under the Labour Department, Government of Uttarakhand. The scheme provides financial assistance to the children of registered building and construction workers pursuing education from Class I up to higher education or professional courses.",
+      "benefits": "Financial assistance for education will be provided to the children of construction workers at the following rates:\nSl. No.\tClass/Course\tFinancial Assistance (Yearly)\n1\tClass 1 to 5\t₹1,800/-\n2\tClass 6 to 10\t₹2,400/-\n3\tClass 11 to 12\t₹3,000/-\n4\tGraduation/Post Graduation or its equivalent\t₹10,000/-\n5\tITI, Polytechnic courses or higher education\tThe course fee will be payable to the Government Institutions / College.",
+      "eligibility": "The two (2) children of a construction worker registered with the Uttarakhand Building and Other Construction Workers Welfare Board will be eligible to avail benefits under this scheme.\nApplications must be submitted between November of the same financial year in which admission is taken (from Class 1 to Post Graduation) and June of the next academic session. Applications received after this period will not be considered by the Board.\nFinancial assistance for education is provided on an annual basis.",
+      "application_process": "Online - Via CSCs\nConstruction workers have to apply online through Shramik Suvidha Kendras.\nDuring the application process, the following documents must be attached: Shramik Card, Aadhaar Card of the worker, mobile number, bank account details, Aadhaar Card of the children, attested copy of the children’s last year’s mark sheet (not required for Class 1), certificate of enrollment from the educational institution, self-declaration form, and a certificate confirming that no financial assistance has been received from any other department or government for this purpose.\nAfter submission, the department will conduct a verification. If the information is found correct, financial assistance for the entire academic session will be credited in one installment to the worker’s account.",
+      "documents": "Shramik/Labour Card\nAadhar Card of the worker\nMobile number\nBank account details\nAadhar Card of the children\nAttested copy of the previous year's mark sheet of the children (not required for Class 1)\nCertificate of enrollment from the educational institution\nSelf-declaration form\nCertificate stating that no assistance has been received from any other department or government scheme in this regard",
+      "references": "Scheme Details (Page No. 53)\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1800,
+    2400,
+    3000,
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "Scheme Details (Page No. 53)",
+      "url": "https://uk.gov.in/department92/library_file/file-04-12-2023-06-02-23.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://ukbocw.uk.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/easukbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

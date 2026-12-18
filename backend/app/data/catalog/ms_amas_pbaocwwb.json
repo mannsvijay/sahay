@@ -1,0 +1,36 @@
+{
+  "id": "ms_amas_pbaocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Accident Medical Assistance Scheme (PBAOCWWB)"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Accident Medical Assistance\" is a Welfare Scheme by the Puducherry Building and Other Construction Workers Welfare Board, Labour Department, Union Territory of Puducherry. Through this scheme, the Board may sanction an amount of ₹1,500/- per month to the Construction Worker who has met an accident and sustained fracture. The financial assistance is provided until he/she becomes physically fit to resume normal work. The claim from the worker should be supported by medical certificates issued by a prescribed doctor.",
+      "benefits": "Financial Assistance of ₹1,500/- per month credited within 15 days through Direct Benefit Transfer (DBT).\nThe financial assistance is provided until he/she becomes physically fit to resume normal work.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be registered as a Construction Worker with the Puducherry Building and Other Construction Workers Welfare Board.\nThe applicant should have completed the age of 18 years.\nThe applicant should not have completed the age of 60 years during the preceding 12 months in the construction work.\nThe beneficiary should be contributing to the Board's Fund.\nThe applicant should not have defaulted in payment of contribution to the Board for a continuous period of more than one year.\nThe applicant should have met an accident, and sustained fracture(s).\nThe applicant should not be physically fit to resume normal work.",
+      "application_process": "Offline\nRegistration\nStep 1: The interested construction worker should visit the Office of the Puducherry Building and Other Construction Workers Welfare Board (Industrial Estate, Thattanchavady, Puducherry - 605 009) and obtain the prescribed format of the registration form free of cost from the concerned authority exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the registration form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required), add a declaration stating that you are a construction worker, mentioning your worksite.\nStep 3: The interested construction worker should submit the duly filled and signed registration form and the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the registration form has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nStep 5: Upon verification by the inspectors under the Act towards genuineness, the concerned worker will be enrolled as a beneficiary with the approval of the Secretary (Board).\n*The beneficiary should pay the registration of ₹25/- at the time of enrollment and ₹100/- per year as an annual subscription.\n*The Board collects ₹300/- as a renewal fee once in three years.\n\nApplication\nStep 1: The interested construction worker should visit the Office of the Puducherry Building and Other Construction Workers Welfare Board (Industrial Estate, Thattanchavady, Puducherry - 605 009) and obtain the prescribed format of the application form free of cost from the concerned authority exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested construction worker should take print of the prescribed format of the application form provided in the section \"Application for Welfare Benefits\" on Page No. 77 of the Citizen's Charter.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested construction worker should submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application form has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nNOTE: The application should be submitted within one year from the date of discharge.",
+      "documents": "For Registration\n1. Duly Filled and Signed Application Form.\n2. Birth Certificate/Transfer Certificate/Doctor Certificate for Age Verification.\n3. Experience Certificate to Be Obtained From a Registered Engineer/contractor/association/trade Union, Serving as Evidence of Being a Construction Worker.\n4. Details Related to Construction Work/worksite.\n5. Proof of Blood Group (Medical Health Card or Laboratory Certificate).\n6. Two Passport-size Photographs.\n7. Ration Card.\n8. Aadhaar Card.\n9. Bank Details.\n10. Family Particulars/status and Nomination Details of the Beneficiaries.\n11. Certificate From the Revenue Department or Social Welfare Department or Anganwadi Officials of the Respective Area.\n\nFor Application\nLast Subscription Bill.\nBoard ID Card.\nAadhaar Card.\nBank Pass Book.\nMedical Certificate Issued by the Competent Authority (RMO).\nAccident Report.\nDischarge Slip.",
+      "references": "Guidelines (Page No. 60)\n\nApplication Form (Page No. 85)\n\nGrievance Redressal (Page No. 131)\n\nRegistration Process & Documents Required (Page No. 57)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500
+  ],
+  "official_links": [
+    {
+      "text": "Page No. 77",
+      "url": "https://labour.py.gov.in/sites/default/files/citizens-charter-2020.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/amas-pbaocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

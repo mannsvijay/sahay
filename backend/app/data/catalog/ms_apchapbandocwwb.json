@@ -1,0 +1,41 @@
+{
+  "id": "ms_apchapbandocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Advance For Purchase Or Construction Of House (APB&OCWWB)"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "employment",
+    "housing",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Advance for Purchase or Construction of House” was started by the Department of Labour and Employment, Govt. of Arunachal Pradesh for registered workers of Arunachal Pradesh Building & Other Construction Workers Welfare Board (APB&OCWWB). The state government has formulated this scheme to implement through the APB&OCWWB in which the board can sanction/ grant an amount for the outright purchase of a house or for the construction of a house to the eligible building and construction workers.",
+      "benefits": "1. Under this scheme, cash assistance of ₹1.00 lakh is to be given to the registered workers.",
+      "eligibility": "1.\tThe applicant should be a permanent resident of Arunachal Pradesh.\n2.\tThe applicant must be employed in the Building and Other Construction works.\n3.\tThe applicant should be registered with Labour Welfare Board (APB&OCWWB).\n4.\tThe applicant should be an active registered worker with a membership for at least 5 years.\n5.\tThe applicant should have at least 15 years of service before superannuation/ retirement.\n6.\tThe applicant must be able to repay the principal amount of the loan with a minimum interest rate or with interest in equal installments as may be fixed by the board.",
+      "application_process": "Offline\nStep 01: For taking benefit of this scheme, the applicant needs to contact Registering Officers, APB&OCWWB of the respective District.\nStep 02: Application in the prescribed format may be received from the concerned office.\nStep 03: The applicant needs to fill the application form completely and attach all the relevant documents. Thereafter, the applicant may submit the application form to the concerned office.\nStep 04: After successful verification, the applicant can avail the benefit of the scheme.",
+      "documents": "Identity proof i.e. Aadhaar Card, Voter ID card, etc.\nXerox copy of the registration card of the worker\nBuilding plan for construction and agreement copy for outright purchase of the house\nSalary/wage statement\nDeed of the agreement/ affidavit\nApplication form\nBank Account number/ front page of the passbook\nPassport-size photographs",
+      "references": "Website\n\nGuideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Website",
+      "url": "https://tawang.nic.in/labour-welfare-board/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://ahvdd.arunachal.gov.in/pdf/eBook/Government%20Scheme%20Handbook.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/apchapbandocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

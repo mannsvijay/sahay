@@ -1,0 +1,59 @@
+{
+  "id": "ms_aduw_hbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Assistance On Death Of The Unregistered Worker (HBOCWWB)"
+  },
+  "level": "state",
+  "state": "Haryana",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Assistance on Death of the Unregistered Worker (HBOCWWB)” was launched by the Haryana Building and Other Construction Workers Welfare Board (HBOCWWB), Labour Department Haryana. Under the scheme, financial assistance of ₹2,50,000/- is provided by the Board to the legal heir/dependent family member of an unregistered worker who dies in an accident at the workplace.",
+      "benefits": "Financial assistance of ₹2,50,000/- is provided by the Board to the legal heir/dependent family member of an unregistered worker who dies in an accident at the workplace.",
+      "eligibility": "The applicant should be a legal heir/dependent family member of an unregistered worker who dies in an accident at the workplace.\nThe applicant should have a copy of the FIR in regard to the accident.\nThe applicant should have a post-mortem report of the death of an unregistered worker.\nThe applicant should have the certificate of being nominated/legal heir of the unregistered worker.",
+      "application_process": "Online\nRegistration Process on Antyodaya-SARAL Portal:\nStep 01: To avail of the benefits of the scheme, the applicant need to visit Official Portal -Antyodaya-SARAL Portal\nStep 02: If the applicant is not registered on the portal, then he/she gets registered on the portal.\nStep 03: For registration, click on “New User/Register Here” and fill in all the mandatory details i.e. Name, Email ID, Mobile Number & password. Click on ‘Submit’.\nStep 04: Applicants will receive the login ID on their mobile number.\nLogin to Apply for the Scheme:\nStep 01: Visit the Official Portal -Antyodaya-SARAL Portal\nStep 02: The “Sign in here” option is available on the right side of the screen. Applicant needs to fill in their credentials and click on the ‘Login’ button.\nStep 03: In the opened window, click on “Scheme/Services list” and a list of schemes will appear on the screen.\nStep 04: Now, select the scheme and click on “Apply for Service/Scheme”.\nStep 05: Fill in all the details asked in the online application form and submit the application form.",
+      "documents": "Identity proof i.e. Aadhaar Card\nPassport-size photograph\n\nResident Proof/Address Proof\nRation Card\nBank account details\nCopy of FIR in regard to the accident.\nCopy of post-mortem report\nDeath certificate\nRecommendation report of the concerned officer after an investigation\nCertificate of being nominated/legal heir\nCopy of the employer's statement related to the accident has to be attached",
+      "references": "Guideline\n\nScheme Details\n\nHBOCWWB Rule"
+    }
+  },
+  "amounts_mentioned_inr": [
+    250000
+  ],
+  "official_links": [
+    {
+      "text": "Antyodaya-SARAL Portal",
+      "url": "https://saralharyana.gov.in/"
+    },
+    {
+      "text": "hrylabour.gov.in",
+      "url": "https://hrylabour.gov.in/uploads/manuals/Manual_for_Worker_Registration_HBOCW.pdf"
+    },
+    {
+      "text": "hrylabour.gov.in",
+      "url": "https://hrylabour.gov.in/staticdocs/BOCW_English.pdf"
+    },
+    {
+      "text": "hrylabour.gov.in",
+      "url": "https://hrylabour.gov.in/staticdocs/parman-patars.jpg"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://hrylabour.gov.in/bocw/settings/schemeDetail/120"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://kms.saralharyana.nic.in/ViewDoc?Id=yCNqx48hQdXnE3AVWLT6bA%3d%3d"
+    },
+    {
+      "text": "HBOCWWB Rule",
+      "url": "https://hrylabour.gov.in/staticdocs/labourActpdfdocs/HBOCW_Rules.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aduw-hbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

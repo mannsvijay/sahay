@@ -1,0 +1,51 @@
+{
+  "id": "ms_fbmbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Funeral Benefit (MBOCWWB)"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Funeral Benefit” is a social security scheme, implemented by the Meghalaya Building and Other Construction Workers Welfare Board (MBOCWWB), Labour Department, Government of Meghalaya. Under the scheme, financial assistance shall be provided to nominees or dependents of deceased registered construction workers, towards funeral expenses.",
+      "benefits": "Under the scheme, financial assistance of ₹5,000/- shall be given to nominees or dependents of deceased registered construction workers, towards funeral expenses.",
+      "eligibility": "The applicant should be a legal nominee or dependent of deceased worker.\nThe deceased worker should have been a resident of Meghalaya.\nThe deceased worker should have been engaged in any building or other construction work.\nThe deceased worker should have been registered under the Meghalaya Building & Other Construction Workers Welfare Board.\nThe financial assistance shall be given to nominees or dependents of deceased registered workers, towards funeral expenses.",
+      "application_process": "Online\nOffline\nOnline Worker Registration Process (Portal):\nStep 01: The applicants may visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: The applicant can register by creating a new account, on the home page click on the ‘Worker’ button and enter all the mandatory information.\nStep 03: After filling in all the details, click on ‘Register’.\nStep 04: After successful registration, the applicant will see the message “Registered Successfully”.\nApplication Process for Funeral Benefit:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on the “Funeral Benefit” scheme from the Dashboard.\nStep 04: Fill in all the required information and necessary enclosures.\nStep 05: Click ‘Submit’ to apply for benefits.\nApplication Process to Track/Update:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: From the menu, click on ‘Track Application Status’.\nStep 04: Click on ‘View Details’ to view your application.\nStep 05: Click on ‘Application History’ to view the application history.\nStep 06: Click on ‘Update’ to update your application.\nNote: Once your application is under process or processed, you cannot update it.\n(Worker’s User Manual)",
+      "documents": "MBOCWWB ID Card of worker\nDeath Certificate\nChallan/Receipt of the Monthly Subscription paid\nNominee's ID Proof may be Voter ID, Licence or others\nBank Passbook\nApplicant Address Proof\nSuccession Certificate\nNominee’s Consent Letters\nGuardian Certificate (in case Applicant is Minor)\nAny other documents as required",
+      "references": "Scheme Details\n\nAmendment Notification\n\nOnline Application Portal\n\nApplication Form For Funeral Benefit"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://megbocwwb.gov.in/bocw_services/login.htm",
+      "url": "https://megbocwwb.gov.in/bocw_services/login.htm"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://megbocwwb.gov.in/bocw_services/assets/files/user-manual-workers.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://megbocwwb.gov.in/schemes_funeral"
+    },
+    {
+      "text": "Amendment Notification",
+      "url": "https://meglc.gov.in/acts/MBOCW%20Amendment%20Rules%202017.pdf"
+    },
+    {
+      "text": "Application Form For Funeral Benefit",
+      "url": "https://megbocwwb.gov.in/forms/benefit/funeralBenefit.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fbmbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

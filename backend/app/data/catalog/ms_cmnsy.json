@@ -1,0 +1,38 @@
+{
+  "id": "ms_cmnsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister Nari Shakti Yojana"
+  },
+  "level": "state",
+  "state": "Bihar",
+  "categories": [
+    "women_child",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The objective of this scheme is integrated work related to social empowerment, cultural empowerment and economic empowerment related to the development of women.\nAlong with this, Bihar State Women's Information and Resource Center / Gender Resource Center is operated for the collection, storage, publication, and dissemination of information related to women, research and development.",
+      "benefits": "Related to the development of women\nUnder social empowerment: Women's helpline, short stay home, defense home, working women's hostel, child care home.\nUnder cultural empowerment: Women cultural fairs and award scheme to self-help groups for innovative work.\nUnder economic empowerment: Training of women in employable vocational courses in service sector and employment or association with self-employment, training work research for service sector and Innovative for new ideas regarding their development and empowerment Planning is to be encouraged.",
+      "eligibility": "Adolescent girls and women will be eligible under Mukhyamantri Nari Shakti Yojana.\nThe benefit of Chief Minister Nari Shakti Yojana will be provided only to women.\nThe applicant should be a permanent resident of the state of Bihar.\nThe benefit of this scheme will be provided equally to both rural and urban women.\nIt is necessary for the applicants to have the necessary documents.",
+      "application_process": "Online\nThe Applicants have to visit the official website of the Social Welfare Department, Bihar.\nOn the official website click on the “New Registration” on the home page.\nAfter clicking on the option the registration form will open.\nEnter all the necessary information asked in this form like the applicant's name, the applicant's mother's / father's name, caste, mobile number, email id, password, etc., and click on the \"Register\" button.\nAfter clicking on the button, applicants will get a user id and password.\nNow applicants have to log in to the portal with the help of their User ID and Password.\nAfter login, the Nari Shakti Yojana application form will open.\nNow in the application form applicants will have to enter their personal details, bank details, UPSC details, etc.\nAfter that photo, signature, and documents will have to be uploaded.\nAfter entering all the details click on the submit button.\nAfter a successful application, applicants will get an application reference number.\nWith the help of this number, applicants can track the status of their applications.",
+      "documents": "Aadhar card.\nAddress proof.\nRation card.\nPhoto copy of bank passbook.\nCaste Certificate (if applicable).\nPassport-size photo.\nMobile number.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "official website",
+      "url": "https://fts.bih.nic.in/EBCScholarShip/Default.html"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://state.bihar.gov.in/cache/39/Chhatra%20Yojna/Mukhyamantri%20Mahila%20Shashaktikaran%20Chatra%20Yojna/Mukhyamantri%20Nari%20Shakti%20Yojna.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmnsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

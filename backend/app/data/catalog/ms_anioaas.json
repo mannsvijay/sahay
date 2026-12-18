@@ -1,0 +1,51 @@
+{
+  "id": "ms_anioaas",
+  "tier": "catalog",
+  "name": {
+    "en": "The Andaman & Nicobar Islands Old Age Assistance Scheme"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "pension",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “The Andaman & Nicobar Islands Old Age Assistance Scheme” is implemented by the Directorate of Social Welfare, Union Territory of Andaman and Nicobar Islands to provide financial assistance to senior citizens (Above 60 years of age) in the Andaman and Nicobar Islands. The aim of the scheme is to provide social security by way of financial assistance to destitute, senior citizens who are without any means of subsistence and having no one to give financial support to them for their livelihood. As per the scheme, only those who are permanent residents of A&N Islands or having resided in this territory for not less than 10 years immediately preceding the date of applications are eligible for receiving financial assistance.",
+      "benefits": "The amount of assistance for persons in the age group 60-79 years shall be ₹2,500/- per month.\nThe amount of assistance for persons aged 80 years & above shall be ₹3,000/-.\nNote 01: The scheme also included the beneficiaries of the Indira Gandhi National Old Age Pension Scheme (IGNOAPS).\nNote 02: Payment of allowance shall be made through Bank Account on a monthly basis.",
+      "eligibility": "The applicant should be a permanent resident of the Union Territory of Andaman and Nicobar Islands or have resided in the Union Territory of Andaman and Nicobar Islands for more than 10 years at the time of making the application.\nThe age of the applicant should be 60 years or above.\nThe household income of the applicant does not exceed ₹4000/- per month.\nThe applicant should not be receiving any other financial assistance, pension, or grant from the government or any other source.",
+      "application_process": "Offline\nStep 01: The application form shall be available free of cost at the Directorate of Social Welfare, Port Blair and the sub-divisional offices of Child Development Project Officers (CDPOs). Also, the application form can be downloaded from the official website.\nStep 02: The completely filled application form along with all the relevant documents shall be submitted in the office of the concerned Child Development Project Officer.",
+      "documents": "Passport-size photograph\nIdentity proof i.e. Aadhaar Card\nProof of age\nLocal certificate/domicile certificate\nCategory/community certificate, if applicable\nBank account details/Copy of passbook\nProof of income issued by the competent authority\nAny other document as required",
+      "references": "Official Website\n\nNotification\n\nApplication Form\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    3000,
+    4000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "http://andssw1.and.nic.in/socialwelfare/pdf/allowances_form.pdf"
+    },
+    {
+      "text": "official website",
+      "url": "http://andssw1.and.nic.in/socialwelfare/"
+    },
+    {
+      "text": "Notification",
+      "url": "http://andssw1.and.nic.in/doip/uploads/preleases/409.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://dt.andaman.gov.in/DetailNews.aspx?newsid=4WhXHoOK0Lw8sTL8H2Eo0m3koIKX9HdfJTsc9AsgycE=#:~:text=The%20Department%20of%20Social%20Welfare,of%2080%20years%20and%20above."
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/anioaas",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

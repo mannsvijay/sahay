@@ -1,0 +1,41 @@
+{
+  "id": "ms_cdpnerqucsecoc",
+  "tier": "catalog",
+  "name": {
+    "en": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Support for Eco-Certification / Organic Certification"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Support for Eco-Certification / Organic Certification\" is a Sub-Component of the Scheme \"Integrated Coffee Development Project During the Medium Term Framework (MTF) Period: Development Support to Stakeholders\" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry. This scheme aims to encourage coffee growers to improve quality for higher returns and improve access to high-value specialty markets through the production of eco-certified coffees. An allied objective of this scheme is to encourage small growers to form groups/collectives for taking up eco-certification that will facilitate the creation of common facilities in the future.",
+      "benefits": "Scale of Subsidy\nFor Organic Certification: 75% of the certification cost spread over 3 years or the Conversion period, whichever is less during the MTF period.\nFor Other Eco-Certifications: 75% of the certification cost for one year during the MTF period.\nNOTE: This incentive is provided only as backend support for those who obtain certification of their estates. However, in the case of organic certification, the costs incurred towards certification during in-conversion period are also eligible for support.",
+      "eligibility": "The applicants should be SHGs/collectives of tribal growers who obtain certification of their plantations for various sustainability and quality standards.\nThe applicant can access support only for certification of estates as per Organic, Fair Trade, Rainforest Alliance, UTZ Certified, Bird friendly/Shade grown coffee standards, or any other certification programs equivalent to the above programs.\nThe applicant claiming support for Eco/organic certification should have been certified as per the National Programme for Organic Production (NPOP) standards, even if they are certified as per various international standards like EU Regulation, NOP (National Organic Programme of USA), JAS (Japanese Agriculture Standards), etc.\nThe applicant should obtain the Certificate only from the Certification Agencies accredited by the respective Certification Programmes during the MTF period.",
+      "application_process": "Offline\nProcedure for Claiming Subsidy\nStep 1: Certification Completion and Documentation\nAfter obtaining certification by the accredited certification body/agency, the SHG/growers' group of tribal growers shall submit the following documents to the concerned office of the JLO/SLO of the Coffee Board.\nStep 2: Submission to Coffee Board Office\nThe concerned JLO/SLO will scrutinize the documents, carry out field inspection for verification of books and records.\nStep 3: Review and Verification\nThe JLO/SLO shall forward the claim along with the Physical Verification Report and other relevant records to the concerned Deputy Director (Extn)/Joint Director (Extn).\nStep 4: Approval and Subsidy Disbursement\nThe Deputy Director (Extn.)/Joint Director (Extn) after scrutinizing the claim and records and on confirmation about the admissibility of the claim in all respects will release the subsidy amount to the beneficiary.",
+      "documents": "Application in the prescribed format (in duplicate).\nCertificate of incorporation/registration, memorandum of article of association/society as Grower Collective/SHG/ Cooperative issued by the authority concerned and Complete list/details of members of the organization.\nCopy of the certificate issued by the Accredited Certification Agency.\nOriginal invoice towards the cost of certification.\nCopy of the Bank Pass Book containing the details of account number, name of the Bank, branch, IFSC code, etc.",
+      "references": "Guidelines, Application And Declaration Form\n\nGrower's Registration (UMANG)\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://coffeeboard.gov.in/Schemes/ICDP_388.pdf"
+    },
+    {
+      "text": "Grower's Registration (UMANG)",
+      "url": "https://web.umang.gov.in/web_new/department?url=coffee_board%2Fservice%2F1739&dept_id=371&dept_name=Grower%20Registration&transactionId=PFCXMNL5&source=myscheme"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://coffeeboard.gov.in/contact-us.html"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cdpnerqucsecoc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ms_disabled_pension",
+  "tier": "catalog",
+  "name": {
+    "en": "Pension To The Disabled Person"
+  },
+  "level": "state",
+  "state": "Chandigarh",
+  "categories": [
+    "disability",
+    "pension",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Pension to the Disabled Person scheme under the Social Welfare, Women & Child Development Chandigarh is Disability pension to a disabled person granted to Physically Handicapped persons. A person who is disabled to the extent of 40% and is resident of Union Territory of Chandigarh and fulfills the income criteria i.e., family income does not exceed  ₹1.50 lacs per annum. is eligible for a grant of pension.\nEveryone deserves to live with dignity and respect, regardless of their abilities. Offering a pension to disabled persons recognizes their inherent value and ensures they are not left to live in poverty or dependence.",
+      "benefits": "The pension payable to each person shall be ₹1000/- per annum to those persons having 40% to 70% of disability.\n₹2000/-per annum to those persons having more than 70% of disability.",
+      "eligibility": "The applicant's disability must be to the extent of 40% or above then they will be eligible to avail the benefit of same.\nThe applicant must be a resident of UT Chandigarh for more than 3 years.\nThe family income of the applicant should not exceed  ₹1.50 lacs annually.",
+      "exclusions": "An individual who is disabled less than 40%.\nIndividual who is not resident of Chandigarh UT.\nIndividual who is resident of Chandigarh for less than 3 years.\nIndividual whose family income exceeds Rs.1.50 lacs p.a.",
+      "application_process": "Offline\nStep 1: The applicant Download the form in (Hindi)\n             The applicants Download the form in (English)\nStep 2: Before you start filling out the form, carefully read any instructions or guidelines provided.\nStep 3:  Collect all the information and documents you will need to complete the form.\nStep 4: Once you have completed the form, follow the instructions for submission.\nStep 5: Make a copy of the completed form for your records before submitting it. This will serve as a reference in\n             case you need to refer back to the information provided.\nStep 6: Submit it to the respective Nodal office/ Nagar Nigam office.",
+      "documents": "Two passport size photographs.\nCertificate of disability having percentage of disability 40% or above\nAadhar Card.\nResidence proof of three years (Voter Card, Ration Card, Electricity Bill etc).",
+      "references": "Guidelines\n\nApplication Form Hindi\n\nApplication Form English"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    2000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "The applicant Download",
+      "url": "https://chdsw.gov.in/uploads/media/1682922758-Form_Disabled_pension.pdf"
+    },
+    {
+      "text": "The applicants Download",
+      "url": "https://chdsw.gov.in/uploads/media/1604736707-Pension_Disabled.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://chdsw.gov.in/index.php/scheme/pension-to-the-disabled-persons"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/disabled-pension",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

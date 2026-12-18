@@ -1,0 +1,48 @@
+{
+  "id": "ms_dr",
+  "tier": "catalog",
+  "name": {
+    "en": "Diggy"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "In Agriculture Department, Rajasthan Government has started the Diggy Scheme to provide subsidies to the farmers of Rajasthan for making dig for irrigation. Under the scheme, farmers can prepare ways in their fields collect water in one place, and do more irrigation with the help of sprinklers. By providing this grant amount to the farmers, the government will encourage the farmers to grow good crops by building dig and irrigating the crops without any financial pressure. This scheme is to help farmers improve their farming by using more water resources and encourage them to grow good crops.\n\nOther Important Points\nStart the construction of the dig only after the administrative approval of the Agriculture Department.\nVerification will be done by the department before and after construction.\nInstallation of drip/sprinkler set on dig is mandatory.\nThe grant amount will be deposited directly into the farmer's account.",
+      "benefits": "The farmer must purchase a permanent container with a minimum filling capacity of 4 lakh liters and above.\nThe state government will provide a 75% to 85% subsidy.\nFarmer will be provided a grant amount of up to ₹ 3,00,000/- to ₹ 3,40,000/- by the government for making a dig in fields.",
+      "eligibility": "The applicant should have a native of Rajasthan.\nThe applicant should be a farmer.\nA farmer must have at least 0.5 (half) hectares of irrigated agricultural land.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on the new SSO link.\nSSO id will appear on the screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Submit.\n\nAPPLY\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Farmer\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah ID\" or \"Janaadhaar ID\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on Get details.\nStep-8: Provide the required details.\n            - Pensioner Details.\n            - Bank Details.\n            - Disability Details.\n            - Verification Details.\n            - Upload Documents.\nStep-9: Submit.",
+      "documents": "Aadhar card.\nAddress proof.\nIdentity card.\nLand related documents.\nRation card.\nMobile number.\nPassport size photo",
+      "references": "Guidelines\n\nRegistration\n\nLog In"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300000,
+    340000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "dashboard",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://rajkisan.rajasthan.gov.in/Rajkisanweb/Kisan"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dr",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

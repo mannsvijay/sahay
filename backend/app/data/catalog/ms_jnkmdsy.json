@@ -1,0 +1,52 @@
+{
+  "id": "ms_jnkmdsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Jharkhand Nirman Karmakar Mrityu/Durghatana Sahayata Yojana"
+  },
+  "level": "state",
+  "state": "Jharkhand",
+  "categories": [
+    "employment",
+    "disability",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Jharkhand Nirman Karmakar Mrityu/Durghatana Sahayata Yojana\" is an Insurance Scheme by the Department of Labour, Employment, Training & Skill Development Govt of Jharkhand. The scheme is also known as the \"Jharkhand Construction Worker Death/Accident Assistance Scheme\" in English. This is a 100% State Sponsored Scheme. Only the residents/domicile of the state of Jharkhand can apply to this scheme. The applications for this scheme are accepted online through the official website of the department (http://shramadhan.jharkhand.gov.in). The scheme provides social security to all registered workers in the age group of 18-60 years.",
+      "benefits": "In case of death in an accident, ₹ 5,00,000/-.\nIn case of complete disability in an accident, ₹ 3,00,000/-.\nIn case of partial disability in an accident, ₹ 2,00,000/-.\nIn case of normal death, ₹ 1,00,000/-.",
+      "eligibility": "The applicant should be a domicile in the state of Jharkhand.\nThe applicant should be a registered Construction Worker (Nirman Shramik / Nirman Karmakar).\nThe applicant should be in the age group of 18-60 years.\nThe applicant should have worked for at least 90 days.",
+      "application_process": "Online\nRegistration:\nStep 1: Visit the Official website of Comprehensive Labour Management System for Factory Establishment / Worker Registration / Inspection / Management & Grievance Redressal; Department of Labour, Employment, Training & Skill Development; Govt. of Jharkhand.\nStep 2: At the top right corner, click \"Login\". On the pop-up screen, click \"Register Here\".\nStep 3: On the next page, a Registration Form will appear. Provide the following mandatory details: First Name, Last Name, Email, and Mobile. Create a Username and a Password. Confirm the Password. Fill in the Captcha Code. Click \"Register\". Your Mobile Number and Email ID will be verified via One Time Password (OTP). Upon successful verification of the OTP, your registration will be successful. The Login Credentials will be sent to your registered Email ID and Mobile Number.\n\nApplication:\nStep 1: Visit the Official website of Comprehensive Labour Management System for Factory Establishment / Worker Registration / Inspection / Management & Grievance Redressal; Department of Labour, Employment, Training & Skill Development; Govt. of Jharkhand.\nhttps://shramadhan.jharkhand.gov.in/home\nStep 2: At the top right corner, click \"Login\". Fill in your Username and Password. Click \"Login\".\nStep 3: In the ribbon, click \"Services > BOC Scheme Benefit > Application Form. On the next page, the \"Scheme Benefit Form\" (Application Form) will open.\na)   In the \"Basic Details\" section, fill in the mandatory fields (fields ending with a red asterisk mark): BOC Registration Number, Applicant's Name, Applicant's Father's Name / Husband's Name, Applicant's Date of Birth, Applicant's Aadhaar Number, District, Sex.\nb)   In the \"Select Scheme\" section, select the scheme from the list that you wish to apply for.\nc)   In the \"Upload Section\", upload the mandatory documents (those ending with a red asterisk mark) in the specified file size and file type.\nStep 4: Finally, click on \"Submit Request\" to submit your application. On the next page, your \"Application ID\" will be displayed, confirming the successful submission of the application. Please note down this Application ID for future reference. The Application ID will also be sent to your registered Email ID.\n\nCheck Application Status:\nStep 1: Once submitted, the application goes for 3-level approval: Clerk > Labour Superintendent > DLC.\nStep 2: Go to Services > BOC Scheme Benefit > Application Status.\nStep 3: On the next page, fill in your Application ID, and click \"Search\". The status of your application will be displayed in a tabular format: Application ID, Applicant Name, Scheme Applied, Application Status, Remarks, Date, and Time.\nStep 4: Once the DLC approves the application, the \"Application Status\" changes to \"Approved\". The Applicant can take print of this page by clicking “PRINT” and submit the same at the Labour Office to avail of the scheme benefit.",
+      "documents": "Aadhaar Card.\nResidential Certificate / Domicile Certificate.\nDeath Certificate (in the case of normal death or death in an accident).\nDisability Certificate (in the case of complete/partial disability).\nProof of Age / Date of Birth.\neSHRAM Card.\nPassport Sized Photograph.\nProof of Registration as a Construction Worker.\nDetails of the Bank Account.\nIncome Certificate.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000,
+    200000,
+    300000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "Official website",
+      "url": "https://shramadhan.jharkhand.gov.in/home"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://shramadhan.jharkhand.gov.in/schemmeDetailsShow.action"
+    },
+    {
+      "text": "Application Process",
+      "url": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/BOC_SCHEME_BENEFIT_APPLICANT_SIDE.pdf"
+    },
+    {
+      "text": "District-Wise Contact Details Of Labour Offices",
+      "url": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/labourcontactdetails.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/jnkmdsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

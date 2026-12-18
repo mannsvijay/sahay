@@ -1,0 +1,56 @@
+{
+  "id": "ms_fspip",
+  "tier": "catalog",
+  "name": {
+    "en": "FutureSkills Prime Incentive Program"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"FutureSkills Prime Incentive Program\" is being administered by the MeitY (Ministry of Electronics and Information Technology) to promote a novel skilling ecosystem in the country, the programme/scheme would incentivize the cost of the eligible course(s) concerned, providing authentic and accredited certifications that are acceptable in the industry. FutureSkills Prime has introduced a first-of-its-kind incentive program for digital upskilling. The learners can upskill in 10 of the most in-demand technologies and earn incentives up to ₹ 14,500*. The program covers Foundation, Bridge and Deep Skilling courses across technologies, including AI, IoT, Big Data Analytics, Cloud Computing, Cybersecurity etc. The government will now directly ‘fund the ambitions’ of eligible learners enabling them to navigate careers in these fascinating technology domains. While the platform offers numerous industry-handpicked courses and pathways, many of them free of cost, this incentive program will help candidates upskill in paid technical courses while earning reimbursement on completion.",
+      "benefits": "Course Categories and Incentives\n\nDeepSkilling – Paid Pathway\nIncentive Threshold: Post successful course completion and certification, the maximum incentive per Deep Skilling course is limited to 50% of the course fee paid by the Subscriber/beneficiary, up to ₹8,000 (inclusive of all applicable taxes).\nAssessment Reimbursement: ₹600 for every successful certification up to the threshold of ₹8,000.\n\nDeepSkilling – Free Pathway\nIncentive Threshold: Post successful course completion and certification, the incentive is ₹1,000, provided the Subscriber/beneficiary enrols for the next paid course with a cost greater or equal to ₹1,000 (including applicable taxes).\nAssessment Reimbursement: ₹600, provided the Subscriber/beneficiary enrols for the next paid course with a cost greater or equal to ₹1,000 (including applicable taxes).\n\nBridge Courses\nIncentive Threshold: Post successful course completion and certification, the maximum incentive per course is limited to 50% of the course fee paid by the Subscriber/beneficiary, up to ₹3,000 (inclusive of all applicable taxes).\nAssessment Reimbursement: ₹600 for every successful certification up to the threshold of ₹3,000.\n\nFoundation Courses\nIncentive Threshold: The maximum incentive per course is limited to 50% of the course fee paid by the Subscriber/beneficiary, up to ₹3,000 (inclusive of all applicable taxes).\nAssessment Reimbursement: ₹600 for every successful certification up to the threshold of ₹3,000.\n\nMaximum Incentive\nA Subscriber can enrol in multiple courses across different categories. However, the maximum incentive for a Subscriber/beneficiary is capped at ₹12,000, subject to specific conditions in the respective course categories.\n\nPayment Schedule\nThe incentive will be credited to the applicant's bank account within 30 days of submitting the application.",
+      "eligibility": "The applicant should be a citizen of India.\nThe incentive program is open to all Indian citizens, regardless of their age, educational qualification, or income level.\nThe incentive can be availed for all courses offered on the FutureSkills Prime platform, except for free courses.\nThe incentive can be availed only once for each course.\n\nEligibility Criteria based on the Course Categories\n\nDeepSkilling – Paid Pathway\nThe Subscriber/beneficiary must successfully complete the course and assessment.\nApplication for course incentive and assessment reimbursement must be made together.\nA Subscriber/beneficiary can only apply and avail of Government of India (GOI) incentives once for the same course and related assessment.\n\nDeepSkilling – Free Pathway\nThe Subscriber/beneficiary has 180 days from the date of certification for the DeepSkilling Free Course to enrol in a paid course.\nThe next course's fee should be greater than or equal to ₹1,000 (including applicable taxes).\nIf the Subscriber/beneficiary fails to enrol within 180 days, ₹1,000 will be withdrawn from the Learner Ledger, and the incentive cannot be claimed for the current course and assessment.\nA Learner can apply and avail of the GOI incentive once for this category.\n\nBridge Courses\nThe Subscriber/beneficiary must successfully complete the course and assessment.\nApplication for course incentive and assessment reimbursement must be made together.\nA Learner can apply and avail GOI incentives once for the same course and related assessment.\n\nFoundation Courses\nThe Subscriber/beneficiary must successfully complete the course and assessment.\nApplication for course incentive and assessment reimbursement must be made together.\nA Learner can apply and avail GOI incentives once for the same course and related assessment.",
+      "application_process": "Online\nStep 1: Create Account\nVisit the Official Website of FutureSkills Prime. Click on the \"Sign Up\" button. Enter your name, email address, and phone number.\nCreate a password and click on the \"Create Account\" button.\nStep 2: Verification and Log In\nCheck your email for a verification link. Click on the link to verify your account. Once verified, log in to the FutureSkills Prime website.\nStep 3: Browse through available courses.\nSelect the course you want to purchase. Click on the \"Enroll\" button.\nStep 4: Payment and Enrollment\nReview the course details and click on \"Continue\". Choose a payment method and provide payment details. Click on \"Pay Now\" to complete the enrollment.\nStep 5: Access the \"Incentives\" Section\nOnce you're logged in, navigate to the \"Incentives\" tab. This section is where you can explore and apply for various incentives offered by FutureSkills Prime.\nStep 6: Choose Your Eligible Incentive\nWithin the \"Incentives\" tab, you'll find a list of incentives available. Select the one that you are eligible for based on your qualifications and achievements. Click on the \"Apply\" button associated with your chosen incentive.\nStep 7: Complete the Application\nYou'll be directed to an application form for the selected incentive. Here, you need to provide the necessary information and attach any required documents or evidence to support your eligibility.\nStep 8: Submission and Review\nOnce you've filled out the application form and attached the required documents, submit your application. The FutureSkills Prime team will review your submission.\nApproval Process:\nYour application will be carefully assessed by the FutureSkills Prime team. They will verify your eligibility and the accuracy of the provided information. Upon approval of your application, you will be notified by the FutureSkills Prime team. This notification may come via email or through the platform.\nDisbursement of Incentive:\nAfter your application is approved, the incentive amount will be credited to your bank account within 30 days of approval.\n\nApply Now",
+      "documents": "Aadhaar Card\nBank Account Statement Showing the Account Number and IFSC Code\nCourse Completion Certificate\nAssessment Completion Certificate",
+      "references": "Terms & Conditions\n\nEligibility & FAQs"
+    }
+  },
+  "amounts_mentioned_inr": [
+    600,
+    1000,
+    3000,
+    8000,
+    12000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://futureskillsprime.in/"
+    },
+    {
+      "text": "FutureSkills Prime",
+      "url": "https://www.futureskillsprime.in/"
+    },
+    {
+      "text": "Sign Up",
+      "url": "https://www.futureskillsprime.in/iDH/fsp/SignUp?ref=https:%2F%2Fwww.futureskillsprime.in%2Fnasscom-certification%2F"
+    },
+    {
+      "text": "Terms & Conditions",
+      "url": "https://www.futureskillsprime.in/per/g10/pub/32914/iDH/instance/1/product/microsite_data/1000005/microsite_1793256702304/pdf/terms-and-conditions.pdf?version=-2039581109"
+    },
+    {
+      "text": "Eligibility & FAQs",
+      "url": "https://futureskillsprime.in/govt-of-India-incentives"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fspip",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

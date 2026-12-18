@@ -1,0 +1,45 @@
+{
+  "id": "ms_evrmnmasfdopwsi",
+  "tier": "catalog",
+  "name": {
+    "en": "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-I"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "women_child",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The 'E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughters of Poor Widows: Scheme-I' was launched by the Social Welfare and Women Empowerment Department, Government of Tamil Nadu. The aim is to help poor widow mothers who face financial hardship in conducting their daughter's marriage. The scheme provides financial assistance for the marriage of their daughters.",
+      "benefits": "Financial assistance of ₹25,000/- given to the widow to meet the expenses incurred in the marriage of her daughter.\n1 Sovereign (8gm) 22-carat gold coin for making Thirumangalyam (Mangalsutra).\nMode of Disbursal: Through Electronic Clearing Service.\nNOTE: The benefit can be given to the bride in case of the death of the widowed mother.",
+      "eligibility": "The applicant should be a Widow.\nThe applicant should be the mother of a girl child.\nThe annual income of the family should not exceed ₹72,000/-.\nThe age of the widow's daughter should be above 18 years.\nThe allowance is granted for the marriage of one daughter only.",
+      "application_process": "Online - Via CSCs\nOffline\nStep 1: The applicant should gather copies of the necessary documents (self-attest if required) needed to apply for the concerned scheme.\nStep 2: The applicant should visit the nearest Common Service Center (CSC) and complete the Biometric Verification Process.\nStep 3: In the application form, fill in all the mandatory fields and upload copies of all the mandatory documents.\nStep 4: Request a receipt or acknowledgement from the CSC. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nNOTE: The applications are processed within 15 days from the date of receipt.\nDeadline for Application\nThe application should be submitted 40 days before the marriage date. Applications received on or after the date of marriage will not be entertained.\nNOTE: In exceptional circumstances, the application can be submitted one day before the marriage date.",
+      "documents": "1. Death Certificate of husband (to be obtained from Corporation / Municipality)\n2. Widow Certificate (to be obtained from Tahsildar)\n3. Income Certificate (issued by the Tahsildar)\n4. Passport-size photograph of the Applicant.\n5. Age Certificate of the Bride.\n6. Marriage Invitation.\n7. Bills towards purchase of marriage articles for less than ₹10,000/-\nNOTE: Beneficiaries getting a widow pension under the Social Security Pension Scheme don't need to provide a window certificate and income certificate.",
+      "references": "Citizen's Charter\n\nApplication Form & Documents Required"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    72000
+  ],
+  "official_links": [
+    {
+      "text": "Common Service Center",
+      "url": "https://tnega.tn.gov.in/csclocation"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/swwe_e_cc_2022_23.pdf"
+    },
+    {
+      "text": "Application Form & Documents Required",
+      "url": "https://cms.tn.gov.in/sites/default/files/forms/social_welfare_form12.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/evrmnmasfdopwsi",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

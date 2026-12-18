@@ -1,0 +1,37 @@
+{
+  "id": "ms_gny",
+  "tier": "catalog",
+  "name": {
+    "en": "Godhan Nyay Yojana"
+  },
+  "level": "state",
+  "state": "Chhattisgarh",
+  "categories": [
+    "agriculture",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "About\nThis is the first such scheme in the whole country, in which the income of cattle herders will be increased by purchasing cow dung by the government.\nTo financially benefit the economically weak cattle herders from this scheme.\nOrganic vermicompost manure will be made from the purchased cow dung.\nThe use of organic fertilizers will be promoted by selling this manure to the farmers at nominal rates.\n Under this scheme, Gauthan will be constructed in every panchayat.\n Arrangements will be made for the accommodation, food and medical facilities of other stray animals in these Gauthans.\n Vermicompost will be made in every Gauthan for making manure.\n Every vermicompost will be made under MNREGA.\n Organic fertilizers will be made in these vermicomposts.\n Fertilizers will be made by the women of the self-help group.\n This scheme will generate many employment opportunities.\n The compost made will be packed by cooperative societies and sold to farmers at nominal rates.",
+      "benefits": "Cow dung and buffalo cattle breeders will be purchased by the government at the rate of Rs.2/- per kg.\nTo increase the income of cattle herders.\nProhibition on open grazing of livestock.\nCreation of new employment opportunities.\nPromotion of cow rearing and cow protection.\nPromoting the use of organic fertilizers by reducing the use of chemical fertilizers.\nMaking organic fertilizers easily available at the local level.\nTo provide employment opportunities to all the local self-groups.\nTo improve the fertility of the land.",
+      "eligibility": "The cattle rearer should be a resident of Chhattisgarh.\nThe age of the cattle owner should be above 18 years.\n It is mandatory for the cow dung collector to have an Aadhaar card.\nThe cow dung collector should have his own bank account.\nThe cow dung collector should have an identity card.\nThe dung collector should have a mobile number.\nIt is mandatory for the cow dung collector to register the number of his animals.",
+      "application_process": "Online\nRegistration process\nBody level registration of every cattle rearer will be done.\nTo apply, the application form has to be submitted in the prescribed format only.\nCounters will be made at the following places for the submission of applications:-\nSLRM Centre.\n Compost shed.\nWard office.\nIn Gothan.\nThe following information will be compulsorily filled in the application:-\nName of the herder.\nThe number of animals.\nThe amount of dung excreted.\nAfter checking the correctness of all the information, the registration of cattle rearer will be done by the ward in charge of the scheme.",
+      "documents": "Aadhar card.\nCopy of Bank Passbook.\nIdentity card.\nPermanent residence certificate.",
+      "faq": "What is Godhan Nyay Yojna\n\nWhat are the benefits under this scheme ?\n\nWho can avail the benefits of the scheme ?\n\nWhat is the minimum age of eligibility ?\n\nWhat will be the mode to get the benefits ?\n\nIs It Mandatory For The Cow Dung Collector To Register The Number Of His Animals?\n\nHow get the application form ?\n\nWhere can the application form be submitted?\n\nWhat documents need to be submitted?\"\n\nCan people from other states also apply for this scheme?",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://jansampark.cg.gov.in/library/Book/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A4%A8/%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%B8%E0%A4%97%E0%A5%9D%20%E0%A4%97%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/Book_%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%B8%E0%A4%97%E0%A5%9D%20%E0%A4%97%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gny",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

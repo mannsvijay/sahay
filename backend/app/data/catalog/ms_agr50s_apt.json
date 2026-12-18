@@ -1,0 +1,45 @@
+{
+  "id": "ms_agr50s_apt",
+  "tier": "catalog",
+  "name": {
+    "en": "AGR-50 Scheme-Assistance To Purchase Tractors"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “AGR-50 Scheme-Assistance to Purchase Tractors” was started by the Department of Agriculture, Farmers Welfare & Co-operation, Government of Gujarat in the year 2011-12. The scheme was implemented for the farmers to help in buying the tractor in the state. Further, the scheme has been started in the state, considering the tractor's importance, to increase farm mechanization in the state and the demand of farmers from the society.\n       The cost of the tractor was different in the whole state. As a result, small-scale farmers who could not negotiate had to pay a higher price. In order to become available to all the farmers in the state at a price and competitive prices in the state, the model of the tractor companies has been empanelled from the year 2014-15. A tractor is an essential tool for expanding farm mechanization and increasing farm power availability. To adopt power-operated tools/impalements farmers must have a tractor, so assistance is given to farmers for the purchase of tractor. This scheme is a 100% state-sponsored scheme.",
+      "benefits": "1.\tThe financial assistance is given to farmers for the purchase of tractors as below:\n    a)\tUpto 40 PTO HP Model Tractors: 25% of expense or ₹45,000/-, whichever is less.\n    b)\tAbove 40 PTO HP and up to 60 PTO HP Model Tractors: 25% of expense or ₹60,000/-, whichever is less.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat State.\nAny farmer of Gujarat state is eligible under this scheme.\nThe beneficiary farmer has to purchase the empaneled tractor model of the manufacturer included in the empanelment prepared for the purpose of prize discovery announced by the agriculture department from time to time for tractors from their authorized dealer.",
+      "application_process": "Online\nStep 01: To avail of the benefits of the scheme, the beneficiary has to apply online at I-Khedut Portal. https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_SchemeDetails.aspx\nStep 02: Click on “Click here for details” in Farming Schemes Section.\nStep 03: Check the details of the “AGR-50” scheme corresponding to “Tractor-empaneled vendors”.\nStep 04: Read the instruction carefully and choose the option ‘Yes’ or ‘No’ for “Are you a registered applicant?” and click on “Click to proceed”.\nStep 05: Click on the \"Click to Apply Newly\" button and submit a new application.\nStep 06: Click on the \"Click to Update Application\" button to add corrections to the application.\nStep 07: Click on \"Click to confirm the application\" and confirm the application. Once the application is done, confirm it. Confirmation is required after saving the application. Only confirmed applications will be considered. Unconfirmed applications will not be considered taken on ikhedut portal.\nStep 08: Take a printout of the confirmed application. The applicant has to take a printout of this application and keep it for further reference.\nStep 09: For this scheme, the District Agriculture Officer of the concerned district has to be contacted whose information is available on i-khedut portal. https://ikhedut.gujarat.gov.in/Public/frm_Public_Contacts.aspx\n\nNote 01: On-line application is required to be submitted on the portal during the prescribed time.\nNote 02: Pre-approval for purchase is given as per the application and you purchase the equipment/materials as per the pre-approval within the stipulated time frame as per the rules, all the supporting evidence mentioned in the pre-approval order and the supporting evidence along with the signed copy of this application have to be submitted along with the assistance proposal.\nNote 03: If wrong/incomplete documents are uploaded online by the beneficiary, such application will not be inwarded online. In such circumstances, the beneficiary has to submit the remaining/correct documents to the concerned office within seven days of application.\nNote 04: After the application is confirmed, the application will not be updated.\nNote 05: The print of the application can be taken only after the application is confirmed.",
+      "documents": "Government-approved photo ID i.e. Aadhaar Card,\nBasis (evidence) for land (if applicable)\nCaste Certificate (by competent authority) (if applicable)\nDisability Certificate from Competent Authority (only for disabled) (if applicable)\nRation Card\nBank account details\nBeneficiary's Undertaking/Consent Form",
+      "references": "Official Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    45000,
+    60000
+  ],
+  "official_links": [
+    {
+      "text": "https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_SchemeDetai",
+      "url": "https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_SchemeDetails.aspx"
+    },
+    {
+      "text": "https://ikhedut.gujarat.gov.in/Public/frm_Public_Contacts.aspx",
+      "url": "https://ikhedut.gujarat.gov.in/Public/frm_Public_Contacts.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://dag.gujarat.gov.in/agr-50-tractors.htm"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/agr50s-apt",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

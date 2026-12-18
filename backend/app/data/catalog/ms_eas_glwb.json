@@ -1,0 +1,50 @@
+{
+  "id": "ms_eas_glwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Educational Award Scheme - Gujarat Labour Welfare Board"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Educational Award Scheme” is implemented by the Gujarat Labour Welfare Board, Labour, Skill Development & Employment Department, Government of Gujarat. The scheme has been implemented to encourage the students of the Labours to increase their enthusiasm and to get higher education through it.",
+      "benefits": "Under the scheme, children of laborers who have passed 70% or above marks in the 10th Standard will receive ₹2,500/- as an award.\nThe children of laborers who have passed 70% or above marks in the 12th Standard will receive ₹5,000/- as an award.",
+      "eligibility": "Only the children (students) whose parents are working in a factory/institute in the state of Gujarat and whose parents have been paying the Labour Welfare Fund will be eligible for this scheme.\nThe children of labourers who have passed 70% and above marks in the 10th or 12th Standard can avail the benefits under the scheme.",
+      "application_process": "Online\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type, and then enter Labour Welfare Fund Account Number.\nStep 04: Now, click on ‘Fetch’ & verify the details.\nStep 05: Enter user details and Password.\nStep 06: After successful registration, the applicants can login through their User ID and Password.\nStep 07: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 08: Fill out the application form and upload all the relevant documents.\nStep 09: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent on the registered email ID.",
+      "documents": "Passport-size Photograph\nID Card of Labour\nAadhaar Card of Labour\nLabour Welfare Fund Account Number\nRation Card\nCaste Category certificate, if applicable\nResidence proof\nBank account details/Bank Passbook\nMarksheet of Child/Passing Certificate\nIdentity proof of Child i.e. Aadhaar Card\nAny other documents as required",
+      "references": "Official Website\n\nSanman Portal\n\nScheme Details (Page No. 364)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://glwb.gujarat.gov.in/educational-award-scheme.htm"
+    },
+    {
+      "text": "Scheme Details (Page No. 364)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-22-23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/eas-glwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

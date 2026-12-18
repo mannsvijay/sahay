@@ -1,0 +1,37 @@
+{
+  "id": "ms_bsmasukbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Bicycle/Sewing Machine Assistance Scheme (UKBOCWWB)"
+  },
+  "level": "state",
+  "state": "Uttarakhand",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Bicycle/Sewing Machine Assistance Scheme” is a welfare scheme which is implemented by the Uttarakhand Building and Other Construction Workers Welfare Board (UKBOCWWB) under the Labour Department, Government of Uttarakhand. Under the scheme, bicycles are provided to registered building & construction workers in plain areas, while sewing machines are provided to registered workers or their dependents in mountainous/hilly areas.",
+      "benefits": "Bicycles are provided to construction workers in the plain areas, while sewing machines are provided to construction workers or their dependents in the hilly areas.",
+      "eligibility": "The applicant must be a construction worker registered with the Uttarakhand Building and Other Construction Workers Welfare Board, or a dependent of such a worker.",
+      "application_process": "Online - Via CSCs\nThe online application is made through Shramik Suvidha Kendras.\nA self-attested photocopy of the Shramik Card, Aadhaar Card, and a self-declaration certificate must be submitted along with the application form.\nAfter verification through the departmental investigation, bicycles/sewing machines are provided to the construction workers by the department.\nThis benefit is given only once in a lifetime.",
+      "documents": "Labour Card\nAadhaar Card\nSelf-declaration certificate",
+      "references": "Scheme Details (Page No. 53)\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Scheme Details (Page No. 53)",
+      "url": "https://uk.gov.in/department92/library_file/file-04-12-2023-06-02-23.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://ukbocw.uk.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bsmasukbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

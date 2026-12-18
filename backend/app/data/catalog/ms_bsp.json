@@ -1,0 +1,42 @@
+{
+  "id": "ms_bsp",
+  "tier": "catalog",
+  "name": {
+    "en": "Bihar Startup Policy"
+  },
+  "level": "state",
+  "state": "Bihar",
+  "categories": [
+    "business",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The government of Bihar is making continuous efforts to improve the economy. In this process, the Bihar government has started the Bihar Startup Policy.  This policy is to boost entrepreneurship in the state of Bihar. The primary objective of this startup policy is to accelerate the growth of the MSMEs sector in Bihar.",
+      "benefits": "Bihar’s startup policy was launched in Bihar in the month August 2022 to boost entrepreneurship in the state.\nYoung Bihar entrepreneurs would get a loan of 10 lacks without interest for ten years. This sum will be allocated as seed money under the Bihar Startup Policy.\nEnhanced incentives of 5 per cent for female entrepreneurs, in addition to a grant of 3 lakh rupees for businesses that participate in “rigorous training for product improvement and finance.”\nIn addition to shared office space, there are financial incentives and other amenities available.\nCreated a startup platform for young business people in the state of Bihar who is interested in taking advantage of the policies and programs available to them.",
+      "eligibility": "Up to a period of ten years from the date of incorporation/ registration, if it is incorporated as a private limited company (as defined in the Companies Act, 2013) or registered as a partnership firm (registered under section 59 of the Partnership Act, 1932) or a limited liability partnership (under the Limited Liability Partnership Act, 2008).\nTurnover of the entity for any of the financial years since incorporation/ registration has not exceeded one hundred crore rupees.\nThe entity is working towards innovation, development or improvement of products or processes or services, or it is a scalable business model with a high potential for employment generation or wealth creation.\nProvided that an entity formed by splitting up or reconstruction of an existing business shall not be considered a ‘Start-up’.\nProvided Start-up must be incorporated or registered in Bihar and have an office in Bihar.\nProvided further applicable taxes from the operations of the company are payable in Bihar.",
+      "application_process": "Online\n\nTo register for the Bihar Startup Policy, applicants have to open the official website.\nNow from the homepage, select the register option.\nA new page will appear on the screen and read all the instructions carefully and move forward.\nAnswer the 8 questions out of 10.\nAfter answering the question, the registration form will appear on the screen.\nEnter the details in the application form and click on the submit option.\nRegistration will be done successfully.\nTake a printout of the application form.",
+      "documents": "Valid Email ID (the email should be valid for at least 1 year).\nMobile no. linked with Aadhar.\nPassport size photo.\nScanned Image of\nAadhar card and Pan card.\nCaste certificate (Not required for general category).\nEducational qualification Certificate.\nProof of entity (If the entity is registered).\nBalance Sheet.\nGiven format filled with details and signature.",
+      "references": "Guidelines\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "startup.bihar.gov.in",
+      "url": "https://startup.bihar.gov.in/"
+    },
+    {
+      "text": "register option",
+      "url": "https://startup.bihar.gov.in/apply-new"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://startup.bihar.gov.in/static/media/Bihar%20Start%20Up%20Policy%202022%20-%20English.819a44b43dd8fb4ddf0d.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bsp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

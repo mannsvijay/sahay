@@ -1,0 +1,44 @@
+{
+  "id": "ms_cmhap",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister Housing Assistance Programme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "housing",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Chief Minister’s Housing Assistance Programme\" by the Housing Department, Government of Meghalaya, aims to assist economically weaker and low-income families by providing durable housing support. Through this scheme, roofing materials or dwelling houses are provided to Economically Weaker Section (EWS) and Low Income Group (LIG) families residing in Meghalaya.\n\nObjectives:\nTo provide durable roofing materials to improve existing houses for the Economically Weaker Section (EWS) families.\nTo provide dwelling houses to the low-income group (LIG) families living in the State.",
+      "benefits": "Three bundles of 9-foot-long GCI sheets (roofing material) for EWS households as an outright grant.\nConstruction of a durable house with a carpet area of a minimum of 19.20 sqm (207 sq. ft) with at least 2 rooms for LIG households as a credit-linked subsidy.\nFinancial assistance up to ₹75,000 under the Credit Linked Subsidy Scheme for LIG houses.\nAdditional cost to be borne by beneficiary through own resources, MGNREGS, SRWP, or bank loan.\nHouses to be constructed as per government-approved model (Annexure-A).\nLand ownership and geo-tagging are mandatory for the beneficiary.\nNote:\nIn case of Credit Linked Subsidy, funds are disbursed in installments through bank/post office account based on progress certified by the Housing Selection and Monitoring Committee.",
+      "eligibility": "The applicant should be a bona fide resident of the State of Meghalaya.\nThe applicant should belong to the Economically Weaker Section (annual income up to ₹1,00,000) or the Low Income Group (income between ₹1,00,001 and ₹2,00,000).\nThe applicant should be 18 years of age or above.\nThe applicant should not have any other member from the same family living under the same roof as a beneficiary under the same scheme.\nThe applicant should not own a pucca house in their or any family member's name.\nThe applicant should possess their own land (for construction in case of a dwelling house).\nThe applicant should submit the EPIC (Electors' Photo Identity Card) or any other valid document as proof of residence.\nThe applicant should not have received any previous housing loan or financial aid from any other government source in their or their spouse’s name.\nThe applicant should construct the house personally and not through a contractor.",
+      "exclusions": "Households owning any pucca house in Meghalaya.\nHouseholds that received a prior housing loan/advance from the government.",
+      "application_process": "Offline\nStep 01: Visit the Block Development Officer (for rural areas) or District Housing Officer (for urban areas).\nStep 02: Obtain the prescribed printed application form issued by the Directorate of Housing.\nStep 03: Fill in the form with all personal, income, and housing details.\nStep 04: Attach required documents (EPIC, income certificate, land proof, etc.).\nStep 05: Submit the filled application to the same authority (BDO or DHO).\nStep 06: BDO/DHO prepares a list of beneficiaries and sends it to the Block/Urban Level Selection and Monitoring Committee.\nStep 07: The committee screens and approves the list.\nStep 08: The approved list is forwarded to the District Housing Committee.\nStep 09: District Committee sends the final list to the Director of Housing.\nStep 10: Approved beneficiaries collect roofing material or get a sanction order for subsidy.",
+      "documents": "Election Photo Identity Card (EPIC) or Residence Proof Document\nIncome Certificate\nLand Ownership Certificate (for those constructing new houses)\nSelf-declaration/Undertaking (for no pucca house ownership in own or family member’s name)\nDeclaration for no prior housing loan received\nPhotographs (of house during stages of construction — as per administrative expenses section)",
+      "references": "Official Link\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    75000,
+    100000,
+    100001,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "Official Link",
+      "url": "https://meghalaya.gov.in/schemes/content/37229"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://meghousing.gov.in/documents/CMHAP%20Scheme%20Guidelines.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmhap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

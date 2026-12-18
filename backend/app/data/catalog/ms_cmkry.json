@@ -1,0 +1,45 @@
+{
+  "id": "ms_cmkry",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister's Krishi Rinn Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "agriculture",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Chief Minister's Krishi Rinn Yojana (CMKRY) is a scheme initiated by the Government of Arunachal Pradesh to support farmers by providing them with zero-interest crop loans. Under this scheme, the government offers an interest subvention of 4% on crop loans or Kisan Credit Card limits up to Rs. 3.00 lakhs, sanctioned by all banks during the current financial year. This interest subvention is provided over and above the subvention given by the Government of India to banks and farmers per the policy circular issued by RBI/NABARD. Additionally, farmers who promptly repay their short-term production credit (crop loan) within one year of disbursement or withdrawal can avail themselves of an interest relief of 3% per annum. In other words, farmers who take loans up to Rs. 3.00 lakhs and make timely repayments are eligible for the zero-interest credit facility. NABARD acts as the channel partner for reimbursement to banks regarding the interest subvention amount of this scheme. The state government also issues a notification wherein a certificate of the cultivated area and crops being grown is issued by the Circle Officer, which is considered a valid document by banks for issuing Kisan Credit Cards to farmers.\nSalient Features:\nThe farmer will get interest subvention of 4% on crop loan / KCC limit upto Rs. 3 lakh.\nThe farmers can take loans from any bank within the state during the current financial year.\nIf the farmer make their loan payment on time they will also get interest relief of 3% per annum on their crop loan.\nThe government will not provide any relief for the production of perennial food crop and plantation crop.\nThe farmers will be selected separately through district and concerned bank wise.\nObjective of this scheme:\nTo provide a facility of crop loans at zero interest rates for farmers in the state.",
+      "benefits": "Kisan Credit Card and card limit up to ₹3.00 lakh as loan, sanctioned by all banks to all farmers of the state during the current financial year.\nInterest subvention of 4% on crop loan, over and above the subvention given by the Government of India.\nIn effect, farmers making timely repayments can avail ₹3.00 lakh of the loan with access to an interest credit facility.\nZero-interest crop loans provide financial relief to farmers and reduce their burden of interest payments.\nEasy access to formal credit through banking channels promotes financial inclusion for farmers.\nThe scheme sets a target to cover 7500 farmers under crop loans, contributing to the state's agricultural development.",
+      "eligibility": "Eligible Beneficiary/Group Farmers cultivating short-term crops in Arunachal Pradesh.\nFarmers who hold Kisan Credit Cards or avail themselves of crop production loans from commercial banks, APRB, and APSCAB Ltd are eligible for the scheme.\nThe farmers should have a good repayment track record and promptly repay their short-term production credit (crop loan) within one year.\nThe scheme is available for crop loans or Kisan Credit Card limits up to Rs. 3.00 lakhs.\nThe farmers must fulfill the eligibility criteria and documentation requirements set by the banks.\nThe scheme is open to both small and marginal farmers as well as large farmers in the state.",
+      "exclusions": "The scheme does not apply to the production of perennial food crops or plantation crops.\nFarmers engaged in the production of excluded crops mentioned above are not eligible for zero-interest credit under this scheme.\nNon-farmers or individuals who are not actively engaged in agricultural activities are not eligible for the benefits of CMKRY.",
+      "application_process": "Offline\nAccording to the scheme, prospective farmers will obtain a Land Holding certificate from the concerned CO/EAC/BDO/SDO/ ADC/DC office.\nThe loan application will be forwarded through Circle Officer who will certify that the applicants own Land.\nBenefits under the scheme will be extended to farmers availing KCC.\nThe applicant may apply for the scheme in any Bank.\nFill out the application form with accurate and complete details.\nAttach the necessary documents as specified by the bank, including identification proof, land ownership documents, income certificates, etc.\nSubmit the completed application form and supporting documents to the bank.\nThe bank will review the application, assess the eligibility, and process the loan request.\nUpon approval, The loan amount will be disbursed to the farmer's account.",
+      "documents": "Land holding certificate issued by the local Gaon Buras (GBs)\nNotification from the state govt. wherein a certificate of area and crop being cultivated issued by Circle Officer to be accepted as valid documents by bank.\nAadhar seeded bank account details.\nAadhar Card.\nOther requirements by the bank against loan formalities",
+      "references": "Guidelines\n\nNotification\n\nLand Holding Certificate"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "Land Holding certificate",
+      "url": "https://cdn.s3waas.gov.in/s300411460f7c92d2124a67ea0f4cb5f85/uploads/2018/03/2018032315-1.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://shiyomi.nic.in/scheme/chief-ministers-krishi-rinn-yojana-2017/"
+    },
+    {
+      "text": "Notification",
+      "url": "https://cdn.s3waas.gov.in/s300411460f7c92d2124a67ea0f4cb5f85/uploads/2018/03/2018032393.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmkry",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

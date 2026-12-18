@@ -1,0 +1,57 @@
+{
+  "id": "ms_ddugku",
+  "tier": "catalog",
+  "name": {
+    "en": "Deen Dayal Upadhyay Grameen Kaushalya Yojana"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "housing",
+    "social_welfare",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)\" is a skill training and placement program of the Ministry of Rural Development (MoRD). The program focuses on the rural poor youth and its emphasis on sustainable employment through the prominence and incentives given to post-placement tracking, retention, and career progression. DDU-GKY is designed to provide high-quality skill training opportunities to the rural poor, and also to establish a larger ecosystem that supports trained candidates to secure a better future. DDU-GKY aims to skill rural youth who are poor and provide them with jobs having regular monthly wages at or above the minimum wage.",
+      "benefits": "Skill Training: The program provides skill training to beneficiaries in a variety of sectors, including agriculture, construction, retail, and hospitality. The training is designed to be industry-relevant and to equip beneficiaries with the skills they need to secure employment.\nPlacement Assistance: The program provides placement assistance to beneficiaries by connecting them with potential employers. The program also provides support to beneficiaries during the job search process, such as resume writing and interview preparation.\nPost-Placement Support: The program provides post-placement support to beneficiaries to help them adjust to their new jobs. This support may include mentorship, counseling, and access to resources.\nCareer Progression Support: The program provides career progression support to beneficiaries to help them advance in their careers. This support may include training, mentorship, and access to networking opportunities.\nIncentives for Higher Placements: The program provides incentives to PIAs for placing beneficiaries in higher-paying jobs. This incentive is designed to encourage PIAs to place beneficiaries in jobs that are commensurate with their skills and experience.",
+      "eligibility": "The target group for DDU-GKY is poor rural youth in the age group 15-35.\nThe upper age limit for women candidates, and candidates belonging to Particularly Vulnerable Tribal Groups (PVTGs), Persons with Disabilities (PwDs), Transgender and other Special Groups like rehabilitated bonded labor, victims of trafficking, manual scavengers, trans-genders, HIV-positive persons, etc shall be 45 years.\n\nThe poor will be identified by a process called Participatory Identification of Poor (PIP). Till the time poor are identified through the use of PIP, apart from the existing list of Below Poverty Line (BPL) households, the applicant qualifying as ANY ONE of the following shall also be eligible to avail of the skilling program even if such youth are not on the BPL list -\nYouth from MGNREGA worker households with at least 15 days of work in the previous financial year by any of its family members.\nYouth from a household with RSBY card wherein the details of youth are mentioned in the card.\nYouth from households who have been issued Antyodaya Anna Yojana / BPL PDS cards.\nYouth from a household where a family member is a member of SHG under NRLM.\nYouth from a household covered under auto inclusion parameters as per SECC, 2011 (when notified).",
+      "application_process": "Online\nStep 1: Visit the Official Website of Kaushal Panjee.\nStep 2: In the Left Pane, click \"Candidate Registration\". You will be taken to the Online Registration Form.\nStep 3: In the \"Registration Type\" section, select \"Fresh/New Registration\" and click \"Next\".\nStep 4: In the corresponding sections, fill in all the mandatory fields, upload the required documents, and click \"Submit\". Note the Registration ID for future reference.",
+      "documents": "Proof of Identity\nProof of Age\nBPL Card (if applicable)\nMGNREGA Card (if applicable)\nRSBY Card (if applicable)\nAAY Card (if applicable)\nSHG Identification (if applicable)\nDisability Certificate, issued by competent authority (if applicable)\nST/SC Certificate, issued by competent authority (if applicable)\nSelf-Certification by the candidate for his/her status as Minority Community (if applicable)",
+      "faq": "What sectors does the DDU-GKY program offer skill training in?\n\nExplain the 3-tier implementation model of DDU-GKY.\n\nWhat support does DDU-GKY offer during the job search process?\n\nWhat is the upper age limit for women candidates under DDU-GKY?\n\nHow are poor youth identified for DDU-GKY?\n\nExplain the reservation criteria for SCs and STs at the national level.\n\nWhat is the minimum reservation for persons with disabilities in DDU-GKY?\n\nHow does DDU-GKY incentivize Project Implementing Agencies for higher placements?\n\nWhat is the role of State Skill Missions in DDU-GKY implementation?\n\nExplain the career progression support provided by DDU-GKY.\n\nWhat is the purpose of the Participatory Identification of Poor (PIP) process?\n\nWhat is the significance of the 15-day work criterion for MGNREGA households?\n\nExplain the earmarking of funds for minority groups in DDU-GKY.\n\nHow can DDU-GKY beneficiaries access post-placement support?\n\nCan targets for SC and ST beneficiaries be interchanged?",
+      "references": "Guidelines\n\nFAQs\n\nUser Manual - Registration Process\n\nDDU-GKY On UMANG"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://kaushalpanjee.nic.in/"
+    },
+    {
+      "text": "Online Registration Form",
+      "url": "https://kaushalpanjee.nic.in/ddugky/candidateRegdPage.html"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://kaushal.dord.gov.in/assets/files/Deen%20Dayal%20Upadhyaya%20Grameen%20Kaushal%20Yojana.pdf"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc2022163601.pdf"
+    },
+    {
+      "text": "User Manual - Registration Process",
+      "url": "https://kaushalpanjee.nic.in/ddugky/downloadUserManual.html"
+    },
+    {
+      "text": "DDU-GKY On UMANG",
+      "url": "https://web.umang.gov.in/web_new/department?url=dept%2F316&dept_id=316&dept_name=Kaushal%20Panjee%20%7C%20Skill%20Register"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ddugku",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

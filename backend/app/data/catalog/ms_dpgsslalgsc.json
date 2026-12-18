@@ -1,0 +1,76 @@
+{
+  "id": "ms_dpgsslalgsc",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. P. G. Solanki Scheme for Loan/Assistance to Law Graduates of Scheduled Caste"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "social_welfare",
+    "finance_insurance",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Dr. P. G. Solanki Scheme for Loan/Assistance to Law Graduates of Scheduled Caste” was launched by the Director Scheduled Caste Welfare, Department of Social Justice & Empowerment, Government of Gujarat. The scheme was launched in the year 1973. Under this scheme, law graduates belonging to the Scheduled Caste who intend to start independent legal practice will receive financial assistance for the purchase of business premises/shops.",
+      "benefits": "Under the scheme, A Law graduates belonging to Scheduled Caste intending to start legal practice will be given ₹12,000/-; out of which ₹7,000/- will be @4% interest loan, and ₹5,000/- will be a subsidy.\nThe loan is provided to purchase business premises/shops.",
+      "eligibility": "The applicant should be a Law graduate.\nThe applicant should belong to the Scheduled Caste category.\nThe benefit of this scheme will be given only to natives of Gujarat state.\nThe annual family income of the applicant limit should not exceed ₹6,00,000/- for rural areas and ₹6,00,000/- for urban areas.\nNote: Registration number and date received from Bar Council (to be attached with attested copy of registration certificate).",
+      "application_process": "Online\nOffline\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc. and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10:  Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Passport-size Photograph\nAadhaar Card of the applicant\nCaste Certificate\nProof of annual income of the family\nProof of Residence (Any one of Electricity Bill/License/Rent Agreement/Electoral Card/Ration Card)\nSurety Bond (as per Form-A)\nReceipt of registration copy/fee payment from Bar Council\nRent slip of office premises for one year\nCertificate of class and marks obtained in the examination\nIf you have legal experience, give a certificate\nCopy of first page of Bank Passbook/Cancelled Check (in applicant's name)\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details (Page No. 86)\n\nScheme Details\n\nE-Samaj Kalyan Portal\n\nApplication Form\n\nNotification - 2021\n\nNotification - 2004"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    7000,
+    12000,
+    600000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Form-A",
+      "url": "https://esamajkalyan.gujarat.gov.in/ApplicationDocuments//SC/ALApplicationDocument.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/1554?lang=Gujarati"
+    },
+    {
+      "text": "Scheme Details (Page No. 86)",
+      "url": "https://sje.gujarat.gov.in/assets/downloads/SCSP_202021_09072021.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=EC4ghKX9M1rW9f96Rxl9BQ=="
+    },
+    {
+      "text": "E-Samaj Kalyan Portal",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?HodID=d9ZDtzzMLRb5TOrBe250+A=="
+    },
+    {
+      "text": "Application Form",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/2_Appform_08102021_081021.pdf"
+    },
+    {
+      "text": "Notification - 2021",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/2_9_13122004_190122.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dpgsslalgsc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

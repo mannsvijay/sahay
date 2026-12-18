@@ -1,0 +1,34 @@
+{
+  "id": "ms_jssk",
+  "tier": "catalog",
+  "name": {
+    "en": "Janani Shishu Suraksha Karyakram"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "women_child",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "A scheme by Ministry of MoHFW for pregnant women who access government health facilities for their delivery. to absolutely free and no expense delivery, including caesarean section. Essential care is provided to the mother and her neonate within 48 hours. Reasons like high out of pocket expenditure ondiagnostics/investigations, blood, drugs, food and user charges institutional delivery JSSK was launched in June 2011 to eliminate out-of-pocket expenses for institutional delivery of pregnant women and treatment of sick infants. In 2014, the programme was extended to all antenatal & postnatal complications of pregnancy and similar entitlements have been put in place for all sick newborns and infants (up to one year of age) accessing public health institutions for treatment.",
+      "benefits": "For pregnant women-\nFree and cashless delivery\nFree C-Section\nFree drugs and consumables\nFree diagnostics\nFree diet during stay in the health institutions\nFree provision of blood\nExemption from user charges\nFree transport from home to health institutions\nFree transport between facilities in case of referral\nFree drop back from Institutions to home after 48hrs stay\n\nFor sick newborns till 30 days after birth (now been expanded to also cover sick infants) -\nFree treatment\nFree drugs and consumables\nFree diagnostics\nFree provision of blood\nExemption from user charges\nFree Transport from Home to Health Institutions\nFree Transport between facilities in case of referral\nFree drop Back from Institutions to home",
+      "eligibility": "The applicant must be a pregnant woman.\nThe applicant must be admitted in a government health facility.",
+      "application_process": "Offline\nThe pregnant woman is referred by the competent staff of the public health facility for JSSK.",
+      "documents": "Aadhaar Number\nAddress proof\nDomicile certificate\nRation card\nJanani Suraksha Card",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "http://nhm.gov.in/showlink.php?id=474"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/jssk",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

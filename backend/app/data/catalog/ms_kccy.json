@@ -1,0 +1,45 @@
+{
+  "id": "ms_kccy",
+  "tier": "catalog",
+  "name": {
+    "en": "Kalpana Chawla Chatravriti Yojana"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "education",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Kalpana Chawla Chatravriti Yojana” has been launched in 2012–13 by the Government of Himachal Pradesh in honour of the late astronaut Kalpana Chawla. The scheme has been implemented by the Education Department, Government of Himachal Pradesh.\n\nThe scheme has been introduced to provide financial assistance to girl students from economically weaker sections, enabling them to pursue higher education without financial burden. It has been made applicable to eligible girl students who are permanent residents of Himachal Pradesh and are studying in recognized institutions within the state, with the objective of helping them achieve their career goals and become self-reliant.",
+      "benefits": "The scholarship provides ₹18,000 per annum, which will be directly credited to the beneficiary’s bank account.",
+      "eligibility": "The applicant must be a resident of Himachal Pradesh.\nThe applicant must be a girl.\nThe applicant must be a regular student of 10+2, academic, professional or technical course in Science/Arts/Commerce stream.\nThe institution where the applicant is admitted must be a Government / Government Aided / Private School affiliated with the Himachal Pradesh Board of School Education.\nThe scholarship is available for higher education courses, including undergraduate, postgraduate, and professional courses.\nThe scholarship will be given strictly on 10+2 merit declared by the Himachal Pradesh Board of School Education, Dharamshala.",
+      "application_process": "Online\nStep 1: Go to http://www.scholarships.gov.in/ and click “New Registration”.\nGuidelines for Registration will appear. Scroll to the bottom.\nRead carefully the undertaking. Accept the Terms. Click “Continue”.\n\nStep 2:  A Registration Form will appear. (The fields marked as * are compulsory)\nFill the details and click “Register”.\nYour Application ID and password will be displayed.\nThe same will also be sent as an SMS on your registered mobile number.\n\nStep 3:  Go to https://scholarships.gov.in/fresh/newstdRegfrmInstruction\nClick on “Login to Apply”. Enter your Application ID and password.\nType the Captcha and click “Login”.\nOn the next screen, provide the OTP received on your registered mobile number. You will be directed to the Password Reset screen.\nCreate a new password and confirm.\nClick “Submit”. You will be directed to the “Applicant’s Dashboard”.\n\n Step 4:  On the left pane, click “Application Form”. The fields marked as * are compulsory. Fill the details and upload the documents.\nYou can either click on “Save as Draft” to complete the application later.\nElse, click “Final Submit” to submit the application.",
+      "documents": "Aadhar Card\nPassing Certificate of Class 12th\nAdmission Certificate of the Post 10+2 Course\nBank Passbook\nSelection Letter Granted by the Educational Authority\nPassport Size Photo\nDomicile Certificate of Himachal Pradesh\nIncome Certificate\nFee Payment Receipt\nBonafide Certificate",
+      "references": "Guidelines\n\nNew Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    18000
+  ],
+  "official_links": [
+    {
+      "text": "http://www.scholarships.gov.in/",
+      "url": "http://www.scholarships.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://education.hp.gov.in/sites/default/files/Files%252Fkalpana%2520chawla.pdf04_49_2012_10_10_45.pdf"
+    },
+    {
+      "text": "New Guidelines",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/MahrishBalmikiChhatervritiYojna-202324.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kccy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

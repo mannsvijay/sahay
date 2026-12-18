@@ -1,0 +1,45 @@
+{
+  "id": "ms_akmeds",
+  "tier": "catalog",
+  "name": {
+    "en": "Asangathit Karmakaar Mrtyu Evan Divyaang Sahaayata Yojana"
+  },
+  "level": "state",
+  "state": "Chhattisgarh",
+  "categories": [
+    "employment",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "In 2019, Chhattisgarh State Government started a scheme \"Asangathit Karmakaar Mrtyu Evan Divyaang Sahaayata Yojana\" for unorganized worker. With this scheme, family will able to get the financials benefits after the death or disability of the unorganized worker.",
+      "benefits": "Situation\tFinancial Help\nOn Death\t₹ 1,00,000/-\nPermanent Disability\t₹ 50,000/-",
+      "eligibility": "Unorganized workers must be between the ages of 18 and 60 are eligible.\nUnorganized workers must be registered as beneficiaries under Section 10 (3) of the Act.\nAssistance will not be provided in the case of death due to suicide, drug or substance abuse, or death due to fighting with each other with the intent to commit a crime.\nBenefits will be given only on the death of the registered worker and not on the death or accident of a family member.\nBeneficiaries who have benefited from the Financial Assistance and Rehabilitation Assistance Scheme for unorganized workers suffering from silicosis run by the Board will not be eligible.",
+      "application_process": "Online\nUnregistered Applicant :\nAll the applicant have to visit the official website Chhattisgarh Labour Department.\nOn the home page click on \"Apply\" under \"Chhattisgarh Unorganized Workers State Social Security Board\".\nEnter the following details\nSelect Group Name : \"Asangathit Marmakaar Mandal\"\nSelect Service : \"Asangathit Shramik Panjikaran\"\nWhat do you want to do :  \"Aavedan\"\nClick next.\nCheck the eligibility criteria for registration in Chhattisgarh Unorganized Workers State Social Security Board and click next.\nFill out the online \"Registration form\".\nSubmit.\n\nAlready Registered Applicant :\nAll the applicant have to visit the official website Chhattisgarh Labour Department.\nOn the home page click on \"Apply\" under \"Chhattisgarh Unorganized Workers State Social Security Board\".\nEnter the following details\nSelect Group Name : \"Asangathit Marmakaar Mandal\"\nSelect Service : \"Yojana\"\nWhat do you want to do :  \"Aavedan\"\nClick next.\nSelect your district name and provide old/new registration number and click next.\nSelect the scheme name.\nFill out the online with required details.\nSubmit.",
+      "documents": "Registration certificate,\nAadhar card,\nBank passbook,\nNominee's Aadhar card,\nAddress proof,\nMobile number,\nDeath certificate.\nIn case of permanent disability, permanent disability certificate issues by the doctor.",
+      "references": "Guidelines\n\nOfficial Site"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "website",
+      "url": "https://cglabour.nic.in/"
+    },
+    {
+      "text": "Apply",
+      "url": "https://cglabour.nic.in/Departments.aspx?id=4"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://cglabour.nic.in/asangthit%20karmakar%20mritue%20evm%20diyaang%20sahyta%20yojna.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/akmeds",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

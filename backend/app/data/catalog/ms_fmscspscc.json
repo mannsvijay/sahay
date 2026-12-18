@@ -1,0 +1,38 @@
+{
+  "id": "ms_fmscspscc",
+  "tier": "catalog",
+  "name": {
+    "en": "Fodder Minikits under Schedule Castes Sub Plan (SC Category)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Fodder Minikits under Schedule Castes Sub Plan” is implemented by the Directorate of Animal Husbandry, Agriculture, Farmers Welfare and Co-operation Department, Government of Gujarat. Under this scheme, improved varieties of fodder seeds are provided to beneficiaries for widespread publicity, demonstration, and adaptation by farmers.",
+      "benefits": "Under this scheme, the fodder seed minikit of 3 Kg, 7 Kg, or 10 Kg is given to the eligible beneficiary.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat.\nThe beneficiary of the Scheduled Caste category can avail the benefit under this scheme.\nThe beneficiary should possess 10 Guntha of land to his or her name.",
+      "application_process": "Offline\nTo avail the benefits of the scheme, the scheduled caste beneficiary may contact a nearby Intensive Cattle Development Project Sub Centre.",
+      "documents": "1.\tIdentity proof\n2.\tProof of Residence\n3.\tProof of possessing10 Guntha of land\n4.\tAny other documents as required",
+      "references": "Official Website\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://doah.gujarat.gov.in/fodder-development.htm"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://doah.gujarat.gov.in/Images/animalhusbandary/pdf/2-fooder-eng-1818.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fmscspscc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ms_kky",
+  "tier": "catalog",
+  "name": {
+    "en": "Kisan Kaleva Yojana"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Kisan Kaleva Scheme, initiated by the Rajasthan Government's Agriculture Department, provides food at concessional rates through coupons to farmers and their assistants selling crops in vegetable market premises. Registered farmers and their assistants can avail a plate of food for ₹5/- under this provision. This initiative aims to alleviate the financial burden on farmers and their helpers while ensuring they have access to affordable and nutritious meals during their visits to the market. Through the Kisan Kaleva Scheme, the government demonstrates its commitment to supporting agricultural communities and promoting their well-being by offering practical assistance.",
+      "benefits": "The scheme aims to provide affordable and nutritious meals to farmers and their helpers at a subsidized rate of ₹5/- per plate.\nThe meals will be provided in the mandi premises itself.\nThe menu for the meal includes:\n8 chapatis (made from 250 grams of flour).\n1 bowl of dal (125 grams).\n1 bowl of vegetables (125 grams).\n50 grams of jaggery (in winter, from October to March).\n200 ml of buttermilk (in summer, from April to September).",
+      "eligibility": "The applicant should be Hamal/Palledar/Tulara of the farmers coming to sell agricultural commodities.\nThe applicant should be a member of the market premises.\nThe applicant should be a license holder of the market.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on the new SSO link.\nSSO id will appear on the screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Submit.\n\nApply\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Farmer\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah ID\" or \"Janaadhaar ID\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on Get details.\nStep-8: Provide the required details.\n            - Pensioner Details.\n            - Bank Details.\n            - Disability Details.\n            - Verification Details.\n            - Upload Documents.\nStep-9: Submit.\n\nWhen the coupon code is issued to the farmer, license holder Hamal/Palledar/Tulara is provided by the concerned farmer to the Kaleva operator, after the coupon code is verified on the operator's system, the concerned person is provided food at a concessional rate of ₹ 5/-.",
+      "documents": "Identification Proof\nFarmers coming to the market premises to sell agricultural commodities are issued a maximum of 02 food coupons on each incoming entry card issued at the market gate and 01 food coupon at a concessional rate is issued to license holder Hamal/Palledar/Tulara on the license number. The validity of the coupon issued to the concerned is till 24 hours.",
+      "references": "Guidelines\n\nScheme Details\n\nRegistration\n\nLogin"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "dashboard",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://rlsa.gov.in/povertyScheme/21.PDF"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://rajkisan.rajasthan.gov.in/Rajkisanweb/Kisan#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kky",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

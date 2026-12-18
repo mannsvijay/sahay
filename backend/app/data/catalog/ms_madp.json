@@ -1,0 +1,48 @@
+{
+  "id": "ms_madp",
+  "tier": "catalog",
+  "name": {
+    "en": "Marriage Assistance To Daughters Of Prisoners"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "women_child",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Marriage Assistance to Daughters of Prisoners” was launched by the Department of Social Justice, Government of Kerala. The Government of Kerala has implemented this scheme which provides financial assistance for the marriage of the daughters of those who have been undergoing imprisonment for more than 2 years. The maximum amount of financial assistance will be ₹30,000/- per person, during the first phase of the scheme as many as 20 such families will be assisted.\n       When a person commits a crime and gets sentenced to imprisonment, his family is vulnerable to financial instability, poverty, debt, and potential housing disruption. They often get stigmatized and marginalized in society following the incarceration of a family member. Due to the poor financial conditions, the family members find it difficult to ensure proper education for their children and marry off their daughters. Therefore, the Government of Kerala has implemented this scheme for the upliftment of such a target population.",
+      "benefits": "Under the scheme, the maximum amount of financial assistance will be ₹30,000/- per person.",
+      "eligibility": "The applicant should be a native and resident of Kerala State.\nThe applicants must belong to Below Poverty Line (BPL) category.\nEither the father or the mother should be undergoing imprisonment for more than two years.\nNote 01: The application must be submitted after six months of marriage and within one year period.\nNote 02: A maximum of two girls from a family can get financial assistance for marriage.\nNote 03: Once the marriage grant has been sanctioned, if the existing marriage is dissolved and remarried for any reason, the grant will not be eligible.",
+      "application_process": "Online\nOffline\nRegistration Process:\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit SUNEETHI- Online Service Application Portal\nStep 02: On the home page, click on “One time Registration”\nStep 03: Fill in the details like Name, Email ID & Mobile Number and click on ‘Register’.\nStep 04: The applicant needs to enter the verification code received on the mobile number and click on ‘Verify’.\nStep 05: Now, a form will open to create the new profile, fill in all the mandatory details and click on ‘Register’.\nLogin/Application Process:\nStep 01: Once the registration process is completed, the applicant should visit SUNEETHI- Online Service Application Portal and click on “Citizen Login”.\nStep 02: Enter the user name i.e. Mobile Number and Password and click on “Sign in”.\nStep 03: Now, the applicant needs to update all their details i.e. Personal Information, Contact Details, Identity Cards & Bank Details by clicking on the 'Edit' button.\nStep 04: Once the applicant updated their profile successfully, the schemes will appear on the left side of the screen.\nStep 05: Select the scheme and click on the “Apply Now” button.\nStep 06: Fill in all the mandatory details in the application form and click on the ‘Submit’ button.\nNote: The application must be submitted after six months of marriage and within one year period.",
+      "documents": "Copy of Aadhaar card\nMobile number\nEmail id\nPassport size Photographs\nCopy of Ration Card (Submit the page containing the name of the ration card holder and the page containing the family members together)\nAttested copy of Marriage certificate\nAffidavit of Jail Superintendent\nCopy of Aadhaar Card of Spouse\nCertificate from Village Officer (only if names of daughter and convict are not on same ration card)\nCertificate of Ward Member/Councillor- declaration from Ward member/Councillor showing that the couple is residing together in the given place of address.\nCopy of Bank Passbook- bank account details\nOther documents, if any",
+      "references": "Official Website\n\nApplication Form\n\nOrder/Notice"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000
+  ],
+  "official_links": [
+    {
+      "text": "SUNEETHI- Online Service Application Portal",
+      "url": "https://suneethi.sjd.kerala.gov.in/"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTY4c1Y4dXFSI3Z5"
+    },
+    {
+      "text": "Application Form",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/31138.pdf"
+    },
+    {
+      "text": "Order/Notice",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/31137.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/madp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ms_bnlbks",
+  "tier": "catalog",
+  "name": {
+    "en": "Bebe Nanki Laadli Beti Kalyan Scheme"
+  },
+  "level": "state",
+  "state": "Punjab",
+  "categories": [
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "Bebe Nanki Laadli Beti Kalyan Scheme was launched by the Government of Punjab in 2011 with the objective of improving the gender ratio in the state. The scheme is a significant initiative aimed at preventing female foeticide and promoting the education and welfare of girl children. It provides financial assistance to eligible families at different stages to reduce the financial burden associated with the birth and upbringing of a girl child. Girls born on or after 1 January 2011 in the state of Punjab are eligible to avail the benefits of this scheme. Families with an annual income of less than ₹30,000 qualify for the scheme. To date, more than 26,000 beneficiaries have been covered under the Bebe Nanki Laadli Beti Kalyan Scheme.",
+      "benefits": "Financial assistance of Rs.61,000 to the Guardian of Girl Child in different stages up to the age of 18 years.\nS No\tPeriod of benefit\tAge\tThe amount released by LIC to the guardian of the beneficiary\n1\tOn the birth of newly born girl child\t0 years\t₹ 2,100/-\n2\tOn attaining the age of 3 years (after full immunization)\t3 years\t₹ 2,100/-\n3\tOn admission to Class -1\t6 years\t₹ 2100/-\n4\tOn admission to Class –IX\t14 years\t₹ 2,100/-\n5\tOn attaining age of 18 years & passed Class- XII\t18 years\t₹ 3,1000/-\n6\tScholarship payable\t-\n\n(a)\tFrom class-1 to VI standard 100/- per month\t-\t₹ 7,200/-\n(b)\tFrom class-VI1 to XII standard 200/- per month\t-\t₹ 14,400/-\n\n\tTotal benefit\tAt the age of 18 years\t₹ 61,000/-",
+      "eligibility": "The girl child must have been born on or after 1 January 2011.\nThe parents of the girl child must be permanent residents of Punjab.\nAbandoned girl children found on or after 1 January 2011 and residing in orphanages or Children’s Homes in Punjab are also eligible.\nThe number of girl children born before this date will not be considered while determining eligibility.\nThe benefit of the scheme is not applicable to newly born male children.\nThe annual family income should be less than ₹30,000.\nProof of income must be provided in the form of a Blue Card issued by the Food and Supply Department, Punjab.\nIf the girl child drops out of school for any reason, the benefits under the scheme will be discontinued from that date onward.",
+      "exclusions": "This benefit will not be given to newly born boys. This benefit will not be given to newly born boys.",
+      "application_process": "Offline\nApplicants should contact to their nearest District Program Officer (DPO).\nApplication Form will be provided by the Concerned DPO.\nFill up the aplication form and submit all the required documents.\nVerification of the applicant will be done by the concerned authority.\nAfter verification eligible applicant can avail the benefit of the Scheme.",
+      "documents": "List of the required document\nAddress Proof of Guardian.\nAdhaar Card of Guardian.\nBirth Certificate of Girl Child.\nIncome Proof.\nBlue Card.\nBank account Details.",
+      "faq": "What is Bebe Nanki Laadli Beti Kalyan Scheme ?\n\nWhat is the eligibility Criteria ?\n\nWhat are the benefits under the scheme?\n\nHow to apply for the scheme ?\n\nHow do a applicant find the District Program Officer (DPO) ?\n\nList of required document",
+      "references": "Guidelines\n\nDistrict Program Officer"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2100,
+    7200,
+    14400,
+    30000,
+    31000,
+    61000
+  ],
+  "official_links": [
+    {
+      "text": "District Program Officer (DPO).",
+      "url": "https://sswcd.punjab.gov.in/en/contact-us/district-program-officer"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://sswcd.punjab.gov.in/en/bebe-nanki-laadli-beti-kalyan-scheme"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bnlbks",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

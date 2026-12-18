@@ -1,0 +1,58 @@
+{
+  "id": "ms_hliss_glwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Home Loan Interest Subsidy Scheme- Gujarat Labour Welfare Board"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "finance_insurance",
+    "housing"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Home Loan Interest Subsidy Scheme” was launched by the Gujarat Labour Welfare Board, Labour, Skill Development & Employment Department, Government of Gujarat. Under the scheme, a 3% Interest Subsidy is provided to workers who are employed in the organized sector to buy their own house and get relief from interest deductions on loans taken from banks.",
+      "benefits": "The scheme offers a 3% Interest Subsidy to workers employed in the organized sector for purchasing their own house.\nNote 01: The maximum loan on a house purchased by a worker is ₹15 lakhs or an interest subsidy of 3% taking into account the bank interest on the loan actually taken, whichever is less.\nNote 02: The assistance amount will be credited to the beneficiary's bank account through DBT.",
+      "eligibility": "The workers who are working in the organized sector in the state of Gujarat will be eligible to get the benefit of this scheme.\nThe workers should have been working continuously with the Factory/Company/Organization for one year and his/her Labour Welfare Fund should have been deposited in the board.\nThe purchase price of the house is a maximum of ₹30 lakhs.\nThe loan tenure should be 15 years or more.\nHome loans should be taken from Nationalized/Scheduled Bank/NBFC only.\nApplication has to be made within one year from the date of purchase document.",
+      "application_process": "Online\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type, and then enter your Labour Welfare Fund Account Number.\nStep 04: Now, click on ‘Fetch’ & verify the details.\nStep 05: Enter user details and Password.\nStep 06: After successful registration, the applicants can login through their User ID and Password.\nStep 07: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 08: Fill out the application form and upload all the relevant documents.\nStep 09: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent on the registered email ID.",
+      "documents": "Passport-size Photograph\nA copy of the identity card issued by the contractor to the worker/labour\nAadhaar Card of Labour\nLabour Welfare Fund Account Number\nProof of taking a loan (loan sanction letter)\nAnnual Loan Statement/Annual Interest Certificate\nSelf-declaration\nBonafide certificate\nBank account details/Bank Passbook\nAny other documents as required\nNote: If there is no Labour Welfare Fund Account Number, contact the concerned factory/establishment official.",
+      "references": "Official Website\n\nSanman Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500000,
+    3000000
+  ],
+  "official_links": [
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Self-declaration",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/GLWB/swaghosana.pdf"
+    },
+    {
+      "text": "Bonafide certificate",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/GLWB/Bonafide.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://glwb.gujarat.gov.in/hli-subsidy-scheme.htm"
+    },
+    {
+      "text": "Sanman Portal",
+      "url": "https://sanman.gujarat.gov.in/Home/GLWBScheme#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hliss-glwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

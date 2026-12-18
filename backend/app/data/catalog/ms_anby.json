@@ -1,0 +1,41 @@
+{
+  "id": "ms_anby",
+  "tier": "catalog",
+  "name": {
+    "en": "Atma Nirbhar Bagwani Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "finance_insurance",
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "Atma Nirbhar Bagwani Yojana is an umbrella scheme wherein all the schemes are subsumed under a bank-linked credit subsidy scheme, which will have a time-bound implementation and participation from various stakeholders – Government, Bank, Project Consultants, and Progressive Farmers. The beneficiaries under the scheme will be eligible for 45% subsidy from the Government of Arunachal Pradesh, 45% bank finance, and 10% beneficiary's contribution. The beneficiary will have to provide collateral security in the shape of land/property or an acceptable guarantee for a loan amount exceeding 1.6 Lakhs in case of individuals and 10 lakhs for SHGs/FPOs. Under this scheme, the following components are included for availing a bank loan:\n    Arecanut\n    Pineapple\n    Avocado\n    Dragon Fruit\n    Orange\n    Banana\n    Guava\n    Tractor\n    Power Tiller\n    Brush Cutter",
+      "benefits": "Atmanirbhar Bagwani Yojna is basically meant for the cultivation of fruits like apples, walnut, orange, kiwi, and persimmon.\nThe line of credit will be provided by the State Bank Of India, Arunachal Pradesh Rural Bank, and Arunachal Pradesh Cooperative Apex Bank.\n45 percent will be given by the government subsidy, 45 percent as bank loan and 10 percent will be contributed by the farmer.\nThere is no collateral for loans up to Rs 1.60 lakh.\nFor SHGs, no collateral is needed up to Rs 10 lakhs.",
+      "eligibility": "The applicant must be a resident and farmer of Arunachal Pradesh.",
+      "application_process": "Offline\nThe interested farmer/SHG/FPO is required to submit their duly filled application form and\nproposai along with a self-attested passport size photograph to the Horticulture Development Office in their\nrespective Circle during the Office working hours to avail the scheme.\nApplication Form:\nhttps://cdn.s3waas.gov.in/s3819f46e52c25763a55cc642422644317/uploads/2022/05/2022052453.pdf",
+      "documents": "Aadhaar Card\nVoter Card\nResidential Certificate\nA valid Bank Account",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    160000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "https://cdn.s3waas.gov.in/s3819f46e52c25763a55cc642422644317/uploads/2022/05/202",
+      "url": "https://cdn.s3waas.gov.in/s3819f46e52c25763a55cc642422644317/uploads/2022/05/2022052453.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://cdn.s3waas.gov.in/s36c29793a140a811d0c45ce03c1c93a28/uploads/2021/09/2021091539.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/anby",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

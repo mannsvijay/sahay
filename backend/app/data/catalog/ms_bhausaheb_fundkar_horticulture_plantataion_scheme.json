@@ -1,0 +1,35 @@
+{
+  "id": "ms_bhausaheb_fundkar_horticulture_plantataion_scheme",
+  "tier": "catalog",
+  "name": {
+    "en": "Bhausaheb Fundkar Falbag Lagvad Scheme"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "agriculture",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The pattern of assistance under this scheme of total amount payable in three years.\n The subsidy amount will be directly credited to the Aadhaar link Bank Account every year.\nThe beneficiary has to maintain the percentage survival of fruit plant shall be minimum 80% for first year and  90%  for the second year.\nState Sponsored Bhausaheb Fundkar Falbag Lagvad Scheme was launched by Agriculture Department of Maharashtra from Kharif Season of the year 2018-19.\nThis scheme include the 16 perennial fruit crops like Mango, Cashew, Guava, Sapota, Custered Apple, Pomegranate, Paper Lemon, Coconut, Tamarind, Fig, Amla, Kokum, Jackfruit, Jamun, Orange, Mosambi. Farmer from Konkan division can avail benefit of 0.10 Hector to 10.00 Hector And rest Of Maharashtra 0.20 Ha. to 6.00 Ha. planting under the scheme.",
+      "benefits": "Subsidy through DBT is given to farmer for plantation of 16 perennial fruit crops like Mango, Cashew, Guava, Sapota, Custered Apple, Pomegranate, Paper Lemon, Coconut, Tamarind, Fig, Amla, Kokum, Jackfruit, Jamun, Orange, Mosambi, for below mentioned activities :\n\n1.  Pit Diggsing\n2.  Planting grafts/seedling\n3.  Application of chemical and organic fertilizers.\n4.  Crop Protection\n5.  Gap filling",
+      "eligibility": "The beneficiary should be a permanent resident of Maharashtra State\nFarmer should have Aadhaar Card.\nFarmer should have 7/12 certificate and 8 –A certificate.",
+      "exclusions": "Institutional beneficiaries cannot avail the benefit.",
+      "application_process": "Online\nApplication link:  https://mahadbt.maharashtra.gov.in/\n\nApplication Process:\n1.\tGo to the Aaple Sarkar DBT Portal at https://mahadbt.maharashtra.gov.in/.\n2.\tIn that go to Farmer Scheme\n3.\tClick on the “New Applicant Registration” button.\n4.\tEnter your basic personal information, including your name, Aadhaar number, mobile number, and email address.\n5.\tCreate a username and password.\n6.\tAfter completion of registration, login to your account and complete the form by entering Personal details,Address details and Land information details to complete profile 100%.\n7.\tAfter completing profile, apply for the implements, details of implement and its specifications etc and pay the fees to complete application form.",
+      "documents": "1.\tAadhaar Card\n 2. 7/12 Certificate\n 3. 8-A Certificate\n 4. Caste Certificate for SC,ST beneficiaries\n 5. Self Declaration\n 6. Pre Sanction Letter\n 7. Invoice of Implement",
+      "references": "Bhausaheb Fundkar Falbag Lagvad Scheme GR"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Bhausaheb Fundkar Falbag Lagvad Scheme GR",
+      "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/English/201807061207371701...pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bhausaheb-fundkar-horticulture-plantataion-scheme",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

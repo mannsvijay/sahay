@@ -1,0 +1,58 @@
+{
+  "id": "ms_imspesy",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Mahila Shakti Udyam Protsahan Yojana"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "finance_insurance",
+    "women_child",
+    "business",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Indira Mahila Shakti Udyam Protsahan Yojana (IMSUPY) is a scheme launched by the Rajasthan government to empower women entrepreneurs by providing them with financial assistance and support. The main objective of the scheme is to ecourage women to start their own businesses and become financially independent. Promote self-employment and reduce unemployment among women in Rajasthan. Support the growth of micro, small, and medium enterprises (MSMEs) led by women.",
+      "benefits": "Loan Limit\nLoan amount of ₹ 50,00,000/- to individual women.\nLoan amount of Rs 1,00,00,000/- to self-help groups.\n\nMargin Money\nA margin money of 25% of the sanctioned loan amount will be provided under the scheme. For women belonging to Scheduled Castes/Tribes, Scheduled Castes, widows, abandoned women, victims of violence and disabled women, the margin money will be 30% of the sanctioned loan amount.\nNote:\nThe maximum limit of margin money will be ₹ 15,00,000/-.\nThe applicant's own contribution (5% / 10% of the project proposal) will be considered for margin money.\nLand value will not be included in the project proposal. The maximum limit of loan amount payable for construction of workshop/building will be up to 20% of the sanctioned amount of the project proposal.\nThe maximum limit of loan for business will be Rs. 10 lakh. Business refers to wholesale or retail purchase-sale of commercial products.\n\nPromotion of collateral security free loans:\nAs per the guidelines of the Reserve Bank of India, collateral security will not be required for loans up to Rs. 10 lakh. Loans above Rs. 10 lakh can be linked with the Credit Guarantee Trust Fund for Micro and Small Enterprises (CGTMSE). The fee amount will be borne by the beneficiary. If the applicant voluntarily wants to give collateral security on the loan, they can do so.",
+      "eligibility": "The applicant's age should be 18 years or more.\nThe applicant should be a permanent resident of Rajasthan.\nThe women's self-help group or group of these groups (cluster/ federation) must be registered under any department of the state government and in case of cluster/federation of groups, it will be necessary to be registered under the Cooperative Act as per the rules.",
+      "exclusions": "Such applicants whose family members have benefited from any other central/state employment-oriented, grant program/ scheme in the last 5 years.\nApplicants in whose family any member is a defaulter or defaulter of any financial institution/bank.\nNote:-Family means husband, wife and minor children.\nThe following activities will be ineligible under the scheme:-\nManufacture and sale of products made from meat, liquor, and intoxicants.\nExplosive substance.\nTransport vehicle, the on-road price of which is Rs 10 lakh. be more than\nNon-recyclable polythene and environmentally harmful plastic products.\nProducts/activities banned by the Government of India/State Government from time to time.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on new SSO link.\nSSO id will appear on screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Complete the registration process.\n\nApply\nStep-1: Applicant have to visit the official portal.\nStep-2: Read the instruction carefullly and click on \"Apply\".\nStep-3: Click on an \"Alert\" button and page will redirected to SSO portal.\nStep-4: Now login with credentials.\nStep-5: Now click on \"Apply for Scheme\" on screen.\nStep-6: Now on the new page you will have to fill out the application form in 7 steps.\n           - Such as a general description\n           - Applicant details\n           - Details of applicant and workplace\n           - Description of the proposed project\n           - Details of proposed financial institution\n           - basis of ranking\n           - Document Upload and Declaration\nStep-7: After filling in all the details in the application form, submit the application form.",
+      "documents": "Aadhar card.\nAddress proof.\nBank account statement.\nPassport size photo.\nMobile number.",
+      "references": "Guidelines\n\nApply\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000000,
+    1500000,
+    5000000,
+    10000000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "official portal",
+      "url": "https://ssoapps.rajasthan.gov.in/imsupy/Introduction.aspx"
+    },
+    {
+      "text": "Apply",
+      "url": "https://ssoapps.rajasthan.gov.in/imsupy/Form.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "http://slbcrajasthan.in/assets/docs/pdf/govtschemes/Mahila.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/imspesy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

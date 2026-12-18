@@ -1,0 +1,59 @@
+{
+  "id": "ms_lpas_glwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Laptop Purchase Assistance Scheme- Gujarat Labour Welfare Board"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "education",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Laptop Purchase Assistance Scheme” is implemented by the Gujarat Labour Welfare Board, Labour, Skill Development & Employment Department, Government of Gujarat. The objective of the scheme is to encourage the children of laborers who are enrolled in professional or design courses by providing assistance for purchasing laptops, thereby reducing the financial burden of education.",
+      "benefits": "Under the scheme, 50% of the amount or ₹25,000/- whichever is less will be given to the student admitted in a professional or designing course, with consideration to the laptop price limit of ₹50,000/-.",
+      "eligibility": "Workers who are employed in a factory/institute within the state of Gujarat and have been contributing to the Labour Welfare Fund for at least one year at the local office are eligible to apply for benefits under this scheme for their children.\nThe benefit of the scheme will be given to children of workers who have passed the class 12th board exam and secured all over 70% or more.\nThe student should be admitted in any professional or design course.\nThe laptop should be purchased in the name of the student.\nStudents who have taken admission abroad are not eligible to benefit from this scheme.\nIn the year in which the board exam has been given, the application will have to be made within 6 (six) months after purchasing the laptop in the same year.",
+      "application_process": "Online\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type, and then enter your Labour Welfare Fund Account Number.\nStep 04: Now, click on ‘Fetch’ & verify the details.\nStep 05: Enter user details and Password.\nStep 06: After successful registration, the applicants can login through their User ID and Password.\nStep 07: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 08: Fill out the application form and upload all the relevant documents.\nStep 09: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent on the registered email ID.",
+      "documents": "Passport-size Photograph\nA copy of the identity card issued by the contractor to the worker/labour\nAadhaar Card of Labour\nLabour Welfare Fund Account Number\nAadhaar Card of Child/Student\n12th Class Marksheet of Child/Student\nA copy of the allotment letter of the professional/design course\nA copy of the receipt of the fee deposited with the concerned college under the admission category\nLatest receipt of payment to Labour Welfare Fund\nValid bill of purchase\nResidence proof\nBank account details/Bank Passbook\nBonafide certificate\nAny other documents as required",
+      "references": "Official Website\n\nSanman Portal\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Bonafide certificate",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/GLWB/Bonafide.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://glwb.gujarat.gov.in/welfare-schemes.htm"
+    },
+    {
+      "text": "Sanman Portal",
+      "url": "https://sanman.gujarat.gov.in/Home/GLWBScheme#"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://glwb.gujarat.gov.in/images/glwb/pdf/Laptop-Sahay-Yojana.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lpas-glwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

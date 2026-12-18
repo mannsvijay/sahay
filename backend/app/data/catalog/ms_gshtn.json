@@ -1,0 +1,41 @@
+{
+  "id": "ms_gshtn",
+  "tier": "catalog",
+  "name": {
+    "en": "Government Service Home - Tamil Nadu"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "women_child",
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Government Service Home\" was launched by the Social Welfare and Women Empowerment Department, Government of Tamil Nadu. This scheme aims to provide institutional care to widows, destitute women, deserted women, adolescent girls and differently-abled women and their children who are economically and socially backward by giving them protection, education and vocational training.",
+      "benefits": "The beneficiary is provided accommodation, Food, Education, Vocational training, Free supply of textbooks, notebooks, uniforms, chappals, and sanitary napkins.",
+      "eligibility": "The applicant should be a female.\nThe applicant's annual income should not exceed ₹ 72,000/- (not applicable for differently abled).\nThe age of the applicant should be between 14 to 45 years.\nThe applicant should qualify as one of the following:\nWidow.\nDestitute Woman.\nDeserted Woman.\nAdolescent Girl.\nDifferently Abled Woman.\nWoman from Socially and Economically Backward Sections.\n\nNOTE: The women can stay with their male child up to 5th standard and girl child up to 12th standard in the Service Home.",
+      "application_process": "Online - Via CSCs\nOffline\nStep 1: The applicant should gather copies of the necessary documents (self-attest if required) needed to apply for the concerned scheme.\nStep 2: The applicant should visit the nearest Common Service Center (CSC) and complete the Biometric Verification Process.\nStep 3: In the application form, fill in all the mandatory fields and upload copies of all the mandatory documents.\nStep 4: Request a receipt or acknowledgement from the CSC. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Age Certificate.\nWidow/Destitute/Deserted/Orphan Certificate.\nIncome Certificate of the Applicant/Parent/Guardian.\nCertificate/Proof of Disability, in case of differently abled.\nDeath Certificate of the Husband, in case of widows.\nCertificate showing Class Last Studied, if available.",
+      "references": "Citizen's Charter (Page No. 20)\n\nLocation Details Of GSH (Page No. 24)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    72000
+  ],
+  "official_links": [
+    {
+      "text": "Common Service Center",
+      "url": "https://tnega.tn.gov.in/csclocation"
+    },
+    {
+      "text": "Citizen's Charter (Page No. 20)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/swwe_e_cc_2022_23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gshtn",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

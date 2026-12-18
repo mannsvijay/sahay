@@ -1,0 +1,43 @@
+{
+  "id": "ms_gspmsfv",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Subsidy for Purchase of Mobile Sea Food Van"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "agriculture",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in 2010, the scheme \"Grant of Subsidy for Purchase of Mobile Sea Food Van\" is a subsidy scheme under the \"Puducherry Development of Shore Based Facilities, Ice Plants, Service Unit, Infrastructural Facilities, and Quick Transport Facilities Rules, 2010\" by the Department of Fisheries and Fishermen Welfare, Government of Puducherry. The scheme aims to provide fisherwomen, fisherwomen self-help groups, and Fisherwomen Co-operative Societies in the Union territory of Puducherry with a mobile seafood van. This van, financed through a combination of bank loan and departmental subsidy (25% and 75%, respectively), is intended for the sale of fresh and processed fish and fishery products in areas not served by regular markets. It focuses on maintaining hygiene and offering competitive prices to the public.",
+      "benefits": "1. The scheme provides a subsidy of 75% on the cost of the mobile seafood van, including fabrication of the body, procurement of an insulated ice-box, a two-burner stove, cooking utensils, and accessories.\n2. The remaining 25% is expected to be covered by a bank loan.\n\nMODE OF DISBURSEMENT\nThe subsidy portion will be released to a separate account of the beneficiary in the bank.",
+      "eligibility": "1. The applicant should belong to the fishermen community.\n2. The applicant should be a resident of the Union territory of Puducherry by birth/domicile.\n3. The applicant should be a non-overdue member of the Primary Fisheries Co-operative Society concerned.\n4. The applicant should be between 18 and 50 years old.\n5. The applicant should not be employed in Government, Government Undertaking, or societies, either part-time or full-time.\n6. The applicant should be a registered Fisherwomen Co-operative Society in the Union territory of Puducherry, or a group under SHGs registered under District Rural Development Agency and Puducherry Urban Development Agency fold.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Office/ Sub-Office of the Department of Fisheries and Fishermen Welfare.\nStep 1: The interested applicant should request the hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nProof of Age.\nResidential Certificate of the Union Territory of Puducherry.\nCopy of Food Sharing Card.\nBirth Certificate/ Voter ID.\nCaste Certificate.\nRegistration Certificate of the Cooperative/SHG.\nProof of Membership with the Cooperative/SHG.\nPrice Quotations of the Equipment Used for Fish Preparation.\nCertificates of Training on Fish Product Preparation.\nProof of Experience in Fish Product Preparation.",
+      "references": "Guidelines & Application Form\n\nList Of Sub-Offices\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://fisheries.py.gov.in/sub-offices"
+    },
+    {
+      "text": "the prescribed format",
+      "url": "https://fisheries.py.gov.in/sites/default/files/mobile-sea-food-van.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://fisheries.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gspmsfv",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

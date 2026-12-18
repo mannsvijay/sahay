@@ -1,0 +1,51 @@
+{
+  "id": "ms_hmcc",
+  "tier": "catalog",
+  "name": {
+    "en": "Home for Mentally Challenged Children"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "health",
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Home for Mentally Challenged Children\" by the Department of Social Welfare, Government of Puducherry, aims to provide care for children facing mental challenges, i.e. low Intelligence Quotient (IQ). The scheme offers free boarding and lodging, uniform sets, daily living needs, and medical check-ups for the inmates. Additionally, it includes educational and recreational activities to enhance their overall well-being.",
+      "benefits": "Free boarding and lodging for all the inmates.\nFree supply of 4 uniform sets to the inmates per year.\nFree supply of all daily living needs for the inmates.\nFree medical check-ups, including paediatric and psychiatric services, for all the inmates.\nAnnual tours and local picnic trips to places of interest for the inmates.\nAnnual Day for prize distribution to winners in sports events and cultural programmes.\nNon-formal education to assist and develop inmates in their day-to-day activities.\nTraining in habits of discipline, cleanliness, good health, drawing, painting, yoga, and other extracurricular activities.\n\nNOTE: Contact the authorities below in case of delay in disbursal of benefits:\nPuducherry: The Director, Directorate of Social Welfare, Saradhambal Nagar, Ellaipillaichavadhy, Puducherry.\nKaraikal: The Collector, Karaikal.\nMahe/Yanam: The Regional Administrator, Mahe/Yanam.",
+      "eligibility": "The applicant should qualify as ANY ONE of the following:\nBoys in the age group of 7 to 17 years.\nMild Mental Retardedness with an IQ level between 50-70.\nModerate Mental Retardedness with an IQ level between 35-49.\nSevere Mental Retardedness with an IQ level between 20-34.\nProfound Mental Retardedness with an IQ level under 20.\nUnspecified Mental Retardedness with mental efficiency and sub-normality.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nVoter ID.\nAddress Proof.\nRation Card.\nAge Proof.\nDisability Certificate.",
+      "references": "Citizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hmcc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

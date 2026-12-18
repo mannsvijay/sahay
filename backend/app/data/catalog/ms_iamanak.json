@@ -1,0 +1,53 @@
+{
+  "id": "ms_iamanak",
+  "tier": "catalog",
+  "name": {
+    "en": "INSPIRE Awards – MANAK (Million Minds Augmenting National Aspirations and Knowledge)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "business",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "‘Innovation in Science Pursuit for Inspired Research’ (INSPIRE) scheme is one of the flagship programmes of the Department of Science & Technology (DST), Ministry Of Science And Technology, Government of India. The scheme was launched by the Hon’ble Prime Minister on 13th December 2008, the INSPIRE Awards – MANAK (Million Minds Augmenting National Aspirations and Knowledge), being executed by DST with National Innovation Foundation – India (NIF), an autonomous body of DST, aims to motivate students in the age group of 10-15 years and studying in classes 6 to 10. The objective of the scheme is to target one million original ideas/innovations rooted in science and societal applications to foster a culture of creativity and innovative thinking among school children. Under this scheme, schools can nominate 2-3 best original ideas/innovations of students.\n\nTheme\nSchools should encourage students to identify local problems and come up with solutions to them as projects. Some of these projects may be aligned with National Flagship programs such as Swachh Bharat, Digital India, Swasth Bharat, Make in India, etc. mentioned in the E-MIAS portal.",
+      "benefits": "Disbursement of INSPIRE Award of ₹ 10,000/- into bank accounts of students through Direct Benefit Transfer (DBT) scheme .\nMentoring and funding support for prototype development to 1000 students shortlisted after SLEPC for participation in NLEPC.\n1,00,00 awards are given every year.\n1,000 Prototype Models/Projects will participate at the Annual National Level Exhibition and Project Competition (NLEPC) to be organised by DST.\nJury would shortlist top 60 Models/Projects for National Awards and future ideation.\nTop 60 Models/Projects will be selected for National Awards and top three (3) will be given National Awards (Gold / Silver / Bronze medals).\nThe top 60 National winners will also participate in Festival of Innovation & Entrepreneurship.\nThe projects having potential of Product/Process development will be further supported for commercialisation.\nThe projects having possibility of filing the patents will be supported by the NIF/TIFAC.\nEvery year selected students will also be sent to Japan under Sakura Exchange Program by DST.",
+      "eligibility": "Eligibility Criteria for Student\nThe applicant should be in the age group of 10-15 years.\nThe applicant should be in Class 6th to Class 10th.\n\nEligibility Criteria for School\nAll schools in the country are eligible irrespective of Central/State Board affiliation.\nUpto 2-3 nominations from each school are accepted every year.\n\nSelection Criteria\nSelection of ideas/innovations will be based on novelty, social applicability, environment friendliness, user friendliness and comparative advantage over the existing similar technologies.",
+      "application_process": "Online\nBefore filling out the registration, the school must have a valid email ID. It is advisable to use the school email ID which can be used, even if the authority changes.\n\nStep 1: Registration\nVisit the Official Website/Portal of INSPIRE-MANAK.\nCreate an Account: Click on the \"Authorised Login\" icon at the top of the page. Then click \"School Authority\".\nOn the next page, click \"For New Registration - Click Here\", you will be taken to the registration page.\nOn the next screen, enter the 11-digit School U-DISE Code / School Code.\nOn the next screen, fill in the following mandatory fields: State / UT *, Categorising Schools *, School Board *, Revenue District *, Revenue Sub-district (Tehsil / Taluka / Block etc.) *, Education District *, Name of the School *, Complete Postal Address *, PIN Code *, Official Phone of School (if any), FAX Number (if any), E-mail Address of School Authorized officer *, Web Address (if any), Mobile Number of School Authorized officer *, School Code, if any (as allotted by district/state education authorities).\n\nStep 2: Approval and User Credentials.\nAfter Registration, you will get the Application Number and when the District Authority approves, you will get the User ID and Password.\n\nStep 3: Application\nUse the User ID and Password to log in.\nUse the \"Student Nomination\" option to start nominating the students.\nIn the online form, fill in the following mandatory fields and upload the required documents. Make any necessary corrections.\nAcknowledge and agree to the terms and conditions, declaration, and privacy policy.\nClick the \"Forward Application\" button to send the application, then click \"Generate Acknowledgement\". You'll receive an Acknowledgement, save it for future reference.\n\nHelp and Support\nIf you encounter any issues or have questions, there is a support system in place, including contact information for technical support or a helpline: 02764-261139, 096384 18605,  inspire@nifindia.org, 09:30 AM To 6:00 PM, Monday to Friday.\n\nTimelines\nLetter to all State Education Secretaries/SNOs for sending fresh nominations/proposals: By 27th March.\nReceipt of nominations along with Idea / Concept details: By 31st July\nShortlisting of nominations by NIF/DST: By 15th August\nSanction of ₹10,000/- INSPIRE Award amount to students and funds to DLEPC and SLEPC for holding exhibitions: By 15th September\nMentorship workshop and sanction of funds for prototype development and preparation of prototype models to State Level Awardee: By 1st November\nHolding of NLEPC: 1st week of December\nParticipation at the Annual Festival of Innovation and Entrepreneurship: Month of March",
+      "documents": "11 Digit School U-DISE Code / School Code\nStudent Scanned Photograph (JPG/JPEG/PNG/GIF/BMP, 2 MB)\nIdea/Innovation Synopsis Document (PDF/JPG/JPEG/Word, 2MB)\nBrief Writeup on the Idea/Innovation (not exceeding 300 words, in English only)\nDetails of the Aadhaar-linked Bank Account of the Nominated Student\nIdea/Innovation Photo (optional)\nIdea/Innovation Video/Audio (optional)\nBrief Description of the Objective Criteria to select the Students (100 words)\nUtilisation Certificate (UC)/ Statement of Expenditure (SE) should be sent to DST immediately after the DLEPC/SLEPC to enable quick release of funds for the next time. UCs should be in GFR 2017 format.",
+      "references": "User Manual - Application Process\n\nGuidelines\n\nCheck Payment Status (UMANG)\n\nAuthority Contact Details (UMANG)\n\nFAQs (UMANG)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website/Portal",
+      "url": "http://www.inspireawards-dst.gov.in/"
+    },
+    {
+      "text": "registration page",
+      "url": "https://www.inspireawards-dst.gov.in/UserP/school-registration.aspx?view=vwSearchExistingForm"
+    },
+    {
+      "text": "User Manual - Application Process",
+      "url": "https://www.inspireawards-dst.gov.in/download/manual/E-MIAS-Manual-Eng.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.inspireawards-dst.gov.in/download/manual/INSPIRE-Awards-MANAK.pdf"
+    },
+    {
+      "text": "Check Payment Status (UMANG)",
+      "url": "https://web.umang.gov.in/web_new/department?url=dept%2F193&dept_id=193&dept_name=Inspire-Manak"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/iamanak",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

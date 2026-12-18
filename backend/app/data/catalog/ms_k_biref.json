@@ -1,0 +1,51 @@
+{
+  "id": "ms_k_biref",
+  "tier": "catalog",
+  "name": {
+    "en": "Kerala Biotechnology Re-Entry Fellowship"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "health",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The programme “Kerala Biotechnology Re-Entry Fellowship (K-BiREF)” is a fellowship programme to attract well-trained and highly skilled researchers with a good track record (Indian nationals) working abroad in various frontier areas in biotechnology (biomedical sciences, agriculture, veterinary science, bioengineering, energy, environment, bioinformatics, and other related areas) to research and academic institutions in Kerala, by providing them an attractive opportunity to pursue research and development in biotechnology. Applications will be screened by an Expert Committee and shortlisted candidates will be interviewed.",
+      "benefits": "Fellow entitled for a monthly remuneration of ₹1,00,000/- and ₹18,500/- as HRA per month.\nAnnual research /contingency grant of ₹7.5 lakh each for the first and second year and ₹ 5 lakh each for the subsequent 3 years.\nHost Institution may provide medical benefits, transport allowance, and other benefits as per the prevailing norms applicable to their employees of the equivalent rank out of their own resources/ funds.",
+      "eligibility": "The applicant should possess a Ph.D., M.D., or equivalent degree and at least three years of post-doctoral research experience in premier research laboratories abroad with an outstanding track record of research in biotechnology-related areas as reflected in publications and other recognitions.\nOnly candidates (Indian nationals) working overseas who are below 45 years of age are eligible; relaxable for 3 years for OBC and 5 years for SC/ST/PH candidates.\nThe fellowship is tenable at any reputed institution in Kerala.",
+      "application_process": "Online\nThe applications are invited through advertisement and to be submitted online when notified.\nScrutiny of the Application:\nApplications will be screened by an expert committee consisting of experts nominated by the Commission. Short-listed candidates will have to appear for an interview /presentation which can be either in person or through Skype or similar Tele-mode. Selected candidates have to execute an agreement accepting the terms and conditions of the Award and must join the Host Institution within three months’ time.\nPresentation before Programme Advisory Committee (PAC):\nThe expert committee assesses the content and objectives of the proposed work. The decision of Kerala State Council for Science, Technology and Environment (KSCSTE) based on the recommendations of the expert committee on such proposals shall be final.\nContact Details:\nThe Scientist-in-charge\nKerala Biotechnology Commission\nKerala State Council for Science, Technology and Environment (KSCSTE),\nSasthra Bhavan, Pattom, Thiruvananthapuram – 695 004\nTelephone: (0471) 2548406, 2548254,\nE-mail: kbc.kscste@kerala.gov.in, biotechkerala@gmail.com",
+      "documents": "1.\tIdentity proof of applicant\n2.\tPassport size photographs\n3.\tEducational certificates\n4.\tCommunity Certificate for SC/ST/OBC applicants (If applicable)\n5.\tDisability certificate (If applicable)\n6.\t\"Terms & Conditions”, duly signed\n7.\tCertificate from the Host Institution",
+      "references": "Official Website\n\nGuideline\n\nTerms & Conditions"
+    }
+  },
+  "amounts_mentioned_inr": [
+    18500,
+    100000,
+    500000,
+    750000
+  ],
+  "official_links": [
+    {
+      "text": "Certificate from the Host Institution",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/K-BIREF_certificate_HostInstitution.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://kscste.kerala.gov.in/kerala-biotechnology-re-entry-fellowship-k-biref/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/K-BIREF_Guidelines22.pdf"
+    },
+    {
+      "text": "Terms & Conditions",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/KBiREF_TC_a22.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/k-biref",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

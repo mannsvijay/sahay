@@ -1,0 +1,75 @@
+{
+  "id": "ms_dpgsssscl",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. P. G. Solanki Scheme for Stipend to Scheduled Caste Lawyers"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Dr. P. G. Solanki Scheme for Stipend to Scheduled Caste Lawyers” was launched by the Director Scheduled Caste Welfare, Department of Social Justice & Empowerment, Government of Gujarat. The scheme was launched in year 2000. Under the scheme, a monthly stipend is provided for three years to law graduates belonging to the scheduled caste category, as well as to the senior lawyer who trains such individuals. This support is extended due to their poor financial condition, aiming to prevent mid-practice dropout.",
+      "benefits": "The stipend is given to law graduates for training in practice through senior lawyers as under:\n₹1,000/- per month for First Year Training\n₹800/- per month for Second Year Training\n₹600/- per month for Third Year Training\n₹500/- per month as given to Senior Lawyer for giving training",
+      "eligibility": "The applicant should be a Law graduate.\nThe applicant should belong to the Scheduled Caste category.\nThe benefit of this scheme will be given only to natives of Gujarat state.\nThere is no income limit in this scheme.\nThe benefit of this scheme will be available to one person only once.\nNote 01: Application has to be made within two years of registration in Gujarat Bar Council.\nNote 02: A senior lawyer should have been practicing for at least 10 years.\nNote 03: A senior lawyer can retain up to two more junior lawyers for training.\nNote 04: Training to lawyers should be given at the district headquarters. By amending it, this type of training can also be given at the taluka headquarters.\nNote 05: Trainee junior advocates will have to submit a certificate of training to the senior advocate every month.\nNote 06: At least 15% of applicants must be from the most marginalized of the scheduled castes.",
+      "application_process": "Online\nOffline\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc., and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10:  Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Documents required for Junior Lawer:\nPassport-size Photograph\nAadhaar Card of Junior Lawyer\nCaste certificate of junior lawyer\nSchool Leaving Certificate of Junior Advocate\nMark sheet of passing LLB\nJunior Lawyer Charter or Enrolment Number-date\nProof of Residence (Any one of Electricity Bill/License/Rent Agreement/Electoral Card/Ration Card)\nJunior Lawyer Bar Council Identity Card\nCopy of first page of bank passbook/cancelled check (in the name of junior lawyer)\nAny other documents as required\nDocuments required for Senior Lawyer:\nSenior Advocate Aadhaar Card\nCopy of Senior Advocate's Charter or Enrolment Number-Date\nSenior Advocate's Bar Council Identity Card\nA senior lawyer's certificate means that he has been practicing for more than ten years\nWritten details of how many Junior Advocates are currently undergoing training under the Senior Advocate as received in writing from that Senior Advocate\nConsent Form for Training of Senior Advocate\nCopy of First Page of Bank Passbook / Cancelled Check (in the name of Sr. Advocate)\nAny other documents as required\nApplication Attachments",
+      "references": "Official Website\n\nScheme Details (Page No. 86)\n\nScheme Details\n\nE-Samaj Kalyan Portal:\n\nApplication Form\n\nNotification-1\n\nNotification-2"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    600,
+    800,
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Consent Form",
+      "url": "https://esamajkalyan.gujarat.gov.in/ApplicationDocuments//SC/VSApplicationDocument.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/1550"
+    },
+    {
+      "text": "Scheme Details (Page No. 86)",
+      "url": "https://sje.gujarat.gov.in/assets/downloads/SCSP_202021_09072021.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=smaOYRuIYF7GFLvbRsn23Q=="
+    },
+    {
+      "text": "Application Form",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/Application_Form_31082021.pdf"
+    },
+    {
+      "text": "Notification-1",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/Circular_11102005.pdf"
+    },
+    {
+      "text": "Notification-2",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/GR_13122004.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dpgsssscl",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

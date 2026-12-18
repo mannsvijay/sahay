@@ -1,0 +1,55 @@
+{
+  "id": "ms_kscsterf",
+  "tier": "catalog",
+  "name": {
+    "en": "KSCSTE Research Fellowship"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "education",
+    "disability",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “KSCSTE Research Fellowship” is for encouraging enthusiastic and passionate post-graduate science/ engineering students by supporting them financially in their Ph.D. studies. There are seven science streams in which the students can opt for fellowship. They are Mathematical Sciences, Life Sciences, Chemical Sciences, Physical Sciences, Engineering Sciences, Environmental Sciences, and Earth-Atmospheric and Planetary Sciences.\nUnder the scheme, the fellows are selected based on a rigorous online examination among bright post-graduate students. The following is the pattern of examination:\nThere are two papers for the entrance examination:\nPaper A is general which evaluates the candidate’s general knowledge and research aptitude.\nPaper B is the subject paper. The syllabus for paper B is similar to that of the CSIR examination and this will be available on the KSCSTE website.\nPattern of Examination\tPart A (General Aptitude)\tPart B (Subject)\nTotal Questions\t20\t100\nMax no. of questions to attempt\t20\t50\nThere is no negative mark.\nThe total marks will be calculated as follows:\nOut of 90 total marks, 70 marks are from the online examination and 20 marks from the Post-graduation degree marks.\nThe cut-off marks for selection to the fellowship are based on the number of fellowships available for each stream. For reservation candidates (SC/ST, persons with disabilities), there will be a 5% reduction in cut-off marks from that of the general (UR) / General-EWS and OBC candidates.\nThe maximum number of fellowships in each subject is given below:\nSubject\tNo. of Fellowships\nLife Sciences\t28\nChemical Sciences\t16\nMathematical Sciences\t10\nPhysical Sciences \t16\nEarth, Atmospheric, Ocean, and Planetary Sciences\t10\nEnvironmental Sciences \t10\nEngineering Sciences\t10\nTotal\t100\nThe number of fellowships may vary based on the availability of funds.\nThe selected candidates will be intimated by e-mail and post. A fellowship offer letter will be sent to the candidate.\nCandidates are allowed for online examination provisionally. Any mismatch found in their submitted documents and or if the applicant is found to violate the KSCSTE Research Fellowship guidelines, the fellowship will be cancelled and the candidate will be debarred in future examinations.\nNecessary conditions as per Scheme:\nThe fellowship is for pursuing Ph.D. and the candidate should register in any of the Universities in Kerala to avail of the fellowship.\nThe fellowship awardees should join and pursue their Ph.D. studies in any of the Universities/research centers in Kerala as soon as the fellowship offer letter is received.\nOnce the offer letter from the Council is received, the fellow should submit an acceptance letter within the time mentioned in the offer letter, else the fellowship will be cancelled.\nThe fellowship offer shall be valid for one year from the date of issuing of the offer letter.\nAs soon as the offer letter is received, the fellow should start initiating the registration process with the University in Kerala.\nOnce the registration order from the University is received, a copy of the same along with the Terms and Conditions, a letter from the supervising teacher showing that the fellow is not availing of any other fellowship, and a joining report (mentioning the effective date of joining at the Research Centre) should be sent to the Council for initiating the release of the fellowship.\nIf the fellow would like to terminate the KSCSTE fellowship, the same should be intimated to the Council through the Head of the Institution and forwarded by the supervising teacher, immediately. The fellow should take steps to ensure the submission of SE and UC and refund of unspent amount etc. by the Institute for issuing NOC.",
+      "benefits": "The Fellowship carries a monthly stipend of ₹31,000/- for the first two years (JRF) and ₹35,000/- per month in the third year (SRF).\nThere is an annual contingency grant of ₹20,000/-.\nAll Research Fellows shall be allowed hostel accommodation wherever available and those residing in a hostel provided by the University/Institute shall not be eligible for HRA. Reimbursement of hostel fee shall not be permissible, where the hostel facility is not possible. House Rent Allowance shall be allowed a maximum of 10% of their fellowship.\nThe fellowship is for a period not exceeding three years.",
+      "eligibility": "Candidates, who have qualified for the post-graduate degree, shall have three consecutive chances to apply for the Fellowship programme. Thus, a candidate who has passed the examination in the current year can apply in this year, the next year, and the year after next.\nThe candidates (General and OBC candidates) should have a minimum of 70% marks or equivalent CGPA in their PG examination and 65% for SC/ST and differently-abled candidates.\nOnly candidates who have their qualifying degree (PG) from any of the Universities in Kerala are eligible to apply.\nUpper age limit: Maximum 35 years (Should not exceed 35 years as of the 1st of the month of the advertisement published on the website) for all applicants.",
+      "application_process": "Online\nStep 01: Generally, applications are invited during September - October every year.\nStep 02: Applications are invited through online mode and applicants need to visit the Official Website of KSCSTE.\nNote 01: There is a non-refundable registration fee of ₹750/- for general candidates and SC/ST/Persons with disability candidates are exempted.\nNote 02: No hard copies of the application form will be accepted.\nNote 03: Candidates who have registered for the fellowship have to appear for an examination which is conducted online at three centers across Kerala.\nContact Details:\nThe Head, Basic Science Division, Kerala State Council for Science, Technology and Environment (KSCSTE), Sasthra Bhavan, Pattom, Thiruvananthapuram - 695 004,\nTel: +91 471 2548360/314\nE-mail: bsd.kscste@kerala.gov.in",
+      "documents": "1.\tIdentity proof of applicant\n2.\tPassport size photographs\n3.\tPG Marks sheet & Degree certificate\n4.\tProof of age\n5.\tCaste certificate for SC/ST candidates\n6.\tMedical certificate for persons with disability\n7.\tAny other document, as required",
+      "references": "Official Website\n\nGuideline\n\nTerms & Conditions\n\nRevised Fellowship Hike Order\n\nFormat For Statement Of Expenditure & Utilization Certificate"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    31000,
+    35000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://kscste.kerala.gov.in/kscste-research-fellowship/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/Fellowship_guidelinesDec19.pdf"
+    },
+    {
+      "text": "Terms & Conditions",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/KSCSTE_FellwshipTC21.pdf"
+    },
+    {
+      "text": "Revised Fellowship Hike Order",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/Enhanced_FellowshipOrder_21.pdf"
+    },
+    {
+      "text": "Format For Statement Of Expenditure & Utilization Certificate",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/SEPLUSUC.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kscsterf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

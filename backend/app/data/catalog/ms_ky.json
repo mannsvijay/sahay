@@ -1,0 +1,67 @@
+{
+  "id": "ms_ky",
+  "tier": "catalog",
+  "name": {
+    "en": "Krishi Yantra"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Krishi Yantra Scheme under the Agriculture Department of the Rajasthan government has decided to start the Agricultural Machinery Subsidy Scheme for the convenience of farmers. In this scheme, if the farmer purchases farming equipment from an authorized dealer, then the state government gives a subsidy to the farmers which is 40% of the total price. Up to 50% subsidy is given to government farmers.\n\nPayment of grant\nPhysical verification of the instrument will be done by the Agriculture Supervisor/Assistant Agriculture Officer.\nPurchase bill will have to be presented at the time of verification.\nThe grant will be paid online into the farmer's bank account.",
+      "benefits": "Grant Details : Details of grant payable scheme-wise and category-wise of instruments\n\nS. No.\tMechanization (Tractor/Power Operated Equipment)\tHorsepower Range\tSC/ST/small/marginal and women farmers\tOther category farmers\n1\tSeed drill/seed cum fertilizer drill\t20 B.H.P. With a capacity of less than 35 B.H.P. to a capacity of more than\t50 percent of the price or maximum ₹15,000-₹28,000 whichever is less..\t40 percent of the price or maximum ₹12,000-₹22,400, whichever is less.\n2\tDisc Plough/Disc Harrow\t20 B.H.P. ( Brake Horse Power) With a capacity of less than 35 B.H.P. to a capacity of more than\t50 percent of the value or maximum ₹20,000-₹50,000 whichever is less\t40 percent of the price or maximum ₹16,000-₹40,000, whichever is less\n3\tRotovator\t20 B.H.P. With a capacity of less than 35 B.H.P. to a capacity of more than\t50 percent of the price or maximum ₹42,000-₹50,400. Whichever is less\t40 percent of the price or maximum ₹34,000-₹40,300, whichever is less.\n4\tMulti crop thresher\t20 B.H.P. With a capacity of less than 35 B.H.P. to a capacity of more than\t50 percent of the value or maximum ₹30,000-₹1,00,000. whichever is less.\t40 percent of the value or maximum ₹25,000-₹80,000, whichever is less.\n5\tRidge Furrow Planter/ Multi Crop Planter/ Tractor Operated Ripper\t20 B.H.P. With a capacity of less than 35 B.H.P. to a capacity of more than\t50 percent of the value or maximum ₹30,000-₹75,000. Whichever is less\t40 percent of the price or maximum ₹24,000-₹60,000, whichever is less.\n6\tChisel plow\t20 B.H.P. With a capacity of less than 35 B.H.P. to a capacity of more than\t50 percent of the price or maximum ₹10,000-₹20,000. Whichever is less\t40 percent of the price or maximum ₹8,000-₹16,000, whichever is lower.\n\nThe limit of maximum grant on agricultural equipment mentioned above is the BHP of their tractor/power tiller/power driven equipment. Based on capacity.\n\nNote-\nSubsidy on all other approved agricultural machinery will be payable as per the provisions of Sub Mission on Agricultural Mechanization (SMAM).\nNFSM (Wheat and Pulses) Under the scheme, SMAM on agricultural equipment like Rotavator/Turbo Seeder, Multicrop Thresher, Seed Drill/Seed cum Fertilizer Drill, Disc Harrow/Disc Plow etc. The grant is payable as per the provisions of the scheme.",
+      "eligibility": "Own agricultural land in his/her own name.\nIn case of undivided family, the applicant's name must be in the revenue record.\nFor tractor-operated agricultural implements, the tractor must be registered in the applicant's name.\nNot have received a grant for the same type of agricultural implement in the last three years.\nNot have received a grant for more than 3 different types of agricultural implements in a financial year.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on new SSO link.\nSSO id will appear on screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Complete the registration process.\n\nApply\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Citizen\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah Family ID\" or \"Jan Aadhaar\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on Get details.\nStep-8: Provide the required details.\n            - Pensioner Details.\n            - Bank Details.\n            - Disability Details.\n            - Verification Details.\n            - Upload Documents.\nStep-9: Submit.",
+      "documents": "Aadhar Card / Jan Aadhar Card,\nCaste certificate,\nCopy of tractor registration certificate (R.C.) (mandatory for tractor-driven equipment).",
+      "references": "Guidelines\n\nRegistration\n\nLog In"
+    }
+  },
+  "amounts_mentioned_inr": [
+    8000,
+    10000,
+    12000,
+    15000,
+    16000,
+    20000,
+    22400,
+    24000,
+    25000,
+    28000,
+    30000,
+    34000,
+    40000,
+    40300,
+    42000,
+    50000,
+    50400,
+    60000,
+    75000,
+    80000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "sso.rajasthan.gov.in",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://rajkisan.rajasthan.gov.in/Rajkisanweb/Kisan"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ky",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ms_eaanbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Educational Assistance (ANBOCWWB)"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "employment",
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Educational Assistance” was started by the Andaman & Nicobar Islands Building and Other Construction Workers Welfare Board (ANBOCWWB), Department of Labour, Employment & Training, Andaman & Nicobar Administration. Under this scheme, an educational allowance will be provided to the son or daughter of a registered construction worker who is studying in any class from Class I to Post Graduate Level/Professional Course.",
+      "benefits": "Education Allowance shall be provided at the following rates:\nSl. No.\tClass/Course\tAmount of Educational Assistance\n1\tClass 1 to 5\t₹300/- per month\n2\tClass 6 to 8\t₹400/- per month\n3\tClass 9 to 12\t₹700/- per month\n4\tDiploma/Graduate Studies\t₹900/- per month\n5\tVocational Training through ITI\t₹900/- per month\n6\tPost Graduate Studies\t₹2,000/- per month\n7\tMBBS/BE\tMBBS/BE/Professional Course the Board shall incur the entire cost of study for meritorious students, on a case to case basis subject to approval of Andaman & Nicobar Building and Other Construction Workers Welfare Board.",
+      "eligibility": "The applicant should be a resident of the Union territory of Andaman & Nicobar Islands.\nThe applicant should be engaged in any building & other construction work.\nThe applicant should be registered under the A&N Islands Building and Other Construction Workers Welfare Board.\nThe applicant should have an active membership of the Board.\nThe son or daughter of the applicant/registered worker should be enrolled in any grade from Class I to Post Graduate Level/Professional Course.",
+      "application_process": "Online\nOffline\nPortal Registration Process:\nStep 01: Visit online Portal: https://serviceonline.gov.in/login.do\nStep 02: On the home page, click on ‘Register’ and fill in all the mandatory details.\nStep 03: Click on the ‘Submit’ button and validate your Email ID & Mobile Number using OTP received.\nStep 04: After successful validation, the applicant will be registered.\nRegistration Process of Construction Workers under A&N Islands Building & Other Construction Workers Welfare Board:\nStep 01: Applicant can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the “Registration of Construction Workers in AN BOCWWB” and then click to proceed registration process.\nStep 06: Fill in all the mandatory details and upload all the relevant documents.\nStep 07: Preview the form and click on ‘Submit’.\nStep 08: After successful registration, the applicant will receive a registration ID.\nApplication Process for Educational Financial Assistance:\nStep 01: Now, to avail the benefits of the scheme, the applicants can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the ‘Educational Financial Assistance’ and click on the scheme to proceed to fill out the application form.\nStep 06: Fill in all the mandatory details and upload all the mandatory documents.\nStep 07: Preview the application form and click on ‘Submit’.\nApplication Tracking:\nStep 01: To track the application status, the applicant can visit the online Portal and login through their ‘User ID’ & ‘Password’.\nStep 02: On the home page, click on “View Application Status’ and then click on ‘Track Application Status’.\nStep 03: Enter the Application Reference Number and click on ‘Get Data’ to know the status of your application.",
+      "documents": "Documents required for registration:\nPassport size photograph\nProof of age\nIdentity proof\nDetails of EPF, if any\nProof of address\n90 Days Work Duration Certificate issued by the competent authority\nBank account details\nAny other document as required\nDocuments required for Welfare Scheme:\nRegistration ID Card of Worker\nIdentity proof of worker i.e. Aadhaar Card\nLatest Subscription Receipt\nEducational certificate of student\nAddress proof\nCertificate from the school/institution\nBank account details of worker/Copy of passbook\nAny other document as required",
+      "references": "Official Website\n\nApplication Portal\n\nApplication Form For Educational Assistance\n\nApplication Form For Registration As A Beneficiary"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    400,
+    700,
+    900,
+    2000
+  ],
+  "official_links": [
+    {
+      "text": "https://serviceonline.gov.in/login.do",
+      "url": "https://serviceonline.gov.in/login.do"
+    },
+    {
+      "text": "login",
+      "url": "https://serviceonline.gov.in/loginWindow.do"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://labour.and.nic.in/webPages/welfareboard.html#:~:text=Pension%20Benefit%3A%20%2D%20Registered%20construction%20worker,Rs%201000%2F%2Dper%20month.&text=MBBS%2FBE%2FProfessional%20Course%20the,a%20case%20to%20case%20basis."
+    },
+    {
+      "text": "Application Portal",
+      "url": "https://serviceonline.gov.in/"
+    },
+    {
+      "text": "Application Form For Educational Assistance",
+      "url": "https://labour.and.nic.in/webPages/forms/Edu.pdf"
+    },
+    {
+      "text": "Application Form For Registration As A Beneficiary",
+      "url": "https://labour.and.nic.in/webPages/forms/welfareboard.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/eaanbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

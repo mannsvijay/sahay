@@ -1,0 +1,62 @@
+{
+  "id": "ms_mbanbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Maternity Benefit (ANBOCWWB)"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "women_child",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Maternity Benefit” was started by the Andaman & Nicobar Islands Building and Other Construction Workers Welfare Board (ANBOCWWB), Department of Labour, Employment & Training, Andaman & Nicobar Administration. Under this scheme, the female employees who are registered beneficiaries for a period of one year shall receive financial assistance as maternity benefits during the period of maternity. Additionally, male employees who are registered beneficiaries for a period of one year, and whose wives are 19 years or older and not registered beneficiaries shall also be eligible for financial assistance as maternity benefits.",
+      "benefits": "The women employees, who are registered beneficiaries for a period of one year, shall be given a sum of ₹20,000/- as maternity benefit during the period of maternity.\nMale employees, who are registered beneficiaries for a period of one year, and whose wives are 19 years or older and not registered beneficiaries, shall also receive a sum of ₹10,000/- as maternity benefit.",
+      "eligibility": "The beneficiary should be a resident of the Union territory of Andaman & Nicobar Islands.\nThe beneficiary should be engaged in any building & other construction work.\nThe beneficiary should be registered under the A&N Islands Building and Other Construction Workers Welfare Board.\nThe beneficiary should have an active membership of the Board.\nThe women employees, who are registered beneficiaries for a period of one year, shall be eligible for maternity benefits during the period of maternity.\nThe male employees, who are registered beneficiaries for a period of one year, and whose wives are 19 years or older and not registered beneficiaries, shall be eligible for maternity benefits.",
+      "application_process": "Online\nOffline\nPortal Registration Process:\nStep 01: Visit online Portal: https://serviceonline.gov.in/login.do\nStep 02: On the home page, click on ‘Register’ and fill in all the mandatory details.\nStep 03: Click on the ‘Submit’ button and validate your Email ID & Mobile Number using OTP received.\nStep 04: After successful validation, the applicant will be registered.\nRegistration Process of Construction Workers under A&N Islands Building & Other Construction Workers Welfare Board:\nStep 01: Applicant can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the “Registration of Construction Workers in AN BOCWWB” and then click to proceed registration process.\nStep 06: Fill in all the mandatory details and upload all the relevant documents.\nStep 07: Preview the form and click on ‘Submit’.\nStep 08: After successful registration, the applicant will receive a registration ID.\nApplication Process for Maternity Financial Benefit:\nStep 01: Now, to avail the benefits of the scheme, the applicants can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the ‘Maternity Financial Benefit’ and click on the scheme to proceed to fill out the application form.\nStep 06: Fill in all the mandatory details and upload all the mandatory documents.\nStep 07: Preview the application form and click on ‘Submit’.\nApplication Tracking:\nStep 01: To track the application status, the applicant can visit the online Portal and login through their ‘User ID’ & ‘Password’.\nStep 02: On the home page, click on “View Application Status’ and then click on ‘Track Application Status’.\nStep 03: Enter the Application Reference Number and click on ‘Get Data’ to know the status of your application.",
+      "documents": "Documents required for registration under A&N Islands Building & Other Construction Workers Welfare Board:\nPassport size photograph\nProof of age\nIdentity proof\nDetails of EPF, if any\nProof of address\n90 Days Work Duration Certificate issued by the competent authority\nBank account details\nAny other document as required\nDocuments required for Maternity Benefit Scheme:\nRegistration ID Card of Worker\nIdentity proof of worker i.e. Aadhaar Card\nLatest Subscription Receipt\nAddress proof\nBank account details of worker/Copy of passbook\nIdentity proof of wife (if applying for wife)\nProof of age (if applying for wife)\nProof of pregnancy/medical reports or certificate\nAny other document as required",
+      "references": "Official Website\n\nApplication Portal\n\nApplication Form For Registration As A Beneficiary\n\nApplication Form For Maternity Benefit"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "https://serviceonline.gov.in/login.do",
+      "url": "https://serviceonline.gov.in/login.do"
+    },
+    {
+      "text": "Register",
+      "url": "https://serviceonline.gov.in/citizenRegistration.html"
+    },
+    {
+      "text": "login",
+      "url": "https://serviceonline.gov.in/loginWindow.do"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://labour.and.nic.in/webPages/welfareboard.html"
+    },
+    {
+      "text": "Application Portal",
+      "url": "https://serviceonline.gov.in/"
+    },
+    {
+      "text": "Application Form For Registration As A Beneficiary",
+      "url": "https://labour.and.nic.in/webPages/forms/welfareboard.pdf"
+    },
+    {
+      "text": "Application Form For Maternity Benefit",
+      "url": "https://labour.and.nic.in/webPages/forms/mat.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mbanbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

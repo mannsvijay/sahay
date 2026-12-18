@@ -1,0 +1,52 @@
+{
+  "id": "ms_bsccs",
+  "tier": "catalog",
+  "name": {
+    "en": "Bihar Student Credit Card Scheme"
+  },
+  "level": "state",
+  "state": "Bihar",
+  "categories": [
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Department of Education introduced a scheme named \"Bihar Student Credit Card Scheme\". Its aim is to provide financial aid to students to complete their higher education. In this scheme, the students can avail loans of up to ₹4 lakhs at minimal interest rates. They can utilize these funds for financing courses like B.Sc, B.A, B.Tech, or MBBS. This scheme is specifically for all those students who are interested in pursuing higher education but due to lack of financial resources, they are not able to pursue the same.",
+      "benefits": "The eligible students will get the following benefits under this scheme:-\nA maximum loan amount of ₹4 lakh.\nLoan can be availed for polytechnic, technical and general courses.\nThis assistance may be utilized for purchasing of books and laptops or pay any kind of fees.\nRepayment of the loan starts once the course has been completed and student have secured a job.\nThe interest rate of the loan is 1% for Divyang, transgender, and girl students.\nThe recovery procedures are flexible since the loan is government-owned.",
+      "eligibility": "The applicant must be a resident of Bihar and must not be more than 25 years of age on the date of application. For postgraduate-level courses where the minimum educational qualification is graduation, the maximum age limit is 30 years.\nThe applicant must have been admitted or selected for admission to a higher education institution recognized by the competent regulatory authority of Bihar, another State, or the Central Government.\nThe applicant may avail the scheme for general higher education courses as well as various professional and technical courses. The list of eligible courses is provided in Annexure-3 and may be amended from time to time by the Education Department, including the addition or deletion of courses.\nIf the applicant is staying in the hostel of the educational institution, the applicable amount must be made available to the applicant's educational institution. If the applicant is not staying in the hostel of the educational institution, the applicant must be provided living expenses, other than fees, at the prescribed rates specified in Annexure-2, based on the city classification given in Annexure-1. The Education Department may increase the accommodation and living expense rates as required based on inflation.\nThe applicant must have passed Class 12th or an equivalent examination from an institution recognized by the Government of Bihar. For Polytechnic courses, the applicant must have passed Class 10th. The applicant must also be a permanent resident of Bihar if they have passed Class 10th/12th/+2 (Class 10th for Polytechnic courses) from a school or board located in the bordering districts of Bihar in Jharkhand, Uttar Pradesh, or West Bengal.\nThe applicant must not avail the scheme for the same level of course for which they already hold a degree. This condition does not apply to technical or management courses. For example, an applicant holding a Bachelor’s degree in Science must not avail the scheme for pursuing another undergraduate degree in Arts, Science, or Commerce. However, the applicant may avail the scheme for pursuing courses such as M.B.A., M.C.A., etc., after completing graduation in Arts, Science, or Commerce.\nIf the applicant discontinues their studies midway for any reason, the remaining loan amount must not be made available by the financial institution or the institution. The remaining instalments of the education loan must be made available under the scheme only if the applicant continues studying in the concerned institution/course.",
+      "application_process": "Online\nVisit https://www.7nishchay-yuvaupmission.bihar.gov.in/ website.\nClick the ‘New Applicant Registration’ button.\nFill the details, such as name, email ID, mobile number, Aadhaar number, and OTP and click the ‘Submit’ button.\nA successful registration message will be displayed, and the applicants will receive the username and password by email and SMS.\nVisit the https://www.7nishchay-yuvaupmission.bihar.gov.in/ website and log in using the username and password.\nFill the details on the ‘Personal Information Page’ and click the ‘Submit’ button.\nSelects the ‘BSCC’ option from the drop-down list and click the ‘Apply’ button.\nFill in the details on the BSCC form and submit it. A confirmation message and the acknowledgement number will be displayed.\nThe respective District Registration and Counseling Center (DRCC) will schedule an appointment and send an email and SMS informing the applicant about the date of the visit to the DRCC.\nThe applicant should visit the DRCC with self-attested documents and submit them to the Multi-Purpose Assistant (MPA) for verification.\nAfter verification by the concerned authorities and loan sanction by the bank, the DRCC will send an SMS and email to the applicant informing the date the applicant should visit the DRCC to collect the ‘Student Credit Card’ and sanction letter of the loan.\nThe applicant should visit the bank to complete the documentation formalities after collecting the ‘Student Credit Card’ and the bank’s sanction letter from the DRCC.\nThe applicant will get the loan disbursement from the bank, and bank officials will inform the same to the DRCC.\nThe applicants can also track their application status on https://www.7nishchay-yuvaupmission.bihar.gov.in/addapplicationStatus.",
+      "documents": "Filled common application form\nAadhar card\nPan card\nXth and XIIth mark sheet and certificate\nCopies of the letter conferring scholarship (If available)\nApproved course structure\nProof of admission\nFee schedule\nPhotographs\nPrevious year’s income certificate\nPrevious two year’s income tax return\nPrevious six months’ bank statement\nProof of residence (Passport, ID, driving license, Voter ID)\nTax receipt",
+      "references": "Guidelines\n\nProcess Flow\n\nFAQ"
+    }
+  },
+  "amounts_mentioned_inr": [
+    400000
+  ],
+  "official_links": [
+    {
+      "text": "Annexure-3",
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Guideline.pdf"
+    },
+    {
+      "text": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/"
+    },
+    {
+      "text": "https://www.7nishchay-yuvaupmission.bihar.gov.in/addapplicationStatus",
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/addapplicationStatus"
+    },
+    {
+      "text": "Process Flow",
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/Process_Flow_for_BSCC.pdf"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/faq"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bsccs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

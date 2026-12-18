@@ -1,0 +1,49 @@
+{
+  "id": "ms_jh",
+  "tier": "catalog",
+  "name": {
+    "en": "Jal Hauj"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "agriculture",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "A Jal Hauj scheme under the Agriculture Department of Rajasthan Provides the benefit of subsidy on Jal Hauj.  According to this scheme, farmers have to construct a Jal Hauj on the elevated part of their land. Which can be filled with borewell water overnight and in the morning crops can be irrigated with the water collected in the Hauj. The department is providing financial assistance to the farmers. After filling the Jal Hauj with water, farmers can easily irrigate their crops through the pipeline.\n\nImportant points\nThe department will do spot verification before and after the construction of the water tank.\nThe grant amount will be deposited directly into the farmer's account.",
+      "benefits": "Grant for all farmers: 60% of the cost or max ₹90,000/-",
+      "eligibility": "The applicant must be a native of Rajasthan.\nThe applicant should be a Farmer.\nThe farmer should have a minimum cultivable land of half a hectare on his name.\nThe applicant should be a source and means of irrigation.\nWater tank size should be 100 cubic meters or one lakh liter capacity",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on the new SSO link.\nSSO id will appear on the screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Submit.\n\nApply\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Farmer\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah ID\" or \"Janaadhaar ID\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on Get details.\nStep-8: Provide the required details.\n            - Pensioner Details.\n            - Bank Details.\n            - Disability Details.\n            - Verification Details.\n            - Upload Documents.\nStep-9: Submit.\n\nAfter the application, administrative approval for the construction of water tank will be issued by the Agriculture Department.\n\nInformation about this will be received through mobile message/agriculture supervisor.",
+      "documents": "Copy of Aadhar Card / Janadhar Card\nJamabandi\nBank Account Number\nIdentification Proof",
+      "faq": "What is this scheme about ?\n\nWhat benefits are provided under the scheme ?\n\nHow much financial benefits/grant will be provided ?\n\nWhat is the minimum eligible size of the water tank.\n\nWhat is the eligibility criteria ?\n\nHow to get the scheme benefits\n\nWhat documents are provided ?\n\nWhat will the maximum amount covered under 60%?\n\nWhat is official website for registration and apply ?\n\nCan anyone other than farmers get the benefit of this scheme?",
+      "references": "Guidelines\n\nRegistration\n\nLogin"
+    }
+  },
+  "amounts_mentioned_inr": [
+    90000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "dashboard",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://rajkisan.rajasthan.gov.in/Rajkisanweb/Kisan#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/jh",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

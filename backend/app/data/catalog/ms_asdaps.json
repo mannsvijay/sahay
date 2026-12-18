@@ -1,0 +1,69 @@
+{
+  "id": "ms_asdaps",
+  "tier": "catalog",
+  "name": {
+    "en": "Award of Scholarship to Differently Abled Person Students"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "education",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Award of Scholarship to Differently Abled Person Students” by the Department of Social Welfare, Government of Puducherry was introduced to provide scholarship to the differently abled persons who are students for enabling them to secure education. The assistance is extended to Student with Disabilities studying from Class 1st upto Postgraduate/ Professional courses.",
+      "benefits": "1st to 5th Standard: ₹ 1,000/- per year.\n6th to 8th Standard: ₹ 2,000/- per year.\n9th to 12th Standard: ₹ 3,400/- per year.\nUndergraduate Course: ₹ 5,000/- per year.\nPostgraduate/Professional Course: ₹ 6,800/- per year.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.\nThe applicant should have an annual income (from all sources) not exceeding ₹75,000/- per annum.\nThe disability of the applicant should be 40% and above.\nThe assistance is extended to Student with Disabilities studying from 1st Standard upto Postgraduate/Professional courses.",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nRation Card.\nBirth Certificate.\nDisability Certificate.\nIncome Certificate.\nCommunity Certificate.\nResidence-cum-Nativity Certificate, issued by the competent authority.\nRecent Passport-Size Photograph.\nBank Passbook.\nFinancial Assistance ID Card.\nRecommendation Letter from the HoD.\nBonafide Certificate from Educational Institution.\nDeclaration from the Parent or Guardian.\nPrevious Year Marksheets.\n\nIn the absence of an Aadhaar Card; the applicant is required to provide his/her Aadhaar Enrolment ID along with ANY ONE of the following documents -\n1. Bank or Post Office Passbook with Photo.\n2. Permanent Account Number (PAN) Card.\n3. Passport.\n4. Ration Card.\n5. Voter Identity Card.\n6. MGNREGA Card.\n7. Kisan Photo Passbook.\n8. Driving license issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 of 1988).\n9. Certificate of identity having a photo of such person issued by a Gazetted Officer or a Tehsildar on an official letterhead.\n10. Any other document as specified by the Department.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    2000,
+    3400,
+    5000,
+    6800,
+    75000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/fresh-scholarship-application.pdf"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/award-scholarship-differently-abled-person-students"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/asdaps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

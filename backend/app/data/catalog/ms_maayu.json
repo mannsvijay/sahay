@@ -1,0 +1,33 @@
+{
+  "id": "ms_maayu",
+  "tier": "catalog",
+  "name": {
+    "en": "Mukhyamantri Aanchal Amrit Yojana"
+  },
+  "level": "state",
+  "state": "Uttarakhand",
+  "categories": [
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Mukhyamantri Anchal Amrit Yojana\" has been launched by the Department of Women Empowerment & Child Development, Government of Uttarakhand. The scheme aims to improve the health of children between 3 to 6 years of age by providing them fortified and flavored milk containing Vitamins A and D, four days a week, at Anganwadi Centres.",
+      "benefits": "Under this scheme, children between 3 to 6 years of age are provided fortified and flavored milk enriched with Vitamins A and D, four days a week.",
+      "eligibility": "The beneficiary must be a resident of Uttarakhand.\nThe beneficiary must be a child between 3 and 6 years of age.",
+      "application_process": "Offline\nChildren who go to/are registered at the Anganwadi Centre receive benefits directly at the centre.",
+      "documents": "Birth certificate of the child",
+      "references": "Guidelines (Page No. 35)"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines (Page No. 35)",
+      "url": "https://uk.gov.in/department92/library_file/file-04-12-2023-06-02-23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/maayu",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

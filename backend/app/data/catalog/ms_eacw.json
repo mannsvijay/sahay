@@ -1,0 +1,54 @@
+{
+  "id": "ms_eacw",
+  "tier": "catalog",
+  "name": {
+    "en": "Educational Allowances to the Children of Widows"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in 2010, the scheme “Educational Allowances to the Children of Widows” by the Department of Women & Child Development, Government of Pondicherry, was introduced to provide financial assistance for the education of poor widows' children up to higher secondary or equivalent. Through this scheme, an annual amount ranging from ₹25 to ₹125 is given based on the student's standard.",
+      "benefits": "Financial assistance ranging from ₹25 to ₹125 for the purchase of textbooks, notebooks, etc.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be a native of the Union Territory of Pondicherry by birth or continuous residence for not less than 3 years.\nThe applicant should be a widow.\nThe annual income of the applicant should not exceed ₹24,000.\nThe child of the applicant should be a Student.\nThe child of the applicant should have obtained not less than 50% marks in every class.",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Women and Child Development, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Deputy Director (Women Development) or the Child Development Project Officer (depending on the location), at least 30 days before the proposed marriage date.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "1. Aadhaar Card.\n2. Residence Certificate from the Revenue Department.\n3. Income Certificate from the Revenue Department.\n4. Passport-sized Photograph.\n5. Declaration/Undertaking (if any).\n6. Study Certificate from the School.\n\nIn the absence of an Aadhaar Card; the applicant is required to provide his/her Aadhaar Enrolment ID along with ANY ONE of the following documents -\n1. Bank or Post Office Passbook with Photo.\n2. Permanent Account Number (PAN) Card.\n3. Passport.\n4. Ration Card.\n5. Voter Identity Card.\n6. MGNREGA Card.\n7. Kisan Photo Passbook.\n8. Driving license issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 of 1988).\n9. Certificate of identity having a photo of such person issued by a Gazetted Officer or a Tehsildar on an official letterhead.\n10. Any other document as specified by the Department.",
+      "references": "Guidelines\n\nContact Us\n\nOffice Locations\n\nGrievance Redressal\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25,
+    125,
+    24000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://wcd.py.gov.in/office-locations"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://py.gov.in/sites/default/files/womenrtimanual.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://wcd.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://wcd.py.gov.in/ta/central-public-grievance-redress-and-monitoring-system"
+    },
+    {
+      "text": "Track Your Application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/eacw",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

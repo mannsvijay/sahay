@@ -1,0 +1,31 @@
+{
+  "id": "ms_badp",
+  "tier": "catalog",
+  "name": {
+    "en": "Border Area Development Programme (BADP)"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The \"Border Area Development Programme (BADP)\" is a centrally sponsored scheme implemented by the Rural Development and Panchayati Raj Department, Government of Rajasthan, which aims to promote the development of border areas through providing development works to people living in border regions. The scheme was launched in 1993-94. It is funded in the ratio of 60% by the Central Government and 40% by the State Government. The programme is implemented in the border districts of Barmer, Bikaner, Jaisalmer, and Sri Ganganagar through the respective district councils and implementing agencies. Development works are undertaken after approval of the annual action plan by the competent district, state, and central authorities.",
+      "benefits": "Development of Border Areas: Development works are undertaken in villages located within 0 to 10 km of the international border.\nCoverage: The programme is implemented in 16 development blocks across the border districts of Barmer, Jaisalmer, Bikaner, and Sri Ganganagar in Rajasthan.\nFunding Support: Development works are funded under a 60:40 cost-sharing ratio, with 60% contribution from the Central Government and 40% contribution from the State Government (effective from 2016-17).",
+      "eligibility": "Under this scheme, development works of border areas are carried out.",
+      "application_process": "Offline\nStep 1: Development works are identified and proposed under the annual action plan.\nStep 2: The District-Level Committee, headed by the District Collector, approves the proposed development works.\nStep 3: The approved proposals are submitted to the State-Level Screening Committee headed by the Chief Secretary.\nStep 4: The State-Level Screening Committee forwards the approved action plan to the Border Management Department, Government of India.\nStep 5: After approval by the Government of India, the scheme is implemented through the border district councils and designated implementing agencies.",
+      "documents": "Annual Action Plan\nApproval of District-Level Committee\nApproval of State-Level Screening Committee\nApproval of Border Management Department, Government of India\nAny other documents as considered by the authority",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://livelihoods.rajasthan.gov.in/rsldc/#/scheme/detail/821"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/badp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ms_cdpnerqucsbp",
+  "tier": "catalog",
+  "name": {
+    "en": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Supply of Baby Pulpers"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Supply of Baby Pulpers\" is a Sub-Component of the Scheme \"Integrated Coffee Development Project During the Medium Term Framework (MTF) Period: Development Support to Stakeholders\" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry. This scheme aims to facilitate the improvement of the quality of coffee produced by growers by encouraging them to establish infrastructure for quality enhancement and obtain certification for their coffees, enabling them to earn better returns. This involves three main activities: supply of pulpers, construction of cement drying yards, and eco-certification of coffee holdings.",
+      "benefits": "Unit Cost: Actual cost of the unit or ₹16,000 per unit, whichever is less.\nScale of Subsidy: 75% of the Unit Cost.",
+      "eligibility": "The applicant should be a tribal grower.\nThe applicant is eligible for only one unit.",
+      "exclusions": "Those who have availed of benefits during the XII plan are not eligible.",
+      "application_process": "Offline\nStep 1: Beneficiary Identification and Application\nThe Extension Officer identifies the beneficiary/applicant and obtains the application for procurement & supply of the baby pulper in the prescribed format (in duplicate). This process includes submitting land records and 25% of the unit cost.\nStep 2: Procurement Details\nIf baby pulpers are procured and supplied by the State Government/Other Agencies, the Extension Officer collects beneficiary details along with 25% of the unit cost of the pulper.\nStep 3: Beneficiary List Compilation\nThe Extension Officer compiles a list of identified beneficiaries and submits it to the concerned Deputy Director (Extn.), who consolidates the regional requirements and forwards them to the Joint Director (Extn.), Guwahati.\nStep 4: Tendering Process\nThe Joint Director (Extension), Guwahati completes the tendering process, adhering to all official formalities.\nStep 5: Financial Sanction and Order Placement\nAfter the tendering process, the Joint Director (Extension), Guwahati obtains financial sanction from the Competent Authority and places the order with the accepted manufacturer. The condition is set for the manufacturer to supply the pulpers to the growers by October.\nStep 6: Machinery Inspection and Payment\nExtension Officers conduct inspections of the machinery at the growers' fields. They then submit the physical verification report to the concerned Deputy Director (Extn.)/Joint Director (Extn.), Guwahati, to effect the suppliers' payment.",
+      "documents": "Proof of Grower's Registration.\nLand records/possession certificate duly certified by the Village Authority/State Government Authority/Competent Authority.\nNOTE: The land records should be in the name of the beneficiary.",
+      "references": "Guidelines, Application And Declaration Form\n\nGrower's Registration (UMANG)\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    16000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://coffeeboard.gov.in/Schemes/ICDP_388.pdf"
+    },
+    {
+      "text": "Grower's Registration (UMANG)",
+      "url": "https://web.umang.gov.in/web_new/department?url=coffee_board%2Fservice%2F1739&dept_id=371&dept_name=Grower%20Registration&transactionId=PFCXMNL5&source=myscheme"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://coffeeboard.gov.in/contact-us.html"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cdpnerqucsbp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

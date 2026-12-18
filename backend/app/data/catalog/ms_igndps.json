@@ -1,0 +1,55 @@
+{
+  "id": "ms_igndps",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Gandhi National Disability Pension Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "disability",
+    "health",
+    "pension",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "Indira Gandhi National Disability Scheme was launched on February 2009 by the Ministry of Rural Development headed by the Central Government to support the disabled people in our country. This scheme introduced under National Social Assistance Program provides monthly pension to disabled people for the prosperity of their lives. Any disabled person whose age is more than 18 years, and with disability 80% or more belonging to the poverty line can apply for this scheme.",
+      "benefits": "A pension of Rs.300/- per month is provided to Divyangjan between 18-79 years.\nA pension of Rs.500/- per month will be provided to Divyangjan aged 80 years and above.",
+      "eligibility": "The eligibility criteria for a disabled person to avail of the benefits are as follows.\n\nThe age of the applicant should be 18 years and above.\nThe applicant should be a resident of India.\nThe applicant should be a physically or mentally disabled person.\nThe applicant’s disability should be more than 80%.\nDwarfs are also eligible for this scheme.\nThe applicant should belong to the Below Poverty Line.",
+      "application_process": "Online\nOffline\nOne can download UMANG App or visit website https://web.umang.gov.in/web_new/home\nThe citizen can login using mobile number and OTP.\nOnce logged In, citizen can search for NSAP.\nClick on “Apply Online”\nFill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.\n\nApply Now",
+      "documents": "BPL Card\nAadhaar card\nAge Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.\nDisability certificate:- Disability certificate (80% and More) issued from Chief Medical Officer, Community Health Centre or Primary Health Centre will be accepted.\nPassport Size Photographs.",
+      "references": "Scheme Guidelines\n\nOffice Memorandum 1\n\nOffice Memorandum 2\n\nOffice Memorandum 3"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    500
+  ],
+  "official_links": [
+    {
+      "text": "https://web.umang.gov.in/web_new/home",
+      "url": "https://web.umang.gov.in/web_new/home"
+    },
+    {
+      "text": "Scheme Guidelines",
+      "url": "https://nsap.nic.in/Guidelines/nsap_guidelines_oct2014.pdf"
+    },
+    {
+      "text": "Office Memorandum 1",
+      "url": "https://nsap.nic.in/Guidelines/dps.pdf"
+    },
+    {
+      "text": "Office Memorandum 2",
+      "url": "https://nsap.nic.in/Guidelines/english_dps.pdf"
+    },
+    {
+      "text": "Office Memorandum 3",
+      "url": "https://nsap.nic.in/circular.do?method=showguidlines#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/igndps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

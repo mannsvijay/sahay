@@ -1,0 +1,39 @@
+{
+  "id": "ms_gnc",
+  "tier": "catalog",
+  "name": {
+    "en": "Gen Next Competition"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Gen Next Competition\" scheme was launched by the Handlooms, Handicrafts, Textiles, and Khadi Dept, Government of Tamil Nadu. The scheme aims to ensure that the traditional handicrafts of Tamil Nadu survive and are passed on to the next generation, it is necessary to enthuse the youngsters in the field. To achieve this, a craft competition was introduced from the year 2013-2014 onwards for artisans below 30 years of age.",
+      "benefits": "Cash Prize of ₹2,000/-.\nSilver Medal.\nCertificate.",
+      "eligibility": "The applicant should be an Artisan.\nThe applicant should be a native of Tamil Nadu.\nThe applicant should be below 30 years of age.\nHandicraft competitions will be conducted in the following 16 types of handicrafts: Panchaloka Idols, Brass Lamps and Brass Artifacts, Thanjavur Paintings, Thanjavur Plates, Wood Carvings, Stone Sculptures, Fire Clay Sculptures, Applique and Kalamkari work, Paper Pulp Toys, Weaving, Bamboo and Palm Leaf Products, Neti Work, Fiber Products, Temple jewelry, Image Stitching Work, Other Handicrafts.\nThe examination will be conducted based on places of prominence in handicraft industries. The center and date of the exam will be announced later.",
+      "application_process": "Offline\nAdvertisements are released in June every year.\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents (during office hours-Monday-Friday) to the Head Office only through Poompucar Sales and Manufacturing Plant Managers.\nChairman and Managing Director\nTamil Nadu Handicrafts Development Corporation 759, Anna Road, Chennai-600 002.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Two Passport-size Photograph.\nBirth Certificate.\nEducational Certificate.\nAddress Proof (Family Card / Voter ID Card / Driving License).\nAadhaar Card.\nBank Account Book with Photo.\nArtisan's Affidavit on ₹20/- Stamp Paper, attested by a First Class Criminal Judge or Notary Public.\nRecommendation Certificate, attested by any of the Managers of Poombucar Outlets and Manufacturing Plants / the respective Area Assistant Directors (Handicrafts / Craft Council (Tamil Nadu/India/World) under the Office of the Development Commissioner, New Delhi.",
+      "references": "Citizen Charter (2021)\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://poompuhar.com/tnhdc/downloads/1697107607445135746.pdf"
+    },
+    {
+      "text": "Citizen Charter (2021)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/tnhdc_e_cc_2021_22.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gnc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

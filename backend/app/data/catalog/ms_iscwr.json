@@ -1,0 +1,50 @@
+{
+  "id": "ms_iscwr",
+  "tier": "catalog",
+  "name": {
+    "en": "Incentive for the SC Widow Re-Marriage"
+  },
+  "level": "state",
+  "state": "Karnataka",
+  "categories": [
+    "women_child",
+    "social_welfare",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "This scheme is aimed at encouraging widows to remarry by providing financial assistance to lead a normal life. The main objective of the scheme is to promote widow remarriage and rehabilitate widows by providing financial assistance. This scheme brings in a new dimension of social change among the widows.\nUnder this scheme, the Social Welfare Department, Government of Karnataka will give incentives to the remarried widows belonging to the SC Community. The incentive is provided only to those who have submitted applications within 1 year of marriage.",
+      "benefits": "If a widow from the Scheduled Caste community remarries a male from another caste, she will receive an incentive of ₹3 lakh.\nIf the beneficiary has already received an incentive under the simple marriage, she will be eligible for ₹2.50 lakh under this scheme.",
+      "eligibility": "The applicant should be a resident of Karnataka.\nThe applicant should be a widow.\nThe widow should belong to the Scheduled Caste community.\nThere is no annual income limit for this scheme.\nIncentives will be provided only to those who submit their application within one year of marriage.\nThere are no caste/religion restrictions for the spouse.\nNote: The couple should reside in Karnataka.",
+      "application_process": "Online\nStep 1: First go to the official website.\nStep 2: Using your Aadhaar Card, do the registration and provide all the required information.\nStep 3: Upload all the relevant documents.\nStep 4: After Registration, an SMS will be sent to the applicant and she can print the acknowledgement form as proof of application.\nStep 5: Social Welfare department will do spot verification to verify the details provided by the applicant and process the application further.\nStep 6: After successful spot verification by the department, the incentive will be credited to the registered bank account of the applicant.",
+      "documents": "1)\tAadhaar Card\n2)\tRD Number of Caste Certificate\n3)\tPresent Marriage Registration Certificate\n4)\tCopy of the Bank Passbook\n5)\tDate of Birth Proof\n6)\tMarriage Photo\n7)\tMobile Number\n8)\tPrevious Spouse's Death Certificate\n9)\tAny address proof of the previous spouse",
+      "references": "Applicant Manual\n\nScheme Details\n\nSchemes In Kodagu District\n\nOnline Application Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    250000,
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "official website",
+      "url": "https://swdservices.karnataka.gov.in/SWIncentive/WRM/WRMHAhome.aspx"
+    },
+    {
+      "text": "Applicant Manual",
+      "url": "https://sw.kar.nic.in/swincentive/Documents/ApplicantManualWRM.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://sw.kar.nic.in/swincentive/WRM/WRMHAHome.aspx"
+    },
+    {
+      "text": "Schemes In Kodagu District",
+      "url": "https://kodagu.nic.in/en/social-welfare-department/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/iscwr",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

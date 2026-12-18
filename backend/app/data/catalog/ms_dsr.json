@@ -1,0 +1,46 @@
+{
+  "id": "ms_dsr",
+  "tier": "catalog",
+  "name": {
+    "en": "Drip Sanyantr"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "agriculture",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Drip Sanyantr under the Agriculture Department Rajasthan government gives subsidies to farmers. Proper utilization of every drop of water by drip plant, 75-80 percent saving of water and increase in quality production through efficient technology. For the successful operation of a drip irrigation system, it is necessary to calculate the correct water requirement because through this system only water is given equal to the requirement of the plants. The water requirement of plants varies seasonally and every month and the working hours of the system are balanced accordingly.\n\nImportant points\nAfter issuing administrative approval from the irrigation department.\nThe grant amount is transferred to the account of the farmer or the supplier manufacturer/dealer with the consent of the farmer.",
+      "benefits": "70% subsidy is given to general farmers and 75% subsidy is given to small, marginal Scheduled Caste, Scheduled Tribe, and women farmers.\nAll categories of farmers are given subsidies on drip plants up to a maximum area of 5 hectares.",
+      "eligibility": "The applicant should be a farmer.\nThe applicant should be a native of Rajasthan.\nThe farmer should have at least 0.2 hectares of irrigated cultivable land.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the official portal.\nStep-2: Click on the option “Register”.\nStep-3: Then you will be redirected to the SSO registration page. The registration page will appear with the following options.\n  Citizen\nStep-4: Choose the either one option from  the Jan Aadhaar Or Google to process further.\nJan Aadhaar : Enter the Jan Aadhaar number, click on the ‘Next’ button,\nSelect your name, the name of the head of the family and all the other members and\nClick on the ‘Send OTP’ button. Enter the ‘OTP’ and\nClick on the ‘Verify OTP’ button to Complete the registration.\nGoogle : Enter the Gmail ID, click on the ‘Next’ button,\nEnter the password.\nA new link appear on screen, now click on the new SSO link.\nSSO id will appear on the screen, now create the password.\nEnter Mobile number, click on registration.\nStep-5: Submit.\n\nAPPLY\nStep-1: Applicant have to visit the official portal.\nStep-2: After login, dashboard will open.\nStep-3: Click on “ RAJ-KISAN ” option.\nStep-4: In \"Farmer\", click on \"Application Entry Request\".\nStep-5: Enter the \"Bhamashah ID\" or \"Janaadhaar ID\" and search.\nStep-6: Select the person name and scheme name.\nStep-7: Complete the Aadhaar Authentication and click on Get details.\nStep-8: Provide the required details.\n            - Pensioner Details.\n            - Bank Details.\n            - Disability Details.\n            - Verification Details.\n            - Upload Documents.\nStep-9: Submit.",
+      "documents": "Jamabandi copy (not older than 6 months)\nAadhar Card/Janadhar Card.\nIrrigation Source Certificate.\nSoil and Water Testing Report.\nSupplier's Quotation.",
+      "references": "Guidelines\n\nRegistration\n\nLogin"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "dashboard",
+      "url": "https://sso.rajasthan.gov.in/dashboard"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://rajkisan.rajasthan.gov.in/Rajkisanweb/Kisan"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dsr",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

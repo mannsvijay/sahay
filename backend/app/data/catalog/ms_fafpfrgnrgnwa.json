@@ -1,0 +1,44 @@
+{
+  "id": "ms_fafpfrgnrgnwa",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Fishermen For Purchase of Fisheries Requisites (Gill Net/ River Gill Net with Accessories)"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “ Financial Assistance To Fishermen For Purchase of Fisheries Requisites (Gill Net/ River Gill Net with Accessories)” is a scheme by the Department of Fisheries, Government of Goa. Through this scheme, a 50% subsidy is provided to the fishermen of Goa for the purchase of fisheries requisites (gill nets with accessories).",
+      "benefits": "For General Category: 50% subsidy limited to ₹ 30,000/-.\nFor SC/ST Category: 50% subsidy limited to ₹ 40,000/-.",
+      "eligibility": "The applicant should be a traditional fisherman by birth or profession.\nThe applicant should be a resident of Goa.\nThe applicant should or any of his households should not be defaulters with the Directorate of Fisheries.\nThe applicant should possess their own registered fishing canoe.\nThe original VAT bill may be submitted by the applicant from the authorized dealer to claim the subsidy.\nThe applicant shall not sell, lease, or transfer the Gill Net for five years from the date of purchase of the first Gill Net.\nThe fishing net shall be duly registered with the Directorate of Fisheries.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at the Department of Fisheries, Dayanand Bandodkar Marg, Patto Colony, Panaji Goa - 403 521, or to the official posted at BDO Office/ Sub-Offices of the Department of Fisheries.\n\nGrievance Redressal\nAny dissatisfaction or complaint about any service or its standards can be registered with the Department's Grievance Redressal Officer. The grievance can also be lodged on the link dir-fish.goa@nic.in. All complaints will be acknowledged by us and final action taken will be communicated within 30 days.",
+      "documents": "Certificate of Vessel Registration, issued by the Directorate of Fisheries, Government of Goa, under the Merchant Shipping Act 1958.\nFishing Vessel License Certificate\nFishing Net License Certificate.\nCopy of Fishing Netbook (Updated)\nOriginal GST Bill from the Authorized Dealer towards the Construction of the Wooden / FRP Craft.\nCaste Certificate (ST/ SC) if applicable.\nCopy of Aadhar Card\nCopy of Election Card\nCopy of Bank Passbook/Statement (Aadhaar linked)\nBank letter (if bank financed)\nInspection Report along with photographs of Fishing Canoe, Net, and its Accessories by Fisheries Superintendent/ Fisheries Officer, Assistant Superintendent of Fisheries (As per format).",
+      "references": "Guidelines\n\nApplication Form, Inspection Report, And Self Declaration\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    40000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/01/F.R.P.-Application-forms.pdf"
+    },
+    {
+      "text": "BDO Office/ Sub-Offices",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    },
+    {
+      "text": "As per format",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/01/Gill-Net-Application-Forms.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fafpfrgnrgnwa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

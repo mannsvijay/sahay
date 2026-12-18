@@ -1,0 +1,38 @@
+{
+  "id": "ms_acbbhses",
+  "tier": "catalog",
+  "name": {
+    "en": "Andaman & Nicobar Bed & Breakfast / Home Stay Establishment Scheme"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The Directorate of Tourism, Andaman & Nicobar Administration, is implementing the ‘Andaman & Nicobar Bed & Breakfast/Homestay Scheme’ all over the Island based on the approved guidelines of the Ministry of Tourism, Govt. of India, under the scheme “Incredible India Bed & Breakfast/Homestay Establishment”. The concept of the scheme is to provide supplementary and quality accommodation for foreigners and domestic tourists to stay with an Indian family to experience Indian customs and traditions.\n\nThe aim of providing comfortable Home Stay Facilities of Standardized World Class Services to tourists, and to supplement the availability of accommodation in tourist destinations, the Department of Tourism, A & N Administration will classify fully operational rooms of Bed & Breakfast/ Home Stay Facilities as “Andaman & Nicobar Bed & Breakfast/ Homestay Establishments”. The basic idea is to provide a clean and affordable place for foreigners and domestic tourists alike including an opportunity for foreign tourists to stay with an Indian family to experience Indian customs and traditions and relish authentic Indian cuisine.",
+      "benefits": "The scheme will be on a bed-and-breakfast basis, and charges will have to be levied accordingly. The type of breakfast to be offered will have to be specified, the charges will have to be displayed, and the visitors will have to be informed in advance to avoid unnecessary disputes.\nOnce an establishment applies for classification or reclassification, it will have to be ready at all times for inspection by the Classification Committee. No requests for deferment of inspection will be entertained.\nClassification will be valid for three years from the date of issue of orders or, in the case of reclassification, from the date of expiry of the last classification, provided that the application has been received within the stipulated time, i.e., 3 months before the expiry of the last classification.\nThe application fee payable for classification or reclassification of a B&B or homestay will be as follows, and the demand draft will be payable to the Sr. Accounts Officer, Directorate of IP&T, Port Blair.\nStar Category\tFor Classification / Reclassification\nSilver\t₹1,000/-\nGold\t₹2,000/-",
+      "eligibility": "A person holding property in A & N and willing to use a part of it to provide accommodation for Guests (Tourists) can Register the same under the Bed and Breakfast (B & B) Scheme of A & N Admin.\nThe property can be either “Owned” or “Rented / leased”. For purpose of this scheme, the term “Owner” refers to both types mentioned above.",
+      "application_process": "Online\nApplication Form\nFill out the prescribed application form (Annexure I), facilities checklist (Annexure II), and undertaking (Annexure III) page no. 4 onwards\nAttach Documents: Include supporting documents such as:\nProof of ownership or lease\nID proof of applicant\nPhotographs of rooms, kitchen, entry area\nNo Objection Certificate (if applicable)\nFee Payment:\nPay the applicable registration/classification fee and attach the payment receipt.\nSubmit To:\nThe Director (Tourism)\nDirectorate of Tourism,\nAndaman & Nicobar Administration,\nPort Blair\nInspection:\nPremises will be physically inspected by the classification committee after preliminary scrutiny.\nCertificate Issuance:\nUpon successful inspection, a classification certificate will be issued.\nValidity:\nCertificate is valid for 2 years.\nRenewal application must be submitted at least 3 months before expiry.",
+      "documents": "Utilize the prescribed application form available within the official notification document (page no. 4 onwards)\nAnnexure I: Application Form.\nAnnexure II: Facilities Checklist.\nAnnexure III: Undertaking by the owner/promoter .\nThe application form captures essential details such as:\nName and category of the B&B/Homestay.\nPromoter/owner names and addresses.\nProperty details (room counts, sizes).\nOwnership or lease documentation .",
+      "references": "Guideline\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    2000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://www.andamantourism.gov.in/admin-pannel/docfile/23-Bed%20and%20Breakfast%20Notification.pdf"
+    },
+    {
+      "text": "Registration",
+      "url": "https://www.nsws.gov.in/portal/andamans"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/acbbhses",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

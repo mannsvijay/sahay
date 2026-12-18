@@ -1,0 +1,50 @@
+{
+  "id": "ms_lpsup",
+  "tier": "catalog",
+  "name": {
+    "en": "Leprosy Pension Scheme"
+  },
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "categories": [
+    "disability",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "Leprosy Pension Scheme has been started by the Government of Uttar Pradesh and operated by the Department of Empowerment of Persons with Disabilities, Uttar Pradesh.\n    The main objective of the scheme is to provide a grant-in-aid for the maintenance of persons with disabilities and leprosy, whose family income is not sufficient for them.",
+      "benefits": "The rate of grant per beneficiary per month will be Rs. 3000/- who became disabled due to Leprosy.",
+      "eligibility": "It is necessary to be a permanent resident of Uttar Pradesh.\nDisabled due to leprosy (with any percentage of disability).\nPersons with disabilities due to leprosy may belong to any age group.\nMust be below the poverty and should be under Rs. 56,460/- per annum for urban and Rs. 46,080/- per annum for rural areas.\nAre not taking advantage of other pension schemes.",
+      "application_process": "Online\nFirst of all the applicant has to visit the official Portal.\nFill out the online application form from here.\nIn the Application form, the applicant has to fill following details:- Personal Details, Bank Details, Income Details, and a description of a disability.\nUpload the required documents (Photograph, Age Certificate and Disability Certificate).",
+      "documents": "Passport size colour photograph.\nDate of Birth/Age certificate.\nDisability certificate:",
+      "references": "Guidelines-1\n\nGuidelines-2\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3000,
+    46080,
+    56460
+  ],
+  "official_links": [
+    {
+      "text": "official Portal.",
+      "url": "https://sspy-up.gov.in/"
+    },
+    {
+      "text": "from here.",
+      "url": "https://sspy-up.gov.in/oap/public_new/UserRegistrationForm.aspx?Scheme=HandicapPension"
+    },
+    {
+      "text": "Guidelines-1",
+      "url": "https://uphwd.gov.in/article/en/Kushtavstha-disabled-maintenance-grant-scheme"
+    },
+    {
+      "text": "Guidelines-2",
+      "url": "https://sspy-up.gov.in/docs/Pension_note.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lpsup",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

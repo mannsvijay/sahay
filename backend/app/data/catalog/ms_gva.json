@@ -1,0 +1,52 @@
+{
+  "id": "ms_gva",
+  "tier": "catalog",
+  "name": {
+    "en": "Gomant Vibhushan Award"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Gomant Vibhushan Award\" has been designed by the Directorate of Art and Culture, Government of Goa in order to honour and recognize the Goan renowned personalities who have contributed to the distinguished and extraordinary achievements/ services in any field of activities/disciplines such as art & culture, literature & education, sports, medicine, social work, civil services, public affairs, trade, science & engineering, industry, economics, philosophy, politics, or any other field at national & international level. The Gomant Vibhushan Award shall be given once in two years.\n\nObjectives\nTo honour the Goan-origin personalities who have done admirable & exceptional work in their field.\nTo felicitate the Goan Personalities who made Goa proud by their achievements & reputation and brought recognition to Goa nationally & internationally.",
+      "benefits": "A Memento, citation and financial purse to the extent of ₹ 5,00,000/-.",
+      "eligibility": "The applicant should possess distinguished and exceptional achievements/services in fields of activities/disciplines such as art & culture, literature & education, sports, medicine, social work, civil services, public affairs, trade, science & engineering, industry, economics, philosophy, politics, or any other field at national & international level.\nThe applicant should be of Goan origin.\nNo award will be presented posthumously under this scheme. However, during the process of selection if the death of such an artist occurs after the recommendation of the name, then the Task Force Committee may consider his name for an “award”, in such circumstances award will be presented posthumously.",
+      "exclusions": "No award will be presented posthumously under this scheme. However, during the process of selection if the death of such an artist occurs after the recommendation of the name, then the Task Force Committee may consider his name for an “award”, in such circumstances award will be presented posthumously.\nNo individual shall be eligible for a second time to avail of the benefit under this scheme.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Directorate Of Art & Culture, Government of Goa, 5th Floor, Shram Shakti Bhavan, Panaji, Patto, Panaji, Goa - 403001\nStep 2: Take a print of the proforma\nof\nthe application form of the respective scheme, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the Director or to the ACO-III, Directorate of Art & Culture, Phone: 0832-2404606, Email: aco6-dac.goa@nic.in",
+      "documents": "Copy of ID Proof of Recommender (person who is recommending)\nRecommendee Biodata (person who is being recommended)\nPhotograph of the Recommendee (Passport Size)",
+      "references": "Citizen's Charter\n\nGuidelines 1\n\nGuidelines 2\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/GOMANT%20VIBHUSHAN%20AWARD%202023-24%20ONLINE%20FORM.pdf"
+    },
+    {
+      "text": "artandculture.goa.gov.in",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/Application%20form%20SPECIAL%20FINANCIAL%20ASStt.%20(GRANTS)%20FOR%20ORGANIZING%20CULTURAL%20EVENTS.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Chitizen-Charter-2022-2023-art-and-culture.pdf"
+    },
+    {
+      "text": "Guidelines 1",
+      "url": "https://www.artandculture.goa.gov.in/en/schemes-programmesawards/gomant-vibhushan-award"
+    },
+    {
+      "text": "Guidelines 2",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/12/GOMANT-VIBHUSHAN-AWARD.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gva",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

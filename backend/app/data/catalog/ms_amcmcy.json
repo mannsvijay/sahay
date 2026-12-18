@@ -1,0 +1,51 @@
+{
+  "id": "ms_amcmcy",
+  "tier": "catalog",
+  "name": {
+    "en": "Alpsankhyak Merit-Cum-Means Chatravriti Yojana"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Alpsankhyak Merit-Cum-Means Chatravriti Yojana under the Higher Education Department of Madhya Pradesh aims to provide financial assistance to meritorious students from minority communities who are unable to pursue higher education due to financial constraints. The objective is to ensure that talented students from minority backgrounds have access to quality education and are not deterred by financial barriers. By offering scholarships based on both merit and means, the scheme intends to empower minority students to fulfill their academic potential and contribute positively to society. Additionally, it seeks to promote inclusivity and diversity in higher education by supporting students from marginalized communities.",
+      "benefits": "Hostel students receive a maintenance allowance of ₹1,000/- per month for 10 months.\nNon-hostel students are provided with a maintenance allowance of ₹500/- per month for 10 months.\nReimbursement of actual course fees or ₹20,000/- whichever is less.",
+      "eligibility": "The applicant should be a native of the minority category of Madhya Pradesh.\nThe total annual income of the parents and guardians of the applicant should not exceed ₹2,50,000/-.\nThe applicants must have a score of at least 50 percent marks in the last qualifying examination.",
+      "application_process": "Online\nRegistration\nStep1: Go to the official website of \"The National Scholarship Portal\" (NSP) using a web browser.\nStep2: Look for the option that says \"New Registration\" on the homepage and click on it.\nStep3: Read the registration guidelines carefully before proceeding. then click Continue.\nStep4:Now Select your Aadhaar Category\n          - Enter Mobile Number\n          - Enter OTP\n          - Enter Captcha Code, click Verify\nStep5: Fill in the required details accurately in the registration form. This typically includes personal information such as\n           - Scholarship Category\n           - State\n           -  Name\n           -  Date of birth\n           -  Gender\n            -  Contact details, etc.\nStep6:Click submit Register and you get your Student application ID.\n\nApply\nStep1: Go to the official website of \"the National Scholarship Portal\" (NSP) using a web browser.\nStep2:  click on Login \"Fresh Application\"\nStep3:  After that enter you\n              - Application ID.\n              - Password\n              - Captcha\nStep4: Click Login",
+      "documents": "Proof of Identity.\nMarksheet Certificates.\nIncome Certificate.\nCaste Certificate.",
+      "references": "Guidelines\n\nRegistration\n\nLogin"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    1000,
+    20000,
+    250000
+  ],
+  "official_links": [
+    {
+      "text": "The National Scholarship Portal",
+      "url": "https://scholarships.gov.in/"
+    },
+    {
+      "text": "New Registration",
+      "url": "https://scholarships.gov.in/registrations/#/registration-page"
+    },
+    {
+      "text": "\"Fresh Application\"",
+      "url": "https://scholarships.gov.in/fresh/loginPage"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://highereducation.mp.gov.in/?page=urht7juuAB1ysT%2FjjF%2FiEA%3D%3D&leftid=ZnGWU%2BxYVl5%2BNBOUmwU4dg%3D%3D"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/amcmcy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

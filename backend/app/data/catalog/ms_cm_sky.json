@@ -1,0 +1,40 @@
+{
+  "id": "ms_cm_sky",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister’s Shasakt Kisan Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "To increase production and productivity and also to maintain a marketable surplus of major fruit crops in the State as well as to double farmer’s income, the government has adopted region-wise feasible and need-based Horticulture activities in the various districts of Arunachal Pradesh under budget announcement during the financial year 2019-20, targeted up to 2021-22.\nObjective:\n      The main aim of the government scheme is to uplift the status of women, marginal and small farmers of the state for self-employment generation & commercialization of horticulture activities to double their income as per immediate felt needs of the farmers, according to thrust areas enumerated district-wise on suitable crops grown in the specific areas.\nImportant Features:\n•\tInputs are provided to farmers for tea, rubber, and double cropping, per hectare\n•\tCrops under double cropping are selected based on soil testing",
+      "benefits": "1.\tUnder this scheme, cash assistance will be provided by the State Government for tea and rubber plantation:\n    •\t₹1.00 lakh per hectare for tea plantation\n    •\t₹80,000 per hectare for rubber plantation\n2.\tProvision of seedlings and planting material\n3.\tProvision of Fencing Material – Barbed wire, nails, GI angle post, etc.\n4.\tTools and implement for tea, rubber, and double cropping farming like Khurpi, spade, dao, and sprayer machine.\n5.\tCultivation assistance for land development – manure and fertilizer, plant protection chemicals.",
+      "eligibility": "1.\tThe applicant/farmer should be a permanent resident of Arunachal Pradesh.\n2.\tThe applicant should be a progressive farmer of any area/field.\n3.\tAll categories of farmers are eligible to apply under the scheme.",
+      "application_process": "Offline\nStep 01: The applicant may contact Deputy Commissioner (DADS)/District Agriculture Officer/ Nearest Agriculture Development Officer/ Agriculture field assistant.\nStep 02: Applications in the prescribed format are received from various circles through ADAs/ADOs.\nStep 03: The applicant must ensure that the filled information should be correct before submitting the application form to the concerned department.\nStep 04: The final selection of beneficiaries is done through the selection Committee under the Chairmanship of the District Collector (DC).",
+      "documents": "Identity proof i.e. Aadhaar Card, Voter ID card, etc.\nCopy of the Arunachal Pradesh Schedule Tribe (APST) Certificate (If applicable)\nLPC/Land Allotment Documents/ Land Documents duly certified by GB/HGB/PRI and countersigned by the Local District Administration\nThree copies of recent passport-sized photograph\nSketch map of the proposed land for Tea/Rubber dully certified by GB/HGB/PRI and countersigned by the Local District Administration",
+      "references": "Website\n\nGuideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    80000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Website",
+      "url": "https://westsiang.nic.in/scheme-category/chief-ministers-sashakt-kisan-yojana-cm-sky/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://ahvdd.arunachal.gov.in/pdf/eBook/Government%20Scheme%20Handbook.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cm-sky",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ms_himcare",
+  "tier": "catalog",
+  "name": {
+    "en": "Mukhya Mantri Himachal Health Care Scheme-HIMCARE"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "health",
+    "employment",
+    "social_welfare",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "Mukhya Mantri Himachal Health Care Scheme-HIMCARE is a health insurance scheme under the Department of Health & Family Welfare, Government of Himachal Pradesh to provide cashless treatment coverage up to ₹5,00,000/- per year per family provided in the empanelled hospitals. In case of more than five members, the remaining members are enrolled as a separate unit subject to the capping of five members for each such additional unit. This scheme is being implemented on a co-payment basis. Hospitals empanelled under Ayushman Bharat within the State are also empanelled for HIMCARE and are providing cashless treatment to the beneficiaries by making online entries through Transaction Management System. The claims are being reimbursed through the host-to-host payment system directly in the bank account of the concerned hospital after checking the complete claim papers submitted by these institutions through the online system.\n\nFor target groups covering below categories have the Zero Premium amount.\nBPL (Not covered under Ayushman Bharat),\nRegistered Street Vendors (Not covered under Ayushman Bharat),\nMNREGA worker who have worked minimum 50 days under MNREGA during previous financial year or current financial year.\nChildren living in Orphanages.\nFor target groups covering below categories have the premium rate ₹365/- per year.\nEkal Naaris,\nDisabled >40%,\nMid-Day meal workers,\nDaily Wage Workers (Govt., Autonomous Bodies, Societies, Boards & Corporations etc. under the control of State Government),\nPart Time Workers (Govt., Autonomous Bodies, Societies, Boards & Corporations etc. under the control of State Government)\nContractual Employees (Govt., Autonomous Bodies, Societies, Boards & Corporations etc. under the control of State Government)\nOutsource Employees.\nBeneficiaries not covered under category-I and category-II or who are not Govt. servants/pensioners or their dependent family members, having the premium amount ₹1,000/- per year.",
+      "benefits": "Cashless Treatment: The scheme provides cashless treatment coverage, allowing beneficiaries to receive medical services without upfront payment at empanelled hospitals.\nComprehensive Coverage: HIMCARE offers coverage up to ₹5,00,000/- per year per family, ensuring that families have access to quality healthcare services without financial burden.\nInclusion of Previously Uncovered Families: The scheme targets families who were not covered under the Ayushman Bharat scheme, extending health insurance benefits to a broader population.\nCategorization for Differential Premium Rates: Beneficiaries are categorized into different groups based on their occupation or socioeconomic status, with corresponding premium rates to make healthcare more affordable for all eligible individuals.\nWide Range of Eligible Beneficiaries: The scheme covers various groups such as BPL families, registered street vendors, MNREGA workers, senior citizens above 70 years, children living in orphanages, disabled individuals, Anganwari workers, ASHA workers, and more.\nEasy Enrollment Process: Enrollment can be done online through the official website or at Lok Mitra Kendra/Common Service Centers, making it convenient for beneficiaries to apply and upload necessary documents.\nEmpanelled Hospital Network: Beneficiaries can receive cashless treatment in empanelled hospitals within Himachal Pradesh, including prestigious institutions like PGIMER Chandigarh and GMCH Sector 32 Chandigarh, ensuring access to quality healthcare facilities.",
+      "eligibility": "The applicant must be a permanent resident of Himachal Pradesh.\nFamilies not covered under the Ayushman Bharat Yojana (Pradhan Mantri Jan Arogya Yojana) are eligible to apply for the HIMCARE scheme.\nApplicant should be HIMCARE card holder.\nThe scheme is available to Below Poverty Line (BPL) families, Above Poverty Line (APL) families, Senior citizens and daily wage earners, widows, single women, and persons with disabilities.",
+      "exclusions": "Non-Coverage of Government Servants and Pensioners: The scheme does not provide coverage for government servants, pensioners, or their dependent family members. They are not eligible to enroll in HIMCARE.\nNon-Coverage of Beneficiaries Already Covered Under Ayushman Bharat: Families that have already been selected and covered under the Ayushman Bharat scheme, based on SECC 2011 and RSBY, are not eligible for coverage under HIMCARE. The scheme targets those left out of Ayushman Bharat.\nNon-Coverage of Beneficiaries Who Do Not Fall under Eligible Categories: Individuals who do not fall under the eligible categories defined by the scheme, such as those not belonging to BPL families, registered street vendors, MNREGA workers, senior citizens above 70 years, or other specified groups, are excluded from the coverage provided by HIMCARE.",
+      "application_process": "Online - Via CSCs\nOnline\nLocate the nearest Lok Mitra Kendra (LMK) or Common Service Center (CSC).\nVisit the LMK or CSC and inform them about your intention to apply for HIMCARE.\nProvide the necessary information and documents to the staff at the center.\nVLEs will assist you in filling out the application form and uploading the required documents online.\nIf you are applying through Lok Mitra Kendra/Common Service Centers, you may be required to pay an enrollment fee of ₹50/- per family unit of up to five members.\nOnce the application is submitted, it will be processed for verification. The concerned authorities will review the application and documents provided for authenticity and eligibility.\nIf the application is approved, an E-card will be issued to the eligible family.\nThe E-card will serve as proof of enrollment and will be used for availing cashless treatment under the scheme.",
+      "documents": "The following documents are mandatory for enrollment under HIMCARE:\nCategory\tDocuments required for authentication\nBPL\tCopy of BPL certificate attested by the Panchayat Secretary within previous one month.\nRegistered Street Vendors\tRegistration Certificate attested by the Executive Officer, MC/NP/NAC within previous one month.\nMNREGA Worker\tMNREGA Job Card and Online MIS Report indicating 50 days work under MNREGA in previous or current financial year duly attested by concerned Panchayat Secretary/BDO.\nEkal Naaris\tCertificate to be issued by Child Development Program Officer (CDPO) of the concerned area and shall include Widows/Divorced/Legally Separated /Unmarried more than 40 years.\nDisabled >40%\tMedical Disability Certificate showing permanent disability.\nMid-Day meal workers\tCertificate from Block Elementary Education Officer of the concerned area.\nContractual Employees\tCertification from concerned Department.\nDaily Wage Worker\tCertification from concerned Department.\nPart Time Workers\tCertification from concerned Department.\nOutsource Employees\tCertification from concerned Department.",
+      "references": "Website And Guidelines\n\nHospital List HIMCARE"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "Common Service Center",
+      "url": "https://ddtg.hp.gov.in/csc/"
+    },
+    {
+      "text": "Website And Guidelines",
+      "url": "https://www.hpsbys.in/content/mmmn"
+    },
+    {
+      "text": "Hospital List HIMCARE",
+      "url": "https://www.hpsbys.in/content/iuu"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/himcare",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

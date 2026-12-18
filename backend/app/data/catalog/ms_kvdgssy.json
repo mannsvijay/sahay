@@ -1,0 +1,39 @@
+{
+  "id": "ms_kvdgssy",
+  "tier": "catalog",
+  "name": {
+    "en": "Karma Veer Dadasaheb Gaikwad Sabalikaran & Swabhiman Yojana"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "social_welfare",
+    "agriculture",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Being implemented particularly for the Scheduled Caste Communities, the \"Karma Veer Dadasaheb Gaikwad Sabalikaran & Swabhiman Yojana\" is a scheme by the Department of Social Justice & Special Assistance, Govt. of Maharashtra. The main objective of this scheme is to improve the financial condition of the scheduled castes and Nav-Buddhists who are landless workers and are from \"Below Poverty Line\". Only citizens who are permanent residents of the state of Maharashtra are eligible to apply for this scheme. This scheme is 100% funded by the Govt. of Maharashtra.",
+      "benefits": "The beneficiary is provided with 2-acre irrigated land or 4-acre non-irrigated land on 50% of the subsidy and 50% is loan.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be a permanent resident of Maharashtra State.\nThe applicant should be in the 18 to 60 years age group.\nThe applicant should be from Scheduled Caste or should be a Nav-Buddhists.\nThe applicant should be landless.\nThe applicant should be from the \"Below Poverty Line\" category.",
+      "application_process": "Offline\nStep 1: Visit the District Social Welfare Office, and request a hard copy of the format of the application form for the scheme from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach all the (self-attested) mandatory documents.\nStep 3: Submit the duly filled and signed application form along with the documents to the Assistant Commissioner, District Social Welfare Office.\nStep 4: Acquire the receipt/acknowledgment of the successful submission of the application form from the District Social Welfare Office.",
+      "documents": "BPL Card\nAadhaar Card.\nProof of Age (Birth Certificate, Marksheet of Class 10th/12th, etc)\n2-Passport Sized Photograph (Signed Across)\nResidential Certificate / Domicile Certificate of the State of Maharashtra.\nCaste Certificate and/or Certificate mentioning \"Nau Bouddha\" or \"Converted Buddhist\" or \"Neo Buddhist\" issued by the Revenue Department, Govt. of Maharashtra.\nDetails of the Bank Account (Bank Name, Branch Name, Address, IFSC, etc).\nAny other document required by the District Social Welfare Office.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "District Social Welfare Office",
+      "url": "https://sjsa.maharashtra.gov.in/en/contacts"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme-category/awards"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kvdgssy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

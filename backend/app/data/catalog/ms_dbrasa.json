@@ -1,0 +1,40 @@
+{
+  "id": "ms_dbrasa",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. B. R. Ambedkar State Award To SC/ST/OBC/Minorities Students"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Department for the Welfare of SC/ST/OBC, Government of NCT of Delhi, invites applications for the Dr. B. R. Ambedkar State Award to SC/ST/OBC/Minorities Students, Delhi 2021 from students pursuing graduation in recognized colleges and institutions. The objective of this scholarship is to recognize and reward meritorious students from these communities. Under the scheme, selected toppers in each discipline at the graduation level will receive a cash award of ₹25,000.",
+      "benefits": "A cash award of ₹25,000 will be provided to students who secure the top position among SC/ST/OBC/Minority students in each discipline of a professional or technical degree course.",
+      "eligibility": "The student must have  passed his/her 10th and 12th class from Delhi.\nThe award is given to a student, who tops among the SC/ST/OBC in each discipline of the professional/Technical degree course.\nIn support thereof must produce SC/ST/OBC caste certificate issued by the competent authority of Delhi.\nThe topper student is awarded only once after passing out of the final examination of the course.\nThe award is conferred among the toppers of all professional/technical courses. Being a merit based award, no family income limit has been laid down.",
+      "application_process": "Online",
+      "faq": "Students belonging to which category can apply for state sponsored scholarship schemes / Reimbursement of tuition fees?\n\nWho are eligible to apply for Scholarship Schemes?\n\nHow can applicants apply online for scholarship\n\nHow to submit the online application? Should Applicants need the user id and password to apply for scholarship ?\n\nWhether every time fresh registration is required for applying number of scholarship schemes/ welfare scheme or in subsequent years fresh registrations is required?\n\nCan applicants edit the information already saved and up-to what time?\n\nWhich fields in the application form are mandatory?\n\nWhat is UID number/Aadhaar Number?\n\nWhether Aadhar number required for applying online scholarship scheme?\n\nWhat is main objective of Aadhar number and why Aadhaar seeded bank account is required?\n\nDo I have to fill up the online application in one sitting?\n\nWhether school /Institute / College/University needs to get themselves registered?\n\nWhat is the responsibility of Schools/ Colleges/ Institute ?\n\nHow to register applicant who are below 18 yrs age?",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000
+  ],
+  "official_links": [
+    {
+      "text": "portal",
+      "url": "https://edistrict.delhigovt.nic.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "http://scstwelfare.delhigovt.nic.in/wps/wcm/connect/6178ef804898ce98816ef707b564309c/guidelines202223.pdf?MOD=AJPERES&lmod=2036318689&CACHEID=6178ef804898ce98816ef707b564309c"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dbrasa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ms_ma_abocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Medical Assistance (A.B.O.C.W.W.B)"
+  },
+  "level": "state",
+  "state": "Assam",
+  "categories": [
+    "health",
+    "employment",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Medical Assistance” was started by the Assam Building and Other Construction Workers Welfare Board (A.B.O.C.W.W.B), Labour Welfare Department, Government of Assam. Under this scheme, medical assistance shall be provided to the Building & Other Construction Workers who are registered under A.B.O.C.W.W.B during hospitalization, partial disability, and for critical diseases such as Cancer, Heart attack (bypass surgery), Failure of kidney (kidney transplantation), Liver cirrhosis, etc. as per decision of the Board. Medical assistance shall be provided to the beneficiaries immediately after registration.",
+      "benefits": "Medical Assistance: ₹1,000/- per day for the first 5 days hospitalized + ₹200/- each for the remaining days of hospitalized subject to maximum ₹20,000/-.\nRegistered beneficiaries also avail of partial disability benefits of ₹25,000/-, ₹50,000/-, ₹75,000/- and ₹1.50 Lakhs on the percentage of disability upto 25%, upto 50%, upto 80% and more than 80% respectively.\nFinancial assistance of ₹1.50 Lakh for critical diseases such as Cancer, Heart attack (bypass surgery), Failure of the kidney (kidney transplantation), Liver cirrhosis, etc. shall be given to registered beneficiaries as per the decision of the Board.",
+      "eligibility": "The applicant should be a permanent resident of Assam.\nThe applicant should be engaged in any building & other construction work.\nThe construction worker should be registered with the Assam Building and Other Construction Workers Welfare Board.\nThe applicant should have an active membership with the Board.\nThe worker who is hospitalized or has partial disability due to an accident or is suffering from critical diseases such as cancer, heart attack, failure of kidney, etc., can avail of the benefits under the scheme.",
+      "application_process": "Online\nOnline - Via CSCs\nRegistration Process under Assam Building and Other Construction Workers Welfare Board:\nStep 01: The eligible building & other construction workers can submit an online application through the official website: https://abocwwb.assam.gov.in/\nStep 02: On the home page, click on ‘Construction Worker New Registration’ and a registration page will open. Fill in all the mandatory details and upload all the required documents.\nStep 03: After filling out the form, a payment option shall then prompt to allow the applicant to make the payment using UPI-based modes/Cards/net banking or even Challan.\nPost-Registration Process:\nStep 01: The registering officer shall be notified of the applications successfully submitted and the Registering officer shall scrutinize the applications.\nStep 02: The Registering Officer shall arrange for a scrutiny committee meeting every 15 days and place all applications received.\nStep 03: The committee may recommend for approval, reject, or query the application. In case of queries, an SMS shall be sent to the applicant with a brief on the query. The applicant may re-upload the requisite documents as per the query raised by the Registering officer.\nNotification to the worker through SMS; ID generation:\nApplications if approved shall be notified through SMS and ID card shall be generated automatically for approved applications.\nThe applicant shall be notified for each stage such as queries, rejection, and allied.\nApplication Process to apply under the scheme:\nStep 01: Only active registered construction workers may login in through ID No./registered phone number and apply through the portal. https://abocwwb.assam.gov.in/\nStep 02: On the home page of the portal, click on ‘Login’ and enter the Mobile Number or User ID. OTP received on the registered mobile number should be entered to complete the login.\nStep 03: The individual console of the applicant gets opened with various functions such as detail updating, Fees due, and benefits eligible.\nStep 04: Click on ‘Benefit’ and select the applicable scheme under the benefit and the portal redirects to an online application form specific to the scheme.\nStep 05: The applicant may fill up the application with all mandatory fields and upload the necessary documents.\nStep 06: The applicant submits the application form and a tracking/reference number is generated as a future reference for the applicant.\nPost-Application Process:\nStep 01: Successfully submitted applications pop up in the concerned Officers console. The officer may assign a subordinate to make verifications through the portal.\nStep 02: Subsequent to preliminary verification, the application is placed in the scrutiny committee for detailed checks.\nStep 03: Minutes of the Scrutiny Committee meeting get uploaded and Forwarded to the H.O.\nStep 04: Applications/ Pops up in the Officer’s Console of Head Office. Officer assigns to the Assistant concerned and allotted with the District concerned.\nStep 05: The assistant processes the application through PFMS. Account details get auto-verified in PFMS.\nStep 06: On successful PFMS verification, Print Advice is generated through PFMS.\nStep 07: Approving authority approves for disbursement of the benefit through PFMS.\n(User Manual)",
+      "documents": "Documents required for Registration under A.B.O.C.W.W.B:\nPassport size photograph (Applicant and Nominee)\nProof of Age/DOB\nCopy of Aadhaar Card\nCopy of Voter ID Card\nBank passbook first page\nExperience Certificate/Employers Certificate (90 days working record to check eligibility)\nCompletely filled Nomination Form\nAny other relevant documents\nDocuments required for Grant of Scheme:\nABOCWWB ID Card\nAttested Copy of ID Card\nCopy of Payslip of Account Pay book Showing Monthly Contribution Deposited\nAccident report from the Employer/Principal Employer/Local Police Authority\nBank passbook first page\nAll documents of treatment in the Government Hospital\nPhoto of the part of the person affected due to the accident\nPercentage of Disability Certificate from the Appropriate Authority\nAny other relevant documents",
+      "references": "Guidelines\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200,
+    1000,
+    20000,
+    25000,
+    50000,
+    75000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "https://abocwwb.assam.gov.in/",
+      "url": "https://abocwwb.assam.gov.in/"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://abocwwb.assam.gov.in/pdf/index_notifications/1750500986_USER%20MANUAL%20(WORKER).pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://abocwwb.assam.gov.in/about/benefits"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ma-abocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

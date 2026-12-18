@@ -1,0 +1,37 @@
+{
+  "id": "ms_fpc",
+  "tier": "catalog",
+  "name": {
+    "en": "Fruit Processing Centre"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Fruit Processing Centre” was launched by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya to disseminate technical knowhow to youth entrepreneurs, farmers, and housewives through the practical demonstration on the importance of fruit preservation and to manufacture quality processed fruit products such as Squashes, Jams, Jelly, canned fruits and Juices under the trade name ‘Meg Fruits Products’.",
+      "benefits": "Pattern of Assistance:\nTraining and Demonstration\nType of Assistance:\nAwareness, Capacity building on fruit and vegetable processing",
+      "eligibility": "The applicant should be a permanent resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The bonafide farmer can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the required documents at the nearest office of the Horticulture Development Officer of a CD Block/ Horticulture Circle.\nMode of Selection of Beneficiary(s):\nThe bonafide farmers shall be selected on a first come first serve basis.\nWhom to Contact:\n1. District Horticulture Officer\n2. Assistant Director of Horticulture i/c FP Center\n3. Horticulture Development Officer",
+      "documents": "Passport-size photograph\nIdentity Proof\nOther relevant documents as required",
+      "references": "Official Website"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "District Horticulture Officer",
+      "url": "https://megagriculture.gov.in/PUBLIC/contacts_horticulture.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesH.aspx?schid=106"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fpc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

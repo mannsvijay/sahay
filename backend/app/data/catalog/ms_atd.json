@@ -1,0 +1,39 @@
+{
+  "id": "ms_atd",
+  "tier": "catalog",
+  "name": {
+    "en": "Allowance To Dwarf"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The acceptance of the basic needs of the citizens of the country financially is governed by the pension scheme for all the states. The benefit of the pension scheme is provided by dividing the citizens below the poverty line into old age, minor, destitute, widow and orphan destitute etc. Keeping in mind the social security of the bonds by the state government, the purpose of providing housing allowance per month is to operate the Born Pension Scheme.\nState of Haryana introduced the Dwarf Allowance Scheme in support for the dwarfs to avail equal opportunities in all sectors. A dwarf individuals who are living in various parts of the State are being given an allowance @ Rs. 2500 (w.e.f. 01-04-2021) per month per beneficiary. A male person of height 3 feet 8 inches or less height and a female of height 3 feet 3 inches or less (equivalent to 70% handicapped) is entitled to monthly pension.",
+      "benefits": "The allowance is Rs. 2500/- per month, effective from 01.04.2021.",
+      "eligibility": "Eligibility Criteria\nThe applicant should be a Domicile of Haryana State and should have been residing in Haryana State for the last year at the time of submission of the application.\nThe age of the applicant shall not be less than 18 years.\nThe applicant must submit a certificate from the Civil Surgeon in support of his/her being a Dwarf.",
+      "application_process": "Offline",
+      "documents": "List of the required documents\nThe applicant will have to give a certificate of dwarfism from the District Medical Officer / Civil Surgeon.\nBirth certificate.\nIncome certificate.\n Photocopy of the first page of the bank account.\n Address proof.\nAadhaar card.\n A recent photograph of the applicant.\n Caste certificate.",
+      "references": "Guidelines\n\nFom Link"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500
+  ],
+  "official_links": [
+    {
+      "text": "official site",
+      "url": "https://edisha.gov.in/downloadforms"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socialjusticehry.gov.in/allowance-to-dwarfs/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/atd",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

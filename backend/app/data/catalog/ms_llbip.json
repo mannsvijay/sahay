@@ -1,0 +1,45 @@
+{
+  "id": "ms_llbip",
+  "tier": "catalog",
+  "name": {
+    "en": "LLB Internship Programme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Ministry of Law and Justice under the Department of Justice (DoJ) has introduced an Internship Programme named \"LLB Internship Programme\" for young law students. The purpose of this Programme is to well acquaint young law students with the working of Department of Justice by giving training in the field of research & referencing work, in various specialized areas of justice delivery, such as:-\nAccess to Justice (Tele-Law, Nyaya Bandhu, Legal Aid, Pro Bono Legal Services);\ne-Courts services;\nFast Track Special Courts;\nNational Mission for Justice Delivery & Legal Reforms and;\nCSS for Development of Infrastructure Facilities in the District and Subordinate Judiciary.\nDuration & Timings\nDuration of internship ordinarily remain for a period of one month (four weeks). Monthly internship shall start from 01.06.2023 onwards during the current financial year (FY 2024-25). The following three slots offered during the Ist phase (Summer Programme):\nFrom 10.06.2024 to 09.07,2024 with last date for calling application on 05.06.2024.\nFrom 10.07.2024 to 09.08.2024 with last date for calling application on 05.07,2024.\nFrom 12.08.2024 to 11.09.2024 (10th and 11th August 2024 being Saturday and Sunday) with last date for calling application on 05.08.2024.\nNumber of Interns\nThe maximum number of interns to be allowed in a given monthly slots will be 10 candidates only subject to requirement of the Department.\nPlacement\nEach selected intern shall be posted with an officer of the level of Deputy Secretary/Director/Joint Secretary/ or the O/o Secretary, Department of Justice, O/o the Minister of State, Law & Justice (Independent Charge) with the approval of the Competent Authority.\nAttendance\nFor satisfactory completion inter-alia, 90% attendance is mandatory. This is a full-time internship to be attended physically.\nTo seek any kind of clarifications\nUnder Secretary (Admn.) at Tele-: 011-23072138. Email-: yadav.sanjay05@nic.in.",
+      "benefits": "Honorarium\nThe interns may be given an honorarium of ₹ 5,000/- on completion of their internship.\nCertificate\nOn satisfactory completion of the internship, a Certificate of Internship shall be awarded.",
+      "eligibility": "Indian students who have completed :\n2nd year of study and have written the examination to enter 3rd year or;\nstudying in the 3rd year of three-year degree course or;\nthe students studying in the 4th year who have written examination to enter 5th year or;\nstudying in the 5th year of five-year degree course.",
+      "exclusions": "The Internship is neither employment nor an assurance of employment with the Department.\nNo TA/DA or remuneration other than Honorarium will be paid to the Interns by the Department of Justice.\nCandidates who have completed their internship with Department of Justice during earlier years and earlier Batches will not be considered for internship programme of the Department of Justice for the Current Financial Year.",
+      "application_process": "Online\nOffline\nVisit the official website of Department of Justice - LLB Internship Programme Online Application page: https://dashboard.doj.gov.in/internship/\n\nFill the complete application form by choosing the Month of Internship and uploading all the documents.\nClick Submit.\nNote:\nLast date for applications for the Ist Phase (summer programme):\nThe last date for application for the Ist slot will be 05.06.2024.\nThe last date for application for the 2nd slot will be 05.07.2024.\nThe last date for application for the 3rd slot will 05.08.2024.",
+      "documents": "Aadhaar Card\nPassport size photograph\nPassing Certificate/Degree/Marksheet of Graduation/Post Graduation\nA Letter from the Supervisor/Head of the Department/Principal indicating their Status in the Institution\nNo Objection Certificate (NOC) from the Institution\nProof of Identity\nProof of Address\nIdentity Card/Proof of Enrolment into the Institute\nDetails of the Bank Account (for the disbursement of stipend)\nFile Format :\nFile name should not contain any Special Characters.\nOnly JPG and PNG formats are allowed for Photograph & Signature and PDF/JPG/PNG format for NOC.\nAll Files should be less than 100 KB.",
+      "references": "Guidelines\n\nInstructions"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://dashboard.doj.gov.in/internship/",
+      "url": "https://dashboard.doj.gov.in/internship/"
+    },
+    {
+      "text": "dashboard.doj.gov.in",
+      "url": "https://dashboard.doj.gov.in/internship/form.php."
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://dashboard.doj.gov.in/internship/assets/docs/internship.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/llbip",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

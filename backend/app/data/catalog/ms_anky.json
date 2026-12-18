@@ -1,0 +1,39 @@
+{
+  "id": "ms_anky",
+  "tier": "catalog",
+  "name": {
+    "en": "Atma Nirbhar Krishi Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "agriculture",
+    "finance_insurance",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "Atma Nirbhar Krishi Yojana (ANKY) is an ambitious scheme launched by the Chief Minister of Arunachal Pradesh with the aim of promoting self-reliance in the agriculture sector. Under this scheme, farmers are provided with financial assistance and support for various agricultural activities. The scheme focuses on scientific land terracing, doubling cropping, farm mechanization, and apiculture among other activities. Farmers can avail loans of up to Rs. 1.60 lakhs without collateral to invest in these activities.\n\nThe implementation of the scheme is overseen by a state-level committee headed by the Chief Minister. Various banks participate in providing loans under this scheme, enabling farmers to access financial resources easily.",
+      "benefits": "Financial assistance for agricultural activities: The scheme provides financial support to farmers for activities like scientific land terracing, doubling cropping, farm mechanization, and apiculture.\nLoan without collateral: Farmers can avail loans up to Rs. 1.60 lakhs without the need for collateral, facilitating access to financial resources.\nEnhanced productivity: By implementing modern farming techniques and practices, farmers can improve their productivity and income.\nEmpowerment of farmers: The scheme empowers farmers by providing them with financial resources and technical assistance to enhance their agricultural practices.\nPromotes self-reliance: ANKY aims to make farmers self-reliant by enabling them to invest in various agricultural activities and reduce dependence on external factors.\nEncourages diversified cropping: The scheme promotes the cultivation of different crops, including fruits like apple, kiwi, orange, areca nut, walnut, and persimmon, leading to diversification and increased income for farmers.\nSupport for women in agriculture: ANKY provides a platform for women farmers and members of self-help groups to access financial resources and contribute to the agricultural sector.",
+      "eligibility": "The applicant must be a resident of Arunachal Pradesh.\nThe farmer should possess the necessary land for agricultural activities.\nWomen farmers and members of self-help groups are also eligible to apply under the scheme.\nThe applicant must have a viable plan or proposal for the proposed agricultural activities.\nFarmers must meet the specific criteria set by participating banks for loan eligibility.",
+      "exclusions": "Non-agricultural activities: The scheme focuses specifically on agricultural activities and may not cover non-agricultural ventures.\nIneligible crops: Certain crops or activities may not be covered under the scheme's purview. Farmers should refer to the official guidelines for a comprehensive list of eligible crops and activities.\nNon-compliance: Farmers who fail to meet the eligibility criteria or follow the prescribed guidelines may be excluded from the scheme's benefits",
+      "application_process": "Offline\nStep 1: Visit the official website of the respective scheme or visit the nearest Agriculture/Horticulture Department office.\n\nStep 2: Obtain the application form for the desired scheme.\n\nStep 3: Fill in the application form with accurate details and attach the required documents.\n\nStep 4: Submit the completed application form along with the necessary documents to the concerned Agriculture/Horticulture Department office.\n\nStep 5: The application will be verified by the department officials.\n\nStep 6: Upon successful verification, the loan amount or subsidy, as applicable, will be disbursed to the farmer's bank account.",
+      "documents": "Proof of identity (Aadhaar card, voter ID card, PAN card, etc.)\nProof of address (ration card, utility bill, driving license, etc.)\nLand documents (ownership proof or lease agreement)\nBank account details\nPassport-size photographs\nIncome certificate\nCaste certificate (if applicable)\nSelf-help group registration certificate (for Atmanirbhar Bagwani Yojana)\nAny other specific documents mentioned in the application form or scheme guidelines.",
+      "faq": "Can farmers avail the benefits of both the Atmanirbhar Krishi Yojana and Atmanirbhar Bagwani Yojana simultaneously\n\nIs there any age limit for farmers to apply for these schemes?\n\nCan farmers from all districts of Arunachal Pradesh apply for these schemes?\n\nAre tenant farmers eligible to apply for the Atmanirbhar Krishi Yojana and Atmanirbhar Bagwani Yojana?\n\nHow can farmers apply for these schemes?\n\nCan farmers receive subsidies and loans simultaneously under these schemes?",
+      "references": "Official Notification"
+    }
+  },
+  "amounts_mentioned_inr": [
+    160000
+  ],
+  "official_links": [
+    {
+      "text": "Official Notification",
+      "url": "https://roing.nic.in/agriculture/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/anky",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

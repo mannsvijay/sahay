@@ -1,0 +1,48 @@
+{
+  "id": "ms_famdpwog",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance For The Marriage Of Daughters Of Poor Widows And Orphan Girls"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "women_child",
+    "finance_insurance",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme of \"Financial Assistance for the Marriage of Daughters of Poor Widows and Orphan Girls\" is the welfare scheme by the Government of National Capital Territory of Delhi to provide financial assistance to poor widows for performing the marriage of their daughters (up to two daughters) and to provide financial assistance to the guardians including Homes/Institutions or foster parents of an orphan girl or an orphan girl for her marriage.\n\nNote: This scheme was been transferred from the Department for the Welfare of SC/ST/OBC/Min. to Social Welfare Department from the financial year 2006-07.",
+      "benefits": "The quantum of Assistance is one-time ₹ 30,000/- up to two daughters only.",
+      "eligibility": "Financial assistance can be granted for performing marriage up to two daughters only.\nResidence of a minimum of 5 years in Delhi before the date of application.\nThe income of the applicant should be less than ₹ 1,00,000/-per year from all sources (including rent, interest/dividends on savings & investments, earnings from the farm, property sale proceeds, etc.) of the applicant.\nApplicant should have an Aadhar number\nThe Applicant should have a single-operated Aadhaar-linked account with any bank in the NCT of Delhi only.\nThe applicant should not be in receipt of any assistance from the discretionary fund of the Lt. Governor or the Chief Minister of Delhi for the same purpose.\nThe girl whose marriage is to be solemnized should be major on the date of marriage i.e. above 18 years of age.\nThe application must be submitted within a period of sixty days, before or after the date of the marriage being solemnized.",
+      "exclusions": "NA",
+      "application_process": "Online\nOffline\nThe application is to be made online on the e-District portal (Delhi) Link: https://edistrict.delhigovt.nic.in/\n\nSteps to register on the e-district portal of GNCTD -\nStep 1: Log on to https://edistrict.delhigovt.nic.in/\nStep 2: Under Citizen Corner click on \"New User\"\nStep 3: Click on select the document – Aadhar or Voter ID\nStep 4: Enter your Aadhar Card Number/Voter ID Card Number\nStep 5: Type the Captcha in the box shown. The \"Citizen Registration Form\" will Open.\nStep 6: Fill up all fields including details of the Present Residential Address\nStep 7: Enter Captcha, and Click on Continue.\nStep 8: Login ID and Password will be received on the given mobile number/e-mail address.\nStep 9: Now Registration on the e-district portal is complete\n\n Steps to register for the scheme -\nStep 1: Click on Registered User Login. Enter the given login ID and Password. Enter Captcha and Click on Login.\nStep 2: Go to Main Page (Main Page) will open click on apply online. Drop Box applies for services will open – click on the link.\nStep 3: A list of Departments providing online services shall open – Select the Department of Women & Child Development.\nStep 4: Three Financial Assistance Schemes will be shown. Choose the relevant scheme and Click on Apply.\nStep 5: Check the BASIC/PERSONAL DETAILS FORM and click on Continue. The form will open fill up all required fields & upload all required documents as per the requirement of the scheme selected.\nStep 6: Then click next and upload the photograph. Then click on finish. One OTP will be received on the registered mobile number. Enter OTP and Submit.\nStep 7: Acknowledgment of successful submission shall be generated.",
+      "documents": "The application shall contain the recommendation from the Member of the Legislative Assembly of the National Capital Territory of Delhi or the Member of Parliament of the area concerned.\nThe following self-attested documents shall be scanned and uploaded/attached with the application:-\nIn the case of the Widow applicant a copy of the death certificate of her husband issued by the Registrar- Births & Deaths;\nA copy of the Ration card or voter identity card or any proof of residence;\nA self-declaration with regard to the income of the applicant\nAge proof of the girl in the form of a school leaving certificate or date of birth certificate issued by the Registrar of Births & Deaths\nIn the case of an orphan girl growing up on her own, an affidavit on stamp paper duly attested by a Metropolitan or Executive Magistrate or a Notary or a certificate from a Gazetted Officer to the effect that she is an orphan.\nIn the case of a girl brought up by a guardian or foster parent or relative, such persons or guardians should submit the affidavits to the effect that the girl is an orphan and he/they have brought her up.\nA marriage invitation card for the marriage for which financial assistance is sought.\nSelf-declaration to the effect that no financial assistance has been received by the applicant from any other Govt. organization, Non-Govt. organization, Municipal Corporation of Delhi or New Delhi Municipal Corporation, or any other statutory or non-statutory agency for this purpose.\nAadhar Card\nResidence proof of last 5-year residence in Delhi.\nBank account details (Single –operated Aadhar linked) in Delhi only.\nBank passbook/statement for the last year.\nIn the case of SC/ST applicants, a caste certificate in the name of the applicant issued by a competent authority, and in the case of minority applicants self-declaration of the religion of the applicant duly verified by the religious institution has to be submitted.\nOne passport-size photo of the applicant.\nOne photograph of the Marriage Ceremony.",
+      "faq": "Is Aadhaar Number Necessary For Applying For WDM?\n\nWhat Kind Of Bank Account Is Required To Avail Of WDM Benefits?\n\nWhat are documents required for residential proof for WDM benefits?\n\nWhat Are The Documents Required For Proof Of Age For A Girl Whose Marriage Is Being Performed?\n\nCan An Applicant Apply For Financial Assistance Under WDM Who Is Not A Resident Of Delhi?\n\nIs There Any Annual Income Limit For Getting Financial Assistance WDM Scheme?\n\nWhat Is The Quantum Of Financial Assistance Under The WDM Scheme?\n\nIs Any Recommendation Or Attestation Required?\n\nIs There Any Verification Required Before Getting WDM Scheme Benefits?\n\nWhat Is The Procedure To Change The Bank Account Details?\n\nWhat Is The Procedure To Change The Address? If The Applicant Shifted Within Delhi.\n\nIs There Any Provision For Punishment? If Anyone Tries To Get Financial Assistance Through Forged Documents.\n\nWhat Is The Prescribed Timeline Of Acceptance/ Rejection And Sanctioning For Payment Of The Application Form?\n\nHow Can I Check My Aadhar Linking Status?",
+      "references": "Guidelines\n\nFAQ"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "https://edistrict.delhigovt.nic.in/",
+      "url": "https://edistrict.delhigovt.nic.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://wcd.delhi.gov.in/sites/default/files/WCD/generic_multiple_files/adharnotificationwidowandwdmscheme2022.pdf"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://edistrict.delhigovt.nic.in/eDownload/FaqForm/Faq_1401.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/famdpwog",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

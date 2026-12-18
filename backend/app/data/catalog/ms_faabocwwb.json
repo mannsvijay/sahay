@@ -1,0 +1,47 @@
+{
+  "id": "ms_faabocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Funeral Assistance (A.B.O.C.W.W.B)"
+  },
+  "level": "state",
+  "state": "Assam",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Funeral Assistance” was started by the Assam Building and Other Construction Workers Welfare Board (A.B.O.C.W.W.B), Labour Welfare Department, Government of Assam. Under this scheme, financial assistance shall be given to the nominees/dependents of a deceased registered worker, towards funeral expenses.",
+      "benefits": "The financial assistance of ₹5,000/- shall be given to the nominees/dependents of a deceased registered worker, towards funeral expenses.",
+      "eligibility": "The applicant should be a permanent resident of Assam.\nThe applicant should be a nominee/dependent of deceased worker.\nThe deceased worker should have been engaged in any building and other construction work.\nThe deceased worker should have been registered with the Assam Building and Other Construction Workers Welfare Board.\nThe deceased worker should have had an active membership with the Board.",
+      "application_process": "Online\nOnline - Via CSCs\nApplication Process to apply under the scheme:\nStep 1: Visit the official website: https://abocwwb.assam.gov.in/\nStep 2: Click on the ‘New Registration’ option under the ‘Construction Worker’ section on the homepage.\nStep 3: Select ‘No’ if you are a new worker. If you are already registered with the Assam BOCW Board or another State BOCW Board, select ‘Yes’ and follow the onboarding process.\nStep 4: Enter your mobile number and click on the ‘Validate’ button to proceed.\nStep 5: Select the ‘New Registration’ option and provide the required details, including District and Office. Accept the Aadhaar consent and complete Aadhaar/VID-based eKYC through OTP verification.\nStep 6: After successful Aadhaar eKYC, click on the ‘Register Now’ button to generate your Temporary Registration ID (Ticket ID). Save this ID for future reference.\nStep 7: Fill in the required Basic Details, Address Details, Bank Details, Family/Nominee Details and 90-Day Work Experience Certificate details.\nStep 8: Provide information about other flagship schemes, if applicable, and upload the required supporting documents in the prescribed format.\nStep 9: Review the application details and uploaded documents. Make corrections, if required, and click on the ‘Final Submit’ button.\nStep 10: Proceed to the payment portal and complete the registration fee payment through the available payment options.\nStep 11: After successful payment, download the Acknowledgement Receipt and Payment Receipt for future reference.\nNote: Applicants must be between 18 and 55 years of age and should have completed at least 90 days of construction-related work during the last 12 months. They must also have an Aadhaar-linked mobile number and an e-Shram UAN. Workers from other states must have a present address or work location in Assam.\n(User Manual)",
+      "documents": "Original copy of the Account Pay Book issued by the Board\nOriginal Registration Form with enclosed all original Documents (at the time of apply)\nActive Bank A/c details copy with IFSC code along with the updated bank statement.\nRelationship Proof Documents of the Deceased Beneficiary with the given Nominee\nAadhaar Card",
+      "references": "Guidelines\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://abocwwb.assam.gov.in/",
+      "url": "https://abocwwb.assam.gov.in/?utm_source=chatgpt.com"
+    },
+    {
+      "text": "(User Manual)",
+      "url": "https://abocwwb.assam.gov.in/pdf/index_notifications/1750500986_USER%20MANUAL%20(WORKER).pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://abocwwb.assam.gov.in/about/benefits"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://abocwwb.assam.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/faabocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

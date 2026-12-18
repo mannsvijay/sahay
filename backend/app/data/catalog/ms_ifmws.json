@@ -1,0 +1,37 @@
+{
+  "id": "ms_ifmws",
+  "tier": "catalog",
+  "name": {
+    "en": "Integrated Farming in Micro Watershed Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Integrated Farming in Micro Watershed” was launched by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya to promote integrated farming activities for improved livelihood in a complementary manner.\nNote: This availability of the above state plan scheme in any particular year is subject to the availability of funds and necessary sanction by the State Government. The continuation of any scheme in a particular year is also subject to the discretion of the State Government. Farmers are therefore advised to check the availability of any scheme with the respective District Agriculture Officers.",
+      "benefits": "Type of Assistance and Entitlement:\nTraining, Awareness program, Extension, Technology support, and Subsidy on inputs.",
+      "eligibility": "The applicant should be a permanent resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.\nThe applicant should possess their own land or leased land of at least 0.025 hectares or more.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible bonafide farmer can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the documents at the nearest office of the Agriculture Development Officer of a CD Block/Agriculture Circle.\nMode of Selection of Beneficiary(s):\nThe bonafide farmers shall be selected on a first come first serve basis.\nWhom to Contact:\nAgriculture Development Officer of respective CD Block/Agriculture circle\nSub-Divisional Agricultural Officer of the concerned sub-divisions\nDistrict Agricultural Officer of the concerned districts",
+      "documents": "1.\tPassport-size photograph\n2.\tIdentity Proof\n3.\tBank passbook/account details\n4.\tDocuments proof of possessing own or leased land\n5.\tAny other document as required",
+      "references": "Official Website\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/Home.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "http://megsrcw.nic.in/sites/default/files/field/II%20schemes%20progs%20services%20under%20line%20deptts.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ifmws",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

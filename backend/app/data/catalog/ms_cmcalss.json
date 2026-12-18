@@ -1,0 +1,48 @@
+{
+  "id": "ms_cmcalss",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister's COVID-19 Affected Livelihood Support Scheme"
+  },
+  "level": "state",
+  "state": "Manipur",
+  "categories": [
+    "business",
+    "employment",
+    "agriculture",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The guidelines of the \"Chief Minister's COVID-19 Affected Livelihood Support Scheme\" were approved by the Dept. of Social Welfare, Govt. of Manipur on 6th July 2021. The COVID-19 Pandemic and the resulting economic dislocations have severely affected the livelihood of a large percentage of the population, especially vulnerable groups including daily wage earners, those without a regular source of income, and without sufficient savings to fall back upon. There is a need to have additional direct income support for these vulnerable groups. The beneficiary will be those domiciled in Manipur, whose livelihood has been adversely affected by the COVID-19 Pandemic leading to an inability to maintain a basic minimum standard of living. There can be only one beneficiary per family. This beneficiary must be the main bread earner and should be employed in the informal sector.",
+      "benefits": "Direct Cash Transfer of ₹ 5,000/- in 2 (two) equal installments (₹ 2,500/- per installment) to every identified family.",
+      "eligibility": "The applicant should be domiciled in the state of Manipur.\nThe livelihood of the applicant should have been adversely affected by the COVID-19 pandemic, leading to an inability to maintain a basic minimum standard of living.\nThe applicant should be the only applicant from the family.\nThe applicant should be the main bread earner.\nThe applicant should be employed in the informal sector.\n\nThe applicants will include, but not be limited, to the following occupations:\n(a)\tStreet Vendor.\n(b)\tFarmer (includes Agriculture, Fisheries, Horticulture, and Animal Husbandry).\n(c)\tDaily-Wage Worker and Labourer.\n(d)\tConstruction-Site Worker.\n(e)\tPublic Transport Driver (Auto, Winger, Bus, Rickshaw, etc).\n(f)\t    School Van Driver.\n(g)\tShop Assistant.\n(h)\tArtisan.\n(i)     Weaver.\n(j)     Performing Artist\n(k)    Home-Based Business etc.\n\nInclusion Criteria (subject to exclusion criteria fulfillment):\n(a)\tRation Card Holder.\n(b)\tMGNREGA Card Holder.\n(c)\tPM-KISAN Beneficiary.\n(d)\tCMHT/ PMJAY Beneficiary.\n(e)\tPMUY Beneficiary.\n(f)\t    PM SVANidhi Beneficiary.\n(g)\tCMST/ CMAT Beneficiary.\n(h)\tPMAY (G) or PMAY (U) Beneficiary.\n(i)\t    SBM (G) or SBM (U) Beneficiary.\n(j)\t    Person in Vendor List of Municipalities or District Councils.\n(k)\tPerson with a permit for public transport/ school van in Municipalities or District Councils.",
+      "exclusions": "(a)\tGovernment employee and his/ her dependents.\n(b)\tA person receiving a Government pension and his/her dependents.\n(c)\tAn Income tax/ GST/ professional tax payee.\n(d)\tAny person less than 18 years old.",
+      "application_process": "Offline\nStep 1: The application form can be downloaded from the Department’s website www.socialwelfare.nic.in or collected from the District Social Welfare Offices, Office of CDPOs. The application forms are also available during MeeyamgiNumit at Chief Minister’s Darbar Hall.\nStep 2: Fill in the mandatory fields of the Application Form, and attach the supporting (self-attested) documents and the passport-sized photograph.\nStep 3: Submit the form to the Office of the District Social Welfare Officer concerned.\nStep 4: The first level of verification will be done by the field official/ staff deputed for the particular area. The official/ staff will verify the eligibility of the applicant to receive the benefits under the scheme.\nStep 5: The second level of verification will be by the Sub-divisional Officer. The third and final verification will be done by the Deputy Commissioner.\nStep 6: Following the approvals, a draft beneficiary list for the district will be prepared.\nStep 7: The draft beneficiary list will be examined by the District Level Committee.\nStep 8: The approved list will be the Verified Beneficiary List for the District, based on which cash transfers will be made. The name of the selected beneficiaries will be made available on the Department's website or displayed on the notice board of the Directorate, Social Welfare/ District Social Welfare Offices.\n\nNOTE 1: Helplines will be set up in every district to assist applicants and receive grievances and feedback.",
+      "documents": "Bank Account Details\nAadhaar Card\nIn the case of Street Vendors/Women Vendors: Street Vendor card/list of Municipalities or District Councils\nIn the case of public Transport Drivers (Autorickshaw, Cycle Rickshaw, Tata Magic, Winger, Bus): Permit for public transport issued by Transport Dept./Municipalities/District Councils\nIn the case of School Van Driver: School Van Permit/Certificate issued by the Transport Department / School Authority concerned\nIn the case of Artists / Performing artists: Beneficiary list of Chief Minister's Artistesingi Tengbang (CMAT)\n\nDocuments required in support of socio-economic status:\nDocument A: Copy of Registration/license/permit/ the of beneficiaries, etc.\nissued by the relevant Department in connection with the above profession/occupation.\nDocument B: Copy of the bank passbook containing details of the bank account number, name & details of the bank, and name of the account holder.\n\nNote 1: In case the applicant does not have an Aadhaar Number, then the Deputy Commissioner must certify the claim and allow other documents to be submitted (voter ID, MGNREGA Job Card, etc.)\nNote 2: Aadhaar Enrolment is a must before the release of the 2nd installment.",
+      "references": "Guidelines\n\nApplication Form\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://socialwelfare.mn.gov.in/media/filer_public/51/fd/51fda9bf-5542-4796-ad45-0bcfa0bb6bda/application_form_-_10__final-cmcalss__1-merged.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socialwelfare.mn.gov.in/media/filer_public/e5/c2/e5c27bf0-8ae4-4202-bd97-f7fb263684c5/cmcalss1.pdf"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://socialwelfare.mn.gov.in/media/filer_public/9b/89/9b894ea8-09c5-4ed6-8179-211322634f7f/frequently_asked_questions-_cmcalss_10_1.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmcalss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

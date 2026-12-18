@@ -1,0 +1,59 @@
+{
+  "id": "ms_faspalscf",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance Scheme for Purchase of Agricultural Land to Scheduled Caste Farmers"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture",
+    "social_welfare",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance Scheme for Purchase of Agricultural Land to Scheduled Caste Farmers” is implemented by the Director Scheduled Caste Welfare, Department of Social Justice & Empowerment, Government of Gujarat. The scheme was launched in the year 1986. Under the scheme, financial assistance is provided to farmers belonging to the scheduled castes to purchase agricultural land, with a maximum limit of 2 acres, for self-cultivation. This initiative aims to enhance their income, particularly considering the dependence of many scheduled caste individuals on farm labour.",
+      "benefits": "Under the scheme, Scheduled caste farmers are provided with financial assistance of ₹1,00,000/- per acre to purchase agricultural land.\nAssistance is provided up to ₹2,00,000/- for a maximum of 2 acres to enable the purchase of agricultural land.",
+      "eligibility": "The applicant should belong to Scheduled Castes Category.\nThe applicant should be a native of Gujarat.\nThe applicant must be an agricultural labourer.\nThe annual income limit will be ₹6,00,000/- for rural areas and ₹6,00,000/- for urban areas.\nExcluding government assistance, only the beneficiary who is able to purchase the land is eligible for the benefit.\nOnly one member of the family is eligible for the benefit.\nBeneficiaries of land acquired with government assistance will be subject to non-sale for 15 years.\nUnder this scheme, assistance will be available for purchasing agricultural land from government or private individuals.",
+      "application_process": "Online\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc. and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10: Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Passport-size Photograph\nAadhaar Card of the applicant\nCaste Certificate issued by the competent authority\nProof of being a farmer/agricultural worker\nIncome certificate\nValid copy Revenue (Revenue) Department's permission to sell land\nTrue copy of revenue account permission for sale of land\nCopy of first page of Bank Passbook/Cancelled Cheque (in applicant's name)\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nApplication Form\n\nE-Samaj Kalyan Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000,
+    200000,
+    600000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/1582?lang=Gujarati"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=W3MI1Y5hLCqBY8BQ/1SGDQ=="
+    },
+    {
+      "text": "Application Form",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/App_form_4_14102021_45932.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/faspalscf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

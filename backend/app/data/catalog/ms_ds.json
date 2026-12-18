@@ -1,0 +1,46 @@
+{
+  "id": "ms_ds",
+  "tier": "catalog",
+  "name": {
+    "en": "Design Scheme Under MSME Innovative Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "business",
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched by the Ministry of Micro, Small & Medium Enterprises ,Design scheme will help MSMEs to avail advice on all aspects of design. It helps MSMEs realize and achieve their design-related objectives. This specialist advice will be provided by experienced designers for new product development as well as enhancing existing product portfolio.\nThe Design scheme is divided in two major parts, viz., Design Projects and Design Awareness Programme.\nDesign Project: To facilitate MSMEs to develop new design strategies and or design-related products through interventions and consultancy.\nDesign Awareness Programme: The objective is to create general awareness and sensitization about the value and power of design for businesses through seminars, talks, workshops etc. The purpose of these activities is to sensitize MSMEs about the usage of design/innovation in various facets of their industry.",
+      "benefits": "Design Project: Financial assistance under this activity will be utilised for engagement of design consultants for design interventions and expenses pertaining to development of prototype/product. For the design projects approved for any MSME, 75% (Micro) and 60% (Small & Medium) of the total project cost will be contributed by Government of India, up to a maximum of ₹ 40,000,00/- and the remaining project cost will be borne by MSMEs and deposited to the IA.\nThe total project cost will be provided as a grant in 3 stages:\nStage 1: Strategy & Concept- 40%\nStage 2: Detail Design - 30%\nStage 3: Successful Completion of the prototype/product and Final Report submission - 30%.\n\nStudent Project: This component supports design work of bona-fide students by providing financial assistance up to ₹ 2,50,000/-. For the student design projects approved for any MSME,75% of the total project cost will be contributed by Government of India, up to a maximum of ₹ 2,50,000/- and the remaining project cost will be borne by MSME and deposited to the IA.",
+      "eligibility": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises.\nShould have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate.",
+      "application_process": "Online\nRegistration Process:\nStep 01: After opening the website https://innovative.msme.gov.in/ , click on Design.\nStep 02: On the next window, click on Join Design Scheme.\nStep 03: Put the Udyam Registration Number along with the Registered Moblile Number.\nStep 04: Click on Validate.",
+      "documents": "Udyog Aadhaar Memorandum (UAM) or Udyam Registration (UR) certificate.\nUAM Registered mobile number.",
+      "references": "Guidelines\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [
+    250000,
+    4000000
+  ],
+  "official_links": [
+    {
+      "text": "https://innovative.msme.gov.in/",
+      "url": "https://innovative.msme.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://innovative.msme.gov.in/Home/AboutUs"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://innovative.msme.gov.in/Documents/MSME_InnovativeFAQ.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ds",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ms_gssvhhi",
+  "tier": "catalog",
+  "name": {
+    "en": "Government Special School for the Visually Handicapped and the Hearing Impaired"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "women_child",
+    "education",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Government Special School for the Visually Handicapped and the Hearing Impaired” by the Department of Social Welfare, Government of Puducherry, was introduced to facilitate the education and self-confidence development of visually impaired and hearing-impaired children.",
+      "benefits": "Free boarding and lodging facilities for the children admitted.\nFree academic education within the campus, along with training in vocal/instrumental music by specially appointed teachers.\nFree supply of two sets of uniform dress per year for all school inmates.\nFree distribution of text books, note books, and other educational necessities.\nFree supply of daily living needs.\nFree supply of Brailee books for visually impaired children.\nFree annual tour arranged for all admitted children.\nFree supply of hearing aids.\nSeparate accommodation facilities available for boys and girls in these schools.",
+      "eligibility": "The applicant should be a child who has completed 5 years of age.\nThe child must be visually impaired and hearing impaired.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Adhaar Card.\nVoter ID.\nAddress Proof.\nRation Card.\nAge Proof.\nDisability/Medical Certificate.\nTransfer Certificate.",
+      "references": "Citizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gssvhhi",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

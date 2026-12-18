@@ -1,0 +1,45 @@
+{
+  "id": "ms_dwps",
+  "tier": "catalog",
+  "name": {
+    "en": "Destitute Widow Pension Scheme"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "women_child",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The 'Destitute Widow Pension Scheme' is a state scheme launched by the Social Welfare and Women Empowerment Department, Government of Tamil Nadu. The scheme aims to provide a pension of ₹1,000/- to the destitute widows who are 18 years and above in age. The widow is also provided with one free saree during Pongal and Deepavali, and free rice in the Anganwadi Centres. Interested applicants should apply via CSC.",
+      "benefits": "Pension:\n₹1,000/- per month.\nFree Clothes during Pongal and Deepavali:\nOne free saree.\nFree Rice in Anganwadi Centres:\n2kg/month to those who are taking nutritious meals.\n4kg/month to those who are not taking nutritious meals.",
+      "eligibility": "The applicant should be a widow.\nThe applicant should be destitute.\nThe applicant's age should be 18 years and above.\nThe applicant's fixed assets should not exceed ₹1,00,000/-.",
+      "application_process": "Online - Via CSCs\nStep 1: The applicant should gather copies of the necessary documents needed to apply for the concerned scheme.\nStep 2: The applicant should visit the nearest Common Service Center (CSC) and complete the Biometric Verification Process.\nStep 3: In the application form, fill in all the mandatory fields and upload copies of all the mandatory documents.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Applicant's Photo.\nAadhaar Card.\nProof of Age.\nAadhaar Consent Form.\nSmart Ration Card or Any Address Proof.\nHusband Death Certificate.\nSelf–declaration of Applicant.\nWidow Certificate.\nAny Identity Proof (Voter ID Card, Passport, PAN Card, Driving License).\nBank Passbook.",
+      "references": "Citizen's Charter"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Common Service Center",
+      "url": "https://tnega.tn.gov.in/csclocation"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/swwe_e_cc_2022_23.pdf"
+    },
+    {
+      "text": "Documents Required",
+      "url": "https://tnlegalservices.tn.gov.in/swwe/Annexure_English.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dwps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

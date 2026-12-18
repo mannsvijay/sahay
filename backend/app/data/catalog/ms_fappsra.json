@@ -1,0 +1,46 @@
+{
+  "id": "ms_fappsra",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Pre-primary School In Remote Areas"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "education",
+    "employment",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Financial Assistance to Pre-Primary School in Remote Areas\" by the Department of Tribal Welfare, Government of Goa provides financial assistance to set up pre-primary schools in the remote tribal areas which lack the facility of pre-primary education for the tribal population. Financial assistance in the form of rent amount payable for the premises, fixed remuneration to one Teacher, one helper, teaching aid/equipment, toys, and mid-meal will be provided under this scheme.",
+      "benefits": "Rent\nUp to ₹ 2,000/- per month recurring expenditure depending upon the quality of the facility.\n\nSnacks\n₹ 300/- per month per student as refreshment expenses\n\nTeaching Aids/ Toys and Other Teaching Materials\nFixed Amount of ₹ 25,000/- for the first year.\nFor the next four years, ₹ 15,000/- per annum for Toys and other teaching material.\n\nRemuneration of Trained Teacher\nFixed Remuneration of ₹ 10,000/- per month for Trained Teacher (₹ 8,000/- per month if the Teacher is untrained).\nEvery year, an incremental rise of 10% to the remuneration of the trained Teacher, subject to satisfactory performance during the preceding year.\nOne additional Teacher will be sanctioned in cases where the number of ST students exceeds 20 to form a separate class.\n\nRemuneration of the Helper\nThe rate prescribed under the minimum wages Act and as revised by the Government under the Minimum Wages Act from time to time.\nOne additional Helper will be sanctioned in cases where the number of ST students exceeds 20 to form a separate class.\n\nMode of Disbursal\nThe amount of benefit will be transferred electronically to the Bank Account of the beneficiaries.",
+      "eligibility": "There should not be a pre-primary school already existing in the locality.\nThe school should have at least ten (10) Scheduled Tribe (ST) students in a class of twenty (20) students, to avail the benefit of one post of teacher and one post of Helper.\nEducational Qualification/Training for the Trained Teacher will be as per the eligibility requirements fixed by the Education Department for Primary Teachers/Pre-Primary Teachers.\nIn case no trained teacher is available in that particular locality, the Government may consider the appointment of an untrained teacher. The untrained teacher shall obtain the necessary qualification within a period of 3 years.\n\nAgencies/ Individuals\n1. Existing Primary Schools including Government Primary schools/ High Schools from the locality.\n2. NGO with three years of experience in the line of managing pre-primary schools.\n3. Trained teacher having experience in teaching pre-primary students.",
+      "application_process": "Offline\nStep 1: The interested persons/ agencies should visit the Department of Tribal Welfare, Govt. of Goa, Shram Shakti Bhavan,\n5th Floor, Patto, Panaji-Goa, - 403 001.\nStep 2: Take a print of the proforma of the application form, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the Director.\n\nScrutiny and Sanction\nThe applications received will be scrutinized by the Director of Tribal Welfare and will be placed before the state-level committee for consideration of the cases.",
+      "documents": "1. Resolution of the Gramsabha/Village Panchayat.\n2. NOC / Lease agreement of the owner of the premises in which the Pre-primary school will be set up.\n3. Experience certificate of the applicant/ agency.\n4. List of the Scheduled Tribe Students who would be admitted to the Pre-primary school in prescribed Proforma.\n5. Name and other details of the Teacher/Helper in the prescribed proforma.\n6. Application for registration of Pre-Primary School with the Education Department.",
+      "references": "Notification\n\nCitizen's Charter"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300,
+    2000,
+    8000,
+    10000,
+    15000,
+    25000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.tribalwelfare.goa.gov.in/attachments/article/56/Notification%20A.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/05/Citizen-Charter-2022-tribal-welfare.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fappsra",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

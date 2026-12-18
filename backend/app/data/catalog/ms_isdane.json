@@ -1,0 +1,43 @@
+{
+  "id": "ms_isdane",
+  "tier": "catalog",
+  "name": {
+    "en": "Industrial Skill Development Allowance To The New Employees Employed In Industries In H.p"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "employment",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Industrial Skill Development Allowance Scheme for New Employees Employed in Industries in Himachal Pradesh is implemented by the Labour and Employment Department, Government of Himachal Pradesh. The scheme was announced in the Budget Speech of the Hon’ble Chief Minister for the financial year 2018–19. It aims to provide financial assistance to eligible newly employed workers in industries across Himachal Pradesh to support their on-the-job skill development and upgradation.\nObjective:\na) This scheme intends to provide allowance to eligible Himachali youth for their on job skill up gradation by way of working in an Industry/Industrial Establishment.\nb) This in turn will enable such youth to develop their skill in employment and boost prospectives of better employment.",
+      "benefits": "Rate of Industrial Skill Development Allowance:\nAllowance shall be payable to each eligible applicant for a maximum period of two years; subject to fulfilling eligibility criteria & timely submission of attested copies of 5th/ 8th/matriculation marks sheet/certificate (in case of illiterate applicant birth certificate issued by the competent authority), to ascertain age & educational qualification and Affidavit as per form (iii),\nat the following rates:\na) For Physically Challenged person who have minimum 50% permanent disability recorded in her/his Employment Exchange record (X-I), @ ₹1500/- (₹ One Thousand Five Hundred) per month.\nb) For all other categories of Persons @ ₹1000/- (₹ One Thousand) per month.",
+      "eligibility": "Subject to the provisions of this Scheme, all such apprentice & fresh recruits shall be eligible for the grant of Industrial Skill Development Allowance, who fulfils the following criteria:\na) She/he should be freshly employed in any industry/industrial establishment or engaged as an apprentice trainee as defined under the Scheme or part-time worker.\nb) She/he should be a Bonafide Himachali.\nc) There will be no requirement of minimum educational qualification to be eligible under the Scheme (illiterate, 5th pass, 8th pass or any other qualification applicants are eligible).\nd) She/he should be registered in any Employment Exchange in Himachal Pradesh as on the date of application.\ne) She/he should be 18 years and above but below 36 years of age, as on the date of application.\nf) She/he should not have residential facility provided free of cost by the Employer.\ng) She/he should not be a dismissed Government employee.\nh) She/he should not be convicted of any offence resulting in imprisonment for a period of 48 hours or more.\ni) She/he should not have already availed Skill Development Allowance and Unemployment Allowance for 24 months. However in case she/he has availed Skill Development Allowance or Unemployment Allowance for below the period of 24 months, for the remaining months she/he will be entitled for allowance under this Scheme, subject to fulfilment of eligibility conditions.\nj) This benefit shall be given to every new/freshly employees, employed in Industries in Himachal Pradesh, who are earning gross monthly salary/emoluments/stipend of less than or equal to Rs. 15000/- per month ( gross salary includes basic pay + all other emoluments, which are paid to the concerned employee/person on monthly basis except bonus or other annual incentives) .",
+      "exclusions": "The following categories of persons shall not be eligible to receive Industrial Skill Development Allowance under this Scheme:\na) A person who is not a Bonafide Himachali.\nb) A person who has not attained the age of 18 years and who has attained the age of 36 years.\nc) A person who has already availed Skill Development Allowance or Unemployment Allowance\nfor 2 years (in a single Scheme or combined.\nd) An apprentice/employee/person who is already engaged/recruited in an Industrial Establishment\nbefore the date of notification of this Scheme (except part-time).\ne) Any person who does not fulfill any of the criteria given in Section 3.\nf). Should not be earning monthly gross salary/emoluments/stipend of more than Rs.15000 per\nmonth.",
+      "application_process": "Offline\nStep 1: Gather Required Documents\nEnsure that you have the necessary documents for the application, including:\nForm-(i): Application form for the grant of allowance.\nCertificate of Employment from the competent Officer/Authority of the concerned Industrial Establishment (as per form-(vi) appended in the Scheme).\nAffidavit (as per form(iii)) to be submitted in the subsequent month of March.\nStep 2: Complete the Application Form\nFill out the application form (Form-(i)) accurately with all the required information.\nInclude the necessary details such as personal information, employment details, and any other information as specified in the form.\nMake sure to attach the Certificate of Employment and any other supporting documents as mentioned in the form.\nStep 3: Submission Option 1 - In Person\nVisit the Employment Exchange in Himachal Pradesh where your name is registered.\nSubmit the duly completed application form along with the required documents.\nObtain a receipt as proof of submission (Form (ii)).\nStep 3: Submission Option 2 - By Post\nSend the completed application form along with the required documents by post to the Employment Exchange in Himachal Pradesh where your name is registered.\nEnsure that the envelope is properly addressed and has the correct postage.\nIt is advisable to send the application by registered or certified mail to track its delivery.\nStep 4: Affidavit Submission (Applicable for subsequent months of March)\nIf your initial claim is approved, you will be required to submit an Affidavit (as per form(iii)) in the subsequent month of March.\nPrepare the Affidavit as per the prescribed format and submit it to the Employment Exchange where your name is registered.\nStep 5: Application Processing\nThe Employment Exchange will thoroughly scrutinize the received applications within 45 days.\nThe eligibility for the allowance will be assessed based on the provided documents and information.\nIf the claim is found to be inadmissible, suitable orders (as per form (iv)) will be issued to inform the applicant.\nStep 6: Appeal (if necessary)\nIf you are aggrieved by the decision communicated in the orders issued under Step 5, you have the option to file an appeal.\nThe appeal should be addressed to the Director.\nThe decision of the Director on the appeal will be final.",
+      "documents": "Form-(i): Application form for the grant of allowance (to be obtained from the scheme authorities).\nCertificate of Employment: A document certifying your employment from the competent Officer/Authority of the concerned Industrial Establishment (as per form-(vi) appended in the Scheme).\nAffidavit: A sworn statement or declaration (as per form(iii)) to be submitted in the subsequent month of March (applicable for ongoing claims).\nAdditional supporting documents: The scheme guidelines may specify additional documents or proofs that need to be submitted along with the application. These may include:\nIdentification proof (such as Aadhaar card, voter ID, etc.).\nAddress proof (such as utility bills, ration card, etc.).\nEducational qualification certificates.\nSkill development training certificates (if applicable).\nAny other documents as mentioned in the scheme guidelines or as required for eligibility verification.",
+      "references": "Official Notification\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    1500,
+    15000
+  ],
+  "official_links": [
+    {
+      "text": "Official Notification",
+      "url": "https://himachal.nic.in/lep/ControlsAsync/ViewFTPFile?qs=KI3gZ53zz1z%2FJjOmnM%2Buv8qrdQfPcntvr%2BSyB%2Ff3qeLywgaMzmwyBist%2FyhSrxy2kOp92vsJGV7ERdj8o6BB50NltNJ1G3jifOelLVl8RAk%3D"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://himachal.nic.in/lep/ControlsAsync/ViewFTPFile?qs=KI3gZ53zz1z%2FJjOmnM%2Buv8qrdQfPcntvr%2BSyB%2Ff3qeLTI2Ec%2BanYTEyIT82GacqN3day8GCZXQ4%2B2JHWKfqOIvELSsqSMpMNEiW7yzw%2Fxak%3D"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/isdane",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

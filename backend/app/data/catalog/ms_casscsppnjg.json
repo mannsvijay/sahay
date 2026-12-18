@@ -1,0 +1,41 @@
+{
+  "id": "ms_casscsppnjg",
+  "tier": "catalog",
+  "name": {
+    "en": "Coaching Assistance Scheme For Scheduled Caste Students For Pre-Exam Preparation Like NEET, JEE, GUJCET"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "education",
+    "social_welfare",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Coaching Assistance Scheme for Scheduled Caste Students for Pre-Exam Preparation like NEET, JEE, GUJCET” was launched by the Government of Gujarat during the year 2014-15 to provide coaching assistance to the students of the Scheduled Caste category who are preparing for exams like NEET, JEE, GUJCET.\n        The scheme is being implemented for the development of Scheduled Castes of Gujarat State by the Director, of Scheduled Caste Welfare.",
+      "benefits": "Under this scheme, ₹20000/- or the actual fee to be paid whichever is less.\nThe assistance amount is directly credited to the student's bank account through DBT (Direct Benefit Transfer).",
+      "eligibility": "Eligibility Criteria of the Student:\n1.\tStudents should be of Scheduled Caste.\n2.\tThere is no income limit for students.\n3.\tStudents for preparation of exams like NEET, JEE, and GUJCET with 70% or more marks in Std. 10 and must be studying in Std. 12 (Science stream).\nEligibility Criteria of the Institute:\n1.\tThe organization should have more than three years of experience.\n2.\tThe organization should have a GST number/PAN card.\n3.\tInstitutions should have biometric (fingerprint) machines for student attendance.\n4.\tFaculty for NEET, and JEE who should have done M.Sc. in that subject.\n5.\tThe training institute should be registered under any one of the following Acts.\n•\tMumbai Public Trust Act, 1950\n•\tCompanies Act, 1956\n•\tShop and Establishment Act, 1948 (Shops and Institutions Act, 1948)",
+      "application_process": "Offline\nStep 1: To avail the benefits of the scheme, the students need to visit the nearest Office of Deputy Director, Office of Scheduled Caste Welfare. Further, the application form may be collected from the concerned office or downloaded from the official website.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized, and attach all the mandatory documents.\nStep 3: Submit the application form along with the documents to the concerned office.\nStep 4: After successful verification, the student can avail benefits of the scheme and the assistance amount is directly credited to the student's bank account through DBT (Direct Benefit Transfer).",
+      "documents": "Aadhaar Card\nEducational Certificates\nCaste Certificate\nRation Card\n12th certificate about studying in the school\nCancel cheque/the first page of the bank passbook\nPassport-size photograph\nCertificate from the institute in which students want to study\nAny other documents as asked by the concerned office",
+      "references": "Official Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "downloaded",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/Applciation_form_11-02-2022_3544.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/2225?lang=english"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/casscsppnjg",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

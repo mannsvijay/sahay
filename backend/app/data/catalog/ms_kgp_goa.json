@@ -1,0 +1,42 @@
+{
+  "id": "ms_kgp_goa",
+  "tier": "catalog",
+  "name": {
+    "en": "Kala Gaurav Puraskar"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "\"Kala Gaurav Puraskar\" by the Directorate of Art and Culture, Government of Goa, is presented to artists working in the field of Art and Culture who have given outstanding contributions in their respective fields of art. Such artists need to be felicitated and their substantial contribution needs to be recognized.\n\nObjectives\nTo give State recognition to those artists who have given substantial contributions in the field of Art and Culture.\nTo felicitate the artists for their lifetime achievements in the field of Art and Culture.\nTo recognize and appreciate the age-old talent of the artists.",
+      "benefits": "The awardee shall be felicitated with a shawl, shrifal, a certificate of appreciation and a financial purse to the extent of ₹ 25,000/- per individual.\nEvery year maximum of 30 cases shall be considered as per the availability of funds.",
+      "eligibility": "The applicant should be an individual artist.\nThe applicant should be 60 years of age.\nThe applicant should have given a substantial contribution in his/her respective field of art.\nThe applicant should have contributed in his/her respective field of art in Goa for a minimum of 10 years out of his/her entire career as a practising artist.",
+      "exclusions": "The recipient of the State Cultural Award shall not be eligible.\nNo individual shall be eligible for the second time to avail of the benefit under the scheme.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Directorate Of Art & Culture, Government of Goa, 5th Floor, Shram Shakti Bhavan, Panaji, Patto, Panaji, Goa - 403001\nStep 2: Take a print of the proforma of\nthe application form of the respective scheme, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the ACO-III, Directorate of Art & Culture, Phone: 0832-2404606, E-mail: aco6-dac.goa@nic.in.\n\nApplication Deadline\nWithin 30 days* from the date of advertisement in the Newspaper.",
+      "documents": "For the Nominator\nID Proof of Recommender*\nRecommendation Letter*\n\nFor the Nominee\nPassport Size Photo*\nBirth Proof*\nBiodata*\nID Proof*\nAadhar Card Linked With Bank A/C*\nPhotos of Performances.\nCertificates of Performance (if Any)",
+      "references": "Citizen's Charter\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Kala-Gaurav-Puraskar-2022-23-Online-Form.pdf"
+    },
+    {
+      "text": "artandculture.goa.gov.in",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/Application%20form%20SPECIAL%20FINANCIAL%20ASStt.%20(GRANTS)%20FOR%20ORGANIZING%20CULTURAL%20EVENTS.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Chitizen-Charter-2022-2023-art-and-culture.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kgp-goa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

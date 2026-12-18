@@ -1,0 +1,37 @@
+{
+  "id": "ms_aktinf",
+  "tier": "catalog",
+  "name": {
+    "en": "Abdul Kalam Technology Innovation National Fellowship"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "Department of Science and Technology (DST) in association with the Indian National Academy of Engineering (INAE) launched a Fellowship in the year 2017, named “Abdul Kalam Technology Innovation National Fellowship” to recognize, encourage, support, and promote translational research in engineering by Indian Nationals working in public funded institutions in the country, so as to transfer fundamental research output in viable technological products/devices/components/processes. In brief, the principal objective of the Fellowship is to achieve excellence in engineering, innovation, and technology development. This fellowship scheme has been named after the late Dr. A. P. J. Abdul Kalam, the former President of India, who was a role model in Indian technology development and self-reliance. The scheme is being administered by the Science and Engineering Research Board (SERB) and implemented by the Indian National Academy of Engineering (INAE).\nScope:\nAll areas of engineering, innovation, and technology are covered by this fellowship.\nDuration:\nThe duration of the fellowship will be initially three years, extendable by up to two more years depending on the performance.\nThe fellowship can be held for a maximum of 5 years.\nExpected Outcome:\nThis Fellowship is applicable for Translational Research Only leading to possible commercialized or deployable technology; pilot scale or field trial worthy technology; patent (filed/sold/commercialized); working model or prototype for demonstration and trial (in addition but not limited only to scientific publication).\nFellowship:\nA Maximum of 10 Fellowships will be awarded per year.",
+      "benefits": "The fellowship amount is ₹25,000/- per month in addition to regular income.\nA Research grant of ₹15.00 lakh per annum.\nAn Overhead of ₹1.00 lakh per annum to the host institute.\nNote: The fellowship is taxable as per the IT rule of the Government of India.",
+      "eligibility": "The scheme is applicable to Indian nationals working in India in various capacities of engineering profession in publicly funded institutions.\nThe scheme is also applicable to Overseas Citizens of India working in permanent positions in publicly funded Institutions in India.\nThe applicant should possess adequate professional qualifications and hold at least a bachelor’s degree with a proven outstanding track record in innovation or technology development.\nThis applicant should have a minimum of five (5) years of service left in the parent organization as of the date of the award.\nThe applicant should not be holding any other fellowship and in the event of selection, he/she will have to opt for only one of the fellowships.",
+      "application_process": "Online\nNomination:\nThe nominations will be accepted throughout the year.\nThe nominations can be sent by the Heads of the Institutions/organizations, Presidents/fellows of National Science/Engineering Academies, SS Bhatnagar Awardees, and JC Bose awardees.\nSelf-nominations shall not be accepted.\nForwarding of Nominations:\nTo download the Nomination Form and submission please visit https://www.inae.in/research-innovation/abdul-kalam-technology-innovation-national-fellowship/\nThe submission of Nomination form along with all supporting documents/appendices should be submitted by email to INAE at inaehq@inae.in\nSelection:\nSelection of Abdul Kalam Technology Innovation National Fellows will be made by a Search -Cum-Selection Expert Committee specially constituted for the purpose, as per the broad guidelines of the fellowship\nContact for more information on “Abdul Kalam Technology Innovation National Fellowship” at INAE:-\nLt Col Shobhit Rai (Retd), Convener cum Member Secretary\n(Abdul Kalam Technology Innovation National Fellowship)\nDeputy Executive Director, Indian National Academy of Engineering (INAE)\nGround Floor, Block-II, Technology Bhavan, New Mehrauli Road, New Delhi - 110016\nPhone: 011-26582475, Email: inaehq@inae.in\nWebsite: www.inae.in",
+      "documents": "1.\tIdentity proof of candidate\n2.\tPassport size photograph\n3.\tProof of age\n4.\tProof that the candidate is working\n5.\tEducational Qualifications certificates\n6.\tDetails of Professional awards/recognition/fellowship\n7.\tEndorsement Certificate\n8.\tBank Details (Bank Account Number, Name of the Bank, Bank Branch, and IFSC Code).\n9.\tAny other document, as required",
+      "references": "Guidelines\n\nINAE Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    100000,
+    1500000
+  ],
+  "official_links": [
+    {
+      "text": "https://www.inae.in/research-innovation/abdul-kalam-technology-innovation-nation",
+      "url": "https://www.inae.in/research-innovation/abdul-kalam-technology-innovation-national-fellowship/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aktinf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

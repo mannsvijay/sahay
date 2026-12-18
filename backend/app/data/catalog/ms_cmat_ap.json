@@ -1,0 +1,39 @@
+{
+  "id": "ms_cmat_ap",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Ministergi Artistesinggi Tengbang (CMAT) – Artiste’s Pension"
+  },
+  "level": "state",
+  "state": "Manipur",
+  "categories": [
+    "pension",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Chief Ministergi Artistesinggi Tengbang (CMAT) – Artiste’s Pension\" by the Dept. of Art and Culture, Govt. of Manipur provides a monthly pension of up to ₹ 4,000/- to the aged reputed artists who have contributed to making the tradition, culture, and art forms of Manipur more vibrant by working in various fields of arts such as Theatre (traditional/modern) / Shumang Leela / Nupi Leela / Mime/ Classical Dance / Traditional Dance / Folk Dance / Tribal Dance, etc.",
+      "benefits": "Category A: Awardees & Gurus (150 number) @ ₹ 4,000/- per month will be supported.\nCategory B: Non-Awardees (850 number) @ ₹ 2,500/- per month will be supported.",
+      "eligibility": "The applicant should be a domicile of the State of Manipur.\nThe applicant should be an Artist.\nThe applicant should be 60 years or above in age, as of 1st April of the current financial year.\nThe applicant should not be employed in any public/private undertakings.\nFor Category (A): The applicant should be a National / State Awardee, such as Padma Awardee, Sangeet Natak Akademi, Sahitya Akademi, Lalit Kala Akademi or Manipur State Kala Akademi Awardee, Manipur State Film Development Society or National Award Winners in Film.\nFor Category (B): The applicant should have made a substantial contribution to the preservation and promotion of Arts during his / her young age and should be a well-known artiste recognized by a competent authority of Government including Shree Shree Govindaji Temple Board, Sanamahi Temple Board for Sankirtana and Lai Haraoba or recommended by any reputed registered organizations authorized by the Government, etc in the concerned field.\nThe income of the applicant including that of the spouse from all sources should not exceed ₹ 1,50,000/- per annum.\nAny dependent spouse of the Artiste who enjoyed Pension and Medial benefits under the CMAT shall be eligible for financial assistance / medical assistance.\n\nReservation/Preference/Priority:\nThe artiste who is in indigent circumstances will be given preference.",
+      "exclusions": "Any artistes receiving assistance from any State Government or Central Government under Artistes’ Pension Scheme and Medical Aid to Artistes are not eligible for assistance under CMAT-Artistes’ Pension. There must be no duplicity.",
+      "application_process": "Offline\nStep 1: The applicant should take print of the format of the application form provided in the scheme guidelines.\nStep 2: The applicant should fill in all the mandatory fields and attach all the (self-attested) required documents.\nStep 3: The duly filled-in application form should be submitted to the Directorate of Art & Culture, Government of Manipur office at Palace Compound, Imphal along with a cover letter addressed to the Director (Art & Culture).",
+      "documents": "Passport Sized Photograph\nResidential/Domicile Certificate of the State of Manipur\nAadhaar Card / EPIC\nLife Certificate to be issued either by any Gazetted Officer / SDC / SDO / Elected Councillor / MLA etc.\nIncome Certificate to be issued by Gazetted Officer / SDC / SDO / Elected Councillor / MLA etc.\nDetails of the Bank Account\nBio Data with Relevant Supporting Documents/Certificates\nProof of Age / Date of Birth\n\nNOTE: After selection for the pension scheme, the artiste should submit Life Certificate duly certified by authorities every six months to the Department of Art & Culture, Government of Manipur failing which subsequent pension will not be released.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    4000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://artnculturemanipur.gov.in/media/filer_public/79/9a/799a0d4d-4a03-4e17-a66d-a3bef1227c28/application_form_for_artistes_pension.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmat-ap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

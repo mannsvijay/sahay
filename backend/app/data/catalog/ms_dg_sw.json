@@ -1,0 +1,58 @@
+{
+  "id": "ms_dg_sw",
+  "tier": "catalog",
+  "name": {
+    "en": "Denture Grant (Sainik Welfare)"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "women_child",
+    "health",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Denture Grant\" is a Welfare Scheme by the Armed Forces Flag Day Fund of the Department of Sainik Welfare, Puducherry. Through this scheme, ₹20,000/- is provided for the purchase of Denture to the registered Ex-servicemen/Widows of Ex-servicemen. The members of the Ex-Servicemen Contributory Health Scheme (ECHS) are not eligible. The applications are accepted offline.",
+      "benefits": "Financial Assistance of ₹20,000/- is provided for the purchase of Denture.\nThe amount is credited to the beneficiary’s Bank Account through RTGS/ NEFT.",
+      "eligibility": "The applicant should be an Ex-serviceman/Widow of an Ex-serviceman.\nThe applicant should be registered with the Department of Sainik Welfare, Puducherry.\nThe applicant should not be a member of the Ex-Servicemen Contributory Health Scheme (ECHS).",
+      "exclusions": "The scope of this scheme will not apply to those ESM / living spouse/widows who are re-employed as regular / deemed to be regular in Government/Public Sector Undertakings/Private Organizations and self-employed IT assesses.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form for the scheme from the Official Website of the Department of Sainik Welfare.\nOR\nThe interested applicant should visit (on a working day, and during working hours) the Rajya Sainik Board, Jawan Bhawan, Department of Sainik Welfare, Government of Puducherry, 261, Lawspet Main Road, Pakkamudianpet, Puducherry Road, Lawspet, Puducherry - 605013, India, and request a hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should submit the duly filled and signed application form and the documents to the concerned authority at the Rajya Sainik Board.\nStep 4: A receipt of the application will be assigned to the applicant by the concerned authority.\n*The application should be submitted within three months from the date of purchase/completion of treatment.\n\nQueries/Complaints/Suggestions/Grievances\nAddress: 261, Lawspet Main Road, Pakkamudianpet, Puducherry Rd, Lawspet, Puducherry - 605013, India\nPhone Number: (+91)(0413) 2253107\nEmail: dirdsw.pon@nic.in\nHours: Monday - Friday, 2:30 pm to 5:00 pm",
+      "documents": "Identity Card of the ESM/ Widow of ESM.\nDischarge Certificate of Ex-Serviceman.\nPrescription of Doctor (Original).\nBill of the Purchase (Original).\nDeclaration by the ESM/ Widow of ESM.",
+      "references": "Guidelines\n\nGovernment Order\n\nApplication Form\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "Ex-serviceman",
+      "url": "https://sainik.py.gov.in/definition-ex-servicemen"
+    },
+    {
+      "text": "registered",
+      "url": "https://sainik.py.gov.in/registration-procedure"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://sainik.py.gov.in/sites/default/files/spectacles_grant.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://sainik.py.gov.in/assistance-affd-fund"
+    },
+    {
+      "text": "Government Order",
+      "url": "https://sainik.py.gov.in/sites/default/files/g.o.ms.22-dated-24-feb-2020.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://sainik.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dg-sw",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

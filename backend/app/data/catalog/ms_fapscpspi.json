@@ -1,0 +1,65 @@
+{
+  "id": "ms_fapscpspi",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Poor Scheduled Caste People Suffering From Prolonged Diseases"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "health",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance to Poor Scheduled Caste People Suffering From Prolonged Diseases” was introduced by the Adi Dravidar Welfare Department, Government of Puducherry. The objective of the scheme is to provide assistance to poor patients from Scheduled Castes who are suffering from prolonged illness and unable to earn their livelihood.",
+      "benefits": "Financial Assistance of ₹500/- per month.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should have resided continuously in the Union Territory of Puducherry for at least five years.\nThe applicant should be from Scheduled Caste.\nThe applicant should be at least 18 years of age.\nThe annual income of the applicant should not be more than ₹2,00,000/-.",
+      "application_process": "Online\nStep 1: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 2: At the top right corner of the home page, click \"Login\". In the login screen, click \"Register a New Membership\".\nStep 3: On the Registration Page, fill in all the mandatory fields: Username, Password, Confirm Password, Personal Details (Full Name, First Name, Email Address, Address, Current Address, Gender, Date of Birth, Mobile Number). Agree to the declaration. Fill in the Captcha Code, and click \"Signup\".\nStep 4: Visit the Official Website of the e-District Portal of the Government of Puducherry.\nStep 5: At the top right corner of the home page, click \"Login\". In the login screen, provide your Username and Password, fill in the Captcha Code, and click \"Sign In\".\nStep 6: On the next screen, a list of schemes by the Government of Puducherry will be displayed Department-wise.\nStep 7: Click on the scheme you wish to apply for. You will be taken to its online application form.\nStep 8: In the application form, fill in all the mandatory fields (marked with a red asterisk) and upload all the mandatory documents (self-attest if required).\nStep 9: Tick the declaration stating \"I hereby declare that the above-mentioned details are true and correct as per the best of my Knowledge\". Submit the application and note the application number for tracking your application. The application number will also be received on your Registered Mobile Number / Registered Email ID.\n*Track Your Application here\n* Access the User Manual for Online Application here",
+      "documents": "Residence-cum-nativity Certificate.\nAadhaar Card.\nVoter Card.\nCaste Certificate.\nRecent Passport-Size Photograph.\nBank Passbook.\nCaste Certificate.\nIncome Certificate.\nMedical Certificate.\nRation Card.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nTrack Your Application"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://edistrict.py.gov.in/"
+    },
+    {
+      "text": "Login",
+      "url": "https://edistrict.py.gov.in/Login.aspx"
+    },
+    {
+      "text": "Register a New Membership",
+      "url": "https://edistrict.py.gov.in/User/Registration.aspx"
+    },
+    {
+      "text": "tracking your application",
+      "url": "https://edistrict.py.gov.in/User/TrackApplication.aspx"
+    },
+    {
+      "text": "here",
+      "url": "https://edistrict.py.gov.in/Help.rar"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://py.gov.in/sites/default/files/adwfinancial-assistance-poor-s.c.people-suffering-prolonged-diseases.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://py.gov.in/sites/default/files/citizencharter-adidravidar.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://adwelfare.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fapscpspi",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ms_aass",
+  "tier": "catalog",
+  "name": {
+    "en": "Agriculture Academic Studies Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture",
+    "education",
+    "health",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Agriculture Academic Studies Scheme” is a State Plan Scheme, which is implemented by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya. The objective of the Scheme is to sponsor students for undergoing 4 years of Graduate/degree courses in Agriculture/Horticulture against State quota seats in different Agriculture Universities in the country.",
+      "benefits": "Pattern of Assistance:\nSponsorship of seats, book grants, and scholarships.\nType of Assistance and Entitlement (If any):\nMonthly stipend @ ₹1,200/-.\nBook grant @₹1,200/- per academic year.",
+      "eligibility": "The applicant/student should be a permanent resident of Meghalaya.\nStudents interested in pursuing a four-year degree course in Agriculture/Horticulture can apply under the scheme.\nThe students, general & OBC category, who should have passed 10+2 in the Science stream with 55% aggregate marks having Physics, Chemistry, Biology & English as compulsory subjects are eligible under the scheme.\nThe students, SC & ST category, who should have passed 10+2 in the Science stream with 45% aggregate marks having Physics, Chemistry, Biology & English as compulsory subjects are eligible under the scheme.\nThe applicant should also qualify for the Indian Council of Agricultural Research (ICAR) All India Entrance Examinations for Admission (AIEEA) conducted by the National Testing Agency (NTA).",
+      "application_process": "Online\nApplication Process:\nStudents can apply online from the Department website https://www.megagriculture.gov.in Or https://megedistrict.gov.in\nMode of Selection of Beneficiary(s):\nSelection is based on merit- ICAR AIEEA and other conditions of eligibility criteria and on the State Reservation Policy.\nWhom to Contact:\nApplicants are advised to follow the advertisements which usually appear during May-June in major newspapers of the State/visit the Department website https://www.megagriculture.gov.in  Or https://megedistrict.gov.in.",
+      "documents": "Admit Cards — X, XII\nMark Sheets — X, XII\nBirth Certificate\nCaste Certificate in respect of SC, ST and OBC\nAll candidates are required to submit the Permanent Residential Certificate (PRC) issued by the Competent Authority\nCharacter Certificate from the Institution last attended\nMedical Fitness Certificate issued by the concerned| District Medical and Health\nOfficer (DM&HO) /CHC to be produced in original during counselling\n2(two) Nos. Passport size photograph duly attested by a Gazetted Officer to be submitted during counselling\nAny other documents as required",
+      "references": "Official Website\n\nFAQs\n\nNotification"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1200
+  ],
+  "official_links": [
+    {
+      "text": "https://www.megagriculture.gov.in",
+      "url": "https://www.megagriculture.gov.in/"
+    },
+    {
+      "text": "https://megedistrict.gov.in",
+      "url": "https://megedistrict.gov.in/"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=63"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONAGRICULTURESCHEMES.pdf"
+    },
+    {
+      "text": "Notification",
+      "url": "https://megagriculture.gov.in/PUBLIC/fileUpload/download.aspx?id=242"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aass",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

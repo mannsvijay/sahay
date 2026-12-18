@@ -1,0 +1,44 @@
+{
+  "id": "ms_assgsdra",
+  "tier": "catalog",
+  "name": {
+    "en": "Attendance Scholarship Scheme for Girl Students with Disabilities of Rural Areas"
+  },
+  "level": "state",
+  "state": "Punjab",
+  "categories": [
+    "education",
+    "women_child",
+    "disability",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Attendance Scholarship Scheme for Girl Students with Disabilities of Rural Areas” was launched by the Department of Social Security and Women & Child Development, Government of Punjab. The objective of this scheme is to uplift the status of the girls with disabilities in rural areas & also to make them reliant by paying incentives in the form of Attendance Scholarship to these girls. The scheme encourages the girl students with disabilities in rural areas to continue their studies and reduce dropouts.",
+      "benefits": "Rate of Scholarship:\n1. ₹2,500/- per annum to the girl students up to 10th standard.\n2. ₹3,000/- per annum to the girl students from 10+1 onwards upto higher education.\nNote: The Directorate shall credit the scholarship online in the bank account of the student.",
+      "eligibility": "All rural girl students of Punjab having 40 % and above disability (In any disability contained in the schedule of RPwD Act 2016).\nThe monthly income of the family/guardians of the girl student should not exceed ₹5,000/- per month.\nThe minimum attendance of the girl students should be 70%.\nThe scholarship will be provided to the girl students from 1st Standard onwards up to higher education.",
+      "application_process": "Offline\nMode of application:\nApplication for the scholarship is submitted to the Head of school/college/ institution who after verifying it shall forward it to the DSSO of the concerned district.\nWhom to contact: Office of District Social Security Officer\nGrievances Redressal:\nDistrict Social Security Officer\nHead Office, Helpline (0172-2608746)\nEmail:\ndsswcd@punjab.gov.in\ndddwcd8@gmail.com",
+      "documents": "1.\tDisability Certificate/ UDID showing 40 % and above disability\n2.\tIncome certificate showing less than ₹ 60,000/- P.A. income of parents\n3.\tCopy of the bank account details\n4. Any other document, as required",
+      "references": "Guidelines\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    3000,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://sswcd.punjab.gov.in/en/attendance-scholarship-scheme-for-girl-students-with-disabilities-of-rural-areas"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sswcd.punjab.gov.in/en/wcd/state-schemes"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/assgsdra",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

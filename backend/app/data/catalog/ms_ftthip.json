@@ -1,0 +1,35 @@
+{
+  "id": "ms_ftthip",
+  "tier": "catalog",
+  "name": {
+    "en": "Fitter Training to Hearing Impaired Persons"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Fitter Training to Hearing Impaired Persons\" was launched by the Department for the Welfare of Differently Abled Persons, Government of Tamil Nadu. The scheme aims to give fitter training to the hearing-impaired candidates at the ITI, Guindy for two years and a stipend of ₹300/- per month. The applications are accepted offline in the prescribed form available at the District Differently Abled Welfare Office.",
+      "benefits": "Fitter training is given to the hearing-impaired candidates at the ITI, Guindy for 2 years.\nA stipend of ₹300/- per month is given to the trainees.",
+      "eligibility": "The applicant should be a hearing-impaired person.\nThe applicant should pass the 10th standard.\nThe applicant should be between 18 and 25 years of age.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the District Differently Abled Welfare Officer and request a hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Commissioner for Welfare of the Differently Abled.\nStep 4: Request a receipt or acknowledgment from the District Differently Abled Welfare Officer to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "National Identity Card.\nEducational Certificate.\nCommunity Certificate.\nTransfer Certificate.",
+      "references": "Citizen's Charter (2022)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300
+  ],
+  "official_links": [
+    {
+      "text": "Citizen's Charter (2022)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/wda_e_cc_2022_23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ftthip",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

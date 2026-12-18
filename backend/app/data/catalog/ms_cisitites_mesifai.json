@@ -1,0 +1,50 @@
+{
+  "id": "ms_cisitites_mesifai",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Capital Investment Subsidy: Information Technology (IT) / Information Technology Enabled Services (ITES) Industries\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\""
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "business",
+    "social_welfare",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Capital Investment Subsidy: Information Technology (IT) / Information Technology Enabled Services (ITES) Industries\" is a Component of the \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\" Scheme by the Department of Industrial Development (Industries and Commerce), Union Territory of Puducherry. The new IT/ITES industrial unit which started production on or after 6-11-2002 are provided with subsidy on the investments made on plant and machinery @ 20% thereon subject to a maximum of ₹20,00,000/- for the large, medium, small and micro enterprises during the period of operation of the scheme. The applications are accepted offline in the prescribed form available on the Official Website of the Department.",
+      "benefits": "Subsidy on the investments made on plant and machinery @ 20% thereon subject to a maximum of ₹20,00,000/- for the large, medium, small and micro enterprises during the period of operation of the scheme.\n\nNumber of Installments\nThe subsidy shall be disbursed in a single instalment.\n\nMode of Disbursement\nIn the case of Units Financed by Financial Institutions/Banks, the subsidy amount shall be disbursed through the financial institutions/banks only, towards the adjustment against the loan availed by the entrepreneurs or for the creation of additional fixed assets or working capital purposes.\nIn the case of Self-financed Units, the subsidy shall be disbursed directly to the entrepreneurs.",
+      "eligibility": "The applicant should be a new IT/ITES industrial unit which started production on or after 6-11-2002.",
+      "exclusions": "The second hand machinery is not eligible.",
+      "application_process": "Offline\nStep 1: The industrial unit should register the claim for the grant of incentive/subsidy in the prescribed form available on the Official Website of the Directorate of Industries and Commerce, Puducherry.\nStep 2: In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The unit should submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application form has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\n*The State Level Committee will go into the merits of each case to decide whether the unit qualifies for the grant of incentive/subsidy.\n\nApplication Deadline\nFor New Units\nWithin one year from the date of commencement of obtaining the Entrepreneurs Memorandum Part-2/ Permanent Registration/ Commencement of Production Certificate.\nFor Existing Units\nWithin one year of completion of Expansion/ Diversification/ Modernization.",
+      "documents": "General Documents\nEntrepreneurs Memorandum Part-2 (UAM/ PMT) Registration/ Commencement of Production Certificate.\nCaste certificate from the competent authority in the case of Scheduled Caste/Scheduled Tribe (SC/ST) Entrepreneurs.\nLoan Sanction Letter.\nScheme-Specific Documents\nRegistered Land Document.\nPlan Approval from the Pollution Control Board (PPA).\nEngineer’s Certificate for Building Valuation Assessed by Public Works Department (PWD)/Pondicherry Industrial Promotion Development and Investment Corporation (PIPDIC).\nRegistered Lease Agreement for the Building Executed Between the Developer and the Unit.\nPurchase Invoices for Plant & Machinery/ Pollution Equipment/ Generator.\nChartered Accountant Certificate for the Investment in Fixed Assets / Pollution Control Equipment / Generator.\nCertificate for the Installation of Pollution Control Equipment Obtained from the Directorate of Sustainable Technologies and Environmental (DSTE).\nAir/Water Consent Orders Obtained from DSTE.\nNotary Affidavit.\nCase-Specific Documents\nIn the case of Second Hand Machinery, an affidavit stating that the subsidy has not been availed of from the Central Government or any State or Union Territories.",
+      "references": "Guidelines\n\nApplication Form & Documents Required\n\nGrievance Redressal\n\nHelpline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed form",
+      "url": "https://industry.py.gov.in/common-application-subsidies"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://industry.py.gov.in/sites/default/files/subsidy-g.o-2012.pdf"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://industry.py.gov.in/grievance-redressal-mechanism"
+    },
+    {
+      "text": "Helpline",
+      "url": "https://industry.py.gov.in/state-helpline"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cisitites-mesifai",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

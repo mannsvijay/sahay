@@ -1,0 +1,52 @@
+{
+  "id": "ms_cmsrcis",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister’s Solar Rooftop Capital Incentive Scheme"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "finance_insurance",
+    "housing"
+  ],
+  "sections": {
+    "en": {
+      "details": "Chief Minister’s Solar Rooftop Capital Incentive Scheme is a capital subsidy scheme by the Tamil Nadu Government. In this scheme, a capital subsidy of ₹ 20,000 per kilowatt is provided for grid-connected domestic solar PV systems in addition to the 30% subsidy scheme* of the Ministry of New and Renewable Energy (MNRE) of the Government of India. For individual homes/flats, the solar system capacity shall be 1 kW. For the residential flats solar system capacities of 5 kW, 10 kW, and multiples thereof can be applied for common usage as a group application.\n(* limited to 30% of MNRE benchmark cost or 30% of the project cost, whichever is less)",
+      "benefits": "A capital subsidy of ₹ 20,000 per kilowatt for grid-connected domestic solar PV systems in addition to the 30% subsidy scheme* of the Ministry of New and Renewable Energy (MNRE) of the Government of India. For individual homes/flats, the solar system capacity shall be 1 kW. For the residential flats solar system capacities of 5 kW, 10 kW, and multiples thereof can be applied for common usage as a group application. (* limited to 30% of MNRE benchmark cost or 30% of the project cost, whichever is less)\nYou may opt for any capacity out of 1, 2, 5 & 10 kWp, but the subsidy will be limited to 1kWp per house / flat.\nA grid-connected photovoltaic power system will reduce the power bill due to the import and export of power through net metering provision. Illustration: someone imports (consumes) 1,000 kWh from the grid and exports 600 kWh to the grid in a billing cycle. The energy bill will be for 400 kWh (1000 kWh – 600 kWh) accounted by Netmeter.\nGrid-connected PV systems do not require batteries. Batteries are costly require periodic maintenance and also lead to the wastage of 15 – 20 % of energy in storage and retrieval.\nGrid-connected PV systems are much easier to operate and maintain.\nSegregation of load is not required.",
+      "eligibility": "Eligibility for Consumer\nThe scheme is open to applicants from individual homes/flats and residential flats, having an electricity connection.\n\nEligibility for Vendor / Installer\nQualified Solar Installers empanelled by the Tamil Nadu Energy Development Agency through a tendering system under this scheme (www.teda.in/pdf/CIS_INSTALLERS.pdf)",
+      "application_process": "Online\nStep 1: Visit the official website of TEDA and click on the “Solar Rooftop” tab.\nStep 2: Click on the “Apply Online” button to access the online application form.\nStep 3: Fill in the required details in the online application form such as personal information, contact details, and project details.\nStep 4: Upload the required documents such as proof of possession, proof of identity, site plan, building layout plan, and other documents.\nStep 5: Review the application form and documents before submitting them.\nStep 6: Click on the “Submit” button to submit the application form and documents to TEDA.\n\nPost Application Steps\nStep 1: After submission, the application will be processed by TEDA and a response will be sent to the registered email address.\nStep 2: If the application is approved, TEDA will provide the capital subsidy to the bank account specified in the application.\nStep 3: The applicant can then proceed with the installation of the solar rooftop system as per the specifications provided in the application.\nStep 4: After the installation is completed, the applicant can claim the subsidy by submitting the completion certificate and other documents to TEDA.\nStep 5: TEDA will verify the installation and release the subsidy to the applicant's bank account.",
+      "documents": "Duly filled out online application form.\nProof of possession of premises such as ownership document or lease agreement.\nProof of Identity (Aadhaar Card, Voter ID Card, or Passport)\nProof of address such as electricity bill, telephone bill, or ration card.\nSite plan and building layout plan indicating the location of the solar rooftop system.\nStructural stability certificate from a structural engineer.\nNOC from the electricity distribution company.\nDetails of the solar rooftop system such as technical specifications, warranty, and performance guarantee.\nProof of payment for the solar rooftop system.\nBank account details for the transfer of the capital subsidy.\nAny other document as required by TEDA.",
+      "references": "Guidelines\n\nFAQs\n\nConsumer's Guide\n\nApplication Form (Single Applicant Of Individual House)\n\nApplication Form (Combined Group Of Flat Owners)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://teda.in/programes/cms-solar-rooftop-capital-incentive-scheme/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://teda.in/faqs/"
+    },
+    {
+      "text": "Consumer's Guide",
+      "url": "https://teda.in/pdf/Solar%20net%20metering%20Consumer%20Guide.pdf"
+    },
+    {
+      "text": "Application Form (Single Applicant Of Individual House)",
+      "url": "http://www.teda.in/pdf/CIS_Individual.pdf"
+    },
+    {
+      "text": "Application Form (Combined Group Of Flat Owners)",
+      "url": "http://www.teda.in/pdf/CIS_Group.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmsrcis",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

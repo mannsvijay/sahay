@@ -1,0 +1,44 @@
+{
+  "id": "ms_gshhs",
+  "tier": "catalog",
+  "name": {
+    "en": "Girl Students Health & Hygiene Scheme"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Girl Students Health & Hygiene Scheme” was announced by the Department of School Education, Govt. of Arunachal Pradesh in 2013. This scheme is basically providing incentives towards the beneficiaries of girl child students studying in classes VI to XII only which institutes/schools are fully run by the State Govt. and Govt. Aided Schools in Arunachal Pradesh. The main aim and objective of this scheme are to be retained and continue in the schools during the occurrence of their menstrual period. Further, this scheme increases awareness among adolescent girls on Menstrual Hygiene.\nImportant Features:\nSanitary napkins are supplied in a decentralized mode in terms of cash transfer in the account of beneficiaries/ school management/ or by central procurement at the district level.\nFurther distribution of napkins to the beneficiaries takes place at the school level.",
+      "benefits": "₹50/- per student per month in all Govt. schools through DBT (all year amount is credited to the account of the beneficiary).",
+      "eligibility": "The beneficiary must be a girl student.\nThe beneficiary must be studying in classes VI to XII.\nThe beneficiary must be enrolled in a government or government-aided school.\nThe beneficiary must be a resident of Arunachal Pradesh.",
+      "application_process": "Offline\n1.\tGirls Students will not need to fill any application form to take benefits of the scheme.\n2.\tSanitary napkins will be given to the girl students by their schools.\n3.\tGirl students may also contact the Director of Elementary and Secondary Education in their concerned district.",
+      "documents": "1.\tSchool Identity Card (Admission in School- All Govt. Schools and Govt-aided Schools)\n2.\tAadhaar Card\n3.\tBank details of the applicant/concerned girl student",
+      "references": "Website\n\nWebsite\n\nGuideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50
+  ],
+  "official_links": [
+    {
+      "text": "Website",
+      "url": "https://education.arunachal.gov.in/schems.php#"
+    },
+    {
+      "text": "Website",
+      "url": "https://s3c0c7c76d30bd3dcaefc96f40275bdc0a.s3waas.gov.in/education/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://cdn.s3waas.gov.in/s3c0c7c76d30bd3dcaefc96f40275bdc0a/uploads/2023/01/2023012771.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gshhs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

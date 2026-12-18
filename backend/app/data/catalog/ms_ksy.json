@@ -1,0 +1,47 @@
+{
+  "id": "ms_ksy",
+  "tier": "catalog",
+  "name": {
+    "en": "Kanya Sumangala Yojana"
+  },
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "categories": [
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "Women empowerment is the commitment of the state government. In view of the above, it has been decided by the state government to implement the \"Kanya Sumangala Yojana\".\nThe main objective of Kanya Sumangala Yojana is to end female feticide, establish an equal gender ratio, stop the malpractice of child marriage, and improve the health of girls. And to encourage education, help in making girls self-reliant, to develop positive thinking in the society towards the birth of a girl child.\"",
+      "benefits": "Kanya Sumangala Yojana will be applicable in six categories.\nThe categories of beneficiary classification and distribution of funds for them are determined as follows:-\nFirst Phase\tAt the birth of a girl child.\tRs. 2,000/- lump sum\nSecond Phase\tAfter complete vaccination of the girl child up to one year. \tRs. 1,000/- lump sum\nThird Phase\tAfter the admission of girl child in first class\tRs. 2,000/- lump sum\nFourth Phase\tAfter the admission of girl child in class VI\tRs. 2,000/- lump sum\nFifth Phase\tAfter the admission of girl child in class IX\tRs. 3,000/- lump sum\nSixth Phase\tSuch girls who have passed class 12th and have taken admission in graduation or diploma courses of 02 years or more duration.\tRs. 5,000/- lump sum",
+      "eligibility": "The beneficiary's family should be a resident of Uttar Pradesh and have a permanent residence certificate, in which Ration Card / Aadhaar Card / Voter ID Card / Electricity / Telephone bill will be valid.\nThe maximum annual family income of the beneficiary should be ₹3,00,000/-.\nMaximum of two girls in a family will be able to get the benefit of the scheme.\nThere should be a maximum of two children in the family.\nIf a woman has twins from the second delivery, the benefit will also be admissible to the girl child as the third child. If a woman has a girl child from the first delivery and only two twin girls from the second delivery, then only in such a situation the benefit will be admissible to all three girls.",
+      "application_process": "Online\nFirst of all, the Applicants have to go to the official website of MKSY of the Women and Child Development Department.\nOn the home page, click on Citizen Service Portal option.\nAfter clicking on the option, a new page will open.\nOn this page, applicants will see the option of consent. There will be a tick mark on 'I agree' and click on 'Continue'. After clicking on it, the next page will open on which applicants will get the registration form.\nAll the information asked in the registration form like name, Aadhaar number, mobile number and OTP will have to be verified by entering. After verification, registration will be done.\nUser ID will be received on a mobile phone after successful registration.\nAfter login, applicants will see the registration form of the girl.\nUpload the required documents.\nSubmit.",
+      "documents": "At Phase -1\nLatest Photo of the girl child.\nJoint photo of the girl child with the applicant.\nAffidavit on prescribed format.\nBirthday Certificate.\nAt Phase -2\nLatest photo of the girl child.\nJoint photo of the girl child with the applicant.\nAffidavit on prescribed format.\nImmunization Card.\nAt Phase -3\nLatest photo of the girl child.\nJoint photo of the girl child with the applicant.\nAffidavit on prescribed format.\nAdmission certificate for class 1st.\nScanned copy of the Aadhaar card(optional).\nAt Phase -4\nLatest photo of the girl child.\nJoint photo of the girl child with the applicant.\nAffidavit on prescribed format.\nAdmission certificate for class 6th.\nScanned copy of the Aadhaar card(optional).\nAt Phase -5\nLatest photo of the girl child.\nJoint photo of the girl child with the applicant.\nAffidavit on prescribed format.\nAdmission certificate for class 9th.\nScanned copy of the Aadhaar card(optional).\nAt Phase -6\nLatest photo of the girl child.\nJoint photo of the girl child with the applicant.\nAffidavit on prescribed format.\n10th/12th certificate/mark sheet.\nID of Institution.\nAdmission fee receipt in Degree/Diploma course.\nScanned copy of the Aadhaar card(optional).",
+      "references": "Guidelines\n\nOfficial Website\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    2000,
+    3000,
+    5000,
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "official website",
+      "url": "https://mksy.up.gov.in/women_welfare/index.php"
+    },
+    {
+      "text": "Citizen Service Portal",
+      "url": "https://mksy.up.gov.in/women_welfare/citizen/guest_login.php"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://mksy.up.gov.in/women_welfare/pdf/ae0a20105201932342.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ksy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

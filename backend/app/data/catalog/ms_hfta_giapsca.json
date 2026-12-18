@@ -1,0 +1,47 @@
+{
+  "id": "ms_hfta_giapsca",
+  "tier": "catalog",
+  "name": {
+    "en": "“Home for the Aged\" under Grant-in-Aid to Pondicherry Society for the Care of the Aged (PONCARE)"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The sub-scheme “Home for the Aged\" under the umbrella scheme \"Grant-in-Aid to Pondicherry Society for the Care of the Aged (PONCARE)\" was launched by the Department of Social Welfare, Government of Puducherry. Through this scheme, the senior citizens are provided with stay at subsidiary rates, food (both vegetarian and non-vegetarian), routine health check up by doctors thrice in a week, providing news papers and television for entertainment.",
+      "benefits": "Stay at Subsidiary Rate of ₹1200/- for the Inmates.\nFood (Both Vegetarian and Non-vegetarian).\nRoutine Health Check Up by Doctors Thrice in a Week.\nNewspapers and Television for Entertainment.",
+      "eligibility": "The applicant should be 60 years or above in age.\nThe applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Pondicherry Society for the care of the Aged (PONCARE), Puducherry, 4th Cross - Sithankudi, 6th Cross Extension, Brindavanam, West, Puducherry - 605 013, +91-413-2245317, +91-413-2246318, +91-9443405499\n, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to The Secretary, PONCARE.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nBirth Certificate / Age Proof.\nResidence-cum-Nativity Certificate, issued by the competent authority.\nRecent Passport-Size Photograph.Bank Passbook.",
+      "references": "Citizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1200
+  ],
+  "official_links": [
+    {
+      "text": "socwelfare.py.gov.in",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hfta-giapsca",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

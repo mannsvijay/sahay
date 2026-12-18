@@ -1,0 +1,52 @@
+{
+  "id": "ms_ddtmcp",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Design Development Training For Master Crafts Persons\" Component of the \"Development of Handicrafts\" Scheme"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Design Development Training For Master Crafts Persons\" Component of the \"Development of Handicrafts\" Scheme by the Department of Industries and Commerce, Union Territory of Puducherry aims to enhance the skills of craftspersons in moulding and designing their traditional crafts. The objective is to make these crafts more appealing to customers and increase marketability. The training is expected to have a significant impact on the development of modern art and techniques in crafts, potentially introducing new crafts from other regions.",
+      "benefits": "For Craftsperson\nRemuneration: ₹3,000 per month.\nAccommodation Charges: ₹1,000 per month.\nTravelling Allowances: To & Fro 2nd class (berth) train fare.\nPeriod of Training: As prescribed by the Training Unit/ Institution.\nFor Training Unit/ Institution\nCourse Fee: As prescribed will be paid.",
+      "eligibility": "The applicant should be a Craftsperson or Artisan.\nThe applicant should be literate.\nThe applicant should be from Puducherry.\nThe applicant should be carrying out the activity in their respective crafts for at least three years.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should visit (on a working day, and during office hours) the Project Manager of the District Industries Centre (Thattanchavady, Puducherry - 605 009), and submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: On receipt of the application, necessary entries will be made in the application receipt register and a unique number is assigned to the applicant for identifying each applicant which shall be used for all further references and also as acknowledgement for the receipt of the application.",
+      "documents": "Proof of Occupation.\nEducational Certificates/Marksheets.\nResidential Certificate.\nProof of Craftsperson/Artisan status for at least three years.\nProof of Permanent Registration of the Unit with the Department of Industries and Commerce, Puducherry.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000,
+    3000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://dic.py.gov.in/sites/default/files/handicraftmaster.doc"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://dic.py.gov.in/development-of-handicrafts"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://dic.py.gov.in/sites/default/files/citizencharter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://dic.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://industry.py.gov.in/grievance-redressal-mechanism"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ddtmcp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

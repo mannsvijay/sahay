@@ -1,0 +1,52 @@
+{
+  "id": "ms_ghs_pudu",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Grant To Handicrafts Societies\" Component of the \"Development of Handicrafts\" Scheme"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant To Handicrafts Societies” Component of the \"Development of Handicrafts\" Scheme by the Department of Industries and Commerce, Union Territory of Puducherry aims to encourage the creation of Handicrafts Societies to enhance coordination and skill among craftspeople. Grants are provided to registered societies, either as a Cooperative society or under the Societies Act, for organizing or participating in exhibitions, thereby fostering the marketing of handicraft products.",
+      "benefits": "Grants to Handicrafts Societies for conducting exhibitions.\nPUDUMAI Handicrafts Artisans Society in Puducherry receives an annual grant of ₹10,00,000 for exhibition conduct.\nOther eligible societies receive ₹2,00,000 per annum for participating in exhibitions in and outside India for 5 years.",
+      "eligibility": "The Handicrafts Society should be registered either as a Co-operative society or under the Societies Act.\nMembers of the society should be artisans approved either by the State Government or Development Commissioner (Handicrafts).\nThe Society should exclusively deal with handicraft products produced by artisans of the UT of Puducherry.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should visit (on a working day, and during office hours) the General Manager of the District Industries Centre (Thattanchavady, Puducherry - 605 009, 2248391, 2249392, 2248987, dic_pdy@bsnl.in), and submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: On receipt of the application, necessary entries will be made in the application receipt register and a unique number is assigned to the applicant for identifying each applicant which shall be used for all further references and also as acknowledgement for the receipt of the application.",
+      "documents": "Registration Certificate as a Co-operative Society or Under the Societies Act.\nApproval Documents of Artisans by the State Government or Development Commissioner (Handicrafts).",
+      "references": "Guidelines\n\nApplication Form\n\nCitizen's Charter\n\nContact Us\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://dic.py.gov.in/application-forms-download-area"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://dic.py.gov.in/development-of-handicrafts"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://dic.py.gov.in/sites/default/files/citizencharter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://dic.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://industry.py.gov.in/grievance-redressal-mechanism"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ghs-pudu",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ms_fhdfh",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Help On Death Of Family Head"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "Financial help on death of family head scheme was launched by Rajasthan state government under tribal area development on 20/08/2008.\n₹10,000/- to the wife of the deceased on the premature death of the head of the family of Saharia primitive tribe. Financial assistance is provided so that the family does not face financial burden immediately after the death of the head of the family and his family can be helped.\n\nScheme Delivery Time :180 Days\nDesignated Officer of Scheme :ADDITIONAL DISTRICT MAGISTRATE\nFINANCIAL HELP ON DEATH OF FAMILY HEAD is implemented in the following District :Baran",
+      "benefits": "Financial Assistance of ₹10,000 to the wife of the deceased head of the family is provided.",
+      "eligibility": "1. The person must be from Sahariya Tribe (ST)",
+      "application_process": "Offline\nThe application form of the scheme can be obtained from and submitted to the Additional Collector and Project Officer, Shahbad.",
+      "documents": "Death Certificate\nIdentity Proof : Aadhaar\nBank Passbook : Bank Passbook Photocopy\nAddress Proof : Ration card\nCaste Certificate",
+      "references": "Scheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "Scheme Details",
+      "url": "https://jaipur.rajasthan.gov.in/scheme/detail/484"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fhdfh",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

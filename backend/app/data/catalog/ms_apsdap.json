@@ -1,0 +1,47 @@
+{
+  "id": "ms_apsdap",
+  "tier": "catalog",
+  "name": {
+    "en": "Assistance For Purchase Of Spectacles By A Differently Abled Person"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Assistance for Purchase of Spectacles by A Differently Abled Persons\" scheme in Tamil Nadu is a government initiative that aims to provide financial assistance to differently-abled individuals.\nA sum of Rs.500/- (Rupees Five hundred only) is paid as assistance towards the reimbursement of the cost of spectacles for differently-abled persons.",
+      "benefits": "A sum of Rs.500/- (Rupees Five hundred only) is paid as an assistance towards the reimbursement of the cost of spectacles for differently-abled persons.",
+      "eligibility": "Differently-abled persons holding identity cards issued by the welfare board for the differently abled.",
+      "application_process": "Offline\nStep 1: Visit the official website of the Chennai district.\nStep 2: Click on the Departments. Select Differently Abled Welfare, after selecting click on Differently Abled Welfare Schemes.\nStep 3: You will land on the List of Scheme page of Differently Abled Welfare Schemes.\nStep 4: Scroll down to the section \"L. Tamilnadu differently abled welfare board schemes\".\nStep 5: Download the application form of the \"S.No. 7 Reimbursement for purchase of spectacles for visually impaired persons  Rs. 500\".\n\nNote: The application is to be submitted District Differently Abled Welfare Officer.",
+      "documents": "National Disability Identity Card and Board Registration Details\nFamily card\nAadhaar card\nNasal mirror test evidence\nThe Receipt of buying nose glasses",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500
+  ],
+  "official_links": [
+    {
+      "text": "Chennai district",
+      "url": "https://chennai.nic.in/ta/differently-abled-welfare-schemes/"
+    },
+    {
+      "text": "application form",
+      "url": "https://cdn.s3waas.gov.in/s313f3cf8c531952d72e5847c4183e6910/uploads/2021/06/2021060112.pdf"
+    },
+    {
+      "text": "S.No. 7 Reimbursement for purchase of spectacles for visually impaired persons R",
+      "url": "https://cdn.s3waas.gov.in/s313f3cf8c531952d72e5847c4183e6910/uploads/2021/06/2021060141-1.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.scd.tn.gov.in/pdf/schemes/pdf/ASSISTANCE%20FOR%20PURCHASE%20OF%20SPECTACLES%20BY%20A%20DIFFERENTLY.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/apsdap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

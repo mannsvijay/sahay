@@ -1,0 +1,51 @@
+{
+  "id": "ms_grsscgs",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant Of Retention Scholarship to Scheduled Caste Girl Students"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "education",
+    "women_child",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Grant of Retention Scholarship to Scheduled Caste Girl Students” was implemented by the Adi Dravidar Welfare Department, Government of Puducherry. Under the scheme, the scholarship is provided to the girl students who belong to the Scheduled Caste Community and studying in I Standard to V Standard in both Government and Government recognized private educational institutions in the Union Territory of Puducherry.\nObjective:\nThe objective of the scheme is to provide financial assistance to Scheduled Caste Girls Students to pursue their studies in Primary Education. Because of this assistance, the parents of those students may not lose any income that they would otherwise get by sending their girls to work.",
+      "benefits": "The scholarship shall be granted for 10 months in an academic year at the following rates:\nUnder this scheme, ₹1,000/- per year to girl students studying from I to V Standard i.e. (₹100/- per month per girl student for 10 months in an academic year).\nNote 01: The benefit of this scheme will be available only to bonafide students so long as they continue their studies satisfactorily in the recognized institutions of the Union Territory of Puducherry.\nNote 02: A student shall be deemed to be continuing her studies satisfactorily if she secures promotion to the next higher class annually.",
+      "eligibility": "All the Scheduled Caste Girls Students of the Union Territory of Puducherry are eligible for the scholarship.\nThe concession envisaged under the scheme will be granted to Scheduled Caste Girls Students who are native of the Union Territory of Puducherry or are residing in the Union Territory of Puducherry for a continuous period of not less than five years.\nThe concession will be granted to the Scheduled Caste Girls Students studying from I Standard to V Standard either in Government or private recognized educational institutions.\nAnnual income of the parent guardian shall not exceed ₹24000/-.\nOther conditions for the scholarship:\nStudents who are granted the scholarships will be allowed to retain them till they complete that primary education.\nThe scholarship will be cancelled for any misconduct on the part of the scholar.\nIf a candidate is found to have obtained a scholarship by false statement, her scholarship will be cancelled and the amount of scholarship paid will be recovered at the discretion of the Sanctioning Authority.",
+      "application_process": "Online\nStep 01: The students applying for the scholarship for the first time need to \"Register\" using the icon “New Registration” at the NSP Portal URL - https://scholarships.gov.in/, by providing accurate and correct information as per their documents.\nStep 02: After successfully get registration done, students will get their “Student Registration ID”.\nStep 03: Through “Student Registration ID” students will be able to login into the account using the icon “Fresh Application” at NSP Portal.\nStep 04: After successful login to the portal, the welcome page appeared. On clicking the “Application Form” icon, students will be directed to the application screen.\nStep 05: Now, the students may fill out the complete application form and on clicking the “Final Submit” button, the application is finally submitted.\nStep 06: On successful submission of the application, a system-generated registration number is sent to the students which can be used for future reference.",
+      "documents": "1.\tIdentity proof i.e. Aadhaar Card\n2.\tPassport size photograph\n3.\tEducational documents/certificates i.e. Mark sheets\n4.\tCaste certificate\n5.\tIncome certificate\n6.\tNativity Certificate or Residence Certificate\n7.\tBank Account details",
+      "references": "Guidelines\n\nOfficial Website\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100,
+    1000,
+    24000
+  ],
+  "official_links": [
+    {
+      "text": "https://scholarships.gov.in/",
+      "url": "https://scholarships.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Puducherry/Pudu_3019_G.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://www.py.gov.in/grant-retention-scholarship-sc-girl-students"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://www.py.gov.in/sites/default/files/adwgrant-retention-scholarship-s.c.girl-students.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/grsscgs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

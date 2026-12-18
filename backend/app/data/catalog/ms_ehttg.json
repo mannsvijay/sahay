@@ -1,0 +1,45 @@
+{
+  "id": "ms_ehttg",
+  "tier": "catalog",
+  "name": {
+    "en": "Economic Help To Tribal Girls For Higher Education (College Level)"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "In order to encourage tribal girl students of Rajasthan state to study in higher education and to promote girl education, financial assistance is provided to tribal girl students for higher education (college level).",
+      "benefits": "Annual financial assistance of Rs. 5,000/- is provided for 10 months at the rate of Rs.500/- per month.",
+      "eligibility": "The girl student should belong to the tribal class of Rajasthan.\nThe girl student should be regularly studying general education in a private/government college.\nThe parent/guardian/guardian/husband of the student should not be an income taxpayer.\nAfter passing the board examination, there should not be any gap in the continuous study of the student applying for the scheme.\nThe student who is studying by living in a hostel run by the government. They will not be entitled to benefit under the said scheme.\nMust have Vaidya Bhamashah card and Aadhaar card.\nThe girl student should be a native of Rajasthan.",
+      "application_process": "Online\nApplicant to log in to RajSSO Portal using his/her SSOID.\nIf SSOID is not available then the applicant to first register on RajSSO Portal to create SSOID and update SSO Profile at first login.\nAfter successful authentication/login and updation of the SSOID Profile and select the scheme name.\nSelect his/her name, the bank account and fill in personal details.\nUpload the required document.\nClick the “SUBMIT” button.",
+      "documents": "Aadhaar Card.\nAnnual Income Of The Parent / Guardian - Non-Tax Payee.\nJanaadhaar Card Details Of Family And Student.\nBank Details Linked With the Janaadhaar Card Of Either The Family Head Or Student.\nCaste Certificate.\nBirth Certificate.",
+      "references": "Guidelines\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "RajSSO",
+      "url": "https://sso.rajasthan.gov.in/"
+    },
+    {
+      "text": "register",
+      "url": "https://sso.rajasthan.gov.in/register"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://schemes.rajasthan.gov.in/scheme/detail/451"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ehttg",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

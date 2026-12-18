@@ -1,0 +1,36 @@
+{
+  "id": "ms_adbs_pbaocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Accidental Death Benefit Scheme (PBAOCWWB)"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Accidental Death Benefit Scheme\" is a Welfare Scheme by the Puducherry Building and Other Construction Workers Welfare Board, Labour Department, Union Territory of Puducherry. This scheme extends financial assistance of ₹2,25,000/- to the nominees/dependents of the deceased Construction Worker, apart from the ₹2,00,000/- extended through the Life Insurance Corporation (LIC). The amount is credited through Direct Benefit Transfer (DBT) into the bank account of the nominee/dependent. The applications are accepted offline.",
+      "benefits": "Financial Assistance: ₹2,25,000/-.\nTime of Disbursal: Within 15 days of the application.\nMode of Disbursal: Direct Benefit Transfer (DBT) into the bank account.",
+      "eligibility": "The applicant should be the nominee/dependent of the deceased Construction Worker.\nThe Construction Worker should have been a citizen of India.\nThe Construction Worker should have died in an accident caused due to the harness.\nThe deceased, in his/her lifetime, should have been registered as a Construction Worker with the Puducherry Building and Other Construction Workers Welfare Board.\nThe deceased, in his/her lifetime, should have completed the age of 18 years.\nThe deceased, in his/her lifetime, should not have completed the age of 60 years during the preceding 12 months in the construction work.\nThe deceased, in his/her lifetime, should have contributed regularly to the fund.\nThe deceased, in his/her lifetime, should not have defaulted in payment of contribution to the Board for a continuous period of more than one year.",
+      "application_process": "Offline\nStep 1: The nominee of the deceased should visit the Office of the Puducherry Building and Other Construction Workers Welfare Board (Industrial Estate, Thattanchavady, Puducherry - 605 009) and obtain the prescribed format of the application form free of cost from the concerned authority exclusively entrusted to issue and collect filled-in applications.\nOR\nThe nominee of the deceased should take print of the prescribed format of the application form provided in the section \"Application for Welfare Benefits\" on Page No. 87 of the Citizen's Charter.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The nominee of the deceased should submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application form has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nNOTE: The application should be submitted within two months from the date of death of the Construction Worker.",
+      "documents": "Original Board Identity Card.\nLast Subscription Renewal Copy.\nDeath Certificate.\nFIR.\nAccident Report.\nProof of Relationship of the Nominee for the Deceased.\nRation Card.\nBank Details.\nAadhaar Card.\nMedical Report from the Competent Authority (RMO).",
+      "references": "Guidelines (Page No. 69)\n\nApplication Form (Page No. 87)\n\nGrievance Redressal (Page No. 131)\n\nRegistration Process & Documents Required (Page No. 57)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    225000
+  ],
+  "official_links": [
+    {
+      "text": "Page No. 87",
+      "url": "https://labour.py.gov.in/sites/default/files/citizens-charter-2020.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/adbs-pbaocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

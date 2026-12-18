@@ -1,0 +1,43 @@
+{
+  "id": "ms_hmdg",
+  "tier": "catalog",
+  "name": {
+    "en": "Health Minister’s Discretionary Grant"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "A health scheme by Ministry of Health & Family Welfare for financially poor patients to defray a part of the expenditure on Hospitalization/treatment in Government Hospitals,for life threatening diseases covered under Rashtriya Arogya Nidhi (RAN), in cases where free medical facilities are not available. Only those having annual family income up to Rs.1.25,000/- and below are eligible for financial assistance from Health Minister’s Discretionary Grant (HMDG). Under this scheme, Financial assistance is provided towards treatment in Government hospitals including super specialty Government hospitals / institutes.",
+      "benefits": "Financial assistance towards treatment in Government hospitals including super specialty Government hospitals / institutes.\nFinancial Assistance of ₹50,000/- if the estimated cost of treatment is up to ₹1,00,000/- .\nFinancial Assistance of ₹75,000/- if the estimated cost of treatment is above ₹1,00,000/- & up to ₹1,50,000/-.\nFinancial Assistance of ₹1,00,000/- if the estimated cost of treatment is above ₹1,50,000/-.",
+      "eligibility": "The applicant must not be an employee of either Central or State Govt.\nThe applicant must have been Hospitalized / Undergoing Treatment in a Government Hospital (including super specialty Government hospitals / institutes).\nThe Total Annual Family Income of the applicant must not exceed ₹1,00,000/- per annum.",
+      "exclusions": "The following cases are not eligible to avail benefits under HMDG:\nProlonged treatment involving recurring expenditure is not permissible.\ndiseases of common nature where treatment is not expensive.\nT.B. cases\nCases for treatment in private hospital.\nCentral as well as State Government employees.",
+      "application_process": "Offline\nStep 1:\nThe application form can be downloaded from the following link:\nhttps://main.mohfw.gov.in/sites/default/files/4451946500hmdgappl_1_1_0.pdf\n\nStep 2:\nTake print of the application form and duly fill the mandatory fields.\n\nStep 3:\nThe duly filled application needs to be submitted to either of the following: Doctor / HOD / Medical Superintendent of the Hospital.",
+      "documents": "Application form in prescribed proforma duly signed by the treating doctor and countersigned by the Medical Superintendent of the Government hospital/institute.\nQuantum of financial assistance granted to the patient is- (a) Rs.75,000/-, if the estimated cost of treatment is up to Rs.1,25,000/-(b) Rs.1,00,000/- if the estimated cost of treatment is above Rs.1,25,000/- and up to Rs.1,75,000/- and (c) Rs.1,25,000/- if the estimated cost of treatment is above Rs.1,75,000/-.\nA Certificate in original from the BDO/ Tehsildar/Collector /SDM (quoting full name, designation, telephone number and complete official address of the certificate issuing authority) regarding occupation and monthly/yearly income of the applicant and his/her family members from all sources.\nCopy of the ration card.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    75000,
+    100000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "https://main.mohfw.gov.in/sites/default/files/4451946500hmdgappl_1_1_0.pdf",
+      "url": "https://main.mohfw.gov.in/sites/default/files/4451946500hmdgappl_1_1_0.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://main.mohfw.gov.in/major-programmes/poor-patients-financial-assistance/health-ministers-discretionary-grant-hmdg"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hmdg",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

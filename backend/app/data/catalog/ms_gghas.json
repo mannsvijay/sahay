@@ -1,0 +1,40 @@
+{
+  "id": "ms_gghas",
+  "tier": "catalog",
+  "name": {
+    "en": "Gharaunda-Group Home for Adults Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "disability",
+    "health",
+    "social_welfare",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Gharaunda-Group Home for Adults scheme, launched by the Department of Empowerment of Persons with Disabilities,aims at setting up Gharaunda Centres or Registered Organisations (RO) for for all Adult PwDs covered under the National Trust Act with adequate and quality care service with acceptable living standards including provision of basic medical care from professional doctors.\n\nThe objective of Gharaunda scheme is to provide an assured home and minimum quality of care services throughout the life of the person with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities and ensure the following for them:\n• Facilitate establishment of requisite infrastructure for the assured care system throughout the country\n• Encourage assisted living with independence and dignity\n• Provide care services on a sustainable basis",
+      "benefits": "An assured home and minimum quality of care services throughout the life of the PwD.\nAdequate and quality care service with acceptable living standards including provision of basic medical care from professional doctors.\nVocational activities, pre-vocational activities and assistance for further training.",
+      "eligibility": "Eligibility criteria for the PwD:\nPwD should be more than 18 years of age.\nPwD should have one of the disabilities under the National Trust Act, 1999, which are Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities.\n\nEligibility criteria for Registered Organization:\nApplicant should be registered with the National Trust.\nApplicant should have a valid registration under the PwD Act 1995, at the time of enrolment.\nThe group home land should either be owned by RO or should have lease of at least 10 years with provision of renewal.\nRO should have minimum 2 years of experience of working with Persons with Disabilities (PwD) with at least one year experience in one of the four disabilities under the National Trust Act.\nRO should not be blacklisted by the National Trust or any other Government Organization on the date of submission of scheme enrolment form.",
+      "application_process": "Offline\nOnline\nEnrolment of PwD at the Gharaunda Centre\nStep 1: PwD arrives at or is brought to the Gharaunda Centre.\nStep 2: Gharaunda Centre conducts an Individual PwD Assessment Test with a Therapist or Counsellor to understand specific needs.\nStep 3: If PwD is orphaned, abandoned, or from a family in crisis, the RO certifies and enrolls the PwD with Gharaunda. Automatic inclusion in BPL category and enrollment for Niramaya.\nStep 4: For other cases, check eligibility for LIG or BPL funding by the National Trust. Funding based on RO-provided information, subject to verification.\nStep 5: Parents or guardians fill Enrolment Form, submit documents, and pay the application fee if required.\nStep 6: Upon successful verification, PwD enrolled at Gharaunda with ID card, starter kit, and details provided by Gharaunda representatives.\nStep 7: Gharaunda representatives provide insight on Niramaya health insurance scheme to parents/guardians. Mandatory registration under Niramaya, confirmed by Certification from parents or guardians",
+      "documents": "Enrolment of the PwD:\nEnrolment form.\nBirth certificate or Date of Birth proof of the PwD.\nDisability certificate.\nBPL certificate or Income certificate of Parent or Guardian issued by competent authority as authorized by the concerned State/ Union Territory (for LIG or BPL family).\nID proof of parent or guardian.\nLG certificate in case parents are not the guardians,   OR\nLG certificate, if PwD>18 years of age and parents are not the guardians.\n\nEnrolment of the Registered Organization(RO):\nDocuments fulfilling the eligibility criteria\nAddress Proof, Title deed/Ownership certificate/lease deed\nBank details specifying the Bank account no., Name of the Account Holder, Name of the Bank, Name of the Branch and IFSC code etc.\nDate of issue and Date of Expiry of Registration of the RO under PwD Act 1995.\nSelf-Declaration by RO regarding current setup listing out the following:\nExisting facilities and infrastructure.\nCurrent set of activities being undertaken.\nStaffing including qualification and experience\nScheme proposal including.\nStaffing: Special educators, therapists, caregivers, support staff (2 months).\nInfrastructure: Activity rooms, vocational rooms, recreation rooms, medical rooms, lodging, kitchen, office (1 month).\nDisability provisions: Accessible premises, toilets, furniture, fixtures.",
+      "references": "Guidelines\n\nList Of Registered Centers"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Gharaunda Centre.",
+      "url": "https://thenationaltrust.gov.in/content/centre-sanctioned-list.php"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://thenationaltrust.gov.in/upload/uploadfiles/files/gharaunda_eng.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gghas",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

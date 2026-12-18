@@ -1,0 +1,46 @@
+{
+  "id": "ms_maky",
+  "tier": "catalog",
+  "name": {
+    "en": "Mukhyamantri Aarthik Kalyan Yojana"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "social_welfare",
+    "business",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Mukhyamantri Aarthik Kalyan Yojana” was launched by the Department of Industrial Policy and Investment Promotion, Government of Madhya Pradesh on 1st August 2014. The objective of the scheme is to provide low-cost equipment and/or working capital to the Below Poverty Line (BPL) category beneficiaries of Scheduled Castes. The benefit of the scheme will be given for the establishment of new industries/businesses etc.\nImplementation of the scheme:\nThe nodal agency for the implementation of the scheme will be the Managing Director, MP State Cooperative Scheduled Caste Finance and Development Corporation Limited, Bhopal, and the Chief Executive Officer/Executive Officer of the scheme through the District Endeavour Cooperative Development Committees. Appropriate financial provision for the scheme will be made by the Scheduled Caste Welfare Department in its departmental budget, and accordingly the physical and financial targets will be decided by the District-wise Managing Director, Madhya Pradesh State Cooperative Scheduled Castes Finance and Development Corporation Limited, Bhopal.\nFinancial Flows:\nAfter disbursement of the loan and establishment of the unit, the amount of margin money assistance and interest subsidy will be claimed by the bank branch on the project cost to the Chief Executive Officer/Executive Officer, District Antyavasayi Sahakari Vikas Samiti limited, district-related.\nMiscellaneous:\nBank means all nationalized banks, cooperative banks, and regional rural development banks.\nCriminal action can be taken against the beneficiary for wrong/misleading information or for receiving assistance in the wrong way.\nIn case of default in repayment/payment of loan/interest by the beneficiary, the assistance given earlier under the scheme will be recoverable like arrears of land revenue and in the said situation the assistance given in the future will also not be payable.\nManaging Director, Madhya Pradesh State Cooperative Scheduled Castes Finance and Development Corporation Limited, Bhopal will be competent for interpretation/amendment of the scheme.\nDefinitions:\nThe sum of capital cost and working capital is the project cost.\nThe facility provided by the government in the form of the contribution of the beneficiary in the establishment of the project is called margin money assistance.\n6 months after starting the venture, the initial suspension of the debt recovery proceedings (called moratorium).",
+      "benefits": "The maximum cost of the project under this scheme will be ₹50000/-.\nUnder this scheme, the margin money assistance at 50% of the project cost (maximum ₹15,000/-) will be payable by the government to the beneficiary.\nThe minimum period of the initial moratorium will be 6 months and after the initial moratorium, the loan repayment will be in 5 years.",
+      "eligibility": "The applicant should be a native of Madhya Pradesh.\nThe applicant should be a member of the Scheduled Caste category.\nThe age of the applicant should be between 18 to 55 years as of the date of application.\nThe applicant should not be a defaulter/insolvent defaulter of any nationalized bank/financial institution/cooperative bank.\nIf a person is receiving assistance under any government entrepreneur/self-employment scheme, he will not be eligible under this scheme.\nThe applicant will be eligible for assistance under this scheme only once.\nNote 01: The working area of the scheme will be the entire Madhya Pradesh (that is, the benefit of the scheme will be given only to those enterprises which are established within the Madhya Pradesh limits).\nNote 02: The scheme will be for the industry/service business sector.",
+      "application_process": "Online\nSign-Up Process:\nStep 01: To apply under the Scheme, the applicant should visit the Official Website.\nStep 02: On the home page, the applicant will have the option to Apply for the Mukhyamantri Aarthik Kalyan Yojana, click on it.\nStep 03: After clicking on apply, a list of departments related to the scheme appears.\nStep 04: Select the concerned department’s scheme and click on it.\nStep 05: A new page will open and click on the “sign up” option. Further, fill in all the mandatory details and click on the option of “Sign up now”.\nLogin Process:\nStep 01: The applicant needs to visit the Official Website. On the home page, the applicant has to click on the “Mukhyamantri Aarthik Kalyan Yojana”.\nStep 02: Now, the applicant may select the department scheme under which he/she wants to apply.\nStep 03: After this, a new login page will open and the applicant may login by using their credentials. Further, click on the submit option.\nStep 04: Now, fill out the application form completely and submit the form after full verification.",
+      "documents": "Voter ID / Driving License / Aadhaar Certificate (anyone)\nRation Card\nPermanent Residence Certificate\nDate of birth certificate\nDisability certificate issued by the competent authority (if applicable)\nSC certificate issued by the competent authority\nBank account details",
+      "references": "Notification\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://msme.mponline.gov.in/Portal/Services/msme2019/landing.html"
+    },
+    {
+      "text": "Notification",
+      "url": "https://mpmsme.gov.in:8080/mpmsmecms/Uploaded%20Document/Documents/MM%20Arthik%20Kalyan%20Yojana-2014.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://dindori.nic.in/scheme/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95-%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/maky",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

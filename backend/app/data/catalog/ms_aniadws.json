@@ -1,0 +1,48 @@
+{
+  "id": "ms_aniadws",
+  "tier": "catalog",
+  "name": {
+    "en": "The Andaman & Nicobar Islands Allowance to Destitute Women Scheme"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "women_child",
+    "employment",
+    "pension",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “The Andaman & Nicobar Islands Allowance to Destitute Women Scheme” is implemented by the Directorate of Social Welfare, Union Territory of Andaman and Nicobar Islands to provide financial assistance to the poorest and destitute women in the Andaman and Nicobar Islands.",
+      "benefits": "The quantum of Allowance to Destitute Women shall be ₹2500/- per month subject to eligibility.\nPayment of allowance shall be made through Bank Account on a monthly basis.",
+      "eligibility": "The applicant should be a permanent resident of the Union Territory of Andaman and Nicobar Islands or have resided in the Union Territory of Andaman and Nicobar Islands for more than 10 years at the time of making the application.\nThe applicant should be a poor and destitute woman.\nThe household income of the applicant does not exceed ₹4000/- per month.\nThe applicant should not be availing of any kind of assistance or pension from the government.",
+      "application_process": "Offline\nStep 01: The application form shall be available free of cost at the Directorate of Social Welfare, Port Blair and the sub-divisional offices of Child Development Project Officers (CDPOs). Also, the application form can be downloaded from the official website.\nStep 02: The completely filled application form along with all the relevant documents shall be submitted in the offices of the concerned Child Development Project Officer.\nNote 01: The beneficiary shall be required to inform the Director of Social Welfare about the change of address/employment status immediately i.e. within 15 days, if any.\nNote 02: In case of failure to inform within 15 days the Director of Social Welfare, shall after due enquiry recover the allowance paid through the Revenue Authorities as arrears of land revenue.",
+      "documents": "1.\tPassport-size photograph\n2.\tIdentity proof i.e. Aadhaar Card\n3.\tLocal certificate/ domicile certificate\n4.\tCategory/community certificate, if applicable\n5.\tBank account details/Copy of passbook\n6.\tProof of income issued by the competent authority\n7.\tAny other document as required",
+      "faq": "How much financial assistance does the scheme provide?\n\nHow is the allowance disbursed?\n\nWho is eligible to apply for the Scheme?\n\nHow is the income eligibility determined for this scheme?\n\nCan applicants receiving government assistance or pension still apply for the scheme?\n\nWhere can one obtain the application form for this scheme?\n\nWho should the application be submitted to?\n\nThe application form, along with the required documents, should be submitted to the offices of the concerned Child Development Project Officer.\n\nWhat happens if a beneficiary fails to inform about a change of address or employment status within the stipulated time?\n\nIs there any fee for obtaining the application form?",
+      "references": "Official Website\n\nNotification\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    4000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "http://andssw1.and.nic.in/socialwelfare/pdf/allowances_form.pdf"
+    },
+    {
+      "text": "official website",
+      "url": "http://andssw1.and.nic.in/socialwelfare/"
+    },
+    {
+      "text": "Notification",
+      "url": "http://andssw1.and.nic.in/socialwelfare/pdf/destnotif.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aniadws",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ms_adacw",
+  "tier": "catalog",
+  "name": {
+    "en": "Accidental Death Assistance for the Construction Workers"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Accidental Death Assistance for the Construction Workers\" by the Delhi Building and Other Construction Workers Welfare Board, Labour Department, Delhi, is a welfare scheme for the registered workers of the board. Through this scheme, financial assistance of ₹2,00,000/- is provided to the nominees/dependents of the members in case the death is due to an accident, during the course of employment.",
+      "benefits": "Financial assistance of ₹2,00,000/- is provided to the nominees/dependents of the members in case  the death is due to an accident, during the course of employment.",
+      "eligibility": "For Registration\nThe applicant should be a resident of Delhi.\nThe applicant should be a Building/Construction Worker.\nThe applicant should be between 18 and 60 years.\nThe applicant should have served the Board for at least 90 days in a given year.\n\nFor Application\nThe  nominees/dependents who have lost any registered member/worker of the due to an accidental death.",
+      "application_process": "Online\nRegistration\nStep 1: Visit the DBoCWWB website and click “Register Now”.\nStep 2: Enter the following mandatory details: Aadhaar Card Number, Name as on Aadhar Card, Mobile Number, Date of Birth (as on Aadhar Card), Gender, etc. Create a password and confirm it. Click “Register”. You will be redirected to the registration page.\nStep 3: On the registration page, fill in the mandatory details (Father Name, Mother Name, Photograph, Applicant’s Video, etc) and upload the mandatory documents in the specified filetype and filesize. Click “Save & Next”.\nStep 4: On the next page, enter the mandatory details regarding your work/workplace (Previous/Current Employer Details, Proof of 90 Days Employment, etc) and upload the mandatory documents in the specified filetype and filesize. Click “Save & Next”.\nStep 5: Click on “Add Family Members” to avail the benefits of various schemes.\nStep 6: In the next window, add your Bank Account details.\nStep 7: In the next window, upload your Aadhaar Card, Address Proof, Birth Proof, Employment Proof, Bank Account details etc.\nStep 8: In the next window, the \"Affidavit of the Applicant\" will be displayed. Verify all the details, and click on the checkbox.\nStep 9: Proceed for the online registration fee of ₹25/- through a Debit Card/ Internet Banking/ UPI.\nStep 10: Enter the OTP received on your registered mobile number to apply. Note down the Application Number for future reference. Download the acknowledgement receipt.\nTrack Your Application\nVisit the homepage of the website regularly and click on \"Track Your Application\" to check the status of your application.\nApplication\nStep 1: Visit the DBoCWWB website and click “Apply for Scheme”.\nStep 2: Log in through Aadhaar Number/ Registration Card/ OTP.\nStep 3: Apply for the “Death Assistance” scheme.\n\nHelpline Number (24x1) : 011-41236600\nDBOCWWB Department\nNumber (office hours: 9:30AM - 6:00PM) : 011-23813846",
+      "documents": "Original Death certificate (duly issued by any Municipal/Government Authority).\nPhotocopy of Aadhar card of the Nominee.\nPhotocopy of First page of Bank passbook/copy of cancelled Cheque of the Nominee.\nCopy of the First Information Report (FIR)/Medico-Legal Cases (MLC) Report.",
+      "references": "Guidelines\n\nLatest Guidelines\n\nUser Manual (Registration)\n\nFAQs\n\nAmendments"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "website",
+      "url": "https://dbocwwb.delhi.gov.in/cwapp/MyLoginPage"
+    },
+    {
+      "text": "homepage",
+      "url": "https://dbocwwb.delhi.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://bocw.delhi.gov.in/bocw/welfare-schemes"
+    },
+    {
+      "text": "Latest Guidelines",
+      "url": "https://dbocwwb.delhi.gov.in/welfareschemedboc.html"
+    },
+    {
+      "text": "User Manual (Registration)",
+      "url": "https://drive.google.com/file/d/1nCDEvvl3saMAKnR__iYZNbc_MnuwQ0E1/view"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://dbocwwb.delhi.gov.in/faqdboc.html#faqm2q1"
+    },
+    {
+      "text": "Amendments",
+      "url": "https://bocw.delhi.gov.in/sites/default/files/bocw/circulars-orders/delhi_gazette_notification_of_delhi_building_and_other_construction_workers_welfare_board_on_04-03-2016.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/adacw",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

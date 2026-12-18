@@ -1,0 +1,54 @@
+{
+  "id": "ms_bhay",
+  "tier": "catalog",
+  "name": {
+    "en": "Beti Hai Anmol Yojana"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "women_child",
+    "education",
+    "social_welfare",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Beti Hai Anmol is the prominent scheme of the Himachal Pradesh Government and it was launched on July 2010. This scheme is a welfare scheme to provide financial assistance to girl children of BPL Families but only up to two girls in a family. The government will deposit ₹ 21,000/- per girl child to the post office or bank account. The motive is to make girls self-reliant for necessary financial assistance and education. The annual scholarship will also be provided ranging from ₹ 450/- to ₹5000/- per year from Class 1st to Graduation for books/dresses, etc.\n\nObjective\nTo change the negative narrative of family/community respect to the girl child birth.\nTo stop child marriage of girls.\nAdmission to schools and to continue the study of girls.\nAssistance to girls for taking up income generating activities.\nEmpowering girls and making them self-reliant.\nFinancial support to the girls of Himachal Pradesh.\nGirls can study through scholarships that provide dress or books",
+      "benefits": "The following financial assistance will be provided under Himachal Pradesh Beti Hai Anmol Yojana :-\nStages\tAmount\nAt the time of Birth\t₹ 21,000/-\nFrom Class 1st to 3rd\t₹450/- per year\nIn Class 4th \t₹750/- per year\nIn Class 5th\t₹ 900/- per year\nFrom Class 6th to 7th\t₹1050/- per year\nIn Class 8th\t₹1200/- per year\nFrom Class 9th to 10th\t₹1500/- per year\nFrom Class 11th to 12th\t₹ 2250/- per year\nB.A, B.Com, B.Sc, etc\t₹ 5000/- each year\nB.E, B.Tech, MBBS, LLB, B.Ed, etc\t₹5000/- each year",
+      "eligibility": "The candidate must be a permanent resident of Himachal Pradesh\n To the girls who are below the poverty line (BPL).\n From each BPL family, only two girl children are eligible.\n All BPL girls who are born after July 5, 2010, can get the benefits of studying till class 12.\nA beneficiary girl should not get married before completing 18 years.\nThe girl who was born after July 5, 2010, will get benefit from this scheme.",
+      "application_process": "Online\nApplicants can apply online through the Online registration process link.\nAfter filling out the form submit it to the Anganwadi worker for further action.\nThe Anganwadi worker will open an account in the post office or in the bank.\nOn completion of 18 years, the entire amount will be paid to the girl child.\nTo get a scholarship. After admission.\nAn application will be written by the parents to the school headmaster.\nHeadmaster will give it to the project officer of Beti Hai Anmol Scheme.\nIt will be passed by the project officer.",
+      "documents": "Supporting Documents\nPhotocopy of Bonafide Himachali Certificate\nProof of BPL Certificate\nProof of Date of Birth of the Applicant\nLetter from Head Master of the School of the applicant ( in case the applicant is studying)\nIdentity Proof",
+      "references": "Guidelines\n\nForm Information\n\nDownload Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    450,
+    750,
+    900,
+    1050,
+    1200,
+    1500,
+    2250,
+    5000,
+    21000
+  ],
+  "official_links": [
+    {
+      "text": "process link.",
+      "url": "https://edistrict.hp.gov.in/pages/services/designForm/InfoPages/Beti_Hai_Anmol_Yojna.xhtml"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://himachal.nic.in/showfile.php?lang=1&dpt_id=176&level=1&lid=21360&sublinkid=21029"
+    },
+    {
+      "text": "Download Form",
+      "url": "https://himachalforms.nic.in/pdfs/Women-Child-Dev/BetiHaiAnmolYojna.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bhay",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

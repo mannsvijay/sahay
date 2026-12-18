@@ -1,0 +1,43 @@
+{
+  "id": "ms_agr4fmsscf",
+  "tier": "catalog",
+  "name": {
+    "en": "AGR 4 (Farm Mechanization) Scheme For SC Farmers"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "agriculture",
+    "disability",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “AGR 4 (Farm Mechanization) Scheme for SC Farmers” was started by the Department of Agriculture, Farmers Welfare & Co-operation, Government of Gujarat. Under the scheme, financial assistance is given to the farmers of the Scheduled Caste category for the purchase of agricultural equipment to increase production of agricultural crops.\n          The state government has launched the scheme to make agricultural industries successful through the use of agricultural mechanization. The farmer can get good quality and more farm produce at low cost by maximizing and utilizing natural, unimplemented sources such as land, water, and atmosphere due to agricultural mechanization. Thus, in order to increase agricultural mechanization, the scheme is started the state except in 208 talukas of the state where the Centrally Sponsored \"Submissions on Agricultural Mechanization\" scheme has already been implemented. This scheme is 100% sponsored by the state government.",
+      "benefits": "1.\tThe beneficiary will get financial assistance for the purchase of agricultural equipment/components such as Power Tillers, Rice Transplanter, Self-Propelled Machinery, Tractor/Power Tiller operated Implements /tools, Electric Motor operated, etc.",
+      "eligibility": "The beneficiary should be a permanent resident of Gujarat State.\nAny farmer of the state belonging to the Scheduled Caste category (in 208 talukas where the SMAM scheme is not implemented) is eligible under this scheme.\nThe beneficiary farmer has to purchase from the authorized dealer of the manufacturer included in the panel prepared for the purpose of price discovery announced by the account from time to time.",
+      "application_process": "Online\nStep 01: To avail the benefits of the scheme, the beneficiary has to apply online at I-Khedut Portal. https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_SchemeDetails.aspx\nStep 02: Click on “Click here for details” in the Farming Schemes Section.\nStep 03: Now, the applicant needs to select the desired scheme component on the portal. (The Apply button will appear automatically in components that are currently accepting applications.)\nStep 04: Read the instruction carefully and choose the option ‘Yes’ or ‘No’ for “Are you a registered applicant?” and click on “Click to proceed”.\nStep 05: Click on the \"Click to Apply Newly\" button and submit a new application.\nStep 06: Click on the \"Click to Update Application\" button to add corrections to the application.\nStep 07: Click on \"Click to confirm the application\" and confirm the application. Once the application is done, confirm it. Confirmation is required after saving the application. Only confirmed applications will be considered. Unconfirmed applications will not be considered taken on ikhedut portal.\nStep 08: Take a printout of the confirmed application. The applicant has to take a printout of this application and keep it for further reference.\nNote 09: For this scheme, the District Agriculture Officer of the concerned district has to be contacted whose information is available on i-khedut portal. https://ikhedut.gujarat.gov.in/Public/frm_Public_Contacts.aspx\n\nNote 01: On-line application is required to be submitted on the portal during the prescribed time.\nNote 02: Pre-approval for purchase is given as per the application and you purchase the equipment/materials as per the pre-approval within the stipulated time frame as per the rules, all the supporting evidence mentioned in the pre-approval order and the supporting evidence along with the signed copy of this application have to be submitted along with the assistance proposal.\nNote 03: If wrong/incomplete documents are uploaded online by the beneficiary, such application will not be inwarded online. In such circumstances, the beneficiary has to submit the remaining/correct documents to the concerned office within seven days of application.\nNote 04: After the application is confirmed, the application will not be updated.\nNote 05: The print of the application can be taken only after the application is confirmed.",
+      "documents": "Government-approved photo ID i.e. Aadhaar Card\nBasis (evidence) for land (if applicable)\nCaste Certificate (by competent authority)\nDisability Certificate from Competent Authority (only for disabled) (if applicable)\nRation Card (if applicable)\nBank account details\nBeneficiary's Undertaking/Consent Form",
+      "references": "Official Website"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_SchemeDetai",
+      "url": "https://ikhedut.gujarat.gov.in/iKhedutPublicScheme/Public/frm_Public_SchemeDetails.aspx"
+    },
+    {
+      "text": "https://ikhedut.gujarat.gov.in/Public/frm_Public_Contacts.aspx",
+      "url": "https://ikhedut.gujarat.gov.in/Public/frm_Public_Contacts.aspx"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://dag.gujarat.gov.in/agr-4-scheme.htm"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/agr4fmsscf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ms_dspy",
+  "tier": "catalog",
+  "name": {
+    "en": "Divyang Shiksha Protsahan Yojana"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "disability",
+    "pension",
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Divyang Shiksha Protsahan Yojana under the Department of Social Justice and Empowerment of Persons with Disabilities government of Madhya Pradesh, provides financial support to disabled children. The Divyang Shiksha Protsahan Yojana aims to promote and facilitate inclusive education for persons with disabilities (Divyangjan). This scheme aims to ensure that individuals with disabilities have equal access to quality education and educational opportunities",
+      "benefits": "Financial assistance : ₹ 600/- per month.",
+      "eligibility": "The applicant should Be a native of Madhya Pradesh.\nDisabled persons aged between 6 years to 18 years.\nThe applicant's percentage of disability is 40 or more.\nThe name should be mentioned on the Samagra portal and verified on the Sparsh portal.",
+      "application_process": "Offline\nOnline\nStep 1: Applicants can apply for the scheme using the prescribed format and submitting the necessary documents either to the designated officer's office, the Gram Panchayat, or a Public Service Center.\nStep 2: Upon submitting a complete application, the applicant will receive a mandatory acknowledgment from the office.\nStep 3: The District Panchayat/Gram Panchayat/Urban Body/Ward Office will scrutinize the documents submitted with the application.\nStep 4: If, after investigation, the documents are found to be incorrect according to the rules, the application will be rejected with written explanation.\nStep 5: If, after investigation, the documents are found to be correct, the pension case will be approved according to the rules.\nStep 6: Once the pension is approved, the beneficiary's name will be added to the pension proposal for the current month by the District Panchayat/Gram Panchayat/Urban Body/Ward Office. The approved order will be maintained on record.\nStep 7: The Directorate will deposit the monthly pension amount directly into the beneficiary's bank savings account through a single click, starting from the same month the approval is granted.",
+      "documents": "Three photos.\nCertificate to confirm age.\nCertificate of disability.\n9-digit composite ID .",
+      "faq": "What is the Divyang Shiksha Protsahan Yojana ?\n\nWhat are the benefits of the scheme?\n\nMay Other State persons also apply for this scheme?\n\nWhat documents are required ?\n\nWhat will be the age criteria?\n\nCan I apply offline for the scheme?\n\nUnder which department does this scheme come?\n\nWhat is samagra ID?\n\nIs there any percentage of disability",
+      "references": "Guidelines\n\nApply Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    600
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://socialsecurity.mp.gov.in/Scheme/SSCWSNP.aspx"
+    },
+    {
+      "text": "Apply Portal",
+      "url": "https://socialsecurity.mp.gov.in/Home.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dspy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

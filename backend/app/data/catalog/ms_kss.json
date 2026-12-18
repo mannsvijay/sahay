@@ -1,0 +1,45 @@
+{
+  "id": "ms_kss",
+  "tier": "catalog",
+  "name": {
+    "en": "Kala Samman Scheme"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Kala Samman Scheme\" is implemented by the Art and Culture Department, Government of Goa, to grant financial assistance to eminent artists who are in indigent circumstances as a token of respect for their contribution to the field of Art and culture.\n\nObjectives\nTo give financial support to the artists in indigent circumstances.\nTo grant monthly financial assistance to the artists who are in indigent conditions to meet their daily needs.\nTo recognize the contribution of artists in the field of Art and culture.",
+      "benefits": "Financial Assistance to the extent of ₹ 2,500/- per month every year.\nHowever, the recipient of State Cultural Award shall be entitled for Financial Assistance to the extent of ₹ 3,200/- per month every year.",
+      "eligibility": "The applicant should be an artist who is in indigent condition.\nThe applicant should have attained the age of 60 years.\nThe applicant should have given a contribution to the field of Art and culture or should have worked in the field of Art and culture.\nThe income of the applicant should not exceed ₹ 48,000/- per annum. (However, this clause shall not be applicable, where the applicant is the recipient of the ‘State Cultural Award').\nNOTE: The number of cases to be sanctioned shall depend upon the availability of funds for every financial year.",
+      "application_process": "Offline\nThe Director of Art & Culture shall release an advertisement in local daily newspapers thereby inviting applications from eligible applicants.\nStep 1: The interested applicant should visit the Directorate Of Art & Culture, Government of Goa, 5th Floor, Shram Shakti Bhavan, Panaji, Patto, Panaji, Goa - 403001\nStep 2: Take a print of the proforma of the application form, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the concerned authority.",
+      "documents": "Passport Sized Photograph\nProof of Age (Birth Certificate or School Leaving Certificate) (Self-Attested). In absence of both these documents, copy of Aadhar card or baptism certificate certifying his birth date.\nIncome certificate from competent authority.\nResume, giving details of work done in the field of Art & Culture.\nReferences of two known persons or institutions working in respective field of Art & Culture.",
+      "references": "Guidelines\n\nApplication Form (2022-23)\n\nCitizen's Charter"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    3200,
+    48000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Application-Form-kala-samman-scheme-2022-23-Online-Form.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/12/KALA-SAMMAN-SCHEME.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Chitizen-Charter-2022-2023-art-and-culture.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

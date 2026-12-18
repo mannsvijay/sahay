@@ -1,0 +1,36 @@
+{
+  "id": "ms_dmcsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Durghatana Mein Chikitsa Sahaayata Yojana"
+  },
+  "level": "state",
+  "state": "Chhattisgarh",
+  "categories": [
+    "health",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Chhattisgarh Durghatana Mein Chikitsa Sahaayata Yojana\" has been started by the Chhattisgarh Government and manage/run by the Chhattisgarh, Labor Department.",
+      "benefits": "To the registered beneficiaries, medical assistance of ₹ 20,000/- or the actual expenditure incurred on the treatment, whichever is less, will be provided.",
+      "eligibility": "The applicant must be a permanent resident of Chhattisgarh state.\nIt is mandatory for construction workers to be registered in any district.\nMust have completed 90 days as a laborer in the board.",
+      "application_process": "Offline\nRegistered construction workers can apply through any CSC center or labor office.\nGet the application form.\nFill out with required details.\nAttach the necessary documents.",
+      "documents": "Aadhar card.\nPermanent residence certificate.\nBank account details.\nHospital certificate.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://cglabour.nic.in/BOCW/ApplicationSchemes.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dmcsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ms_mabcstss",
+  "tier": "catalog",
+  "name": {
+    "en": "Maintenance Allowance To Backward Class Students Under Training In Sainik Schools"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Maintenance Allowance to Backward Class Students Under Training in Sainik School” is a Scholarship Scheme by the Social Justice and Special Assistance Department, Government of Maharashtra. VJNT and SBC students are paid maintenance so that a maximum number of students can be admitted to Sainik School with a view to seeking admission in N.D.A.\nThe State Government introduced in 2003-04 the scheme to create self-employment for unemployed youths and students of VJNT and SBC who apply for Vocational Training. He will be given Vocational Training in Government I.T.I and undergo short-duration vocational training courses. The short-duration vocational courses will enable the youths to create their own employment in the service sector.",
+      "benefits": "The training fees ₹400/- to ₹2400/- (as per course) are paid to the concerned I.T.I.\nAfter completion of training, one Tool Kit of ₹1000/- is provided to the trainee through the concerned Govt. I.T.I.",
+      "eligibility": "1)\tThe applicant should be a citizen of India.\n2)\tThe applicant should be a domicile / permanent resident of the state of Maharashtra.\n3)\tThe applicant should belong to Vimukta Jatis, Nomadic Tribes, or Special Backward Class.\n4)\tThe applicant should be studying in Classes 5th to 12th.\n5)\tThe applicant should be studying in a Sainik School recognized/approved by the Govt. of Maharashtra.\n6)\tThe applicant should not already be availing the benefits of the scheme.",
+      "application_process": "Online\nStep 1: Visit the official website of Aaple Sarkar / Maha DBT.\n\nStep 2: Click on \"New Applicant Registration\". Register using your Name, Mobile Number, and Email ID. Create a Username and Password. Your Mobile Number and Email ID will be verified via OTP.\n\nNote: The username should contain only alphabets and numbers. The username should be greater than 4 characters and less than 15 characters.\n\nNote: Password Length should be a minimum of 8 characters and a maximum of 20 characters. Password must contain at least 1 UpperCase Alphabet, 1 LowerCase Alphabet, 1 Number, and 1 Special Character.\n\nStep 3: Now visit Login Page and login using your Username and Password.",
+      "documents": "1)\tThe applicant should be a citizen of India.\n2)\tThe applicant should be a domicile / permanent resident of the state of Maharashtra.\n3)\tThe applicant should belong to Vimukta Jatis, Nomadic Tribes, or Special Backward Class.\n4)\tThe applicant should be studying in Classes 5th to 12th.\n5)\tThe applicant should be studying in a Sainik School recognized/approved by the Govt. of Maharashtra.\n6)\tThe applicant should not already be availing the benefits of the scheme.",
+      "references": "Guidlines\n\nFAQs\n\nUser Manual\n\nDefinition & Purpose Of Sainik Schools\n\nSalient Features Of Sainik Schools:"
+    }
+  },
+  "amounts_mentioned_inr": [
+    400,
+    1000,
+    2400
+  ],
+  "official_links": [
+    {
+      "text": "Aaple Sarkar / Maha DBT",
+      "url": "https://mahadbt.maharashtra.gov.in/"
+    },
+    {
+      "text": "Login Page",
+      "url": "https://mahadbt.maharashtra.gov.in/Login/Login"
+    },
+    {
+      "text": "Guidlines",
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme-category/education-training"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://mahadbt.maharashtra.gov.in/Grievance/Faqdetails"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://mahadbt.maharashtra.gov.in/PDF/Aaple%20Sarkar%20DBT%20Portal%20Help%20file.pdf"
+    },
+    {
+      "text": "Definition & Purpose Of Sainik Schools",
+      "url": "https://mod.gov.in/dod/sites/default/files/Sainik%20School%20Society-converted.pdf"
+    },
+    {
+      "text": "Salient Features Of Sainik Schools:",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1795543"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mabcstss",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

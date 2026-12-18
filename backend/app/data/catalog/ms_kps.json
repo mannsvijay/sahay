@@ -1,0 +1,40 @@
+{
+  "id": "ms_kps",
+  "tier": "catalog",
+  "name": {
+    "en": "Kabir Puraskar Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [],
+  "sections": {
+    "en": {
+      "details": "The Government of India introduced the “Kabir Puraskar Scheme” in1990 under which a National Award designated as “KABIR PURASKAR” was instituted in three grades, namely, Grade One, Grade Two, and Grade Three carrying a title and cash Award of ₹20,000, ₹10,000 & ₹5,000 respectively for acts performed during communal riots. The Scheme has been amended and the cash amounts of the various grades of the Award and eligibility criteria for the Award have been revised.\nPurpose:\nThis Award is instituted to promote communal, caste, and ethnic harmony by recognizing acts of Physical/moral courage and humanity exhibited by the member(s)  of one a community, caste, or ethnic group in saving the lives and properties of the member(s) of another community, caste or ethnic group. Such courage and promptitude in saving the life and property of member(s) of another community,  caste, or ethnic group shall also involve a danger to the life/body/property of the rescuer himself or herself and to his or her family member(s). Three sets of criteria have been prescribed to decide the category of Award. It is entirely left to the Screening Committee mentioned in clause 6 to decide upon the category of Award on the merits of each individual act of courage as reported by the State Government or Union Territory Administration.\nTiming of Announcement of Award:\nThe  Award shall be announced on 2nd October each year.\nPresentation:\nThe Award may be given by the Central Government and presented to the recipients by the Prime Minister at a function organized for the purpose in New Delhi.",
+      "benefits": "1. Amount  of  Award:\nSl. No.\tGrade\tAmount of Award\n1\tGrade‐I\t₹2,00,000 (Rupees two lakh only)\n2\tGrade‐II\t₹1,00,000 (Rupees one lakh only)\n3\tGrade‐III\t₹50,000 (Rupees fifty thousand only)\n2. A certificate with a suitable citation shall also be awarded to the recipients.\nNote 01: The cash Award is non‐recurring. There shall be no bar on a  person receiving such Award for a second time on a subsequent occasion.\nNote 02: The names of those persons upon whom such Award is conferred shall be published in the official gazette\nNote 03: The criteria for three grades of Award are as under:\nGrade‐I: For most conspicuous acts of physical/moral courage displayed under circumstances of very grave danger to the life of the rescuer or an act resulting in death or the permanent incapacitation of the rescuer/his or her family member(s) in saving life and property of member(s)  of another community, caste or ethnic group.\nGrade‐II: For conspicuous acts of physical/moral courage or promptitude under circumstances of danger to the life of the rescuer resulting in bodily injury in saving the life and property of member(s) of another community,  caste, or ethnic group.\nGrade‐III: For acts of physical/moral courage and promptitude in saving the life and property of member(s) of another community, caste, or ethnic group.",
+      "eligibility": "1.\tThe Award (Kabir Puraskar) shall be awarded  to an  individual for  his/her conspicuous acts of physical/moral courage displayed under circumstances of danger to the life of the rescuer in:‐\n(a) saving the life and property of member(s) of another community during communal  riots; or\n(b) Saving the life and property of member(s) of another caste during  caste conflicts;  or\n(c) Saving the life and property of member(s) of another ethnic group during ethnic clashes.\n2.\tAll Indian citizens of either sex in all walks of life  (other than members of the Armed Forces, Police Forces and members of recognized fire services, Government servants, if the act performed by them falls in the sphere of their duty) shall be eligible for this Award.",
+      "exclusions": "Persons in receipt of any other Award or citation for the same act so exhibited would not be eligible ordinarily for the Kabir Puraskar.",
+      "application_process": "Offline\nStep 01: All recommendations for the award shall be made through State Governments/UT Administrations. (Nomination Form-Annexure-I)\nStep 02: The proposals shall be placed before the Screening Committee consisting of the Union Home Secretary, Director (Intelligence Bureau), and Secretary in the Ministry of Social Justice & Empowerment (formerly Ministry of Welfare).\nStep 03: The recommendations of this  Committee shall be placed before the Union Home Minister and the Prime  Minister for approval.\nNote: There is no fixed number of the Award in any of the three Grades. The State Governments/UT  Administrations may recommend the nominations of any number of persons who fulfill the relevant provisions of the Scheme.",
+      "documents": "1.\tIdentity proof of candidate\n2.\tThree copies of recent passport Size Photographs\n3.\tA detailed note on the act of physical/moral courage displayed by the nominee during communal/caste/ethnic violence\n4.\tDetails of any other work done  in the past for promotion of communal harmony/national integration\n5.\tRecommendations letter of the State Govt./UT Administration\n6.\tAny other document, if required",
+      "references": "Official Website\n\nGuidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    100000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "Nomination Form-Annexure-I",
+      "url": "https://www.mha.gov.in/sites/default/files/2022-08/Kabir-Puraskar-Scheme_1%5B1%5D.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://www.mha.gov.in/en/schemes"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

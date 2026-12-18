@@ -1,0 +1,45 @@
+{
+  "id": "ms_a_gainer",
+  "tier": "catalog",
+  "name": {
+    "en": "AICTE - Grant For Augmenting Infrastructure In North Eastern Region"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "Introduction\na. The scheme (operated hitherto as Special Scheme for NER) provides financial assistance to institutions located in the North East Region for solving water problems in the campus, providing alternative power support and high-speed internet connectivity. This will significantly address the infrastructural problems confronted by students on day to day basis. The Scheme is being implemented through the Indian Institute of Technology– Guwahati.\n\nb. North East India largely has hilly regions where the supply of water is not regular throughout the year and during the dry season, there is no secured water supply in the institutes. Water harvesting projects are supported under the Scheme for assured water even during the dry season.\n\nc. Most of the urban and rural areas in North Eastern India are deprived of continuous electricity supply, which not only affects daily life but also imparting of higher technical education. The scheme makes the provision of installations for captive solar power energy; at places where the solar energy is not effective, procurement of generators can be considered. Such support will make the technical institutes function better by meeting the shortage of conventional electricity supply:\n\nd. The availability/ connection of the internet facility is also not up to the desired level in North Eastern Region. To mitigate this problem, funding\nfor setting up an initial internet connection is considered under the Scheme. Recurring expenditures for the future shall have to be borne by the institution.\n\nObjective\nTo enhance the functional efficiency of the technical institutes located in far-flung areas of North East India, by addressing deficiencies in water, electricity, and internet connectivity on the campuses.",
+      "benefits": "The selected institutes will have to complete the sanctioned project as per the following guidelines:\n\nProject Name: Solving Water Problems Project\nLimit of Funding: ₹ 15,00,000\nDuration of Project: 2 years from the date of receipt of the first installment.\n\nProject Name: Power/ Solar Energy Project\nLimit of Funding: ₹ 20,00,000\nDuration of Project: 6 months from the date of receipt of the fund for the purpose.\n\nProject Name: Internet Connection Project\nLimit of Funding: ₹ 5,00,000\nDuration of Project: 6 months from the date of receipt of the fund for the purpose.\n\nDisbursement of the Funds\nThe first installment is an advance of 80% of the sanctioned grant.\nThe second installment is reimbursement on successful completion of the project and submission of requisite documents by the institute.\n\nNote: If the project is not initiated within six months, the institute shall have to refund the complete grant with accrued interest to AICTE with justification.",
+      "eligibility": "a. Government/ Government-aided technical/ engineering colleges/University Departments including Polytechnic Institutes of North East are entitled to the grant.\nb. The institute must be in existence for the last five years.",
+      "application_process": "Offline\nStep 1: Download and fill out the application form for AICTE-Grant for Augmenting Infrastructure in North Eastern Region (GAINER).\nStep 2: Verify that every page of the application form has the signature and stamp of the Head of the Institute.\nStep 3: Attach all the essential documents along with the filled application form.\nStep 4: Kindly ensure all the information is correct and then sent the Application form along with all the essential documents through registered post/speed post to:\nAdvisor,\nInstitutional Development Cell,\nAll India Council for Technical Education,\nNelson Mandela Marg, Vasant Kunj,\nNew Delhi-110070\n\nProcessing of Proposals\na. Submission of application by the institute.\nb. Screening/ scrutiny of applications at Council.\nc. Evaluation of applications by the expert committee.\nd. The final decision will be taken by the Council, keeping in view the recommendations made by the experts and the availability of funds for the scheme.\ne. After the Council’s approval, the Sanction Letter and the first installment of funds for the Project will be sent to the institution.",
+      "documents": "Essential Documents Required with Application Form:\n(To Solve Water Problem in general)\na. Plan/detailed estimates of the project\nb. Abstract of the estimates of the project\nc. PWD/CPWD rate certificate of the project\nd. Conformity with the norms as suggested by the AICTE and the rates are as per CSR of the region.\ne. Mode of construction viz. Contract/ Departmentally (at most competitive rates) or Deposit work by the PWD.\nf. A certificate from the Principal/ Competent Authority (concerned Secretary, State Government for Technical Education) that expenditure over and above AICTE grant, if any, will be met by the State Govt./ or the college and the construction will not be delayed for want of funds.\n\nTerms and Conditions\na. Annual Progress Report should be submitted in respect of the projects.\nb. After completion of the project, a Project Completion Report should be submitted.\nc. Utilization Certificate and Statement of Accounts in prescribed proforma, duly audited by the Finance Officer/Account Officer has to be submitted to AICTE before claiming the balance amount as well as on completion of the project.\n\nProcurement of Solar power energy equipment/Generator/Internet connection\na. Documentary proof of cost etc. along with the purchase procedure/formalities to be adopted as per the prescribed order formalities indicated in the GFR.\nb. A certificate from the Principal/ Competent Authority (concerned Secretary, State Government for Technical Education) that expenditure over and above AICTE grant, if any, will be met by the State Govt./or the college, and the purchase will not be delayed for want of funds.",
+      "references": "Guidelines\n\nSteps To Apply\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000,
+    1500000,
+    2000000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://www.aicte-india.org/sites/default/files/GAINER%20Scheme%20Document.pdf"
+    },
+    {
+      "text": "Steps To Apply",
+      "url": "https://www.aicte-india.org/sites/default/files/IDC/Steps%20to%20Apply.pdf"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://www.aicte-india.org/sites/default/files/IDC/Application%20form%20GAINER_ALL.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/a-gainer",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

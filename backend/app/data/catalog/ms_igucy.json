@@ -1,0 +1,59 @@
+{
+  "id": "ms_igucy",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Gandhi Utkrisht Chattervriti Yojana"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Department of Higher Education, Government of Himachal Pradesh introduced a scheme named \"Indira Gandhi Utkrisht Chattervriti Yojana\" for post plus two students. Through this scheme, a scholarship of ₹18,000/- per annum will be awarded to 10 meritorious students each from Class 12 (Arts, Science, and Commerce) and from the merit list of B.A., B.Sc. and B.Com. degree. The scholarship will be renewed yearly until they complete the degree/course. This scheme aims to recognize and financially support exceptionally meritorious students pursuing higher education, promoting academic excellence and equal opportunities across the state.",
+      "benefits": "A total of 150 meritorious students will receive ₹18,000 per annum based on merit.",
+      "eligibility": "To be eligible,\nan applicant must be a bonafide resident of Himachal Pradesh and fulfil the below academic criteria:\nClass 12: Students must have secured a minimum of 60% marks in the Himachal Pradesh Board of School Education (HPBOSE) Class 12 examination in any stream (Arts, Science, Commerce).\nGraduate Level: Students must have secured a minimum of 60% marks in the undergraduate degree examination from a recognized university.\nbe enrolled in an academic or professional stream at a recognized university or institution within or outside Himachal Pradesh.",
+      "application_process": "Online\nVisit the Official Website of the National Scholarship Portal. and click “New Registration”. Guidelines for Registration will appear. Read the One Time Registration (OTR) Guidelines. Register using mobile number and complete e-KYC process and submit.\nIn case applicant has forgotten his OTR/Reference number, click on the website to retrieve the same.\nOnce registered, click on \"Applicant login\" on the Scholarship portal. Enter your OTR/Reference number and password. Type the Captcha and click “Login”. On the next screen, provide the OTP received on your registered mobile number. You will be directed to the Password Reset screen. Create a new password and confirm. Click “Submit”. You will be directed to the “Applicant’s Dashboard”.\nClick “Application Form”. The fields marked as * are compulsory. Fill in the details and upload the documents. You can either click on “Save as Draft” to complete the application later. Else, click “Final Submit” to submit the application.\nNOTE: All the applicants are advised to fill the form correctly, no changes can be made once submitted. The applicants are also advised to fill in only one application as multiple applications will cancel the form.",
+      "documents": "Academic transcripts including marksheets and certificates.\nAdmission letter.\nCaste certificate (if applicable)\nDisability certificate (if applicable)\nDomicile certificate.\nBank account details.",
+      "references": "Guidelines\n\nFAQ\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    18000
+  ],
+  "official_links": [
+    {
+      "text": "National Scholarship Portal",
+      "url": "https://scholarships.gov.in/"
+    },
+    {
+      "text": "New Registration",
+      "url": "https://scholarships.gov.in/otrapplication/#/"
+    },
+    {
+      "text": "website",
+      "url": "https://scholarships.gov.in/otrapplication/#/forgototr"
+    },
+    {
+      "text": "Applicant login",
+      "url": "https://scholarships.gov.in/ApplicationForm/#/login"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Indira_Gandhi_Utkrisht_Chhatravriti_Yojna-merged-202324.pdf"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://scholarships.gov.in/public/FAQ/HP_Queries.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://education.hp.gov.in/?q=regarding-merit-list-indira-gandhi-utkristh-chhatervriti-yojna-2023-24"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/igucy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

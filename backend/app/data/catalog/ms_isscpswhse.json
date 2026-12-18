@@ -1,0 +1,38 @@
+{
+  "id": "ms_isscpswhse",
+  "tier": "catalog",
+  "name": {
+    "en": "Internship Scheme For Students Of Counselling/ Psychology/ Social Work/ Home Science Etc"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "women_child",
+    "education",
+    "employment",
+    "housing"
+  ],
+  "sections": {
+    "en": {
+      "details": "This is an Internship Scheme by the Directorate of Women and Child Development, Government of Goa. The objective of this scheme is to offer aspiring postgraduate students an opportunity for internship facilities to be trained as qualified interns in state-run private children's and shelter homes who can be offered hands-on job training experience. The scheme is open to any student who has passed out from any of the recognised universities with a Master's Degree in Social Service/ Social Work/ Sociology/ Psychology/ Home Science/ Post Graduate Diploma in Counselling etc.\n\nNumber\nThe total number of slots for interns per year shall be fixed at 15, extendable upto 20.\n\nDuration\nThe period of internship shall be for a maximum of twelve months.\n\nLocation\nThe selected interns will have to undergo training and work at the following places:\nState-Run Children's Home.\nProtective Home for Women.\nJuvenile Justice Boards.\nChild Welfare Committees.\nAt any other Children's Home, Shelter Homes etc recognized by the Government.\n\nReporting\nThe Interns shall work as per directions and under total supervision of the officers in charge at the respective place of deployment during the period of internship or when deployed for field work at any place for preparation of Probation Officers' reports or for Home study report inquiries etc.",
+      "benefits": "Allowance\nThe interns shall be paid ₹ 15,000/- lumpsum as internship allowance per month and for part of the month shall be paid on a pro-rata basis.\n\nLeaves\n1 (One) Paid Leave per Month during the training period.",
+      "eligibility": "The applicant should have passed out from any of the recognised universities with a Master's Degree.\nThe Master's Degree should have been in Social Service/ Social Work/ Sociology/ Psychology/ Home Science/ Post Graduate Diploma in Counselling etc.\nThe applicant should have passed out as a post-graduate within three years prior to applying for the internship.\nThe applicant should have obtained at least 50% marks in aggregate in the final year of the postgraduation.",
+      "application_process": "Offline\nStep 1: Take the print of the format of the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 2:The applicant should send the application to:\nDirector, Directorate of Women And Child Development, Panaji-Goa, 2nd floor, Old Education Building, 18th June Road, Altinho, Panaji, Goa - 403 001.",
+      "documents": "Passport size photograph\nBirth Certificate\nProof of Educational Qualification (Post Graduate Degree and attested copy of Marksheets of the PostGraduate course)\nProof of Work/ Field Work Experience (if any)",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://dwcd.goa.gov.in/wp-content/uploads/2017/07/notification.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/isscpswhse",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

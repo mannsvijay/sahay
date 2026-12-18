@@ -1,0 +1,44 @@
+{
+  "id": "ms_gpy",
+  "tier": "catalog",
+  "name": {
+    "en": "Gargi Puruskar Yojana"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "Through the Gargi Puraskar Yojana, girls are given incentives from the government to move forward in the field of education. Girls of all classes can take advantage of the scheme. The amount of this scheme will be given every year on Basant Panchami.\n\nThe girl students who will get the benefit of the scheme in class 10th will be required to enrol in the school in classes 11th and 12th. And the government will give the amount to the beneficiary girl child through a check, so it is mandatory for the girl child to have a bank account. You can apply for the scheme online.",
+      "benefits": "Payable for 11 & 12 class girl students: Rs. 3,000/- each year on the day of Basant Panchami.",
+      "eligibility": "The student must have secured minimum 75% marks in class 10th.\nThe girl student should be studying regularly in class 11 or 12.\nThere is no restriction on income, occupation and caste etc. of the parents of the student.",
+      "application_process": "Online\nScholarship Application online through School Principal on Shaladarpan Portal.\nClick on \"Balika Shiksha Protsahan\" or click here.\nSelect the scheme and click on apply button.\nNow select the scheme name.\nFill out the required details and process further.",
+      "documents": "Education Qualification Marksheet / Certificate Copy.\nAadhar Card Copy.\nBank Passbook Copy.\nJan Aadhar/Bhamashah Card Copy.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3000
+  ],
+  "official_links": [
+    {
+      "text": "Shaladarpan Portal",
+      "url": "https://rajshaladarpan.nic.in/SD2/Home/Public2/Default.aspx"
+    },
+    {
+      "text": "here",
+      "url": "https://rajshaladarpan.nic.in/SD2/Home/BSF/Index.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://schemes.rajasthan.gov.in/scheme/detail/326"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gpy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ms_fafwaf",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Fresh Water Aquaculture Farms"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "“Financial Assistance to Fresh Water Aquaculture Farms” is a scheme by the Department of Fisheries, Government of Goa. Through this scheme, financial assistance is provided to eligible fishermen for the construction and renovation of the Farm, for the purchase of farming equipment, and the purchase of feed. The applications are accepted only in offline mode.",
+      "benefits": "Financial Assistance for Construction & Renovation of Farm\n25% subsidy, limited to ₹2,00,000 per hectare, limited to 2 hectares.\nFinancial Assistance for Purchase of Farming Equipment\n50% subsidy, limited to ₹60,000 (per year) per hectare.\nFinancial Assistance for Purchase of Feed\n25% subsidy of the cost of feed, limited to ₹50,000 (per year) per hectare limited to 2 hectares.",
+      "eligibility": "The applicant should be a Fish Farmer/ Individual/ Registered Self Help Groups/ Societies/ Associations, interested in freshwater fish/prawn farming in the State of Goa.\nThe applicant should be a resident of Goa for the last fifteen years.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at the Department of Fisheries, Dayanand Bandodkar Marg, Patto Colony, Panaji Goa - 403 521, or to the official posted at BDO Office/ Sub-Offices of the Department of Fisheries.\n\nGrievance Redressal\nAny dissatisfaction or complaint about any service or its standards can be registered with the Department's Grievance Redressal Officer. The grievance can also be lodged on the link dir-fish.goa@nic.in. All complaints will be acknowledged by us and final action taken will be communicated within 30 days.",
+      "documents": "1. Application in Prescribed Form\n2. Joint Photograph of Applicant with Spouse\n3. Aadhaar Card/ Ration Card\n4. CAA License Copy\n5. Mandate Form\n6. Copy of Estimate of Work\n7. Work Completion Certificate of the Farm",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form For Construction / Renovation Of Freshwater Fish/Shrimp Farm (A)\n\nApplication Form For Construction / Renovation Of Freshwater Fish/Shrimp Farm (B)\n\nApplication Form For Freshwater Fish/Shrimp Culture (A)\n\nApplication Form For Freshwater Fish/Shrimp Culture (B)\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    60000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "BDO Office/ Sub-Offices",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.goa.gov.in/schemes-services/"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/07/CitizenCharter-2.pdf"
+    },
+    {
+      "text": "Application Form For Construction / Renovation Of Freshwater Fish/Shrimp Farm (A",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/FW-Construction-Renovation-1.pdf"
+    },
+    {
+      "text": "Application Form For Freshwater Fish/Shrimp Culture (A)",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/FW-Feed-and-seed-1.pdf"
+    },
+    {
+      "text": "Application Form For Freshwater Fish/Shrimp Culture (B)",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/FW-Equipment-1.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fafwaf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

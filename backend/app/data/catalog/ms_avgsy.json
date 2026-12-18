@@ -1,0 +1,38 @@
+{
+  "id": "ms_avgsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Acharya Vidyasagar Gau Samvardhan Yojana"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "finance_insurance",
+    "housing",
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "This scheme is for all categories of beneficiaries.\nThe beneficiary must have a minimum of 1 acre of agricultural land for 5 animals and with the increase in the number of animals, the minimum agricultural land will be determined by increasing it proportionately.\nPriority to implementation of milk route.\n\nPlan Unit Cost\nThe animal owner can get the plan approved for minimum 5 or more animals and the maximum limit amount of the project is Rs. 10.00 lakhs.\n75 percent of the project cost will have to be received through bank loan and the balance amount will have to be arranged in the form of margin money assistance and the beneficiary's own contribution.\nReimbursement of interest on 75 per cent of the unit cost or 5 per cent per annum (maximum Rs. 25,000 per annum) by the beneficiary on the loan availed from the bank, whichever is less, will be done by the department for 7 years. Interest on the remaining interest rate above 5 percent will have to be reimbursed by the beneficiary himself.\n\nMargin money support - 25% of the project cost for general category subject to a maximum of Rs. 1.50 lakh\n33 percent of the project cost for SC/ST, maximum Rs. 2.00 lakhs.",
+      "benefits": "The animal owner can get the plan approved for minimum 5 or more animals and the maximum limit amount of the project is Rs. 10.00 lakhs.\n75 percent of the project cost will have to be received through bank loan and the balance amount will have to be arranged in the form of margin money assistance and the beneficiary's own contribution.\nReimbursement of interest on 75 per cent of the unit cost or 5 per cent per annum (maximum Rs. 25,000 per annum) by the beneficiary on the loan availed from the bank, whichever is less, will be done by the department for 7 years. Interest on the remaining interest rate above 5 percent will have to be reimbursed by the beneficiary himself.",
+      "eligibility": "The scheme is applicable to all the registered cow shelters, non-governmental organizations, and individuals who own cows.\nThe scheme is only applicable to the indigenous cows that are recognized by the government.\nThe cow owners or cow shelters must be registered with the Gau Samvardhan Board to avail the benefits of the scheme.\nThe applicant must have a valid Aadhaar card, and the cow must be registered with the Gau Samvardhan Board.\nThe cow owners or cow shelters must have a dedicated space for the cows, along with facilities for their feeding, cleaning, and medical care.\nThe applicant must have a bank account in the name of the cow shelter or in their individual name.",
+      "application_process": "Offline\n1)Approval of beneficiaries in Gram Sabha.\n\n2)Approval of beneficiaries approved by Gram Sabha in the meeting of Janpad Panchayat.\n\n3)After the approval of the Janpad Panchayat, the Deputy Director, Animal Husbandry Department of the district will get the approval by sending the approved case to the bank for approval.",
+      "documents": "Aadhaar\nLand document\nBank details",
+      "references": "Government Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "Government Website",
+      "url": "https://mpdah.gov.in/schemes/view/eWl6N3NIUFc2bzQ3Tjl1UUNyRmRCQT09"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/avgsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

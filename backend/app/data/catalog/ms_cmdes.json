@@ -1,0 +1,51 @@
+{
+  "id": "ms_cmdes",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister Divyangjan Empowerment Scheme (Sambal)"
+  },
+  "level": "state",
+  "state": "Bihar",
+  "categories": [
+    "education",
+    "disability",
+    "finance_insurance",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The main objective of this scheme is to provide quick benefits for the welfare of the disabled to all the schemes of the disability sector run by the state government. To increase awareness towards the disabled, to ensure their rights while empowering them physically, socially, educationally and economically.\nFor the operation of Sambal, a provision of 100 percent amount is made by the state government. Similarly, for the participation of the state in the schemes of the National Trust, the necessary supplementary grant amount is given by the state government under this scheme to the beneficiaries.",
+      "benefits": "A loan of up to Rs.2.00 lakh will be given for self-employment.\nThe scholarship will be given for teaching in special schools, the rate of which will be less than the rate given to non-disabled people.\nIn very special cases, the rate of grant and state grant in schemes of National Trust will be payable according to the needs of the scheme and the specific beneficiary.",
+      "eligibility": "The age limit will be 18-60 years for self-employment loans and more than 5 years for artificial limbs and equipment.\nIn very special cases, a grant will be payable in all cases covered by multiple disabilities and judgments and there will be no restriction on the limit of income, age etc.\nThe age limit of the student for the special school will be 6-18 years.\nFor shelter home (Ashiyana / Saket), the minimum age limit of the beneficiary (male/female) will be 18 years.",
+      "application_process": "Online\nVisit the official website.\nRegistration is mandatory for e-filling up the form.\nUse login credentials to log in.\nOnly eligible candidates as per guidelines/advertisement should fill up the form with Personal Details.\nUpload Photo & Signature.\nUpload Documents.\nFinalise and submit application.",
+      "documents": "Aadhar card.\nPan Card.\nPermanent address proof.\nTwo passport-size photos.\nBank account proof.\nMobile registered with Aadhar card.\nCaste Certificate if applicable.\nBelow poverty line certificate.",
+      "faq": "What is Chief Minister Divyangjan Empowerment Scheme ?\n\nWhat benefits are provided under the scheme ?\n\nWhat is the minimum anad maximum age to get the benefits under this scheme ?\n\nWhat is the age limit for the students ?\n\nHow to apply for the scheme ?\n\nWhat is official portal to register and apply for the scheme ?\n\nWhich documents are required to attach with the application form ?\n\nMay other state person also apply for this scheme ?\n\nIs There Any Differentiation of benefits based on gender",
+      "references": "Guidelines\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "website",
+      "url": "https://online.bih.nic.in/"
+    },
+    {
+      "text": "form.",
+      "url": "https://online.bih.nic.in/SWF/SWFTC/Register.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://state.bihar.gov.in/cache/39/Chhatra%20Yojna/Mukhyamantri%20Divayangjan%20Shashaktikaran%20Chatra%20Yojna/SAMBAL.pdf"
+    },
+    {
+      "text": "Registration",
+      "url": "https://online.bih.nic.in/swf/swftc/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmdes",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

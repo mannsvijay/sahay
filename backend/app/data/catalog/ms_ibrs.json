@@ -1,0 +1,73 @@
+{
+  "id": "ms_ibrs",
+  "tier": "catalog",
+  "name": {
+    "en": "Industry Linked Biotechnology Research Scheme"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "agriculture",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Scheme “Industry Linked Biotechnology Research Scheme (IBRS)” facilitates Academia-Industry interaction by undertaking projects in collaboration with an industrial partner which should result in commercializing the product or process or service. Kerala Biotechnology Commission (KBC) under the Kerala State Council for Science, Technology and Environment (KSCSTE) provides project mode support to facilitate Academia-Industry interaction. The project proposals should be result-oriented with an eye on commercializing the product or process or service that would result from it.\n     The scheme is to provide financial assistance in the form of grants to Scientists and Technologists of R&D Centers/academic Institutions/Organizations actively involved in biotechnological research with emphasis on areas relating to marine, agriculture, health, and environment. The proposals need to be submitted with active collaboration with an industry in which the industrial partner is willing to share 25% of the KBC allocated funds additionally.",
+      "benefits": "Financial assistance in the form of a grant of ₹40 lakhs excluding overhead cost and industry share (25%) for a period of three years shall be provided to Scientists and Technologists of R&D Centers/academic Institutions/Organizations actively involved in biotechnological research with emphasis on areas relating to marine, agriculture, health and environment.\nIn addition, the host institution will be eligible for an overhead @ 10% of total expenditure subject to a ceiling of ₹2 lakh.\nNote: Under the scheme, the industrial collaborator who is willing to share 25% of funds additionally, a clear statement needs to be submitted along with an endorsement from the Head of the organization and should clearly mention the extent of financial support and break-up of the budget.",
+      "eligibility": "The applicants should be the Scientists and Technologists of R&D Centers/Academic Institutions/Organizations actively involved in biotechnological research with emphasis on areas relating to marine, agriculture, health, and environment.\nThe proposals need to be submitted in active collaboration with an industry in which the industrial partner is willing to share 25% of the Kerala Biotechnology Commission allocated funds additionally.",
+      "application_process": "Online\nStep 01: Applications are invited through advertisement and the project proposal should be submitted online.\nStep 02: Applications must have the endorsement from the Head of Institution (HoI) and it should be forwarded by the HoI.\nStep 03: After receiving the project proposal, it will be acknowledged with a reference number and other instructions, if any.\nStep 04: If the project proposal is as per the format and norms of KSCSTE it will be sent to five referees for evaluation. After getting the comments from referees, the project proposals will be placed in the expert committee for final decision. (The Principal Investigator (PI) may be called for presentation if at least three of the five referees are positive. In all the cases, the decision shall be intimated to the PI.)\nStep 05: The expert committee assesses the content and objectives of the proposed project and recommends the nature and quantum of assistance to be provided to each project. The decision of KSCSTE based on the recommendations of the expert committee on such proposals shall be final.\nContact Details:\nThe Scientist-in-charge\nKerala Bio-Technology Commission\nKerala State Council for Science, Technology and Environment (KSCSTE),\nSasthra Bhavan, Pattom, Thiruvananthapuram – 695 004\nTelephone: (0471) 2548254, 2548406\nE-mail: kbc.kscste@kerala.gov.in",
+      "documents": "1.\tIdentity proof of applicant\n2.\tPassport size photographs\n3.\tEducational certificates\n4.\tTechnical report/proposal\n5.\tDisability certificate (If applicable)\n6.\tEndorsement from the Collaborating Industry\n7.\tEndorsement from the Head of Institution\n8.\tAny other document, if required",
+      "references": "Official Website\n\nGuideline\n\nTerms & Condition\n\nDate Of Start Of Project\n\nEndorsement Form\n\nConsent Form\n\nStatement Of Expenditure & Utilization Certificate Format\n\nConsolidated Statement Of Expenditure & Utilization Certificate Format\n\nNo Pending Utilization And Statement Of Expenditure Certificate\n\nAsset Transfer Certificate"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000,
+    4000000
+  ],
+  "official_links": [
+    {
+      "text": "online",
+      "url": "https://submit.kscste.kerala.gov.in/"
+    },
+    {
+      "text": "Endorsement from the Collaborating Industry",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_Endorsement_22-1.pdf"
+    },
+    {
+      "text": "Endorsement from the Head of Institution",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_Consent22.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://kscste.kerala.gov.in/industry-linked-biotechnology-research-scheme-ibrs/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_Guidelinesn_22.pdf"
+    },
+    {
+      "text": "Terms & Condition",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_TC21.pdf"
+    },
+    {
+      "text": "Date Of Start Of Project",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_datestart_22.pdf"
+    },
+    {
+      "text": "Statement Of Expenditure & Utilization Certificate Format",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_SEUC_21.pdf"
+    },
+    {
+      "text": "Consolidated Statement Of Expenditure & Utilization Certificate Format",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_ConsolSEUC_22.pdf"
+    },
+    {
+      "text": "No Pending Utilization And Statement Of Expenditure Certificate",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/IBRS_no_pending_UCSE22.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ibrs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

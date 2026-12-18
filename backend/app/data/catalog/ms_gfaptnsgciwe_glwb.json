@@ -1,0 +1,44 @@
+{
+  "id": "ms_gfaptnsgciwe_glwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Financial Assistance for Purchase of Textbooks/Notebooks to School-Going Children of Industrial Workers/Employees (GLWB)"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "employment",
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Grant of Financial Assistance for Purchase of Textbooks/Notebooks to School-Going Children of Industrial Workers/Employees (GLWB)\" is a Welfare Scheme by the Goa Labour Welfare Board, Department of Labour and Employment, Goa. It aims to provide financial support for the educational needs of children of industrial workers/employees. Through this scheme, children studying in classes 1st to 4th in recognized/approved schools are provided financial assistance for the purchase of textbooks/notebooks.",
+      "benefits": "Financial Assistance (based on the child's Level of Education)\nClass 1st: ₹1,200.\nClass 2nd: ₹1,200.\nClass 3rd: ₹1,800.\nClass 4th: ₹1,800.\nPurpose\nPurchase of Textbooks / Notebooks.\nDisbursement\nThrough the management of the Head of the Institutions where their children are studying.",
+      "eligibility": "The applicant should be a regular industrial worker/employee of the Goa Labour Welfare Board.\nThe applicant should have at least 6 months of continuous service.\nThe applicant should not be employed in supervisory or managerial roles earning ₹1,600/- and above per month.\nThe applicant should have wages/salary not exceeding ₹20,000/-.\nThe applicant should have children studying in classes 1st to 4th in recognized/approved schools.\nCriteria for Selection\nLowest income of the parents.\nPreference will be given to the students studying in higher classes.\nWorkers having not more than two children will be given priority.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form for the scheme from the Official Website of the Department of Labour and Employment, Goa.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should submit the duly filled and signed application form and the documents through their employers or through the Heads of Educational Institutions where their child is studying, to the Secretary, Goa Labour Welfare Board, 4th floor, Shram Shakti Bhavan, Patto Centre, Panaji, Goa - 403 001.\n*The application should reach the Secretary on or before 30th Sept, every year.",
+      "documents": "Proof of Regular Employment and Service Duration.\nSalary Statement of the Worker.\nSchool Enrollment Documents of the Student.\nCaste Certificate.\nIncome Certificate.\nDisability Certificate, if applicable.\nCertificate from the Institution.",
+      "references": "Guidelines\n\nCitizen's Charter"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1200,
+    1600,
+    1800,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://labour.goa.gov.in/wp-content/uploads/2020/07/SCHEME-1-converted.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/05/Citizen-Charter-Labour-Depatment-DATED-16032016.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gfaptnsgciwe-glwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

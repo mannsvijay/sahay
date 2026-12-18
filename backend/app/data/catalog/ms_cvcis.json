@@ -1,0 +1,36 @@
+{
+  "id": "ms_cvcis",
+  "tier": "catalog",
+  "name": {
+    "en": "Central Vigilance Commission (CVC) Internship Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Central Vigilance Commission initiated an Internship Scheme in the year 2016. This Scheme seeks to engage Indian Nationals, who are Graduates (awaiting final year results) /Post Graduate or Research Students enrolled in reputed Universities/Institutions in India or abroad and preferably studying Law, IT, MBA, Social Sciences and associated subjects as “Interns”. The interns shall be attached to the Commission and would be expected to supplement the process of analysis within the Commission through the desirable empirical collection and collation of in-house and other information. For the Interns, the exposure to the functioning of the Commission may be an add-on in furthering their own career goals in other Sectors or International Organizations.\n\nObjectives\f\nTo allow young academic talent to be associated with the Commission’s work for mutual benefit.\nThe Interns may benefit by getting exposure to the Commission’s functioning and the vigilance issues involved and contribute to the policy formulation of the Commission by generating policy inputs such as empirical analysis, briefing reports, policy papers etc.\nThe commission may benefit from the additional resources in the form of young talent and their output which will add to its policy formulation base.\n\nDuration\nThe period of Internship shall be for a minimum period of one month extendable to two months.\n\nNumber of Interns\nA minimum of three Interns are to be permitted to work in the Commission between May to August.\n\nDeclaration of Secrecy\nThe interns will be required to furnish a Declaration of Secrecy prior to the commencement of the internship.",
+      "benefits": "Remuneration\nInterns may be given a stipend of ₹ 10,000 per month necessary to meet the conveyance and other daily needs of the Interns.\nNOTE: The internship is neither a job nor a promise for a job in the future.\n\nLogistics and Support\nThe commission shall provide them with working space, internet facility and other necessities as deemed fit by the Branch heads.\nNOTE: The Interns may arrange their own transport and accommodation at their own expense.\n\nCertificate of Internship\nA certificate will be awarded to the Interns upon satisfactory completion of the internship and submission of their end-of-assignment report which will be evaluated by the Branch Officer with whom the intern is attached.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be a Graduate (awaiting final year results) /Post Graduate or Research Student enrolled in reputed Universities/Institutions within India or abroad and preferably studying Law, IT, MBA, Social Sciences and associated subjects.",
+      "application_process": "Online\nOffline\nInterested candidates may send their applications as per the enclosed performa in soft copy through email at nitin.72@gov.in",
+      "documents": "Letter of NOC from the Present Institution indicating the status of the student in the institution.\nStatement of Purpose (SOP) (not exceeding 200 words).\nThe interns will be required to submit an end-of-the-assignment report and make a presentation on the allotted subject at the end of the internship period. The interns will also provide feedback on their experience of the programme to the Secretary CVC.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "enclosed performa",
+      "url": "https://www.cvc.gov.in/sites/default/files/Internship%20Scheme%202019-20.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cvcis",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

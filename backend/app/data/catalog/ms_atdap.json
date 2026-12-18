@@ -1,0 +1,56 @@
+{
+  "id": "ms_atdap",
+  "tier": "catalog",
+  "name": {
+    "en": "Annual Tour to the Differently Abled Persons"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "health",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Annual Tour to the Differently Abled Persons” was launched by the Department of Social Welfare, Government of Puducherry. The scheme is introduced to allow the differently abled persons, especially those who hail from weaker sections of society to see the places of cultural and historic importance and acquaint themselves with various aspects of our cultural heritage.",
+      "benefits": "One free tour to various places every year.\nNOTE: Drugs and alcoholic items are prohibited.",
+      "eligibility": "The applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.\nThe annual income of the applicant should not exceed ₹ 75,000/-.\nThe applicant should have a disability of 40% or above.\nThe applicant should not have performed the tour for the past ten years.\nThe applicant should not be affected by any contagious diseases.\nThe applicants may apply to this scheme only after the issue of notification in the local newspapers.\nThe age of the applicant should be between 18 and 50 years.\nThe applicant should not be a Government Servant.\nThe parents of the applicant should not be a Government servant.\nThe applicant should have registered his/her name in the Anganwadi Centre.",
+      "application_process": "Offline\nStep 1: After the issue of notification regarding the scheme in the local newspapers, the interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nOR\nThe interested applicant should take print of the prescribed format\nof the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Aadhaar Card.\nRation Card.\nResidence-cum-nativity Certificate, Issued by the Competent Authority.\nRecent Passport-size Photograph.\nBank Passbook.\nCaste Certificate.\nDisability Certificate / Medical Certificate.\nFinancial Assistance Identity Card.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    75000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "wcd.py.gov.in",
+      "url": "https://wcd.py.gov.in/sites/default/files/wcdmarrigeofpoorbride.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/annual-tour-differently-abled-persons"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/atdap",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

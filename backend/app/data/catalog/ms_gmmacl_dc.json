@@ -1,0 +1,53 @@
+{
+  "id": "ms_gmmacl_dc",
+  "tier": "catalog",
+  "name": {
+    "en": "\"Grant of Margin Money for Availing Capital Loan\" Component of the \"Development of Coir\" Scheme"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "finance_insurance",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Grant of Margin Money for Availing Capital Loan\" Component of the \"Development of Coir\" Scheme by the Department of Industries and Commerce, Union Territory of Puducherry, aims to incentivize entrepreneurs to establish new coir industries or revitalise existing ones. Eligible units must be set up in the Union Territory of Puducherry. The scheme provides margin money upon receipt of a financial institution's sanction order for a project.",
+      "benefits": "25% margin money, capped at ₹25,00,000, upon receipt of a financial institution's sanction order for a project worth ₹1,00,00,000.\nThe loan amount will be released to the bank on behalf of the entrepreneurs.\nThe commercial production should commence within six months of the Margin Money Grant release.",
+      "eligibility": "The coir unit must be established in Puducherry.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should visit (on a working day, and during office hours) the District Industries Centre (Thattanchavady, Puducherry - 605 009), and submit the duly filled and signed application form and the documents to the concerned authority.\nStep 4: On receipt of the application, necessary entries will be made in the application receipt register and a unique number is assigned to the applicant for identifying each applicant which shall be used for all further references and also as acknowledgement for the receipt of the application.",
+      "documents": "Loan sanction letter from the financial institution.\nUndertaking letter from the promoter, assuring successful operation for five years post-establishment.\nProof of unit establishment in the Union Territory of Puducherry.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nGrievance Redressal\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500000,
+    10000000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://dic.py.gov.in/application-forms-download-area"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://dic.py.gov.in/development-of-coir"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://dic.py.gov.in/sites/default/files/citizencharter.pdf"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://industry.py.gov.in/grievance-redressal-mechanism"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://dic.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gmmacl-dc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

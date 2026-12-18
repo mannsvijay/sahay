@@ -1,0 +1,48 @@
+{
+  "id": "ms_adasgbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Accidental Death Assistance Scheme (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Accidental Death Assistance Scheme” is implemented by the Gujarat Building and Other Construction Worker’s Welfare Board (GBOCWWB), Labour, Skill Development & Employment Department, Government of Gujarat. Under this scheme, financial assistance shall be provided to the legal heirs of the deceased construction workers, registered or unregistered with the Board, in case of accidental death or permanent disability during ongoing work at the construction site.",
+      "benefits": "Under the scheme, financial assistance of ₹3,00,000/- shall be given to the legal heirs of the deceased construction workers.",
+      "eligibility": "The applicant should be a legal heir of the deceased worker.\nThe deceased worker should have been engaged in any building or other construction work.\nThe financial assistance shall be provided to the legal heirs of construction workers, whether registered or unregistered with the Board, in the event of accidental death or permanent disability occurring during ongoing work at the construction site.",
+      "application_process": "Online\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter the Aadhaar Card Number of Shram Yogi and select the user type.\nStep 04: Now, fill in the heir’s details & click on ‘Create’.\nStep 05: After successful registration, the applicants can login through their User ID and Password.\nStep 06: Now, select the scheme and read the rules carefully for the selected scheme.\nStep 07: Fill out the application form and upload all the relevant documents.\nStep 08: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent to the registered email ID.",
+      "documents": "Documents required for Accidental Death Assistance:\nIdentity proof of the deceased worker\nIdentity proof of heir\nCopy of death certificate\nCopy of Police Panchnama/FIR\nCopy of post-mortem report\nCopy of Firm Name of Talati/Mamlatdar/Executive Magistrate\nCopy of affidavit\nConsent Form\nBank details of the applicant\nAny other documents as required\nDocuments required for Permanent Disability Assistance:\nIdentity proof of the employee\nCivil Surgeon's Certificate\nCopy of affidavit\nBank details of the applicant\nAny other documents as required",
+      "references": "Official Website\n\nSanman Portal\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sanman.gujarat.gov.in/Home/BOCWScheme"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://bocwwb.gujarat.gov.in/Portal/Document/10_405_1_Accidental_Death_Assistance_Scheme_27102023.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/adasgbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

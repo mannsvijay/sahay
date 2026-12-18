@@ -1,0 +1,41 @@
+{
+  "id": "ms_fs",
+  "tier": "catalog",
+  "name": {
+    "en": "Free Studentship"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Free Studentship\" by the Directorate of Higher & Technical Education, Meghalaya, is a state-sponsored program aimed at providing financial assistance to students belonging to the SC/ST/OBC categories for their tuition fees and other fee according to prescribed rates.",
+      "benefits": "Class 11th - 12th (Arts & Commerce): ₹1,105/-.\nClass 11th - 12th (Science): ₹1285/-\nDegree General (Arts & Commerce): ₹1,375/-.\nDegree Major (Arts & Commerce): ₹1,635/-.\nDegree General (Science): ₹1,735/-.\nDegree Major (Science): ₹2,235/-.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be a permanent resident of Meghalaya.\nThe applicant should be a Student.\nHe/ She should belong to Scheduled Casts (SC)/ Scheduled Tribes (ST)/ Other Backward Classes (OBC).\nHe/ She should be pursuing a regular course of studies in a recognized institution.\nThe student's guardian/parents should be citizens of India.\nHe/she should not be receiving financial assistance from the Indian government's Post Matric Scholarship for SC/ST students and other government central and state scholarship schemes.\nHe/she should not be a government/non-government employee.\nHe/she should not be a repeater in the same class more than once.",
+      "application_process": "Offline\nStep 1: The applicant should visit and request the hard copy of the prescribed format of the application form from the colleges/institutes in which they are studying. The students studying in an institution outside the state may collect the forms from the Office of the D.H.T.E. (Directorate of Higher and Technical Education).\nOr\nThe interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the Head of Institution where he/she is pursuing studies.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Citizenship Certificate.\nBirth Certificate.\nCaste Certificate.\nAdmission Proof.\nIncome Certificate.\nAddress Proof.\nMark-sheet and Certificate (High School Leaving Certificate (HSLC) Matriculation or any equivalent Examination).\nAny other document, as required.",
+      "references": "Guidelines And Application Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1105,
+    1285,
+    1375,
+    1635,
+    1735,
+    2235
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://meghalaya.gov.in/sites/default/files/documents/handbook_of_Scholarship_Schemes_0.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

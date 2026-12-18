@@ -1,0 +1,57 @@
+{
+  "id": "ms_maddapp_i",
+  "tier": "catalog",
+  "name": {
+    "en": "Marriage Assistance To Daughters Of Differently Abled Parents (Parinayam-I)"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "disability",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Marriage Assistance to Daughters of Differently Abled Parents (Parinayam-I)” was launched by the Department of Social Justice, Government of Kerala. Under this scheme, the Kerala Government provides marriage assistance to the daughters of differently-abled parents. The financial aid of ₹30,000/- will be provided for the marriage of up to two daughters of differently abled parents.",
+      "benefits": "1. A one-time assistance of ₹30,000/- is provided to differently-abled parents for the marriage of their daughters.",
+      "eligibility": "1.\tThe applicant should be a permanent resident of Kerala.\n2.\tThe differently abled parents for the marriage of their daughters should be eligible to apply under the scheme.\n3.\tWhile submitting the application for marriage assistance the bride should have completed 18 years of age.\n4.\tThe combined annual family income should not exceed ₹1,00,000/-.\nNote 01: Applications for assistance can be submitted for the marriage of two daughters.\nNote 02: The financial assistance for a second child's marriage can be submitted only after 3 years after the initial grant of allowance.\nNote 03: After receiving the financial aid as per these terms, if the marriage has to be separated for any reason and the girl has to marry a second time, then the financial aid can be given for the second marriage. In such cases, the annual income of the family should be calculated taking into account the compensation received from the ex-husband.\nNote 04: If the applicant with disabilities dies before the marriage of the daughters, the said financial assistance can be given to the elder member of the family or any other member of the family who is responsible for conducting the marriage.\nNote 05: In case the applicant PWD dies after the marriage of his daughter but before receiving financial assistance, the senior member of the family or the married member or the individual can be given financial assistance on adequate security.",
+      "application_process": "Online\nOffline\nRegistration Process:\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit SUNEETHI- Online Service Application Portal\nStep 02: On the home page, click on “One time Registration”\nStep 03: Fill in the details like Name, Email ID & Mobile Number and click on ‘Register’.\nStep 04: The applicant needs to enter the verification code received on the mobile number and click on ‘Verify’.\nStep 05: Now, a form will open to create the new profile, fill in all the mandatory details and click on ‘Register’.\nLogin/Application Process:\nStep 01: Once the registration process is completed, the applicant should visit SUNEETHI- Online Service Application Portal and click on “Citizen Login”.\nStep 02: Enter the user name i.e. Mobile Number and Password and click on “Sign in”.\nStep 03: Now, the applicant needs to update all their details i.e. Personal Information, Contact Details, Identity Cards & Bank Details by clicking on the 'Edit' button.\nStep 04: Once the applicant updated their profile successfully, the schemes will appear on the left side of the screen.\nStep 05: Select the scheme and click on the “Apply Now” button.\nStep 06: Fill in all the mandatory details in the application form and click on the ‘Submit’ button.\nNote: The application should be submitted at least one month before the date fixed for the marriage. But if the bride is from a Muslim community, the date of the marriage after the religious ceremony called Nikah should be considered for determining the period of application.",
+      "documents": "Identity card i.e. Aadhaar Card\nMobile number\nEmail id\nPassport size photo\nBirth Certificate (from Corporation/ Municipality/Panchayath) showing that the bride is the daughter of the disabled person\nDisability Identity card\nAttested copy of Ration card\nApplicant's Marriage Certificate/Marriage Confirmation Details\nFamily Income certificate from the concerned Village Officer\nFiancé's Affidavit\nBank details- Copy of Pass Book\nOther documents, if any",
+      "references": "Official Website\n\nApplication Form\n\nOrder/Notice-2018\n\nOrder/Notice-2019"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "SUNEETHI- Online Service Application Portal",
+      "url": "https://suneethi.sjd.kerala.gov.in/"
+    },
+    {
+      "text": "Fiancé's Affidavit",
+      "url": "https://suneethi.sjd.kerala.gov.in/smartoffice/suneethi_downloads/decl_groom.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTAzc1Y4dXFSI3Z5"
+    },
+    {
+      "text": "Application Form",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/12358.pdf"
+    },
+    {
+      "text": "Order/Notice-2018",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/24409.pdf"
+    },
+    {
+      "text": "Order/Notice-2019",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/30778.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/maddapp-i",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

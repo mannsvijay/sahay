@@ -1,0 +1,42 @@
+{
+  "id": "ms_aems",
+  "tier": "catalog",
+  "name": {
+    "en": "Agriculture Engineering (Mechanical) Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Agriculture Engineering (Mechanical) Scheme” is a State Plan Scheme, which is implemented by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya. The objective of the scheme is to provide agricultural machinery such as power tillers/bulldozers/tractors etc. on hiring at subsidised rate.",
+      "benefits": "Pattern of Assistance:\nProviding a 60% subsidy for the purchase of improved farm machinery and equipment (Proposed for Power Tiller and Diesel Water Pumpset).\nType of Assistance and Entitlement (If any):\nSubsidy for hiring of farm machinery and equipment.",
+      "eligibility": "The applicant should be a resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible bonafide farmer can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the relevant documents at the nearest office of the Agriculture Development Officer of a CD Block/Agriculture Circle.\nMode of Selection of Beneficiary(s):\nThe bonafide farmers shall be selected on a first come first serve basis.\nWhom to Contact:\nDistrict Agriculture Officers of the concerned districts.\nSub-divisional Officers of the concerned sub-divisions.\nAgriculture Development Officers of the concerned Community and Rural Development Blocks.\nAssistant Agriculture Engineer (Mechanical) of the concerned districts.",
+      "documents": "Passport-size photograph\nIdentity Proof\nBank account details\nDocuments proof of being a farmer\nAny other document as required",
+      "faq": "What is the objective of the scheme?\n\nWhich department has launched this scheme?\n\nWho is eligible to apply under this scheme?\n\nWhat is the pattern of assistance?\n\nWhat is the type of assistance/service?\n\nHow to apply for the scheme?\n\nWhat is the beneficiaries’ selection procedure\n\nWhom to contact?",
+      "references": "Official Website\n\nScheme Details\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=58"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://meghalaya.gov.in/schemes/content/35875"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONAGRICULTURESCHEMES.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aems",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

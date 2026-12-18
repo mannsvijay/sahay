@@ -1,0 +1,42 @@
+{
+  "id": "ms_dmrnicmasii",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. Muthulakshmi Reddy Ninaivu Inter-caste Marriage Assistance Scheme-II"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The 'Dr. Muthulakshmi Reddy Ninaivu Inter-caste Marriage Assistance Scheme' was launched by the Social Welfare and Women Empowerment Department, Government of Tamil Nadu. The scheme's objective is to abolish caste and community discrimination by encouraging inter-caste marriage by giving financial assistance to newly married couples of whom one spouse is from other community (Forward Community) and the other from the Backward Class / Most Backward Class Community.",
+      "benefits": "Financial assistance of ₹50,000 given to the newly married couple.\n1 Sovereign (8 gm) 22-carat gold coin for making Thirumangalyam.\n\nMode of Disbursal:\n₹30,000 through Electronic Clearing Service and ₹20,000 in the form of National Savings Certificate.",
+      "eligibility": "The couple should belong to a backward class / most backward class community.\nThe bride should have passed the 10th standard.\nThe bride should have studied up to Vth standard in the case of the scheduled tribe.\nThe age of the bride should be above 18 years at the time of marriage.\nThe bride should have a degree passed from regular colleges, distance education/government-recognized open university.\nThe applicant should have a diploma holder passed from the Institution recognized by the Directorate of Technical Education, Government of Tamil Nadu.",
+      "application_process": "Online - Via CSCs\nStep 1: The applicant should gather copies of the necessary documents needed to apply for the concerned scheme.\nStep 2: The applicant should visit the nearest Common Service Center (CSC) and complete the Biometric Verification Process.\nStep 3: In the application form, fill in all the mandatory fields and upload copies of all the mandatory documents.\nStep 4: Request a receipt or acknowledgment from the CSC. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).\nApplication Deadline:\nThe application should be submitted before the child completes 3 years of age.",
+      "documents": "Marriage Invitation or Marriage Registration Certificate.\nCommunity Certificates of the bride.\nCommunity Certificates of the bridegroom.\nAge Certificate of the bride.\nCertificates of Graduates / Diploma.",
+      "references": "Citizen's Charter"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    30000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "Common Service Center",
+      "url": "https://tnega.tn.gov.in/csclocation"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/swwe_e_cc_2022_23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dmrnicmasii",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

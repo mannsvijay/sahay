@@ -1,0 +1,38 @@
+{
+  "id": "ms_bhsstg",
+  "tier": "catalog",
+  "name": {
+    "en": "Boarding House Stipend Scheme (Tripura Govt.)"
+  },
+  "level": "state",
+  "state": "Tripura",
+  "categories": [
+    "education",
+    "housing",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Boarding House Stipend\" by the Tribal Welfare Department, Government of Tripura, aims to provide accommodation to ST boys and girls in hostels from remote areas, provide residential facilities to ST students whose residence is beyond 3 km of the school, and reduce dropout rates. Through this scheme, a Boarding House Stipend per day per student (inclusive of LPG subsidy and sweeping/cleaning allowance per day) is provided, covering up to 322 days (approximately 10 months) in an academic year to students from Class I to XII accommodated in Government-run hostels and approved NGO-run boarding houses. The scheme is implemented by the Tribal Welfare Department, Government of Tripura.\nObjectives:\nTo provide accommodation to the ST boys and girls in the hostels hailing from remote areas.\nTo provide residential facilities to the ST student whose resident is beyond 3 km of the School.\nTo reduce the dropout rate.",
+      "benefits": "Boarding House Stipend at ₹ 65/- per day per student, covering LPG subsidy, and sweeping/cleaning at ₹ 1/- per day.\nProvided for 322 days per academic year (approximately 10 months) in an academic year to the students from Class-I to Class-XII who are given accommodation in government-run hostels and approved NGO run Boarding Houses.",
+      "eligibility": "The applicant’s residence must be the resident of Tripura.\nThe applicant should be an ST student studying in classes I to XII.\nThe applicant’s residence must be beyond 3 km from the school.\nThe applicant must be accommodated in a Government-run hostel or an approved NGO-run boarding house.",
+      "application_process": "Offline\nThe concerned DM/SDM will collect the list of students from the Govt. run hostel and approved NGO-run Boarding Houses and send the list to the Directorate of Tribal Welfare.",
+      "documents": "Caste certificate\nRation Number\nAadhaar Number\nParent's Mobile Number\nSchool admission Document / School ID Card\nIncome Certificate.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1,
+    65
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://twd.tripura.gov.in/educational-sector"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bhsstg",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

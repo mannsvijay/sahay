@@ -1,0 +1,48 @@
+{
+  "id": "ms_fae_c",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Ex-Convicts"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "business",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance to Ex-Convicts” was launched by the Department of Social Justice, Government of Kerala. This scheme is implemented by the Department of Social Justice to help those released from jail from poor economic conditions to find their livelihood. As part of this scheme, one-time financial assistance is provided to those released from jail to find self-employment and start some small Industry/Trade as part of social rehabilitation.\n      The age-old idea was that the offender should be confined to prison and kept away from the community as long as possible. But, in the course of time, it has been realized that the protection of society is better ensured if the offender is corrected and reformed through individualized treatments. Therefore, the Government of Kerala has started this scheme and providing financial assistance to them. Thus, by utilizing this amount of assistance Ex-Convicts shall be engaged in small-scale income-generating activities.",
+      "benefits": "Under the scheme, the maximum amount of financial assistance is ₹15,000/- per person will be provided to the eligible beneficiary as one-time assistance.",
+      "eligibility": "The applicant should be a native and resident of Kerala State.\nThe applicant should be Ex-Convict (released from jail from poor economic conditions).\nThe applicant should belong to Below Poverty Line (BPL) category.",
+      "application_process": "Online\nOffline\nRegistration Process:\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit SUNEETHI- Online Service Application Portal\nStep 02: On the home page, click on “One time Registration”\nStep 03: Fill in the details like Name, Email ID & Mobile Number and click on ‘Register’.\nStep 04: The applicant needs to enter the verification code received on the mobile number and click on ‘Verify’.\nStep 05: Now, a form will open to create the new profile, fill in all the mandatory details and click on ‘Register’.\nLogin/Application Process:\nStep 01: Once the registration process is completed, the applicant should visit SUNEETHI- Online Service Application Portal and click on “Citizen Login”.\nStep 02: Enter the user name i.e. Mobile Number and Password and click on “Sign in”.\nStep 03: Now, the applicant needs to update all their details i.e. Personal Information, Contact Details, Identity Cards & Bank Details by clicking on the 'Edit' button.\nStep 04: Once the applicant updated their profile successfully, the schemes will appear on the left side of the screen.\nStep 05: Select the scheme and click on the “Apply Now” button.\nStep 06: Fill in all the mandatory details in the application form and click on the ‘Submit’ button.",
+      "documents": "Copy of Aadhaar card\nMobile number\nEmail id\nPassport Size Photo\nCopy of ration card (submit the page containing the name of the ration card holder and the page containing the family members together)\nProject proposal of the proposed work/business\nRelease Certificate from Jail (or attestation from Superintendent of Jail where applicable)\nCopy of Bank Passbook- Bank account details\nOther documents, if any",
+      "references": "Official Website\n\nApplication Form- Ex-convicts\n\nApplication Form - Probationers"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000
+  ],
+  "official_links": [
+    {
+      "text": "SUNEETHI- Online Service Application Portal",
+      "url": "https://suneethi.sjd.kerala.gov.in/"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTQwc1Y4dXFSI3Z5"
+    },
+    {
+      "text": "Application Form- Ex-convicts",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/22166.pdf"
+    },
+    {
+      "text": "Application Form - Probationers",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/22167.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fae-c",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

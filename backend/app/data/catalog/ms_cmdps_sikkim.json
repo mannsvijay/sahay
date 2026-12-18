@@ -1,0 +1,38 @@
+{
+  "id": "ms_cmdps_sikkim",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister's State Disability Pension Scheme - Sikkim"
+  },
+  "level": "state",
+  "state": "Sikkim",
+  "categories": [
+    "disability",
+    "pension",
+    "social_welfare",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Chief Minister's State Disability Pension Scheme (CMDPS)” was started by the Women & Child Welfare Department, Govt. of Sikkim to provide financial assistance to the differently abled person who has a disability of 40% and above. This scheme is 100% State Innovative Scheme and the beneficiary will receive a monthly pension of ₹ 1500/-.",
+      "benefits": "The beneficiary will receive a monthly pension of ₹ 1500/-.",
+      "eligibility": "The applicant should be a resident of the state of Sikkim.\nThe applicant with 40% and above disability is eligible for the scheme.\nThe applicant should belong to Below Poverty Line (BPL) household.\nThe applicant should not be covered under Indira Gandhi National Disability Pension Scheme (IGNDPS).\nThe applicant should have opened the Bank Account under “Pradhan Mantri Jan Dhan Yojana”.",
+      "application_process": "Online\nRegistration:\n\nStep 01: Visit the official website.\n\nStep 02: Click “Create Account”. On the registration page, fill in the mandatory details (Username, Gender, First Name, Last Name, Email, Mobile Number, and Password). Fill in the Captcha Code and click \"Register\". The login credentials will be sent on your registered Email ID / Mobile Number.\n\nApplication:\n\nStep 01: Visit the official website.\n\nStep 02: Click “Apply now” and log in.\n\nStep 03: On the application page, fill in all the mandatory fields and upload the required documents in the appropriate file size and file type. Upon successful submission of the application, a system-generated application number will be provided as acknowledgment. Please keep it safe for future reference.\n\nCheck Application Status:\nThe status, viz. Approval or Rejection if any will be conveyed to the applicant through an SMS.",
+      "documents": "Recent passport-size photographs.\nAttested photocopy of Sikkim Subject Certificate / Certificate of Identification as the case may be i.e. Income certificate, Caste certificate.\nAttested photocopy of the Below Poverty Line Certificate.\nAttested copy of Aadhar Card.\nAttested photocopy of the first page of the Bank / Post Office Passbook along with the photocopy of the latest updated account.\n40% and above disability certificate duly certified by the Medical Authorities.",
+      "references": "Website Link"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500
+  ],
+  "official_links": [
+    {
+      "text": "official website",
+      "url": "https://pensionscheme.sikkim.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmdps-sikkim",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

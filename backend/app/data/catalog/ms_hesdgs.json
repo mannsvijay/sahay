@@ -1,0 +1,51 @@
+{
+  "id": "ms_hesdgs",
+  "tier": "catalog",
+  "name": {
+    "en": "Higher Education And Skill Development Guarantee Scheme"
+  },
+  "level": "state",
+  "state": "Delhi",
+  "categories": [
+    "education",
+    "finance_insurance",
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Higher Education and Skill Development Guarantee Scheme aims to provide financial support through the banking system to meritorious students for pursuing higher education in Delhi, as well as recognized degree, diploma, or skill development courses offered by Central or State Government universities and institutions located outside Delhi (within India). The primary objective of the scheme is to ensure that deserving students are able to pursue higher education with access to affordable and reasonable financial assistance from banks.\n\nUnder this scheme, education loans of up to ₹10 lakh availed by students will be covered under a Higher Education and Skill Development Credit Guarantee Fund created by the Government, which provides a guarantee to banks in case of loan default. Students will not be required to provide any collateral or margin money. The scheme is universal in nature and is applicable to all eligible students, irrespective of their social or economic background.",
+      "benefits": "The maximum amount of education loan guaranteed under this scheme is up to ₹ 10 Lakhs Only.",
+      "eligibility": "Students who wish to pursue a diploma or degree or specified skill development courses in Delhi and have done their Class-X and Class–XII from Delhi are eligible under this Scheme. For courses for which the qualifying examination is Class-X, students who have done Class-X in Delhi would be eligible under this Scheme. Students who are children of employees of Govt. of NCT of Delhi or Officials/government servants who are posted with the Govt..of NCT of Delhi are also eligible under this scheme.\nThe student should have secured admission to a higher education course or specified Skill development courses (diploma or degree including bachelor, Master and Doctoral Degrees) in recognized institutions in Delhi through the Entrance Test/ Merit Based Selection process after completion of the Secondary Examination/Senior Secondary Examination/required qualifying examination.\nThe guarantee would be available for loans for all recognized diploma/degree courses from Government Institutions /Universities and constituent colleges of the University of Delhi. It would also be available for Private/ Self-financed Institutions located in Delhi having NAAC/NBA/SFRC grading. The department will persuade all the Private Institutions to get accreditation from NAAC/NBA. Till such time, grading as given by the Third State Fee Regulatory Committee (SFRC) set up by the Directorate of Higher Education and Directorate of Training & Technical Education may be used for Private Institutions, since this grading is based on the infrastructure, faculty and academic standards of the institutions as also the costs being incurred by it.\nIt would also be available for Institutions of Technical/Training Skill Development such as courses by World Class Skill Centre or any other technical training/skill development institutions specified by the Government of NCT of Delhi.\n\nCourses Eligible for Studies in Delhi\nApproved courses leading to graduate/ post-graduate degrees and PG diplomas conducted by recognized colleges/ universities recognized by UGC/ Government/ AICTE/ AIBMS/ ICMR etc\nCourses like ICWA, CA, CFA etc\nCourses conducted by IIT, NIFT, NLU, IIFT etc\nRegular Degree/Diploma courses like aeronautical, pilot training, shipping, including those run by Polytechnics etc., degree/diploma in nursing, physiotherapy or any other discipline approved by the Director General of Civil Aviation/Shipping/Indian Nursing Council or any other regulatory body as the case may be if the course is pursued in Delhi.\nSkill Development Courses as may be specified by Govt. of NCT of Delhi.",
+      "application_process": "Online",
+      "documents": "List of the required documents\nAadhaar Card (Student)\nPan Card (Student)\n10th certificate (Passed from Delhi), For courses for which the qualifying examination is class X.\n12th certificate (Passed from Delhi), For courses for which the qualifying examination is class XII.\nEmployer’s Certificate (Students who are children of employees of Govt. of NCT of Delhi or Officials/government servants who are posted with the Govt. of NCT of Delhi are also eligible under this scheme.) Declaration (With Photo & Signature with Date)\nPhotograph.\nCertificate\nOnly the Central /State Govt. Universities /Institutions located outside Delhi, and within India, are covered under this scheme.\nCertificate: is mandatory at the time of application/sanction of education loan only for the meritorious students for pursuing a recognized degree or diploma level courses or skill development courses from Central /State Govt. Universities /Institutions located outside Delhi, within India.\nNote\nPAN No: is not mandatory at the time of application/sanction of education loan however, students shall have to furnish details of PAN before releasing the second instalment.",
+      "faq": "What are the eligibility criteria for applying Education Loan under this scheme?\n\nWhat are the documents required for obtaining Education Loan under this Scheme?\n\nName of the Member Banks those are providing Education Loan under this scheme?\n\nIs a student resident of Delhi, who pursuing higher education from Central /State Govt. Universities /Institutions located outside Delhi within India, Eligible or Not Eligible under this scheme?\n\nIs a student resident of Delhi,who passed either class 10th or 12th from outside Delhi, Eligible or Not Eligible under this scheme?\n\nWhether all Universities/Institutions/Colleges are covered under this scheme located OUTSIDE Delhi?\n\nWhat is the Rate of Interest applied on Education Loan under this scheme?\n\nIs there any guarantee/margin money required to be furnished to the bank?\n\nWhether all Universities/Institutions/Colleges of Delhi are covered under this scheme?\n\nHow to apply for Education loan under this scheme?\n\nHow much Education loan amount will be provided under this scheme\n\nWhat will the period of loan?\n\nIs there any processing fees be charged, by Banks to obtain education loan under this scheme?",
+      "references": "Guidelines\n\nOfficial Website\n\nApproved Bank List"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "official site",
+      "url": "http://web.delhi.gov.in/wps/wcm/connect/doit_he/Higher+Education/Home/Schemes+under+Higher+Education%2C+GNCT+of+Delhi/HIGHER+EDUCATION+AND+SKILL+DEVELOPMENT+GUARANTEE+SCHEME+FOR+PURSUING+HIGHER+EDUCATION+IN+DELHI"
+    },
+    {
+      "text": "Apply now",
+      "url": "https://edistrict.delhigovt.nic.in/"
+    },
+    {
+      "text": "website",
+      "url": "http://web.delhi.gov.in/wps/wcm/connect/25f7fb804a1afa968082b122821fb040/List+of+Approved+Banks+for+Education+Loan-6.pdf?MOD=AJPERES&lmod=283045766&CACHEID=25f7fb804a1afa968082b122821fb040"
+    },
+    {
+      "text": "Guidelines",
+      "url": "http://web.delhi.gov.in/wps/wcm/connect/6c696c00497228e69f26bff3f26be34f/HE%26SDGS++Final+Amended+Approved+Scheme_final.pdf?MOD=AJPERES&lmod=-1079783884&CACHEID=6c696c00497228e69f26bff3f26be34f&HIGHER%20EDUCATION%20AND%20SKILL%20DEVELOPMENT%20GUARANTEE%20SCHEME%20FOR%20PURSUING%20HIGHER%20EDUCATION%20IN%20DELHI"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hesdgs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ms_gsp",
+  "tier": "catalog",
+  "name": {
+    "en": "Guru Shishya Parampara"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The government of India, Ministry of Culture runs a scheme called \"Guru Shishya Parampara Scheme\" through Zonal Cultural Centres to preserve and promote rare and vanishing art forms on Classical or Folk/Tribal so that the young talents be nurtured to acquire skills in their chosen field of art under the able guidance of Gurus.\n\nThe traditional Guru-Shishya Parampara in the Indian Culture and Religion is the succession of teachers and disciples through the tradition of spiritual relationship and mentoring. Through this tradition teachings and knowledge of a Guru will be transferred to a disciple.\n\nThe Ministry of Culture with the aim of preserving the Guru-Shishya Parampara tradition and promoting talents in the field of music and drama and other art forms introduced the Guru Shishya Parampara scheme in 2003-04. As per the scheme, great masters in the field of Music and Dance, folk and tribal art forms will be identified in each zonal cultural centre and pupils will be assigned to them. Financial assistance and Scholarship will be given by the government, encouraging the systematic learning of different art forms.",
+      "benefits": "To preserve and promote rare and vanishing art forms on Classical or Folk/Tribal so that the young talents be nurtured to acquire skills in their chosen field of art.\nThe Selected Guru Accompanist and four Shishyas will be appointed for a period of one year on payment of the following honorarium\n\nGuru\tRs. 7,500/- per month\nAccompanist (one)\tRs. 3.750/- per month\nShishyas(Four)\tRs. 1,500 per month each",
+      "eligibility": "The applicants should be Indian citizens.\nApplicants (Guru) should be Eminent Practitioners/ Resourceful persons in the specified field.\nApplicants (Guru) should be between 45 to 70 years.\nApplicants (Guru) should be physically and mentally sound to run efficiently the Guru Shishya Parampara Kendra.\nThe Shishyas should be in the age groups of 15 to 25 years.",
+      "application_process": "Offline\nSelection Committee should be constituted by the Department of Art & Culture/Cultural Affairs of the Concerned States consisting of one member each from Governing Body/Executive Board and Programed Committee and two eminent and personalities in different fields with an Officer of the Department. The Committee will scrutinize the applications and recommend to Director. North East Zone Cultural Centre NEZCC) for final selection.\nThe Committee will scrutinize the applications and conduct interviews of the applicants including performance/demonstration wherever necessary and recommend one candidate I in each field to NEZCC for final selection\nPersons, who have earlier availed similar scheme either from the Government of India or State Government should not be recommended.\nApplicant should appear for interviews in person to demonstrate his/her efficiency in the field\nThe selected Guru shall then appoint an Accompanist and four Shishyas for a period of one (1) year (one term) and submit their bio data, passport size photographs. bank particulars etc. to Director, NEZCC\nAccompanist or Shishya(s) once appointed cannot be changed.",
+      "documents": "Identification Proof.\nAge Proof.\nAddress Proof.\nVCD/DVD/CD/Photograph must be furnished along with the application form.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3,
+    1500,
+    7500
+  ],
+  "official_links": [
+    {
+      "text": "applications",
+      "url": "https://meghalaya.gov.in/sites/default/files/schemes/GSP_Scheme.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gsp",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

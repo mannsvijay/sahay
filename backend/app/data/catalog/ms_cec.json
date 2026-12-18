@@ -1,0 +1,35 @@
+{
+  "id": "ms_cec",
+  "tier": "catalog",
+  "name": {
+    "en": "Competitive Exam Coaching"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Competitive exam Coaching for tribal students scheme was launched in Rajasthan by Tribal Area Development Department in the year 2016-17. Free coaching to tribal candidates for various competitive examinations through Mankyi Lal Verma Tribal Research and Training Institute, Udaipur and Scheduled Area Project Officer's Office.\n\nApplicants can obtain their application form free of cost from the Director, M.L.Verma Tribal Research and Training Institute, Udaipur or through the Office of the Project Officer of the Scheduled Area, fill the forms, attach the documents and submit it in the same office.\n\nThis scheme is applicable to these districts: Banswara, Chittorgarh, Dungarpur, Pali, Sirohi, Udaipur, Rajsamand, and Pratapgarh.\n\nThe applicant must have the following documents to apply for Competitive Exam Coaching :-\nEducation Qualification Marksheet / Certificate Copy\nDomicile Certificate Copy\nCaste Certificate Copy\nSowing Certificate Copy\n\nThis scheme can be availed only once by a student.",
+      "benefits": "Free coaching to tribal (ST) students.",
+      "eligibility": "Should be a student of ST category. Both Male and Female students are eligible for taking benefit of this scheme.",
+      "exclusions": "If a student has availed of the benefit once, they can't get it again.",
+      "application_process": "Offline\n1. Applicants can obtain their application form free of cost from the Director, M.L.Verma Tribal Research and Training Institute, Udaipur or through the Office of the Project Officer of the Scheduled Area.\n2. After filling the form, it needs to be submitted to the same office along with the photocopies of the required documents.",
+      "documents": "Education Qualification Marksheet / Certificate\nDomicile Certificate\nCaste Certificate\nSowing Certificate",
+      "references": "Scheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Scheme Details",
+      "url": "https://jankalyan.rajasthan.gov.in/#/scheme/detail/589"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cec",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

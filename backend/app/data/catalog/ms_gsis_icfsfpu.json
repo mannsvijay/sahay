@@ -1,0 +1,51 @@
+{
+  "id": "ms_gsis_icfsfpu",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Subsidy For Setting up of Ice-Plant /Cold Storage/Fish Processing Unit"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "agriculture",
+    "finance_insurance",
+    "business",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Grant of Subsidy For Setting up of Ice-Plant /Cold Storage/Fish Processing Unit\" is a fisheries development scheme by the Department of Fisheries and Fishermen Welfare, Government of India. This scheme aims to preserve fish and fishery products by facilitating the establishment of Ice Plant-cum-Cold Storage Units and Fish Processing Units. Through this scheme, eligible entities, including the Private Sector, Fishermen, Fisherwomen Cooperative Societies, and Entrepreneurs, can avail of a 10% subsidy.",
+      "benefits": "10% subsidy, subject to a maximum of ₹3,00,000 per unit, for the establishment of Ice Plant-cum-Cold Storage.\n10% subsidy, subject to a maximum of ₹10,00,000 per unit, for the establishment of a Processing Unit.\nGrant-in-aid for construction and maintenance of fishing harbor, fish landing center, fish landing jetty, fish drying platform, fish curing yard, work sheds, cyclone shelters, community halls, etc.",
+      "eligibility": "The applicant should be a Private Sector/Fishermen/Fisherwomen Cooperative Societies/Fishermen /Entrepreneurs.\nThe applicant should be between 18 to 50 years old.\nThe applicant should not have availed any benefit of loan/subsidy from any other source for the intended purpose.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Office/ Sub-Office of the Department of Fisheries and Fishermen Welfare, and request the hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Proof of Age.\nDeclaration/Affidavit that the applicant has not availed any benefit of loan/subsidy from any other source for the intended purpose.\nA provisional loan sanction order from the bank.\nNecessary approvals from authorities such as Municipality, Department of Science and Technology, Inspector of Factories and Boilers, Agriculture Department, etc.",
+      "references": "Guidelines\n\nApplication Form\n\nList Of Sub-Offices\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300000,
+    1000000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://fisheries.py.gov.in/sub-offices"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://fisheries.py.gov.in/sites/default/files/subsidies-application007.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.py.gov.in/sites/default/files/shore-based-facilities.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://fisheries.py.gov.in/contact-us"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gsis-icfsfpu",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

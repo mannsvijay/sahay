@@ -1,0 +1,37 @@
+{
+  "id": "ms_aius",
+  "tier": "catalog",
+  "name": {
+    "en": "Agriculture Information Unit Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Agriculture Information Unit Scheme” is a State Plan Scheme, which is implemented by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya. The objective of the scheme is to provide free distribution of information leaflets, booklets, etc. Sponsoring farmers' groups, and self-help groups to participate in and/ or organize trade fairs, expos, and exhibitions within and outside the state.",
+      "benefits": "Pattern of Assistance:\nFree distribution of information leaflets, package of practices, booklets etc., including sponsoring Farmers Group, SHG to exposure programmes like trade fairs, expos, exhibitions in and outside the State.\nType of Assistance and Entitlement (If any):\nFarmers Exposure Trip, Holding Crop Competition, Printing of booklets, leaflets, farmer calendar, publications, observation of World Food Day, Sponsoring farmers to participate in Trade Fair, Exhibition, Kisan Mela.",
+      "eligibility": "The applicant should be a resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.",
+      "application_process": "Offline\nApplication Process:\nTo avail the benefits of the scheme, the bonafide farmers can approach the nearest Agriculture Development Officer of a CD Block/Agriculture Circle.\nMode of Selection of Beneficiary(s):\nDoes not arise. All farmers can avail of publication materials on a first come first serve basis.\nWhom to Contact:\nAgriculture Information Officer, Directorate of Agriculture.\nDistrict Agriculture Officers of the concerned districts.\nSub-divisional Officers of the concerned sub-divisions.\nAgriculture Development Officers of the concerned Community and Rural Development Blocks.",
+      "documents": "Passport-size photograph\nIdentity Proof\nDocuments proof of being a farmer\nAny other document as required",
+      "references": "Official Website\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=44"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONAGRICULTURESCHEMES.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aius",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

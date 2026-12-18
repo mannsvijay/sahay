@@ -1,0 +1,44 @@
+{
+  "id": "ms_drpdhma",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. Panjabrao Deshmukh Hostel Maintenance Allowance"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "education",
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Panjabrao Deshmukh Scheme is a welfare scheme launched by the Government of Maharashtra to provide financial assistance to students from economically weaker sections of the society who are pursuing higher education. The scheme provides financial assistance to students for their tuition fees, examination fees, and other related expenses.\n\nThe objective of this scheme is to encourage and support students from economically weaker sections of the society to pursue higher education and to help them achieve their career aspirations. The scheme aims to bridge the gap between the economically privileged and underprivileged students and to ensure that every deserving student has equal access to higher education.\n\nUnder this scheme, eligible students can apply for financial assistance through the online portal of the scheme. The applicants are required to provide their personal details, academic records, income certificate, and other relevant documents as per the guidelines of the scheme. The applications are then verified and scrutinized by the authorities, and the financial assistance is provided to the eligible students directly to their bank accounts.\n\nOverall, the Panjabrao Deshmukh Scheme is an important initiative by the Government of Maharashtra towards the goal of inclusive and equitable education. It provides a much-needed financial support system for students from economically weaker sections of the society, thereby helping them to achieve their educational goals and aspirations.",
+      "benefits": "1.\tHostel maintenance allowance for students with annual income less than 8,00,000: Rs.3000 per year for Mumbai, Pune, Nagpur, and Aurangabad and Rs.2000 per year for other locations. (for 10 months in an academic year).\n2.\tHostel maintenance allowance for students whose parents are Aplabhudharak shetkari/Registered Labourers: Rs.30,000 per year for Mumbai, Pune, Nagpur, and Aurangabad and Rs.20,000 per year for other locations(for 10 months in an academic year).",
+      "eligibility": "Eligibility Criteria: (As per the GR Dated 07th Oct 2017, 22nd Feb 2018 , 01st March 2018, 18th June 2018 )\na) Applicant should have Nationality of India.\nb) Candidate should be Domicile of Maharashtra State.\nc) Applicant should be ”Bonafide Student of Institute” and admitted for Professional and Technical course (Diploma / Graduation / Post Graduation Degree) as mentioned in GR\nd) Deemed University and Private university is not applicable\ne) Candidate should be admitted through Centralized Admission Process (CAP).\nf) Applicant should not avail any other scholarship/stipend.\ng) For current Academic Year, Only 2 child from family are allowed for benefit of scheme.\nh) The Total Annual Income of Family / Guardian should not be more than 8 Lakhs.\ni) Minimum 50 % attendance in previous semester (Exception for fresh admitted in College). j) During course duration, candidate should not have a gap of 2 or more than 2 years.",
+      "application_process": "Online\n1.\tGo to https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA5337B52CE309785\n2.\tClick on New Applicant Registratio : Create account if your are new candidate by entering name, mobile number and password\n3.\tClick on Applicant Login : Fill the details username and password\n4.\tClick on Find eligible scheme by entering details like religion, caste, annual income, department as Directorate of Medical Education Research and disability type and apply for Dr, Panjabrao Deshmukh Hostel Maintanance Allowance.",
+      "documents": "1. Domicile Certificate\n2.\tNew applicants need to submit HSC and SSC mark sheet\n3.\tIncome certificate of Parents.\n4.\tPrevious year's mark sheet.\n5.\tAffidavit\n6.\tRegistered Labourers/aplabhudarak shetkari need to submit a proof letter approved from the tahsildar /Income certificate of Parents.\n7.\tAadhaar card\n8.\tStudent's PAN card (optional)\n9.\tFather's PAN card\n10.Mother's PAN card (optional)",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000,
+    3000,
+    20000,
+    30000
+  ],
+  "official_links": [
+    {
+      "text": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA53",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA5337B52CE309785"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://mahadbt.maharashtra.gov.in/PDF/34.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/drpdhma",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

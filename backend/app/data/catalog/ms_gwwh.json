@@ -1,0 +1,47 @@
+{
+  "id": "ms_gwwh",
+  "tier": "catalog",
+  "name": {
+    "en": "Government Working Women’s Hostel"
+  },
+  "level": "state",
+  "state": "Tamil Nadu",
+  "categories": [
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Government Working Women’s Hostel\" is an initiative by the Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu. The scheme aims to safe accommodation and food facilities to working women who live far away from their families and belong to lower and middle-income groups. The women can stay 3 years in the hostel.",
+      "benefits": "Affordable Monthly Rent: ₹300/- per month in Chennai and ₹200/- per month in other Districts.\nSafe accommodation, food, and electricity charges on a dividing basis.\nThe women can stay for 3 years in the hostel.",
+      "eligibility": "The applicant should be a working woman.\nIf the applicant is in Chennai, the income of the applicant should not exceed ₹25000/- per month.\nIf the applicant is in a district other than Chennai, the income of the applicant should not exceed ₹15000/- per month.",
+      "application_process": "Online - Via CSCs\nOffline\nStep 1: The applicant should gather copies of the necessary documents (self-attest if required) needed to apply for the concerned scheme.\nStep 2: The applicant should visit the nearest Common Service Center (CSC) and complete the Biometric Verification Process.\nStep 3: In the application form, fill in all the mandatory fields and upload copies of all the mandatory documents.\nStep 4: Request a receipt or acknowledgment from the CSC. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Certificates issued by the employer.\nIncome Certificate.\nCertificate showing that the applicant belongs to a District / Place other than the place where the hostel is located.",
+      "references": "Citizen's Charter (Page No. 23)\n\nApplication Form\n\nLocation Details Of GWWH (Page No. 26)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200,
+    300,
+    15000,
+    25000
+  ],
+  "official_links": [
+    {
+      "text": "Common Service Center",
+      "url": "https://tnega.tn.gov.in/csclocation"
+    },
+    {
+      "text": "Citizen's Charter (Page No. 23)",
+      "url": "https://cms.tn.gov.in/sites/default/files/documents/swwe_e_cc_2022_23.pdf"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://cms.tn.gov.in/sites/default/files/forms/social_welfare_form6.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gwwh",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

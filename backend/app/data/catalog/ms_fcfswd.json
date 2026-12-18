@@ -1,0 +1,43 @@
+{
+  "id": "ms_fcfswd",
+  "tier": "catalog",
+  "name": {
+    "en": "Free Coaching for Students with Disabilities"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "disability",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Free Coaching for Students with Disabilities scheme under the Department of Empowerment of Persons with Disabilities (DEPwD) is a centrally sponsored scheme that provides financial assistance to voluntary organizations for providing free coaching to students with disabilities for competitive examinations.\n\nThe scheme is open to students with disabilities who have at least 40% disability and are preparing for competitive examinations conducted by the Union Public Service Commission (UPSC), Staff Selection Commission (SSC), various Railway Recruitment Boards (RRBs) for Group 'A' and 'B' posts, State Public Service Commissions for Group 'A' and 'B' posts, and other competitive examinations for admission in higher educational institutions and jobs.\n\nTo be eligible for the scheme, voluntary organizations must be registered under the Societies Registration Act, 1860, or relevant Act of the State/Union Territory. They must also have been in existence for at least two years and have the necessary infrastructure and experience to provide coaching to students with disabilities.\n\nStudents with disabilities who are interested in availing the benefits of the scheme can apply to voluntary organizations that are empaneled with the DEPwD.\n\nThe scheme provides 100% financial assistance to voluntary organizations for providing free coaching to students with disabilities. The financial assistance is provided for the following purposes:\n\nCoaching fees\nStipend for students\nCost of study material\nOther incidental expenses\nThe Free Coaching for Students with Disabilities scheme is a valuable scheme that helps to level the playing field for students with disabilities. It provides them with the opportunity to compete effectively in competitive examinations and to get admission in higher educational institutions and jobs",
+      "benefits": "It provides free coaching to students with disabilities for competitive examinations.\nIt helps students with disabilities to improve their academic performance and to compete effectively in competitive examinations.\nIt increases the chances of students with disabilities getting admission in higher educational institutions and finding jobs.\nIt helps to empower students with disabilities and to improve their quality of life.\nFinancial Assistance: monthly stipend : ₹ 2,500/- ( for Local students) and ₹ 5,000/- ( for out station students).",
+      "eligibility": "Students:\nThe student must have a minimum of 40% disability.\nThe student must be preparing for competitive examinations conducted by the Union Public Service Commission (UPSC), Staff Selection Commission (SSC), various Railway Recruitment Boards (RRBs) for Group 'A' and 'B' posts, State Public Service Commissions for Group 'A' and 'B' posts, and other competitive examinations for admission in higher educational institutions and jobs.\nStudent family income should not be more than ₹ 6,00,000/- per annum.\nStudent can avail the benefits only at once.\nStudent should not avail any other similar scheme benefits from Central Government.\n\nVoluntary organizations:\nThe voluntary organization must be registered under the Societies Registration Act, 1860, or relevant Act of the State/Union Territory.\nThe voluntary organization must have been in existence for at least three years.\nThe voluntary organization must have the necessary infrastructure and experience to provide coaching to students with disabilities.",
+      "application_process": "Offline\nVisit the website of the Department of Empowerment of Persons with Disabilities (DEPwD).\nGo to the \"Schemes\" section and click on \"Free Coaching for Students with Disabilities\".\nDownload the application form.\nFill out the application form and attach all the required documents.\nSubmit the application form to the voluntary organization that you are interested in joining.",
+      "documents": "Disability certificate\nMark sheets of the previous qualifying examination\nIncome certificate of the parents/guardians\nAadhaar card\nPassport size photograph",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2500,
+    5000,
+    600000
+  ],
+  "official_links": [
+    {
+      "text": "website",
+      "url": "https://disabilityaffairs.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "http://andssw1.and.nic.in/socialwelfare/pdf/FC_disabilities.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fcfswd",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

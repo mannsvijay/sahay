@@ -1,0 +1,42 @@
+{
+  "id": "ms_iirps",
+  "tier": "catalog",
+  "name": {
+    "en": "AICTE-ISTE INDUCTION/REFRESHER PROGRAMME SCHEME"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "employment",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "AICTE-ISTE Induction/ Refresher Programme has been launched by the All India Council for Technical Education with an intention to provide financial assistance to AICTE approved institutions/universities in conducting training for the teaching faculties working in technical institutions.\nThe AICTE-ISTE Induction/Refresher Programme are essential for teachers in technical institutions for their professional refinement. The other aims for the conduct of these Programme are:\nUpdating knowledge and improving organizational and pedagogical skills of teachers.\nTo update the knowledge by providing an opportunity for interaction and mutual exchange of ideas between teachers interested and/or working in particular areas of specialization.\nProviding an opportunity for teachers to familiarize themselves with modern engineering practices, including the latest technological advances adopted by industry keeping in view the national needs and priorities and relevant technologies.\nOpening up before teacher’s new vistas in technology at the frontier of knowledge and the challenges and opportunities which provide to the dedicated and hard working.\nType of Training\nInduction Training.\nRefresher Training.\nDuration of Programme\nThe duration of the Programme shall be one week (six working days).",
+      "benefits": "Funding to the  institution/University: ₹ 3,00,000/-",
+      "eligibility": "AICTE approved institutions/University departments imparting technical education.\nCoordinator must be a full time regular faculty with adequate experience in teaching and research with publications.\nMaximum 2 proposals per institute would be considered in a year.\nPreferably one self-financing program should have been arranged in last 12 months by the college.\nISTE will charge ₹1,500/- per proposal as processing fee. The proposals will be accepted only if institute pays the processing fee through RTGS/NEF",
+      "application_process": "Online\nRegistration of New Institute:\nStep 01: Visit the official portal and click on 'New Institute' button.\nStep 02: Users will be redirected to another website. Hover the cursor on Login and select ‘Investor Login’.\nStep 03: New users need to click on ‘Sign Up Now’ to register.\nStep 04: Enter the details and click on ‘Verify’ to receive OTP on your Email Id and Mobile Number.\nStep 05: After successful verification Click on ‘Sign Up Now’ to register.\nPost-Registration Process:\nStep 01: Visit official portal and log in with the credentials provided by AICTE.\nStep 02: Navigate to AQIS Application Screen by clicking on ‘AQIS Application’ screen tab.\nStep 03: Institute details will auto populate in the AQIS Application.\nStep 04: Fill demographic and Bank details .\nStep 05: Only after confirming the Bank Details, the 'New' button will be enabled for adding the AQIS Application. Click on 'New' button to create AQIS Application.\nStep 06: A unique AQIS Application ID will get created. Select the \"AICTE-ISTE INDUCTION/REFRESHER PROGRAMME SCHEME\" as Scheme from the drop down List.\nStep 07: Now details to be filled for the as followed: Program Details, Personalities Expected, Participating Industries ,Similar Events, Budget Estimate -Others, Academic Credentials of Coordinator/ PI/ Applicant, Justification, Credential of Institute / Department.\nStep 08: Once the user has filled all the data in the above mentioned tab, user should click on ‘Validate Application’ button on the ‘AQIS Application’ tab.\nStep 09: User will get a pop up message to attach a Mandate Form after downloading the sample form.\nStep 10: Now fill the amount in the ‘Total Funds Requested’ under label ‘Budget Estimates Others’.\nStep 11: After Validation is completed successfully, read the declaration, check it and click on Save.\nStep 10: Click on “Submit” button to submit the application.",
+      "documents": "Offer letter of ISTE for conduct of the Programme\nAn acceptance letter by the institute in response to the offer letter\nDetailed schedule of training Programme\nList of resource persons invited with full address, contact details, topics etc.\nList of participants attended the Programme\nCopy of question paper and participant's performance for the test conducted.\nMinimum five shotogranhs and Pen drive/CD of selected sessions.\nList of participants\nFeedback of the participants with signatures\nPhotographs of the conducted event (05 Nos)\nSupporting bills/documents and paid vouchers on account of expenses incurred for the purpose.\nTwo hard copies of proceedings in bound form\nThe above documents should be counter signed by the Coordinator.\nA copy of question papers\nA cody of result of the test conducted\n\nNote: The University/Institution should submit the documents necessary for release of the 1st installment within 15 days of receipt of the Offer Letter and documents necessary for release of 2nd installment latest by the end of one month of conduct of the event.",
+      "faq": "What is AICTE-ISTE Induction/Refresher Program scheme?\n\nWho manages this scheme?\n\nMention one of the main benefits of the scheme.\n\nWhat should be the criteria of the institution?\n\nIs there any charges for the proposal?\n\nMaximum how many proposals per institute would be considered in a year?\n\nWhat is the duration of the Program?\n\nWhich types of training will be conducted?",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1500,
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://portal.aicte.gov.in/aicte/app/partnerportal/enu?SWECmd=GotoView&SWEView=Home+Page+View+CX&SWERF=1&SWEHo=&SWEBU=1&SWEApplet0=Signin+Applet+(CX+Partner+Portal)&SWERowId0=VRId-0"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.aicte.gov.in/sites/default/files/Scheme%20Document%20AICTE%20induction-refresher%20Scheme%20Document.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/iirps",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

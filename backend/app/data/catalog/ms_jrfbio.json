@@ -1,0 +1,44 @@
+{
+  "id": "ms_jrfbio",
+  "tier": "catalog",
+  "name": {
+    "en": "Junior Research Fellowship"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Junior Research Fellowship (JRF) from the Department of Biotechnology (DBT) is a fellowship program that provides financial support to students who are pursuing doctoral research in biotechnology and life sciences. The JRF program is open to all Indian nationals who have a master's degree in biotechnology or a related field.",
+      "benefits": "The fellowship amount for the JRF program is ₹31,000 per month for the first two years and ₹35,000 per month for the remaining three years.",
+      "eligibility": "Applicant must be Indian citizen.\nApplicant must have a master's degree in biotechnology or a related field from a recognized university\nApplicant must clear the GAT or NET exam in biotechnology or a related field\nApplicant should not be more then 28 years for general and EWS category candidates and 33 years for SC/ST/PH category candidates\nApplicant must be willing to pursue full-time doctoral research in biotechnology or a related field at a recognized university or research institution in India.",
+      "application_process": "Online\nStep 1: Qualify in the Biotechnology Eligibility Test (BET)\nThe BET is a national-level entrance exam conducted by the Department of Biotechnology (DBT) to select candidates for the DBT-JRF program. The BET exam is held once a year, typically in the month of June.\nTo apply for the BET exam, applicant must have a master's degree in biotechnology or a related field from a recognized university. Applicant must also have a valid GATE score or a NET score in biotechnology or a related field.\n\nStep 2: Apply for the DBT-JRF program online\nOnce applicant have qualified in the BET exam, applicant can apply for the DBT-JRF program online. The online application process typically opens in the month of July and closes in the month of August.\nTo apply for the DBT-JRF program online, applicant will need to create an account on the DBT website and fill in the required details. applicant will also need to upload the required documents, such as applicant's BET exam scorecard, research proposal, and NOC from the current employer (if applicable).\n\nStep 3: Appear for the interview\nCandidates who are shortlisted for the DBT-JRF program will be called for an interview. The interview will be held at a designated venue and will be conducted by a panel of experts.\nThe interview will be based on applicant's research proposal and applicant's overall knowledge of biotechnology and life sciences. Applicant will also be asked questions about applicant's research interests and career goals.\n\nStep 4: Check the final selection list\nThe final selection list for the DBT-JRF program is usually announced within a few weeks of the interview. Applicant can check the final selection list online on the DBT website.",
+      "documents": "BET exam scorecard.\nResearch proposal.\nNo Objection Certificate (NOC) from the current employer (if applicable).\nPersonal details and educational qualifications, including:\nPassport size photograph.\nSignature.\nDate of birth.\nAcademic transcripts for all degrees obtained.\nCategory certificate (if applicable).\nPersons with Disability (PWD) certificate (if applicable).",
+      "references": "Guidelines\n\nOfficial Website\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    31000,
+    35000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://www.biotech.co.in/uploads/DBTJRFGENERALGUIDELINES.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://www.dbtjrf.gov.in/dbtJRFPortal.html"
+    },
+    {
+      "text": "Registration",
+      "url": "https://www.dbtjrf.gov.in/jrfCaptcha.html#/registerFellow"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/jrfbio",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

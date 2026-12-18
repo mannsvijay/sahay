@@ -1,0 +1,38 @@
+{
+  "id": "ms_fatpsfha",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Pensioners Suffering From HIV and AIDS"
+  },
+  "level": "state",
+  "state": "Jharkhand",
+  "categories": [
+    "pension",
+    "women_child",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched by the Department of Women, Child Development & Social Security, Government of Jharkhand, “Financial Assistance to Pensioners Suffering From HIV/AIDS” aims to provide a helping hand by way of monthly financial assistance to those who are suffering from Human Immunodeficiency Virus (HIV)/Acquired Immunodeficiency Syndrome (AIDS) to meet medical expenses. It is a Direct Benefit Transfer (DBT) scheme, so pension the amount will be directly transferred to the bank account of the beneficiary.",
+      "benefits": "Amount: ₹ 1,000/- per month to the eligible beneficiary.",
+      "eligibility": "The applicant should be a permanent resident of Jharkhand.\nThe applicant should be suffering from HIV/AIDS.\nThe applicant should receive Antiretroviral Therapy (ART)/Antiretroviral Drugs (ARD) and its benefits from the District AIDS Control Society.\nThe applicant should have a Voter ID card and Aadhar Card (For applicants aged 18 years and above)\nThe applicant or their spouse should not be a beneficiary under any other Social Security pension scheme.\nThe applicant or their spouse should not be retired or permanently employed in Central and State Government or in public sector undertakings.\nThe applicant or their spouse should not be a recipient of any family pension or pension from Central and State Government or from public sector undertakings.\nApplicant’s family is not an income tax payee.",
+      "application_process": "Offline\nStep 01: The interested applicant should request the prescribed format of the application from the office of Block Development Officer (BDO) / Sub Divisional Officer (SDO) / Circle Officer.\nStep 02: In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\nStep 03:Submit the duly filled and signed application form along with the documents to the concerned authority at:\nOffice of the BDO in rural areas.\nOffice of the SDO or Circle Officer in Municipalities and notified areas.",
+      "documents": "Medical Proof of receiving Antiretroviral Therapy (ART)/Antiretroviral Drugs (ARD) and its benefits from the District AIDS Control Society.\nCopy of Voter ID card (in case, applicant's age is 18 years or more).\nCopy Aadhar Card (in case, the applicant does not have an Aadhar Card they need to submit a Self-declaration).\nCopy of Bank Passbook.\nSelf-declaration regarding the eligibility.",
+      "faq": "What is Financial Assistance to Pensioners Suffering From HIV/AIDS Scheme?\n\nWhich department has launched Financial Assistance to Pensioners Suffering From HIV/AIDS Scheme ?\n\nWhat is the primary criteria to be eligible for Financial Assistance to Pensioners Suffering From HIV/AIDS Scheme?\n\nWhat is the rate and periodicity of the pension?\n\nIs the pension provided in cash?\n\nWhat documents are required to apply for this scheme?\n\nIs there an income criterion for eligibility? Ans: No, income is not a criterion; however, not receiving any other pension is a prerequisite.\n\nCan a widow avail Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana?\n\nIs there a provision for retroactive pension payment if the application is delayed?\n\nWhat if an applicant does not possess an Aadhar Card?",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://www.jharkhand.gov.in/PDepartment/ViewDocument?id=D031DO00628062023124410458"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fatpsfha",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

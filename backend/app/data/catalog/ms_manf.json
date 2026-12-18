@@ -1,0 +1,60 @@
+{
+  "id": "ms_manf",
+  "tier": "catalog",
+  "name": {
+    "en": "Maulana Azad National Fellowship For Minority Students"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "social_welfare",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Maulana Azad National Fellowship For Minority Students was launched in 2009 by the Ministry of Minority Affairs for providing financial aid to students for their higher studies.\n\nThe objective of the Fellowship is to provide five year fellowships in the form of financial assistance to students from minority communities, notified by the Central Government, to pursue M. Phil and Ph.D.\n\nThe scheme covers all Universities/Institutions recognized by the University Grants Commission (UGC) as under :\nCentral/State Universities (including constituent and affiliated institutions) included under Section 2(f) of UGC Act, 1956 and having valid accreditation from NAAC.\nDeemed Universities under Section 3 of UGC Act, i.e., Institution for higher education notified by Central Government to be deemed University, in consultation with UGC and having and having valid accreditation from NAAC.\nInstitution fully funded by State / Central Government and empowered to award degrees.\nInstitutions of National Importance as notified by Ministry of Human Resource Development.",
+      "benefits": "The rate of fellowship for JRF and SRF is at par with the UGC fellowship, presently the rates are as follows:\nFellowship in Science Humanities and Social Science:  ₹ 31,000/- p.m. for initial two years (JRF), and ₹ 35,000/- pm. for remaining tenure (SRF)\nFellowship in Engineering & Technology: ₹ 31,000/- p.m. for initial two years (JRF), and ₹ 35,000/- pm. for remaining tenure (SRF)\nContingency for Humanities & Social Sciences:  ₹ 10,000/- p.a. for initial two years, and ₹ 20,500/- p.a. for remaining tenure\nContingency for Sciences, Engineering & Technology:  ₹ 12,000/- p.a. for initial two years, and ₹ 25,000/- p.a. for remaining tenure\nEscorts/Reader assistance (All subjects):  ₹ 2,000/- p.m. in cases of physically and visually handicapped candidate",
+      "eligibility": "The applicant should be a part of one of the minority communities (Buddhist, Christian, Jain, Muslim, Sikh, or Zoroastrian (Parsi)).\nApplicant must qualify the UGC-NET or Joint CSIR-UGC NET examination.\nIf  applicant does not complete his/her research work during the period of fellowship shall not be eligible to apply again under this scheme.\nIf applicant completely or partially availed any fellowship earlier shall also not be eligible for fellowship under this scheme.\nEmployees of any university, college, educational institution, or central, state, or union territory government are not eligible for fellowships, even if they are on study leave or end of life (EOL) leave to pursue an M.Phil. or Ph.D. course",
+      "exclusions": "Only 2 students per family are allowed to take benefit of this scheme.\nEmployees of any University/ College/ Educational Institutional/ Central/ State/ UT Government shall be excluded from availing fellowship, even if they are on Study Leave or EOL to pursue the M.Phil./Ph.D. course.",
+      "application_process": "Online\nThe candidates should apply and appear in UGC-NET / Joint CSIR-UGC Test for both i.e. Junior Research Fellowship (JRF) as well as Eligibility for Assistant Professor.\nThis fellowship is awarded only through UGC-NET / Joint CSIR-UGC Test.\nApplicant have to visit the official portal https://nta.ac.in/ for UGC-NET and https://csirhrdg.res.in/ for CSIR-UGC.\nFor the candidates who had already taken admission into M.Phil / Ph.D while applying for the concerned UGC-NET/ Joint CSIR-UGC Test, the validity period of the offer is three months w.e.f. the date of issue of Award letter.",
+      "documents": "The awardee needs to submit the following documents to the designated branch of the UGC designated Bank at the stipulated period interval. The approved Agency may verify the genuineness of records before releasing funds.\nAt the end of every three months, the fellow shall submit a 'Continuation Certificate' in the prescribed proforma. Annexure-II. This will make the awardee eligible to draw the fellowship for the next three months.\nAfter completion of one year of the award of fellowship, the concerned fellow/awardee shall submit and present its Progress Report in the proforma prescribed by the UGC as given in Annexure-III.\nThe Fellow/awardee shall also submit and present accounts of contingency grants in the proforma prescribed by the UGC as given in Annexure-IV.\nFellow/awardee shall submit and present its HRA Certificate in the prescribed proforma Annexure-V.",
+      "references": "Guidelines\n\nFAQ\n\nNotification"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000,
+    10000,
+    12000,
+    20500,
+    25000,
+    31000,
+    35000
+  ],
+  "official_links": [
+    {
+      "text": "https://nta.ac.in/",
+      "url": "https://nta.ac.in/"
+    },
+    {
+      "text": "https://csirhrdg.res.in/",
+      "url": "https://csirhrdg.res.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.minorityaffairs.gov.in/WriteReadData/RTF1984/4861653625.pdf"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://www.minorityaffairs.gov.in/WriteReadData/RTF1984/5811783342.pdf"
+    },
+    {
+      "text": "Notification",
+      "url": "https://www.minorityaffairs.gov.in/showfile.php?lang=1&level=1&ls_id=626&lid=788"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/manf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

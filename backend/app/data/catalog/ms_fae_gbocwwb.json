@@ -1,0 +1,47 @@
+{
+  "id": "ms_fae_gbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance for Education (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "employment",
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Financial Assistance for Education (GBOCWWB)\" is a Welfare Scheme by the Goa Building and Other Construction Workers Welfare Board of the Department of Labour and Employment, Government of Goa. Through this scheme, the worker registered with the Board is provided with financial assistance, as determined by the Board, for the education of their children. The applications are accepted offline.",
+      "benefits": "Financial Assistance, as determined by the Board, for the education of the children of the Worker.",
+      "eligibility": "The applicant should be a Worker registered with the Goa Building and Other Construction Workers Welfare Board.\nThe worker should be between 18 to 60 years of age.\nThe worker should have completed ninety days of service as a registered worker in the year.\nThe ward of the worker should be pursuing education.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form for the scheme from the Official Website of the Department of Labour and Employment, Goa.\nOR\nThe interested applicant should visit the Office of the Commissioner, Labour & Employment, 2nd Floor, Sharma Shakti Bhavan, Patto Plaza, Panaji-Goa (0832-2437081/82/83, com-labo.goa@nic.in) and request a hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should submit the duly filled and signed application form and the documents to the concerned authority at the Office of the Commissioner, Labour & Employment.\nStep 4: A receipt of the application will be assigned to the applicant by the concerned authority.",
+      "documents": "Worker Registration Card/Number.\nReceipt of Payment of First & Last Subscription with the Board.\nCaste Certificate, if applicable.\nEducational Certificates/Marksheets of the Latest Qualifying Examination.\nProof of Admission/Enrolment into the Institute.\nFee Receipt.\nProof of Identity of the Student.\nAffidavit of the Parent of the Student, signed before MLA/MP/Panchayat President/Gazetted Officer of the State or Central.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://labour.goa.gov.in/wp-content/uploads/2020/07/Scheme-8-Financial-Assistance-For-Education.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/05/schemesofbocw-dated-08-09-2015.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/05/Citizen-Charter-Labour-Depatment-DATED-16032016.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.goa.gov.in/department/commissioner-labour-and-employment/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fae-gbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

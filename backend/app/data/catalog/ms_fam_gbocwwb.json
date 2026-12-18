@@ -1,0 +1,47 @@
+{
+  "id": "ms_fam_gbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance for Marriage (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Financial Assistance for Marriage (GBOCWWB)\" is a Welfare Scheme by the Goa Building and Other Construction Workers Welfare Board of the Department of Labour and Employment, Goa. Through this scheme, the worker registered with the Board, having a continuous membership for 3 years, is provided financial assistance of ₹4,000/- for the marriage of their children. The applications are accepted offline.",
+      "benefits": "Financial Assistance of ₹4,000/-.",
+      "eligibility": "The applicant should be a Worker registered with the Goa Building and Other Construction Workers Welfare Board.\nThe worker should have a continuous membership with the Board for 3 years.\nThe scheme also applies to the female beneficiary for her own marriage.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form for the scheme from the Official Website of the Department of Labour and Employment, Goa.\nOR\nThe interested applicant should visit the Office of the Commissioner, Labour & Employment, 2nd Floor, Sharma Shakti Bhavan, Patto Plaza, Panaji-Goa (0832-2437081/82/83, com-labo.goa@nic.in) and request a hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: The interested applicant should submit the duly filled and signed application form and the documents to the concerned authority at the Office of the Commissioner, Labour & Employment.\nStep 4: A receipt of the application will be assigned to the applicant by the concerned authority.",
+      "documents": "Worker Registration Card/Number.\nReceipt of Payment of First & Last Subscription with the Board.\nProof of Age of the Bride.\nProof of Age of the Groom.\nMarriage Certificate, containing the date and the address of the authority who has issued the certificate.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    4000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://labour.goa.gov.in/wp-content/uploads/2020/07/Scheme-9-Financial-Assistance-For-Marriage-Pension-Benefit.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/05/schemesofbocw-dated-08-09-2015.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2016/05/Citizen-Charter-Labour-Depatment-DATED-16032016.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.goa.gov.in/department/commissioner-labour-and-employment/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fam-gbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

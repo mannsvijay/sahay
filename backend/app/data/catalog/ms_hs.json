@@ -1,0 +1,39 @@
+{
+  "id": "ms_hs",
+  "tier": "catalog",
+  "name": {
+    "en": "House Subsidy Scheme"
+  },
+  "level": "state",
+  "state": "Himachal Pradesh",
+  "categories": [
+    "social_welfare",
+    "housing",
+    "women_child",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The housing subsidy scheme was launched by the Government of Himachal Pradesh to provide financial assistance to individuals from marginalized sections for the construction of their own houses. Under this scheme, a subsidy of Rs. 1,30,000/- is provided to persons from Scheduled Castes, Other Backward Classes, Minority Communities, Single Women, or handicapped for the construction of their houses. This scheme aims to improve the living conditions and overall quality of life of individuals from these sections.",
+      "benefits": "1.\tThe scheme provides a subsidy of Rs. 1,30,000/- for the construction of a house.\n2.\tIndividuals from marginalized sections, including Scheduled Castes, Other Backward Classes, Minority Community, Single Women, or handicapped, can apply for this scheme.Communities\n3.\tThis scheme aims to improve the living conditions and overall quality of life of individuals from these sections.",
+      "eligibility": "1.\tThe applicant should be a resident of Himachal Pradesh.\n2.\tThe applicant should belong to Scheduled Cast, Other Backward Classes, Minority Community, Single Women, or Handicapped.\n3.\tThe applicant's annual income should be less than Rs. 3.00 lakhs.\n4.\tThe applicant should not have availed of any such subsidy earlier.\n5.\tThe applicant should have a bonafide Himachali certificate of the couple.\n6.\tThe applicant should possess a Scheduled Cast/Other Backward Classes/Minority Community/Single Women or Handicapped Certificate.\n7.\tThe applicant should have income and revenue papers (Record of Right – Parcha & Tatima).\n8.\tThe applicant should have a recommendation from the concerned Gram Panchayat.\n9.\tLatest photographs of the present house are required.",
+      "application_process": "Offline\nObtain the application form: The application form for the scheme can be obtained from the concerned department or can be downloaded from the official website.\nFill out the application form: Fill out the application form with all the required details such as personal information, income details, and details of the proposed construction.\nGather necessary documents: Gather all the necessary documents such as Bonafied Himachali Certificate of the couple, Scheduled Cast/Other Backward Classes/Minority Community/Single Women or Handicapped Certificate, Income Certificate, Revenue Papers, Recommendation from the concerned Gram Panchayat, Certificate from the applicant that he/she is not availed any such subsidy earlier, and Latest Photographs of the present house.\nSubmit the application: Submit the filled application form along with all the necessary documents to the concerned department or Gram Panchayat.\nVerification and approval: The application will be verified by the concerned authorities, and if found eligible, the subsidy amount will be approved and disbursed to the beneficiary.",
+      "documents": "Bonafide Himachali Certificate of the couple.\nScheduled Cast/Other Backward Classes/Minority Community/Single Women or Handicapped Certificate.\nIncome Certificate.\nRevenue Papers (Record of Right – Parcha & Tatima)\nRecommendation from the concerned Gram Panchayat.\nCertificate from the applicant that he/she is not availed any such subsidy earlier.\nLatest Photographs of the present house.",
+      "references": "Govt Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    130000,
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "Govt Portal",
+      "url": "https://hpshimla.nic.in/dwo-shimla/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

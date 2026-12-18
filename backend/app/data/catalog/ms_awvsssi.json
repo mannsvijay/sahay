@@ -1,0 +1,37 @@
+{
+  "id": "ms_awvsssi",
+  "tier": "catalog",
+  "name": {
+    "en": "Award Of Stipend To VJNT And SBC Students Studying In ITI"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Government of Maharashtra launched a scheme that provides to encourage V.J.N.T. & S.B.C. students and promotes their interest in Technical education.\nThe Scheme Objective is to encourage V.J.N.T. & S.B.C. students and to promote the interest in Technical education vide G.R. No. EBC-1079/ 56243/ D-1 dated 7/5/1983 Govt. has introduced a scheme named as Award to I.T.I. students is given Rs.40/- p.m. stipend through Technical Education Department and Rs. 60/- p.m. stipend through this Department.   For the student who has not been given a stipend from Technical Education Department, Rs.100/- p.m. as a stipend is being given to these VJNT and SBC students by this Dept.",
+      "benefits": "Maintenance Allowance from Rs.40/- to Rs.100/- per month for 10 months is provided through the concerned I.T.I.",
+      "eligibility": "Students should belong to V.J.N.T. or S.B.C category.\nStudents should be trainees of approved I.T.I.\nThe parent/Guardian's income should be up to ₹ 65290/- per year.\nThe selection process is completed by the Principal of the concerned ITI.",
+      "application_process": "Offline\nThe application should be submitted to the concerned I.T.I.\n I.T.I. should submit the same to Asstt. Commissioner, Social Welfare concerned for approval.",
+      "documents": "Caste Certificate\nDomicile Certificate\nResidence Proof\nAadhar card\nBank Details\nSchool Marksheet\nPassport size photograph",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    40,
+    100,
+    65290
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme-category/education-training"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/awvsssi",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ms_hiai",
+  "tier": "catalog",
+  "name": {
+    "en": "Home for the Aged and Infirm"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "health",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Home for the Aged and Infirm\" was launched by the Department of Social Welfare, Government of Puducherry. The objective of this scheme is to cater to the needs of persons who are aged/infirm, i.e. senior citizens, both male and female above the age of 60 years from Below Poverty Line (BPL) family.",
+      "benefits": "Free Food, Lodging, Medical Facilities.\nIn-door Entertainments Such as Television, Radio, Books Etc.\n4 Sets of Clothes Are Provided to Them Every Year.\n₹ 5/- is Given to Them Daily as Pocket Money.\nAnnual Tour to Places of Interest is Conducted for the Inmates Subject to Their Health Conditions.\nAnnual Day Function is Also Celebrated Without Affecting Their Health Conditions.\nThe Inmates Can Continue to Stay in the Home Till the End of Their Life.\nThe Last Rites of the Inmates Are Also Carried Out by the Government at Free of Cost.\nNOTE: Contact the authorities below in case of delay in disbursal of benefits:\nPuducherry: The Director, Directorate of Social Welfare, Saradhambal Nagar, Ellaipillaichavadhy, Puducherry.\nKaraikal: The Collector, Karaikal.\nMahe/Yanam: The Regional Administrator, Mahe/Yanam.",
+      "eligibility": "The applicant should have no one to look after them.\nThe applicant should be above 60 years of age.\nThe applicant should not be suffering from communicable disease or mental illness is not be admitted to the Home.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit (during office hours) the Office/ Sub-Office of the Department of Social Welfare, and request the hard copy of the prescribed format of the application form from the staff exclusively entrusted to issue and collect filled-in applications.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the authority given below -\nPuducherry: The Deputy Director, Differently Abled Section, Directorate of Social Welfare.\nKaraikal: The Assistant Director, Social Welfare Department (Sub Office).\nMahe / Yanam: The Welfare Officer (i\\c), Social Welfare Department (Sub Office).\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Certificate issued by the Medical Superintendents (Government Hospital).\nCertificate issued by the Welfare Officer of the Social Welfare Department.\nAadhaar Card.\nVoter ID.\nAddress Proof.\nRation Card.\nAge Proof.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form\n\nContact Us\n\nSub Offices\n\nGrievance Redressal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://socwelfare.py.gov.in/sub--office-social-welfare-department"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://socwelfare.py.gov.in/home-aged-and-infirm-puducherry-karaikal-mahe"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/citizen-charter.pdf"
+    },
+    {
+      "text": "Application Form",
+      "url": "https://socwelfare.py.gov.in/sites/default/files/old-age-homeadmissionapplications-hai.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://socwelfare.py.gov.in/contact-us"
+    },
+    {
+      "text": "Grievance Redressal",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hiai",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

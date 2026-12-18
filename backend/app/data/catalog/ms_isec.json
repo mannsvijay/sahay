@@ -1,0 +1,35 @@
+{
+  "id": "ms_isec",
+  "tier": "catalog",
+  "name": {
+    "en": "Interest Subsidy Eligibility Certificate (isec) Scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Interest Subsidy Eligibility Certificate (ISEC) Scheme is an essential mechanism for funding the Khadi program undertaken by Khadi institutions. It was introduced to mobilize funds from banking institutions to fill the gap between the actual fund requirements and the availability of funds from budgetary sources.\nUnder the ISEC Scheme, credit at a concessional rate of interest of 4% per annum for working capital, is made available as per the requirement of the institutions. The difference between the actual lending rate and the Central Government pays 4% through KVIC to the lending banks.",
+      "benefits": "Interest Subsidy: Receive a subsidy on the interest charged on your education loan, lightening your financial burden.\nAffordable Education: Pursue professional or technical courses without worrying about high-interest rates, making education more accessible.\nFlexible Repayment: Enjoy flexible repayment options, allowing you to focus on your studies and career growth.\nCareer Opportunities: With reduced financial stress, you can concentrate on building a successful future and exploring various career avenues.\nEmpowerment: ISEC empowers deserving students to pursue higher education and realize their potential regardless of their economic background.\nEnhance Skills: Gain knowledge and skills in your chosen field, opening doors to better job prospects and higher earning potential.\nSupportive Network: Benefit from a supportive community of ISEC recipients, fostering connections and opportunities for collaboration.",
+      "eligibility": "The Khadi institutions have valid Khadi certificates and sanctioned Khadi programmes.\nThe Institutions registered with the KVIC/State Khadi and Village Industries Boards (KVIBs) can avail of financing under the ISEC Scheme, the Scheme supports only the khadi and the polyvastra sector.",
+      "application_process": "Offline\nThe Khadi institutions will apply to the financing bank for working capital along with the ISEC certificate issued by KVIC. Based on the working capital sanctioned, the financing bank will raise the reimbursement claim to the nodal branch for the differential interest rate over and above 4%.",
+      "documents": "Aadhaar Card\nIncome certificate\nCaste certificate\nBank account statement",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://msme.gov.in/1-prime-ministers-employment-generation-programme-pmegp"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/isec",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

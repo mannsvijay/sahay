@@ -1,0 +1,36 @@
+{
+  "id": "ms_bydbta",
+  "tier": "catalog",
+  "name": {
+    "en": "Bima Yojana - Direct Benefit to Artisan"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched on 15th August 2022, the scheme \"Bima Yojana - Direct Benefit to Artisan (BYDBTA)\" is a Social Welfare Scheme by the Ministry of Textiles, Government of India.\nThis scheme aims to provide financial assistance of up to ₹8,000 per month to senior and award-winning artisans, thereby ensuring their financial security and supporting the handicraft sector.\nThe applications are accepted offline through the nearest Handicrafts Service Centre.\nThe scheme is being implemented by the Office of Development Commissioner (Handicrafts), Ministry of Textiles.",
+      "benefits": "Assistance from the government may be either in the form of monthly allowance, or lump sum grant or both. In no case however shall the assistance exceed ₹ 8,000/- (Rs. Eight thousand only) per month.",
+      "eligibility": "The applicant should be a master craftsperson who has received Shilp Guru Awards, National Awards, Merit Certificates, or similar honours.\nThe applicant should be aged 60 years or above (relaxation is available for artisans with disabilities).\nThe applicant’s annual income should not exceed ₹1,00,000.\nThe applicant should not be receiving similar financial assistance from other sources.\nThe applicant should submit an income certificate and an affidavit annually, countersigned by a 1st Class Magistrate.",
+      "application_process": "Offline\nHandicraft artisan registered with the office of DC (H) having valid photo identity card and such other conditions as deemed fit. The artisans should submit the application form duly filled in all respect to the nearest Handicrafts Service Centre for recommendation of loan or directly to the bank for availing MUDRA loan.",
+      "documents": "Aadhaar Card\nArtisan ID Proof\nBirth Certificate\nBank Account Details\nPassport Size Photograph",
+      "references": "Guideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    8000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "Guideline",
+      "url": "https://www.handicrafts.nic.in/pdf/Scheme.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bydbta",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

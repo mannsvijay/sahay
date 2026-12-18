@@ -1,0 +1,48 @@
+{
+  "id": "ms_gsca",
+  "tier": "catalog",
+  "name": {
+    "en": "Goa State Cultural Award"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Goa State Cultural Award\" by the Directorate of Art and Culture, Government of Goa, has been designed to honour the eminent personalities in the field of Art and culture. The scheme intends to give recognition to the Goan artists par excellence for their lifetime achievements and for their extraordinary contribution to the field of Art and culture in Goa.\n\nObjectives\nTo honour the eminent personalities in the field of Art and culture.\nTo felicitate the artists par excellence for their lifetime achievements.\nTo recognize and appreciate the artists' par excellence as State Artist of Goa.",
+      "benefits": "The awardee shall be honoured with a shawl, a sriphal, a certificate of appreciation and a financial purse to the extent of ₹ 1,00,000/- per individual and monthly financial assistance as provided under the scheme of Kala Samman.\n\nNumber of Awards\nEvery year maximum of 12 (twelve) persons are awarded in the following fields -\n1. Music\n2. Dance\n3. Drama/Theatre including Tiatr\n4. Performing Folk Art\n5. Fine Art & Craft\n6. Bhajan/Kirtan/Choir\n7. Film & associated Audio Visual works of Art\n8. Overall contribution to the field of art & culture\n9. Literature\n10. (Creative) Photography\n\nAnnouncement of List of Awardees\nWithin 6 months from the last date of submission of the application.\n\nPresentation of Award\nOn or before April 30.",
+      "eligibility": "The applicant should be an artist.\nThe applicant should have completed 60 years of age.\nThe applicant should have given extraordinary contributions to the field of art & culture at large and in his/her respective field of art in particular.\nThe applicant should have contributed in his/her respective field of art in Goa for a minimum of 10 years out of his/her entire career as a practising artist.\nNo award will be presented posthumously. However, during the selection process if the death of any artist occurs after the recommendation of his name then Task Force The committee may consider his name for the award, in such circumstances award will be presented posthumously.",
+      "exclusions": "No assistance shall be paid to the dependent after the death of the artist.\nIf the awardee is availing pension under any State Government or Central Government scheme, then, the awardee shall not be eligible for financial assistance under the Kala Samman Scheme.\nNo person shall be eligible for a second time to avail of the benefit.\nNo award will be presented posthumously under this scheme.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Directorate Of Art & Culture, Government of Goa, 5th Floor, Shram Shakti Bhavan, Panaji, Patto, Panaji, Goa - 403001\nStep 2: Take a print of the proforma o\nf\nthe application form of the respective scheme, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the ACO-III, Directorate of Art & Culture, Phone: 0832-2404606, E-mail: aco6-dac.goa@nic.in.\n\nApplication Deadline\nWithin 30 days* from the date of advertisement in the Newspaper.",
+      "documents": "For Recommender\nRecommendation Letter From Individual / Institution\nCopy of ID Proof\nBrief Biodata (Not More Than 1 Page)\n\nFor Nominee\nBirth / Age Proof Certificate\nAadhar Card Copy\nBiodata\n2 Passport Sized Photographs\nPhotograph of Performance/ Felicitations/ Contribution in the Particular Field.\nCertificates of Achievements (if Any)\nIf the Nominee is NRI/OCI, Documentary Proof is to Be Attached.\nCopy of 1st Page of the Bank Passbook or Cancelled Cheque.",
+      "references": "Citizen's Charter\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/Goa%20State%20Cultural%20Award%202023.pdf"
+    },
+    {
+      "text": "goa.gov.in",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Goan-Authors-and-Publishers-Form-22-23.pdf"
+    },
+    {
+      "text": "artandculture.goa.gov.in",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/Application%20form%20SPECIAL%20FINANCIAL%20ASStt.%20(GRANTS)%20FOR%20ORGANIZING%20CULTURAL%20EVENTS.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Chitizen-Charter-2022-2023-art-and-culture.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gsca",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ms_maanbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Medical Assistance (ANBOCWWB)"
+  },
+  "level": "state",
+  "state": "Andaman and Nicobar Islands",
+  "categories": [
+    "health",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Medical Assistance” was started by the Andaman & Nicobar Islands Building and Other Construction Workers Welfare Board (ANBOCWWB), Department of Labour, Employment & Training, Andaman & Nicobar Administration. Under this scheme, medical assistance shall be provided to the Building & Other Construction Workers, who are registered under the A&N Islands Building and Other Construction Workers Welfare Board, and his/her dependents' family members during hospitalization because of an accident or illness.",
+      "benefits": "Medical assistance will be provided to the beneficiaries @ ₹200/- per day for the first 5 days of hospitalization and ₹100 per day for the remaining days subject to a maximum of ₹5,000/-.\nThe beneficiary shall be entitled to ₹1,00,000/- in the event of medical referred cases to the Mainland of the beneficiary or his/her dependents to the Mainland by the Govt. Medical Authorities for treatment.\nSubject to production of a referral letter from competent authority ₹1,000/- for Beneficiary or their \"Family\" in case of emergency treatment in a hospital operating in Andaman & Nicobar Islands (once in a year).\nSubject to the production of referral remarks by Govt. Hospital/PHC in outer Islands ₹600/- per day for the period of their stay in Port Blair subject to a maximum of ₹15,000/- (Medical referral cases from outer Islands of Andaman & Nicobar Islands to Port Blair).",
+      "eligibility": "The beneficiary should be a resident of the Union territory of Andaman & Nicobar Islands.\nThe beneficiary should be engaged in a building or other construction work.\nThe beneficiary should be registered under the A&N Islands Building and Other Construction Workers Welfare Board.\nThe beneficiary should have an active membership of the Board.\nTo avail medical assistance under the scheme, either the beneficiary or their dependent should be hospitalized due to an accident or illness.\nNote 01: The beneficiaries are required to produce a medical certificate\nNote 02: The beneficiaries are required to produce a referral letter from the competent authority.",
+      "application_process": "Online\nOffline\nPortal Registration Process:\nStep 01: Visit online Portal: https://serviceonline.gov.in/login.do\nStep 02: On the home page, click on ‘Register’ and fill in all the mandatory details.\nStep 03: Click on the ‘Submit’ button and validate your Email ID & Mobile Number using OTP received.\nStep 04: After successful validation, the applicant will be registered.\nRegistration Process of Construction Workers under A&N Islands Building & Other Construction Workers Welfare Board:\nStep 01: Applicant can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the “Registration of Construction Workers in AN BOCWWB” and then click to proceed registration process.\nStep 06: Fill in all the mandatory details and upload all the relevant documents.\nStep 07: Preview the form and click on ‘Submit’.\nStep 08: After successful registration, the applicant will receive a registration ID.\nApplication Process for Medical Financial Assistance:\nStep 01: Now, to avail the benefits of the scheme, the applicants can login through their email ID that is used while registering\nStep 02: Enter Password & Captcha\nStep 03: Click on ‘Login’\nStep 04: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’\nStep 05: Now, search for the ‘Medical Financial Assistance’ and click on the scheme to proceed to fill out the application form.\nStep 06: Fill in all the mandatory details and upload all the mandatory documents.\nStep 07: Preview the application form and click on ‘Submit’.\nApplication Tracking:\nStep 01: To track the application status, the applicant can visit the online Portal and login through their ‘User ID’ & ‘Password’.\nStep 02: On the home page, click on “View Application Status’ and then click on ‘Track Application Status’.\nStep 03: Enter the Application Reference Number and click on ‘Get Data’ to know the status of your application.",
+      "documents": "Documents required for registration under A&N Islands Building & Other Construction Workers Welfare Board:\nPassport size photograph\nProof of age\nIdentity proof\nDetails of EPF, if any\nProof of address\n90 Days Work Duration Certificate issued by the competent authority\nBank account details\nAny other document as required\nDocuments required for Welfare Scheme:\nRegistration ID Card\nMedical certificate\nReferral letter from the competent authority, if any\nTreatment Bills (Originals)\nLatest Subscription Receipt\nBank account details/Copy of passbook\nAny other document as required",
+      "faq": "Who administers the Medical Assistance scheme?\n\nWhat are the benefits provided under the scheme?\n\nWho is eligible to avail of these benefits?\n\nWhat conditions apply for medical assistance under the scheme?\n\nWhat documentation is required for availing medical assistance?\n\nBeneficiaries need to produce a medical certificate and a referral letter from a competent authority.\n\nAre there provisions for medical referral cases from outer islands to Port Blair?\n\nCan dependents of the beneficiary avail of the scheme's benefits?\n\nHow to apply under the scheme?",
+      "references": "Official Website\n\nApplication Portal\n\nApplication Form For Medical Assistance\n\nApplication Form For Registration As A Beneficiary"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100,
+    200,
+    600,
+    1000,
+    5000,
+    15000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "https://serviceonline.gov.in/login.do",
+      "url": "https://serviceonline.gov.in/login.do"
+    },
+    {
+      "text": "Register",
+      "url": "https://serviceonline.gov.in/citizenRegistration.html"
+    },
+    {
+      "text": "Login",
+      "url": "https://serviceonline.gov.in/loginWindow.do"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://labour.and.nic.in/webPages/welfareboard.html"
+    },
+    {
+      "text": "Application Form For Medical Assistance",
+      "url": "https://labour.and.nic.in/webPages/forms/med.pdf"
+    },
+    {
+      "text": "Application Form For Registration As A Beneficiary",
+      "url": "https://labour.and.nic.in/webPages/forms/welfareboard.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/maanbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

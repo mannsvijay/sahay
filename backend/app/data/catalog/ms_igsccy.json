@@ -1,0 +1,50 @@
+{
+  "id": "ms_igsccy",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Gandhi Shehri Credit Card Yojana"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "business",
+    "finance_insurance",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme targets street vendors, people providing essential services in the informal sector such as hair dressers, rickshaw-pullers, potters, eaters, cobblers, mechanics, tailors, washermen, paint-painters, plumbing-electric repairmen, etc. and the unemployed. financially empowering the youth Provide and restore.",
+      "benefits": "Providing interest-free loan facility up to Rs.50,000/- (fifty thousand).\nTo promote the development of small businesses in the informal sector.\nTo encourage self-employment.\nTo make available financial resources for day-to-day needs.\nMitigating the impact of COVID-19 on the informal business sector.\nThis scheme will pave the way for the development and promotion of the economy by helping 5 lakh beneficiaries working in the informal business sector of Rajasthan state.",
+      "eligibility": "The applicant must be a permanent resident of Rajasthan.\nThe age of the applicant should be between 18 to 40 years.\nTo get the benefit of this scheme, the monthly income of the applicant should be Rs 15,000/- or less.\nThe monthly income of the applicant's family should be Rs. 50,000 or less.\nAll those small traders who have been provided with a certificate or identity card by the urban body are also eligible for this scheme.\nTraders left out in the survey or beneficiary Wonder with a recommendation letter from Town Vending Committee will also be eligible for this scheme.\nThe vendors selected during the survey will also be eligible for this scheme. (To whom a certificate or identity card has not been issued)",
+      "application_process": "Online\nApplicants can apply through e-Mitra\ncentre on the online web portal of the scheme or through own S.S.O. Application or through concerned urban body office.\nThe applications received on the portal will be verified by the concerned nodal officer in 07 working days.",
+      "documents": "Passport size photo.\nJanadhar Card.\nAadhar card.\nDocuments related to current residence in Rajasthan.\nDocuments related to permanent residence in Rajasthan.\nBank account passbook.\nCertificate for vendor, Wedding ID card, Recommendation letter issued by Municipal body.\nRegistration number registered at the District Employment Center.\nSelf-attested affidavit will also have to be attached by the applicant in which :-\nPresently information related to outstanding loan running on the applicant (if any).\nType of business/occupation.\nSelf declaration of monthly income (monthly income should be less than 15000).\nMonthly family income details should be included (monthly income should be less than 50000).",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    15000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "e-Mitra",
+      "url": "https://emitra.rajasthan.gov.in/emitra/home"
+    },
+    {
+      "text": "emitra.rajasthan.gov.in",
+      "url": "https://emitra.rajasthan.gov.in/"
+    },
+    {
+      "text": "S.S.O. Application",
+      "url": "https://sso.rajasthan.gov.in/signin"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://jankalyanfile.rajasthan.gov.in//Content/UploadFolder/Scheme/LBD/IGSCCY/DOC_784_04d64203-feac-4d7f-9dfd-5e34ab8534a7.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/igsccy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

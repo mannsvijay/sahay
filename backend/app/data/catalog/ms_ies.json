@@ -1,0 +1,36 @@
+{
+  "id": "ms_ies",
+  "tier": "catalog",
+  "name": {
+    "en": "Institutions of Eminence scheme"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme Institutions of Eminence has been launched by the University Grants Commision in 2017 to empower Higher Educational lnstitutions to help them become world class teaching and research institutions. The objective of the scheme is to provide an enabling regulatory architecture to ten public and ten private Higher Educational institutions to emerge as world-class Teaching and Research institutions. This will enhance affordable access to high quality education for ordinary Indians.\n\nThe present guidelines shall apply to Government institutions viz. Central Universities, Government owned and controlled Deemed to be Universities, institutions of National importance such as lndian lnstitutes of Technology, Indian lnstitutes of lnformation Technology, National lnstitutes of Technology and Indian lnstitutes of Science Education and Research, Government owned standalone lnstitutions working under individual MoAs, such as lndian institutes of Management and State Universities set up under a law made by Legislative\nAssembly of a State (Collectively referred as Government institutions of Eminence).",
+      "benefits": "Financial Assistance would be provided to Government institutions up to ₹ 1000 crore additional funding from the government.\nThe Institution would have the full freedom to mobilize resources from the industry or alumni or other donors and utilize it in accordance with its implementation plan without having to seek any permission from any authority.\nThe lnstitutions of Eminence would be free to admit maximum 30% foreign students of the total admitted students.\nlnstitutions would be free to fix and charge fees from foreign students without restriction.\nThe lnstitutions of Eminence would have the freedom to determine the domestic student fees,subject to the condition that credible programmes of scholarships and loans to ensure that the needy are able to pursue higher studies without any financial problems.\nThe lnstitutions of Eminence shall have complete flexibility in fixing of cuniculum and syllabus, with no University Grant Commission(UGC) mandated curriculum structure.\nAcademic collaborations with foreign higher educational institutions ranked in top 500 in global rankings would be exempt from government approvals.",
+      "eligibility": "10 institutions chosen as Institutions of Eminence.\nMix of technical, management/arts, and central universities.\nTop 50 in category on latest National Ranking Framework.\nOR top 500 in Times Higher Education, QS, or Shanghai Ranking.",
+      "application_process": "Offline\nWho can applies:\nCentral Govt. controlled institutions: through controlling Ministry/Department.\nState Public Universities: through state government.\nApplication Components:\nThe application comprises two parts: a fifteen-year strategic vision plan and a five-year implementation plan.\nThe strategic plan outlines long-term objectives and characteristics, including quantified milestones and timelines for achieving world-class status.\nA SWOT analysis is required, focusing on the institution's current quality status and proposed measures to address shortcomings.\nThe implementation plan details tangible annual action plans aligned with the strategic objectives.",
+      "documents": "Organization Details:\nProvide information about the organization's structure.\nFinancial Strength:\nDetail existing and expected revenue sources, expenditures, and corpus funds.\nLand Details:\nSpecify the available land for the institution.\nGovernance Structure:\nOutline the governance structure, including the apex board.\nFive-Year Implementation Plan:\nPresent a comprehensive plan consisting of:\nAcademic plan with proposed courses and schedule.\nFaculty recruitment policy meeting a 1:10 faculty-student ratio.\nStudent admissions policy with scholarship details.\nResearch plan for laboratories, facilities, and interdisciplinary research.\nNetworking plan for collaborations with private sector and foreign institutions.\nInfrastructure development plan aligned with academic and admissions goals.\nFinancing plan detailing sources and amounts for all plans.\nAdministrative plan for accreditation, marketing, and promotion.\nGovernance plan adhering to global transparency and efficiency standards.\nClear commitment to Guideline 4 objectives with quantified milestones.\nObjective: Stabilization and credibility within five years, moving towards global repute in fifteen years.\nRecasting the Implementation Plan:\nThe five-year plan will be revised for each cycle to align with the 15-year strategic plan.\nAlumni Engagement:\nInclude a plan for involving alumni in institution management and leveraging their financial resources.\nSustainability Plan:\nDevelop a sustainability plan for the post-public funding period.\nAffiliation Plan:\nIf provisions exist, provide a plan for affiliating other higher education institutions in the 15-year perspective plan. Deviations require EEC approval.\nAdditional Information:\nInclude any other information or documents specified in the application format.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000000000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://www.ugc.gov.in/pdfnews/2170800_Guidelines-for-Educational-lnstitutions-as-lnstitutions-of-Eminence-2017.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ies",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

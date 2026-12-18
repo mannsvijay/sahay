@@ -1,0 +1,49 @@
+{
+  "id": "ms_favct",
+  "tier": "catalog",
+  "name": {
+    "en": "Persons With Disabilities Scheme In Colleges: Financial Assistance To Visually Challenged Teachers"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Scheme has been formulated to help visually challenged permanent teachers to pursue teaching and research with the help of a Reader and by using teaching and learning aids by way of providing Reader’s Allowance and funds for the purchase of Braille books, recorded materials, etc.\n\nOBJECTIVE\nTo provide a facility to help visually challenged permanent teachers to achieve self-dependence by using various aids for teaching, learning, and research.",
+      "benefits": "Allowance to visually challenged permanent teachers will be Rs.36000/- p.a. The amount is to be utilized for the following purposes:\nPayment to Reader\nPurchase of Braille Books/ Material\nPurchase of recorded materials\nAny other related/ required material/equipment for research, teaching, and learning.\nThe amount payable to Reader shall not exceed Rs.50/- per hour. The College shall reimburse the amount to visually challenged teachers on receipt of the actual amount received by the Reader and actual expenditure incurred by the visually challenged teacher subject to a maximum of Rs.36000/- per annum. Bills, in original, will be required to be submitted by the teacher to the college. However, these are not required to be submitted to the UGC. The scheme will end with the Plan period.",
+      "eligibility": "All the visually challenged teachers who are working in colleges in India, which are included under Sections 2(f) and 12B of the UGC Act, are covered under the scheme.",
+      "application_process": "Offline\nPROCEDURE FOR APPLYING\nStep 1: Go to the  Prescribed Format (Page 09) For Getting Financial Assistance Towards Visually Handicapped Teachers Of College.\nStep 2: Fill out all the details.\nStep 3:The proposal may be sent directly to the respective Regional Offices of the UGC along with the proposal for the Twelfth Plan showing a consolidated list of all the visually challenged teachers in the Institute including self-financing colleges covered under 12(B) of the UGC Act, 1956 are eligible to receive the grant.\n\nPROCEDURE FOR APPROVAL BY THE UGC\nThe UGC would analyze and approve the proposal at its own level. Once the proposal is approved, the first installment of the admissible grant will be released by the UGC.\n\nRELEASE OF GRANT BY THE UGC\nThe first installment will be released with the letter of approval. However, subsequent installments would be paid on receipt of the Utilization Certificate of the previous grant together with the Statement of Expenditure incurred in the previous year. Details pertaining to visually challenged teachers be appended with it.\n\nPROFORMA FOR SUBMITTING THE PROPOSAL\nThe Colleges are requested to submit their proposal in the prescribed format only.",
+      "documents": "Adhar Card\nVisually Disability Certificate issued by a Government Hospital as per norms\nQualification Certificates\nBank Details.",
+      "references": "Guideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50,
+    36000
+  ],
+  "official_links": [
+    {
+      "text": "Sections 2(f) and 12B of the UGC Act",
+      "url": "https://www.ugc.gov.in/recog_college.aspx#:~:text=**%20Apart%20from%20inclusion%20of,funds%20from%20the%20Central%20Government."
+    },
+    {
+      "text": "Prescribed Format (Page 09)",
+      "url": "https://chrome-extenhttps//www.ugc.gov.in/pdfnews/1112642_Person-with-Disability-guidelines.pdf"
+    },
+    {
+      "text": "12(B) of the UGC Act, 1956",
+      "url": "https://www.ugc.gov.in/oldpdf/ugc_act.pdf"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://www.ugc.gov.in/pdfnews/1112642_Person-with-Disability-guidelines.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/favct",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

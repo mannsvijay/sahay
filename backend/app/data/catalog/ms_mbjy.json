@@ -1,0 +1,53 @@
+{
+  "id": "ms_mbjy",
+  "tier": "catalog",
+  "name": {
+    "en": "Mukhyamantri Bayan Jyoti Yojana"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "categories": [
+    "finance_insurance",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Mukhyarrantri Bayan Jyoti Yojana\" (MBJY) is a scheme under the Chief Minister's Special Package for Handloom weavers. The scheme aims to improve working conditions and productivity for weavers by providing necessary illumination, ensuring smooth operation during electricity issues, reducing physical strain, and increasing earning potential.",
+      "benefits": "Free Tube Lights: Distribution of 20-watt tube lights free of cost to beneficiaries.\nInverter Purchase Assistance: ₹17,500/- is given in two installments  for purchasing inverters (1st installment of ₹10,000/- for purchase of equipment and 2nd installment of ₹7,500/ - after purchase of equipment).\nFree Fans: 35-watt fans given to beneficiaries at no cost.\nInterest-Free Loan: Up to ₹5,000 loan available with no interest rate charged.",
+      "eligibility": "He/ She must be a bonafide weaver/ full-time ancillary worker.\nHe/ She is a permanent resident/ domicile of Odisha.\nThe family income from all sources does not exceed ₹3, 00,000/- per annum.\nAt least 50% income of the family should be from weaving activities.\nHe or she should purchase the lighting unit from a GST-registered dealer with a valid TIN.\nWhere more than one member of a family is found eligible, only one of them will be entitled to benefit under this scheme",
+      "application_process": "Online\nStep 1: Visit the official website to Register yourself.\nStep 2: Fill in all your details in the registration window and click on \"Submit\" and a message will be displayed for successful registration.\nStep 3: Now click on “Go to Login”.  Enter the same username & password used during account creation then Click on \"Login\".\nStep 4: Select the scheme as \"Mukhyamantri Bayan Jyoti Yojana\" from the dropdown menu.\nStep 5: A form will open. Fill in all the details and upload all the relevant documents.\nStep 6: Select the “Declaration” and click on \"Save\" button to see preview of the application form.  Click on \"Edit\" button if you want to edit the application form.\nStep 7: Click on “Final Submit” button to generate and receive the OTP in Mobile No. & E-mail ID.\nStep 8: Enter the OTP and click on \"Submit\" button.",
+      "documents": "List of documents to be submitted along with the application form.\nCopy of recent passport-size color photograph.\nSelf-attested copy of the Weavers Identity Card or certificate that he is a bonafide weaver or ancillary worker.\nSelf-attested copy of AADHAR card.\nSelf-attested Xerox copy of the 1st page of the individual Savings Bank Pass Bock showing photograph, full name, name of father/spouse, address, bank, branch, account number, IFSC and MICR code details into which the assistance will be deposited. Account must be in the name of the applicant as submitted in the application form. Account must be opened in a Bank with a core banking facility to enable the digital transfer of assistance.\nCertificate regarding total annual family income from the concerned Tahasildar.\nAn affidavit that he/she is not in receipt of similar assistance from either the State or Central Government.\nAn undertaking to the effect that the beneficiary will not sell off the lighting unit within three years from the date of purchase.",
+      "faq": "Who are eligible for MBJY ?\n\nWhat are the benefits under MBJY ?\n\nCan application be fill online mode ?\n\nWhat are the steps to apply ?\n\nList of required documents",
+      "references": "Guidelines\n\nAmendments\n\nAmendments"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3,
+    5000,
+    7500,
+    10000,
+    17500
+  ],
+  "official_links": [
+    {
+      "text": "website",
+      "url": "https://textiles.odisha.gov.in/onlineservice/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://handloom.odisha.gov.in/sites/default/files/2021-12/Guidelines%20for%20implementation%20of%20MBJY%20for%20weaver%20household%20and%20families%20of%20the%20state.pdf"
+    },
+    {
+      "text": "Amendments",
+      "url": "https://handloom.odisha.gov.in/sites/default/files/2023-12/8965.pdf"
+    },
+    {
+      "text": "Amendments",
+      "url": "https://handloom.odisha.gov.in/sites/default/files/2024-03/1673.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/mbjy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-18",
+  "verified_by": null
+}

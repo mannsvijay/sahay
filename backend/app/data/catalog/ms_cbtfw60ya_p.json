@@ -1,0 +1,37 @@
+{
+  "id": "ms_cbtfw60ya_p",
+  "tier": "catalog",
+  "name": {
+    "en": "Concessional Bus Travel Facility to Women above 60 years of age- Punjab"
+  },
+  "level": "state",
+  "state": "Punjab",
+  "categories": [
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Concessional Bus Travel Facility to Women above 60 years of age” is implemented by the Department of Social Security and Women & Child Development, Government of Punjab. Under the scheme, all the women of 60 years and above residing in the State of Punjab have been given the benefit w.e.f. 12.11.99 for 50% concession in bus fare in the Punjab Roadways and Pepsu Road Transport Corporation Buses. All the Child Development Project Officers have been authorized to issue such passes on the production of age and residence proof. This scheme is 100% state-sponsored.",
+      "benefits": "Under this scheme, 50% concession in bus fare for women in the State Government buses.",
+      "eligibility": "All women of 60 years and above residing in the State of Punjab can avail of the benefits under the scheme.",
+      "application_process": "Offline\nThe eligible applicant may contact at village-level AWW for prescribed bus pass performa.\nNote: All the Child Development Project Officers have been authorized to issue such passes on the production of age and residence proof.\nContact at Block level: Child Development Project Officer (CDPO).\nGrievances Redressal:\n• Child Development Project Officer (CDPO)\n• District Programme Officer\n• Head Office, Helpline (0172-2608746)\nEmail:  dsswcd@punjab.gov.in & ddicdsheadOffice@rediffmail.com",
+      "documents": "1.\tAge proof (Aadhar Card, Matric Certificate)\n2.\tResidence Proof (Aadhar Card, Voter Card, Ration Card)",
+      "references": "Guidelines\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://sswcd.punjab.gov.in/en/concessional-bus-travel-facility-to-women-above-60-years-of-age"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sswcd.punjab.gov.in/en/concessional-bus-travel-facility-to-women"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cbtfw60ya-p",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

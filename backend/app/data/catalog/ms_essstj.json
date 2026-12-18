@@ -1,0 +1,42 @@
+{
+  "id": "ms_essstj",
+  "tier": "catalog",
+  "name": {
+    "en": "AICTE e-Shodh Sindhu Scheme (eSS)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched by the All India Council for Technical Education, AICTE e-Shodh Sindhu Scheme (eSS) provides  subscriptions of e-Resources like Web of Science, Scopus, The American Society of Mechanical Engineers (ASME), American Society of Civil Engineers (ASCE) and Bentham Science to institutions.\nObjective:\nFacilitating access to e-Resource to the students, faculty and researchers, a new to augment the culture of research in the institution and overall quality of technical education.",
+      "benefits": "Benefits: Subscriptions of e-Resources like Web of Science, Scopus, ASME, ASCE and Bentham Science to institutions.\n\nDuration of Subscriptions: Initially for one calendar year, renewable for further year on the basis of usage by institute and fulfilments of other essential eligibility criteria.",
+      "eligibility": "AICTE approved Government/ Government-aided institutes.\nThe institute must have a digital library network having internet bandwidth (32 Mbps) and Wi-Fi connectivity with one or more static IP address.\nThe proposed coordinator must be full-time regular faculty with at least 10 year of experience in teaching and research with publications to his/her credit. The institute should also identify a co-coordinator who must be a faculty with at least 7 year of experience in teaching and research.\nThe institute must have PG Course in:\n Mechanical Engineering, if applies for ASME.\n Civil Engineering, if applies for ASCE.\n Pharmacy, if applies for Bentham Science.\n Any discipline, if applies for Web of Science/ Scopus.",
+      "application_process": "Offline\n Download the Application form for E-Shodh Sindhu Scheme.\nFill in the required information.\nVerify that every page of the application form has signature and stamp of the Institute’s Head.\nAttach all the below mentioned essential documents along with the filled application form.\nKindly ensure all the information is correct and then sent the Application form along with all the essential documents through registered post/speed post to:\nAdvisor (IDC),\nInstitutional Development Cell,\nAll India Council for Technical Education,\nNelson Mandela Marg, Vasant Kunj,\nNew Delhi-110070\n\nWhen to Apply:  Applications are invited in the month of October-November every year.\n\nNOTE: Only application received through registered post/speed post will be considered, no applications will be entertained through email.\n\nHelpdesk:\nFor Scheme related information:\n Email address: essidc@aicte-india.org\n Phone Number: (011) 29581313\nTechnical Information:\n Email address: it2idc@aicte-india.org\n Phone Number: (011) 29581334",
+      "documents": "First time Submission:\nAICTE's Approval Letter for current year.\nNational Basketball Association (NBA) Accredited Approval Letter.\nDetails of number of publications in last three years.\nTechnical Education Quality Improvement Programme (TEQIP) Documents.\nDetails of Ph.D. qualified Faculty.\nDetails of consultancy project completed in last three years.\nDetails of research project completed in last three years.\nDetails of professors in the institute.\n For Renewal of subscriptions:\nThe following documents are required to be submitted by the institute in the month of October every year for renewal of subscription to e-Resources:\nProof of usage of e-Resources (from 1st January to 30th September).\nFeedback of Principal/ Director, Coordinator, Co-Coordinator and faculty members in prescribed proforma.\nRequest & undertaking for renewal of subscriptions for subsequent year.",
+      "references": "Guidelines\n\nUser Manual (Offline Mode)"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Application",
+      "url": "https://www.aicte-india.org/sites/default/files/ess/ESS%20Application%20Form.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://www.aicte-india.org/sites/default/files/ess/ESS%20Scheme%20Document.pdf"
+    },
+    {
+      "text": "User Manual (Offline Mode)",
+      "url": "https://www.aicte-india.org/sites/default/files/ess/STEPES%20TO%20APPLY%20(ESS).pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/essstj",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

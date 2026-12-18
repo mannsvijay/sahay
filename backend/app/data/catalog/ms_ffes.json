@@ -1,0 +1,44 @@
+{
+  "id": "ms_ffes",
+  "tier": "catalog",
+  "name": {
+    "en": "Feed And Fodder Entrepreneurship Scheme"
+  },
+  "level": "state",
+  "state": "Mizoram",
+  "categories": [
+    "business",
+    "agriculture",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Objectives\nEstablishing an effective seed production chain.\nCapacity building of state functionaries and livestock owners in forage production, conservation and utilization.\nEstablishing convergence and synergy among ongoing Plan programmes and stakeholders for fodder resource development.\n\nSalient Feature\nUnder this activity, the fodder seed chain i.e. breeder, foundation and certified quality fodder seed production will be incentivized.\nThis component targeted towards the multiplication of seeds of high yielding fodder varieties which has been developed through research and innovations, significantly showing better performance, for which incentives will be provided.",
+      "benefits": "Affordable quality fodder.\nIncreased farmer’s income.\nThe mission now provides for a 50% direct capital subsidy to the beneficiaries under the feed and fodder entrepreneurship program and a 100% subsidy on fodder seed production to identified beneficiaries.\nAssistance is available for procuring machineries like Bailers, Block making machines, TMR machines/equipment, and Forage Harvesters.\nCost which will be assisted for productions of various category of seeds are as under:\nBreeder Seedup to Rs.250/kg\nFoundation Seed up to Rs.150 /Kg\nCertified Seed up to Rs. 100/Kg",
+      "eligibility": "The Entrepreneurs/ Eligible Entities shall be considered Eligible for availing benefit under the entrepreneurship programme if fulfils either of the following criteria:\nEntrepreneurs/ Eligible Entitieseither have obtained training or have trained experts or have sufficient experience in the relevant field in managing and running the project or have technical experts with sufficient experience in the relevant field of managing and running the project.\nThe Entrepreneurs/ Eligible Entities have got the sanctioned loan for the project by the bank or financial institutions furnished bank guarantee from the scheduled bank along with an appraisal of the project for its validity by the bank where it is holding the account.\nThe Entrepreneurs/ Eligible Entities should own land or lease land where the project will be established.\nThe Entrepreneurs/ Eligible Entities have all the relevant documents for KYC.",
+      "application_process": "Online\nFill Application form under https://nlm.udyamimitra.in/ .\nScreening of application by state Implementing Agency(SIA).\nLoan sanctioned by lender.\nApproval of subsidy by DAHD.\nRecommendation from the state-level executive committee (SLEC).\nDisbursement and release of subsidy.",
+      "documents": "Supporting documents [Proof of Address, Aadhar card, caste certificate (if applicable).\nProof of land holding (ownership or lease).\nEducation certificate.\nPhotocopies of the training certificate.\nIncome proof, and bank statement for the last six months.\nDetailed Project Report including total cost, recurring cost, net income etc\nName, Aadhar no., mobile no. and address of the farmers linked/attached with the entrepreneur.\nPhotograph of the project area.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100,
+    150,
+    250
+  ],
+  "official_links": [
+    {
+      "text": "https://nlm.udyamimitra.in/ .",
+      "url": "https://nlm.udyamimitra.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://ahvety.mizoram.gov.in/uploads/attachments/d2aa170eea17c223ac1a17f4af194019/feed-and-fodder-entrepreneurship-scheme-english.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ffes",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

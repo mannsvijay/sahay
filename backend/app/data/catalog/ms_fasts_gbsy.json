@@ -1,0 +1,50 @@
+{
+  "id": "ms_fasts_gbsy",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to ST Students under \"Gagan Bharari Shiksha Yojana\""
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Gagan Bharari Shiksha Yojana\" is a Financial Assistance Scheme by the Department of Tribal Welfare, Government of Goa. Under this scheme, additional financial assistance of upto ₹ 15,000/- is provided to the Scheduled Tribe Students as the maintenance allowance given under the Post Matric Scholarship is inadequate to meet the expenses on food & travel.\n\nDuration\nScholarships for studying in any class will be available for only one year.",
+      "benefits": "An Additional Maintenance Allowance of ₹ 7,500/- to Day Scholars for 10 Months.\nAn Additional Maintenance Allowance of ₹ 15,000/- to Hostellers for 10 Months.",
+      "eligibility": "The applicant should be from a Scheduled Tribe (ST) in the State of Goa.\nThe student should be a regular, full-time student studying in a recognized Institution / University.\nThe applicant should have availed or should be eligible for Centrally Sponsored Post Matric Scholarship during the current Academic Year.\nThe income of parents/guardians of the applicant should not exceed ₹ 5,00,000 per annum.\nNOTE: If a student has to repeat a class, he/she shall not be eligible to get a scholarship for a second time in the same class.",
+      "application_process": "Online\nStep 1: Visit the Official Website of the Goa Scholarship Portal.\nStep 2: Register yourself on the portal by providing your Name, Email ID, Mobile Number, and other details.\nStep 3: Sign In to the Portal using the credentials received on your Email ID / Mobile Number.\nStep 4: In the portal, browse the Online Application Form for \"Gagan Bharari Shiksha Yojana\".\nStep 5: In the Online Application Form, fill in all the mandatory details, upload the mandatory documents in the mentioned file type and filesize.\nStep 5: Click the \"Submit\" icon at the bottom to submit the form.\nStep 6: Upon successful submission of the application, a pop-up box will be displayed showing the Application Reference ID. The same will also be received over the Registered Email ID and the Registered Mobile Number. Save this Reference ID for future reference.",
+      "documents": "Passport Size Photograph.\nAttested Copies of Mark Sheet/Passing Certificate of the Exam Passed in the Academic Year.\nAttested Copy of Income Certificate Issued by Competent Authority for the Year.\nAttested Copy of Schedule Tribes Certificate Issued by the Competent Authority.\nAttested Copies of the Hostel Receipt.\nAttested Copy of Bank Pass Book.\nAttested Copy of Adhaar Card.",
+      "references": "Circular\n\nAmendment\n\nCitizen's Charter"
+    }
+  },
+  "amounts_mentioned_inr": [
+    7500,
+    15000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "http://schemesdtw.goa.gov.in/"
+    },
+    {
+      "text": "Circular",
+      "url": "https://tribalwelfare.goa.gov.in/images/2022/Circular_Gagan_Bharari.pdf"
+    },
+    {
+      "text": "Amendment",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/08/Gagan-Bharari-Amendment.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/05/Citizen-Charter-2022-tribal-welfare.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fasts-gbsy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

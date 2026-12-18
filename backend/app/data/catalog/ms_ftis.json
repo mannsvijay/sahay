@@ -1,0 +1,38 @@
+{
+  "id": "ms_ftis",
+  "tier": "catalog",
+  "name": {
+    "en": "Farmers Training Institute Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Farmers Training Institute Scheme” is a State Plan Scheme, which is implemented by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya. The objective of the scheme is to provide training to farmers at the village level on updated and innovative agriculture technology. The Training Institute facilitates exposure visits for farmers to agriculturally advanced states. The Scheme also facilitates exposure visits for farmers within and outside the State.",
+      "benefits": "Pattern of Assistance:\nFarmers are imparted specialised training at the center including in the farmers' field.\nExposure programmes and field tours are also conducted for farmers' groups.\nType of Assistance and Entitlement (If any):\nAssist in Training and capacity building and sponsoring Progressive/Award winning farmers for Exposure trips within/outside the State.",
+      "eligibility": "The applicant should be a resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible bonafide farmers can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the relevant documents at the office of the District Agriculture Officer and District Training Officer.\nMode of Selection of Beneficiary(s):\nThe bonafide farmers having sufficient available cultivable land shall be selected on a first come first served basis.\nWhom to Contact:\nDistrict Agriculture Officers of the concerned districts.\nSub-Divisional Agricultural Officers of the concerned sub-divisions.\nDistrict Training Officers, Tura/Shillong.\nAgricultural Development Officers of the concerned Community and Rural Development Blocks.",
+      "documents": "Passport-size photograph\nIdentity Proof\nDocuments proof of having sufficient available cultivable land\nAny other document as required",
+      "references": "Official Website\n\nFAQs"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=45"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://megagriculture.gov.in/PUBLIC/dwd_docs/FAQONAGRICULTURESCHEMES.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ftis",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

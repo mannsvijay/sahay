@@ -1,0 +1,51 @@
+{
+  "id": "ms_aocpscgs",
+  "tier": "catalog",
+  "name": {
+    "en": "Award of Opportunity Cost to Parents of Scheduled Caste Girl Students"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "education",
+    "women_child",
+    "social_welfare",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Award of Opportunity Cost to Parents of Scheduled Caste Girl Students” was implemented by the Adi Dravidar Welfare Department, Government of Puducherry to financially assist the Scheduled Caste parents for sending school their daughters who otherwise earn livelihood for the family engaging themselves in menial labour.\nObjective:\nThe objective of the scheme is to eliminate the Scheduled Caste girl child labour and encourage Scheduled Castes parents to send their girl children to educational institutions by paying opportunity cost in lieu of the income shortage suffered by them.",
+      "benefits": "Under this scheme, ₹3,000/- per academic year is payable to the Scheduled Caste parent for each daughter studying in classes VI to XII standard.\nNote 01: The opportunity cost is payable to the parents of the Scheduled Caste girl in addition to the Pre-Matric Scholarship payable to the children.\nNote 02: The opportunity cost is not payable in respect of girls re-admitted in a class for a second academic year, owing to failure or discontinuance in the class previously.",
+      "eligibility": "The student should be a girl student studying in Class VI Standard to XII Standard of a Government or Government recognized educational institution in the Union Territory of Puducherry.\nThe students should belong to the Scheduled Caste community.\nThe girl student and her parent/guardian should be a native of the Union Territory of Puducherry either by virtue of birth or by continuous residence\tfor a period of not less than 3 years.\nThe annual income of the parents shall not be more than ₹24,000/-.\nNote: The opportunity cost is payable to the parents only if girl students have been promoted to the next higher class.",
+      "application_process": "Online\nStep 01: The students applying for the scholarship for the first time need to \"Register\" using the icon “New Registration” at the NSP Portal URL - https://scholarships.gov.in/, by providing accurate and correct information as per their documents.\nStep 02: After successfully get registration done, students will get their “Student Registration ID”.\nStep 03: Through “Student Registration ID” students will be able to login into the account using the icon “Fresh Application” at NSP Portal.\nStep 04: After successful login to the portal, the welcome page appeared. On clicking the “Application Form” icon, students will be directed to the application screen.\nStep 05: Now, the students may fill out the complete application form and on clicking the “Final Submit” button, the application is finally submitted.\nStep 06: On successful submission of the application, a system-generated registration number is sent to the students which can be used for future reference.",
+      "documents": "1.\tIdentity proof i.e. Aadhaar Card\n2.\tPassport size photograph\n3.\tEducational documents/certificates i.e. Mark sheets\n4.\tCaste certificate\n5.\tIncome certificate\n6.\tResidence-cum-nativity certificate issued by the competent authority\n7.\tBank Account details",
+      "references": "Official Website\n\nScheme Guideline\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3000,
+    24000
+  ],
+  "official_links": [
+    {
+      "text": "https://scholarships.gov.in",
+      "url": "https://scholarships.gov.in/"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://www.py.gov.in/award-opportunity-cost-parents-sc-girl-students"
+    },
+    {
+      "text": "Scheme Guideline",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Puducherry/Pudu_3020_G.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://www.py.gov.in/sites/default/files/adwaward-opportunity-cost-parents-s.c.girl-students.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aocpscgs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ms_idcm",
+  "tier": "catalog",
+  "name": {
+    "en": "Incentive For The Devadasi Children’s Marriage"
+  },
+  "level": "state",
+  "state": "Karnataka",
+  "categories": [
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "Under this scheme, the Social Welfare Department, Government of Karnataka will give incentives to the Devadasi's Children's Married Couple.\nTo avail this scheme, both bride and groom should belong to SC Community.\nThe incentive will be provided only to those who have submitted applications within 1.5 years (18 months) of marriage.\nThe couple who are married on or after 01-04-2018 are eligible for a revised rate of incentive (i.e. 3.00 lakh for men, 5.00 lakh for women)\nThe annual family income of the applicant should be below Rs.5,00,000/-\n\nThe following are the eligibility criteria for this scheme\nApplicant should be a resident of Karnataka state.\nApplicant should belong to the  SC community.\nFamily income from all sources should be within Rs. 5 lakhs per annum.\nThe scheme is applicable within 18 months of marriage.\n\nThe following documents are required while applying for this scheme\nAadhaar\nRD Number of Caste Certificate\nRD Number of Income Certificate\nCopy of the Bank Passbook\nMarriage Registration Certificate\nMarriage Photo\nMobile Number\nDevadasi Registration Certificate",
+      "benefits": "Under this scheme, the Social Welfare Department, Government of Karnataka will give incentive to the Devadasi's Children's Married Couple.\nThe incentive will be provided only to those who have submitted applications within 1.5 years (18 months) of marriage.\nThe couple who are married on or after 01-04-2018 are eligible for a revised rate of incentive (i.e. 3.00 lakh for men, 5.00 lakh for women)",
+      "eligibility": "Applicant should be a resident of Karnataka state.\nApplicant should belong to the  SC community.\nFamily income from all sources should be within Rs. 5 lakh per annum.\nThe scheme is applicable within 18 months of marriage.",
+      "application_process": "Online\nStep 01: First go to the official website.\n\nStep 02: Using your Aadhaar Card, do the registration and provide all the required information.\n\nStep 03: Upload all the relevant documents.\n\nStep 04: After Registration, an SMS will be sent to the couple and they can print the acknowledgement form as proof of application.\n\nStep 05: Social Welfare will do spot verification to verify the details provided by the couple and process the application further.\n\nStep 06: After successful spot verification by the department, the incentive will be credited to the joint account of the couple.",
+      "documents": "Aadhaar\nRD Number of Caste Certificate\nRD Number of Income Certificate\nCopy of the Bank Passbook\nMarriage Registration Certificate\nMarriage Photo\nMobile Number\nDevadasi Registration Certificate",
+      "references": "Devadasi Children Marriage Applicant Manual\n\nScheme Details"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "Devadasi Children Marriage Applicant Manual",
+      "url": "https://sw.kar.nic.in/swincentive/Documents/DevaDasichildrensmarriageApplicantManual.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://sw.kar.nic.in/swincentive/dvds/dvdshome.aspx"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/idcm",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

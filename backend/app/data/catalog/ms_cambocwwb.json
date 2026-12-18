@@ -1,0 +1,75 @@
+{
+  "id": "ms_cambocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Cash Award (MBOCWWB)"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "employment",
+    "women_child",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Cash Award” is a social security scheme, implemented by the Meghalaya Building and Other Construction Workers Welfare Board (MBOCWWB), Labour Department, Government of Meghalaya. Under the scheme, the Board annually awards cash prizes to three male and three female children of registered construction workers in each district who scores the highest marks in the SSLC examination.",
+      "benefits": "Every year, the Board awards a cash prize to three male and three female children of registered construction workers in each district who achieve the highest marks in the SSLC examination.\nThe award amounts are ₹1000/-, ₹750/-, and ₹500/- respectively.",
+      "eligibility": "The beneficiary should be a resident of Meghalaya.\nThe beneficiary should be engaged in any building or other construction work.\nThe beneficiary should be registered under the Meghalaya Building & Other Construction Workers Welfare Board.\nThe beneficiary should have an active membership of the Board.\nRegistered construction workers whose child or children achieve the highest marks in the SSLC examination within their district can apply to avail the benefits of the scheme.",
+      "application_process": "Online\nOffline\nOnline Worker Registration Process (Portal):\nStep 01: The applicants may visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: The applicant can register by creating a new account, on the home page click on the ‘Worker’ button and enter all the mandatory information.\nStep 03: After filling in all the details, click on ‘Register’.\nStep 04: After successful registration, the applicant will see the message “Registered Successfully”.\nApplication Process for New Registration under the MBOCWWB:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on ‘Apply for New Registration’ from the menu.\nStep 04: Fill in all the required details in the Registration Form i.e. Personal Details, Service/Work Details, Bank Details, and Demographic Details, etc.\nStep 05: Click on Submit.\nStep 06: After successful registration, you will be directed to another page to manage all the Family & Nominee Details. Click on ‘Add New’ to add Family members and Nominee Details.\nStep 07: After adding all the Family & Nominee Details, click on Proceed.\nStep 08: Now upload all the required enclosures i.e. Photograph, ID Proof, Employer Certificate/Self Certification, Bank Passbook of the Worker.\nStep 09: Click on the ‘Complete’ Button to complete the registration process.\nStep 10: Once your application has been processed and verified by Block/District LDA, Block/District Labour Inspector, and approved District Labour Commissioner (DLC), Registration Certificate will be generated.\nApplication Process for Cash Award:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on the “Cash Award” scheme from the Dashboard.\nStep 04: Fill in all the required information and necessary enclosures.\nStep 05: Click Submit to apply for benefits.\nApplication Process to Track/Update:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: From the menu, click on ‘Track Application Status’.\nStep 04: Click on ‘View Details’ to view your application.\nStep 05: Click on ‘Application History’ to view the application history.\nStep 06: Click on ‘Update’ to update your application.\nNote: Once your application is under process or processed, you cannot update it.\n(Worker’s User Manual)",
+      "documents": "Enclosures required for New Registration under MBOCWWB:\nPhotograph of the worker\nID Proof of worker (Electoral Card, Ration Card, Driver's License, Aadhaar Card, Passport are acceptable)\nEmployer Certificate/Self Certification (Issued Either by the Labour Inspector or the Employer or SDO/AEE of Works Department)\nBank Passbook of the worker\neShram ID card, if any\nAge proof of concerned building worker/applicant i.e. School certificate, Certificate from the Registrar of Birth and Deaths, Certificate from the Medical Officer not below the rank of an Assistant Surgeon in Government Service, Electoral Photo Identity Card\nNomination Form duly signed by the applicant\nSelf-declaration towards non-enrolment as a member of any other welfare fund/ board\nSC/ST Certificate (if applicable)\nAny other documents as required\nEnclosures required for Cash Award:\nConstitution Worker’s Registration Card\nPassport-size photograph of the student\nRelevant certificates in respect to examination passed by the student\nClearance Certificate by the Head of the Institution\nVerification/Information Certificate by the Head of the Institution\nBank Passbook\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nOnline Application Portal\n\nRegistration Form\n\nApplication Form For Cash Award\n\nNomination Form\n\nFamily Members Form\n\nSDO Certificate\n\nEmployer Certificate"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    750,
+    1000
+  ],
+  "official_links": [
+    {
+      "text": "https://megbocwwb.gov.in/bocw_services/login.htm",
+      "url": "https://megbocwwb.gov.in/bocw_services/login.htm"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://megbocwwb.gov.in/bocw_services/assets/files/user-manual-workers.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megbocwwb.gov.in/enrollment"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://megbocwwb.gov.in/schemes_awards"
+    },
+    {
+      "text": "Registration Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/Registration%20Form.pdf"
+    },
+    {
+      "text": "Application Form For Cash Award",
+      "url": "https://megbocwwb.gov.in/forms/benefit/cashaward.pdf"
+    },
+    {
+      "text": "Nomination Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/NominationForm.pdf"
+    },
+    {
+      "text": "Family Members Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/Familymembers.pdf"
+    },
+    {
+      "text": "SDO Certificate",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/SDOCertificate.pdf"
+    },
+    {
+      "text": "Employer Certificate",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/EmployersCertificate.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cambocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

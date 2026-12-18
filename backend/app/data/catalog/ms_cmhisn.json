@@ -1,0 +1,48 @@
+{
+  "id": "ms_cmhisn",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister’s Health Insurance Scheme - Nagaland"
+  },
+  "level": "state",
+  "state": "Nagaland",
+  "categories": [
+    "health",
+    "finance_insurance",
+    "pension",
+    "housing"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched on 16th October 2022, the scheme \"Chief Minister Health Insurance Scheme (CMHIS)\" is a Public Health Insurance Scheme by the Health and Family Welfare Department, Government of Nagaland. This scheme provides cashless treatment up to ₹20 lakhs for employees and pensioners and ₹5 lakhs for the general category, covering inpatient and specific daycare procedures in empanelled hospitals across India.\nThe applications are accepted through Primary Health Centres (PHCs), Community Health Centres (CHCs), District and Sub-division Treasury Offices, outreach camps, and designated private hospitals.\nThe scheme is being implemented by the Department of Health and Family Welfare, Government of Nagaland.",
+      "benefits": "All beneficiaries of the scheme are entitled to free and cashless hospitalization care for various ailments including pre-existing conditions/diseases, which can be availed from any empanelled hospital across the country. The treatment will include both surgical and medical procedures and limited day-care packages. However, OPD services and standalone diagnostics investigations will not be covered.\nCMHIS (GEN) beneficiaries will be entitled to more than 1950 medical and surgical packages across 27 major clinical specialties as well as entitlement to General Ward, similar to AB PM-JAY.\nCMHIS (EP) beneficiaries will be entitled similar to that available for central government employees under the Central Government Health Scheme (CGHS) as well as differential room entitlement as per their employee grade.\n\nAnnual Risk Cover/ Sum Insured per family:\nFor CMHIS (GEN) beneficiary families, the Sum Insured is ₹ 5,00,000/- (Rupees Five Lakhs Only) per family per annum on a family floater basis, similar to AB PM-JAY.\nFor CMHIS (EP) beneficiary families, the Sum Insured is ₹ 20,00,000/- (Rupees Twenty Lakhs Only) per family per annum on a family floater basis.\nFurther, for Government employees, any additional expenses beyond the sum insured shall be reimbursed on a case-to-case basis by the State government on recommendation of the State Medical Board.",
+      "eligibility": "The Chief Minister Health Insurance Scheme is available to all permanent and indigenous residents of Nagaland. They are divided into two categories:\n1. For CMHIS (EP):\nThe applicant should be a government employee, pensioner, or dependent family member.\nThe applicant should possess valid supporting documents such as the PIMS Code, PPO book, Aadhaar card, and certificates for dependents.\n2. For CMHIS (GC):\nThe applicant should be an Indigenous Inhabitant or Permanent Resident of Nagaland not covered under AB PM-JAY.\nThe applicant should possess an Indigenous Inhabitant Certificate (IIC) or Permanent Resident Certificate (PRC) issued after 2016, along with an Aadhaar card and valid mobile number.",
+      "application_process": "Online\nStep 1: Visit the Official Website of the Chief Minister’s Health Insurance Scheme (CMHIS) Nagaland.\nStep 2: Click on the Register. Read out the Registration instructions carefully.\n\nStep 3: Fill in the application form with all the required details, including personal details, family details, income details, and medical history.\nStep 4: Submit the completed application form along with the necessary documents to the nearest Common Service Center (CSC) in your area or the empanelled hospital.\nStep 5: The CSC or the empanelled hospital will verify the application form and documents and upload the details to the online portal.\nStep 6: The insurance provider will verify the application and approve or reject the application based on the eligibility criteria.\n\nNote: For any query call us at  14555 or mail at  nagaland.nhpm@gmail.com.",
+      "documents": "List of the required documents\nMandatory KYC Document Required for CMHIS (GEN) category:\n(a): For General Population :\nValid Mobile Phone number.\nIndigenous Inhabitant Certificate (IIC) or Permanent Residential Certificate (PRC) issued by the competent authority of the respective district Administration after 2016.\nNB : Ration Card holders must get their eCards issued using their ration card in the BIS portal directly without registering in the CMHIS Portal (Ration Card data is already integrated with NHA BIS. Operators to go directly to the BIS URL).\n\n(b): For employees without PIMS number:\nValid Mobile Phone number\nGovt issued Photo ID card\nEngagement/ Appointment Order.\nProof of continuity of being engaged (Letter from the controlling officer)\nFilled and downloaded online registration form with household member details (FORM), countersigned by Village council Chairman/Ward Chairman.\n\nMandatory KYC Document Required under CMHIS (EP) category:\n(a): For Pensioners:\nValid Mobile Phone number.\nFirst Three pages of the Pensioner’s PPO book indicating PPO number, last pay scale or designation of the post held or last pay is drawn prior to retirement.\n(b): For Government employees:\nValid Mobile Phone number\nPIMS code.\n(c): For dependent family members:\nDocument proving dependency for each dependent member to be added:\nProof of Relationship/DOB- Birth Certificate/Aadhaar/Class X Admit Card/voter‘s ID/Pancard or any other Govt. issued ID indicating the relationship with any one of the parents and Date of Birth.\nDisability Certificate in case of PwD",
+      "faq": "What is CMHIS?\n\nWho are Eligible under CMHIS (GEN) Category:\n\nWho are Eligible under CMHIS (EP) Category:\n\nWhat is the definition of Family under CMHIS(EP):\n\nWho are not to be treated as members of a household?\n\nHow much is the Annual Risk Cover/ Sum Insured per family:\n\nAre all medical treatments covered under the CMHIS scheme?\n\nCan I apply for the CMHIS scheme if I already have health insurance from another provider?\n\nCan I include all my family members under the CMHIS scheme?\n\nHow can I check my eligibility for the CMHIS scheme?\n\nWhat documents are required to apply for the Chief Minister's Health Insurance Scheme?\n\nWhat is the coverage provided under the Chief Minister's Health Insurance Scheme?",
+      "references": "Official Site\n\nRegistration"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500000,
+    2000000
+  ],
+  "official_links": [
+    {
+      "text": "Chief Minister’s Health Insurance Scheme (CMHIS) Nagaland",
+      "url": "https://cmhis.nagaland.gov.in/"
+    },
+    {
+      "text": "Registration instructions carefully.",
+      "url": "https://cmhis.nagaland.gov.in/register"
+    },
+    {
+      "text": "Registration",
+      "url": "https://cmhis.nagaland.gov.in/login"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmhisn",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

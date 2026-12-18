@@ -1,0 +1,56 @@
+{
+  "id": "ms_adas_glwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Accidental Death Assistance Scheme- Gujarat Labour Welfare Board"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Accidental Death Assistance Scheme” is implemented by the Gujarat Labour Welfare Board, Labour, Skill Development & Employment Department, Government of Gujarat. Under the scheme, financial assistance is provided to the family members of workers (Shramyogis) in the event of their death due to an accident during their course of employment. This assistance aims to help the worker's family cope with the sudden calamity. However, post-sickness and natural death of workers will not be admissible under the scheme.",
+      "benefits": "Under the scheme, families of workers (Shramyogis) will receive financial assistance of ₹2,00,000/- in the event of the worker's death due to an accident during their course of employment.",
+      "eligibility": "In case of the death of a worker due to an accident, the family of the worker will be eligible for assistance under the scheme.\nOnly those workers (Shramyogis) whose factory/company/organization has regularly paid their Labour Welfare Fund will be eligible for the benefit of this scheme.\nNote 01: The benefit of the scheme will be given from the day after the worker joins the job.\nNote 02: Application should be made within 2 years from the date of death of the worker (Shramyogi). The application received after the time limit will be processed at the office.\nNote 03: Under this scheme, in case of the death of a worker due to an accident in the factory, the Director, Office of Industrial Safety and Health has to submit an accident report. Also, in case of accidental death outside the factory/company/organization, an affidavit has to be produced from the owner/manager of the factory/company/organization concerned.\nNote 04: The final decision regarding assistance will be with the Welfare Commissioner, with jurisdiction in Ahmedabad.",
+      "exclusions": "1.\tPost-sickness and natural death of worker will not be admissible.",
+      "application_process": "Online\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type and then enter your Labour Welfare Fund Account Number.\nStep 04: Now, click on ‘Fetch’ & verify the details.\nStep 05: Enter user details and Password.\nStep 06: After successful registration, the applicants can login through their User ID and Password.\nStep 07: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 08: Fill out the application form and upload all the relevant documents.\nStep 09: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent on the registered email ID.\nNote: The application form submitted except for incomplete details and complete enclosure will be done in the office. No correspondence will be entertained regarding that.",
+      "documents": "Passport-size Photograph\nA copy of the identity card issued by the contractor to the worker/labour\nAadhaar Card of Labour\nLabour Welfare Fund Account Number\nIdentity proof of family member/applicant\nDeath certificate of worker\nAccident report\nBonafide certificate\nAffidavit\nBank account details/Bank Passbook of family member/applicant\nAny other documents as required",
+      "references": "Official Website\n\nSanman Portal"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Bonafide certificate",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/GLWB/Bonafide.pdf"
+    },
+    {
+      "text": "Affidavit",
+      "url": "https://sanman.gujarat.gov.in/ApplicationDocuments/GLWB/sogandnamu.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://glwb.gujarat.gov.in/welfare-schemes.htm"
+    },
+    {
+      "text": "Sanman Portal",
+      "url": "https://sanman.gujarat.gov.in/Home/GLWBScheme#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/adas-glwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

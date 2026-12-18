@@ -1,0 +1,51 @@
+{
+  "id": "ms_fansgdcs",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Non-School Going Disabled Children Scheme"
+  },
+  "level": "state",
+  "state": "Haryana",
+  "categories": [
+    "disability",
+    "women_child",
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance To Non-School Going Disabled Children Scheme” was launched by the Department of Social Justice and Empowerment, Government of Haryana during the years 2008-09. Under this scheme, financial assistance is provided to the mentally retarded and multiple disabled children who are in the age group of 0-18 years and not able to attend formal education, training, etc. due to their disability. They are totally depending on their parents and relatives and need constant supervision and care from their families. Financial Assistance shall be admissible under the scheme @ ₹2150/- p.m. w.e.f. April 2023 to every such disabled child in the family of the applicant.",
+      "benefits": "The financial assistance of ₹2150/- will be given by the state government to every disabled child in the family of the applicant.\nEvery non-school-going disabled child in a single family would be eligible for assistance.\nNote: After attaining the age of 18 years, the beneficiary should automatically become eligible for a handicapped pension.",
+      "eligibility": "1.\tA person having a physical disability in the age group between 0-18 years.\n2.\tChild is not able to attend formal education, training, etc. due to this disability.\n3.\tDomicile of Haryana state and should be residing in Haryana State for the last three years at the time of submission of application.\n4.\tMedical Certificate issued by the Civil Surgeon having the following disabilities:-\n•\tMental Retardation with I.Q. not exceeding 50 or a percentage of disability is 70% and above.\n•\tPersons with cerebral palsy.\n•\tPersons with Autism.\n•\tMultiple disabilities with a total permanent disability of 70% or more disabilities as defined in clause (i) of Section 2 of the Persons with Disabilities, Protection of Rights and Full Participation) Act, 1995 (1 of 1996).\n•\tCase of orthopedic disability with permanent disability of 100% which are further clarified as under:-\n    a.\tMyhopathy\n    b.\tParaplegic\n    c.\tQuadri Plegia\n5.\tThe applicant’s close relatives and parents are not in a financial position to support him/her and the income of his/her parents, close relatives or his/her own income from all sources is less than the income as prescribed under the Minimum Wages. He/She will have to submit proof of income verified by the competent authority.",
+      "exclusions": "The assistance would not be given to such children who are already receiving assistance under the Scholarship, Unemployment Allowance, and Handicapped Pension Schemes being implemented by the Social Justice & Empowerment Department, Haryana.",
+      "application_process": "Offline\nOnline\nStep 01: The applicant needs to visit the office of the Social Welfare Department (DSWO) in his/her Block/District and collect the application form. The application form can also be downloaded from the Official Website of the Department.\nStep 02: The applicant should fill out the application form and attach all the essential documents.\nStep 03: After filling out the application form, the applicant needs to get attested to the form from the concerned authority as mentioned in the application form.\nStep 04: Then the application form should be submitted to the office of the Social Welfare Department (DSWO) of your Block/District.",
+      "documents": "1.\tAge Proof: (any one of the following)\n•\tBirth Certificate issued by the Registrar of Birth & Death.\n•\tAffidavit, attested from first class Magistrate or\n•\tA certificate from any Gazetted officer of the State/ Central Govt.\n2.\tResidential Proof: (Any one of the following self-attested documents issued prior to 5 years)\n•\tRation Card (Issued by Food & Supplies Department, Haryana)\n•\tVoter Card of parents/Guardian (issued by Election Department, Haryana)\n•\tName of the applicant in the voter’s list that shows a photograph of parents/Guardian (issued by Election Department, Haryana)\n•\tIn Case, none of the above documents is available, an applicant will give a self-declaration document along with any other documentary proof which will be verified by the District Social Welfare Officer.\n3.\tMedical Certificate issued by the Civil Surgeon having the following disabilities:-\n•\tMental Retardation with I.Q. not exceeding 50 or a percentage of disability is 70% and above.\n•\tPersons with cerebral palsy.\n•\tPersons with Autism.\n•\tMultiple disabilities with a total permanent disability of 70% or more disabilities as defined in clause (i) of Section 2 of the Persons with Disabilities, Protection of Rights and Full Participation) Act, 1995 (1 of 1996).\n•\tCase of orthopaedic disability with permanent disability of 100% which are further clarified as under:\n     a. Myhopathy\n     b. Paraplegic\n     c. Quadri Plegia\n4.\tAadhaar Card\n5.\tPassport-size photographs\n6.\tSaving Bank account detail of the applicant with a photocopy of the passbook.\n7.\tApplicant should have Family I.D.\n8.\tIncome certificate",
+      "references": "Notification\n\nOfficial Website\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2150
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "https://cdnbbsr.s3waas.gov.in/s392bbd31f8e0e43a7da8a6295b251725f/uploads/2021/03/2021032556.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://socialjusticehry.gov.in/form/application-form-for-non-school-going-disabled-children/"
+    },
+    {
+      "text": "Notification",
+      "url": "https://cdnbbsr.s3waas.gov.in/s392bbd31f8e0e43a7da8a6295b251725f/uploads/2021/07/2021072323.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://socialjusticehry.gov.in/financial-assistance-to-non-school-going-disabled-children/"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fansgdcs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

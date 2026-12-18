@@ -1,0 +1,40 @@
+{
+  "id": "ms_kbs",
+  "tier": "catalog",
+  "name": {
+    "en": "Krishak Bandhu Scheme"
+  },
+  "level": "state",
+  "state": "West Bengal",
+  "categories": [
+    "agriculture",
+    "disability",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in 2019, the scheme \"Krishak Bandhu Scheme\" by the Department of Agriculture, Government of West Bengal, aims to provide financial assistance to farmers for agricultural sustainability and risk mitigation. The scheme offers ₹5,000/- per acre per year as direct income support and ₹2,00,000/- as death benefit to the family of deceased farmers. Eligible beneficiaries include small and marginal farmers owning up to 2 acres of land and all farmer families in case of death or disability. The scheme is implemented by the Department of Agriculture, Government of West Bengal, and applications are accepted both online and offline.",
+      "benefits": "Direct Income Support\nFarmers with one acre or more of cultivable land receive ₹10,000/- per annum, payable in two equal installments of ₹5,000/- each (one for Kharif and one for Rabi season).\nFarmers with less than one acre of cultivable land receive assistance on a pro-rata basis, subject to a minimum of ₹4,000/- per annum, paid in two equal installments.\nDeath/Disability Benefit\nIn the event of the death of a farmer between the ages of 18 and 60 years, a one-time lump sum grant of ₹2,00,000/- is provided to the legal heirs of the deceased. The farmer must have been enrolled under the Krishak Bandhu scheme at the time of death.\nA one-time lump sum grant of ₹2,00,000/- for permanent disability of the farmer due to accident.\nDisbursement Conditions\nIncome support is linked to land ownership records.\nDeath benefit requires submission of legal heir certificates.\nDisbursed via Direct Benefit Transfer (DBT) to the beneficiary's bank account.",
+      "eligibility": "For Income Support\nThe applicant must be a resident of West Bengal.\nThe applicant must own cultivable land (up to 2 acres).\nThe applicant must be actively engaged in farming.\nFor Death/Disability Benefit\nThe deceased/disabled person must have been a farmer aged 18–60 years.\nThe applicant must be the legal heir (for death benefit).",
+      "application_process": "Offline\nOnline\nStep 1: The interested applicant should visit the nearest Gram Panchayat or the Office of the Assistant Director of Agriculture of the respective block, and request a hard copy of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attested, if required).\nStep 3: Submit the duly filled and signed application form along with the documents, within the prescribed period (if any), to the Gram Panchayat or the Office of the Assistant Director of Agriculture.\nStep 4: Request a receipt or acknowledgement from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Record of Rights (RoR) of Cultivable Land / RoR recorded with Barga / Patta Record / Forest Patta (Latest).\nVoter Identity Card (Mandatory).\nAadhaar Card (Optional).\nBank Passbook (First page and last page) / Cancelled Cheque.\nPassport Size Recent Photograph (Original).\nSelf Declaration with Land Documents & Warison Certificate (if needed).\nBank account and Aadhaar linked mobile number.\nDeath Certificate (For Death Benefit).\nLegal Heir Certificate (For Death Benefit).\nDisability Certificate (For Disability Benefit).",
+      "references": "Guideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    4000,
+    5000,
+    10000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "Guideline",
+      "url": "https://krishakbandhu.wb.gov.in/#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/kbs",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

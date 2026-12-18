@@ -1,0 +1,37 @@
+{
+  "id": "ms_gws",
+  "tier": "catalog",
+  "name": {
+    "en": "GROUP WORKSHED SCHEME"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The objective of the scheme is to facilitate the establishment of worksheds for shuttleless looms in an existing or new cluster, which will provide the required scale of economy for business operations.\nTo organize powerloom units in a cluster and to provide improved working conditions in terms of more space, work environment, improve work efficiency to enhance their competitiveness in the global market.\nELIGIBLE BENEFICIARIES\nState Government (or) its agency.\nA registered Co-operative society.\nA Company set-up under the Companies Act, 1956 as amended (or) a firm set-up under the Limited Liability Partnership Act, 2008 as amended, by a group of powerloom owners (minimum of four beneficiaries).\nThe local powerloom association.",
+      "benefits": "MAXIMUM ADMISSIBLE AREA\nShuttleless Looms : 400 Sq.ft / Loom\nWeaving Preparatory : 40% of Loomage area\nDormitory : 125 Sq.ft / Person\n\nSUBSIDY CHART\nS.No.\tCategory\tEligible Subsidy on the unit cost of construction \tCap on Subsidy per Sq.ft\n1\tGeneral\t40%\t₹ 400\n2\tSC\t75%\t₹ 750\n3\tST\t90%\t₹ 900",
+      "eligibility": "The group will consist of at least 4 weavers/entrepreneurs having separate legal entities.\nAt least 24 nos. of shuttleless looms of width up to 230 cms (or) 16 nos. of shuttleless looms of wider width i.e. 230 cms and above must be installed.\nEach beneficiary should have at least 4 looms.\nOnly TUFS-compatible machineries are to be installed.",
+      "application_process": "Offline\nThe advertisement is published in newspapers.",
+      "documents": "To monitor the implementation of the scheme and ensure proper usage of the benefit, the Textile Commissioner shall call for any documents/information from the beneficiary as may be deemed necessary and cause inspection of the unit(s) as and when required.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    400,
+    750,
+    900
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://ipowertexindia.gov.in/group-workshed-scheme.htm"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gws",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

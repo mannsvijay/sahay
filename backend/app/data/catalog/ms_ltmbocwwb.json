@@ -1,0 +1,72 @@
+{
+  "id": "ms_ltmbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Loans for Tools (MBOCWWB)"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Loans for Tools” scheme is implemented by the Meghalaya Building and Other Construction Workers Welfare Board (MBOCWWB), Labour Department, Government of Meghalaya. Under the scheme, a onetime grant will be granted to all members of the fund for the purchase of tools subject to the conditions. The members of the fund who have completed 3 years of membership in the fund and those who remit contributions regularly will be eligible for this loan.",
+      "benefits": "Under this scheme, registered building and construction workers will receive a one-time grant of up to ₹10,000/- for the purchase of tools.",
+      "eligibility": "The beneficiary should be a resident of Meghalaya.\nThe beneficiary should be engaged in any building or other construction work.\nThe beneficiary should be registered under the Meghalaya Building & Other Construction Workers Welfare Board.\nThe beneficiary who has completed 3 years of membership in the fund will be eligible for this loan.\nThe beneficiary who remits contributions regularly will be eligible for this loan.\nThe beneficiary should have completed 55 years.\nNote 01: Operation and maintenance of the tool shall be the sole responsibility of the beneficiary, and the Board shall not be responsible for any after-sales service, parts, or accessories.\nNote 02: The grant shall be sanctioned subject to the production of a valid cash memo or voucher from an authorized dealer by the BOCW beneficiary and the tools shall be produced before an official of the Board for inspection & photograph.\nNote 03: The Board shall emboss a mark (logo or serial No) onto the tool after production & inspection. A tool so marked cannot be produced again for any subsequent claim(s).\nNote 04: A beneficiary is prohibited from selling the tools purchased and shall not be entitled to a second grant.\nNote 05: The loan amount shall be recovered in not more than sixty installments.",
+      "application_process": "Online\nOffline\nOnline Worker Registration Process (Portal):\nStep 01: The applicants may visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: The applicant can register by creating a new account, on the home page click on the ‘Worker’ button and enter all the mandatory information.\nStep 03: After filling in all the details, click on ‘Register’.\nStep 04: After successful registration, the applicant will see the message “Registered Successfully”.\nApplication Process for New Registration under the MBOCWWB:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on ‘Apply for New Registration’ from the menu.\nStep 04: Fill in all the required details in the Registration Form i.e. Personal Details, Service/Work Details, Bank Details, and Demographic Details, etc.\nStep 05: Click on Submit.\nStep 06: After successful registration, you will be directed to another page to manage all the Family & Nominee Details. Click on ‘Add New’ to add Family members and Nominee Details.\nStep 07: After adding all the Family & Nominee Details, click on Proceed.\nStep 08: Now upload all the required enclosures i.e. Photograph, ID Proof, Employer Certificate/Self Certification, Bank Passbook of the Worker.\nStep 09: Click on the ‘Complete’ Button to complete the registration process.\nStep 10: Once your application has been processed and verified by Block/District LDA, Block/District Labour Inspector, and approved District Labour Commissioner (DLC), Registration Certificate will be generated.\nApplication Process for Instrument Grant:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: After successful login, click on the “Instrument Grant” scheme from the Dashboard.\nStep 04: Fill in all the required information and necessary enclosures.\nStep 05: Click Submit to apply for benefits.\nApplication Process to Track/Update:\nStep 01: Visit the online Portal: https://megbocwwb.gov.in/bocw_services/login.htm\nStep 02: Enter your User ID (Registered Mobile Number), Password, and Enter Security Code. Click on Login.\nStep 03: From the menu, click on ‘Track Application Status’.\nStep 04: Click on ‘View Details’ to view your application.\nStep 05: Click on ‘Application History’ to view the application history.\nStep 06: Click on ‘Update’ to update your application.\nNote: Once your application is under process or processed, you cannot update it.\n(Worker’s User Manual)",
+      "documents": "Enclosures required for New Registration under MBOCWWB:\nPhotograph of the worker\nID Proof of worker (Electoral Card, Ration Card, Driver's License, Aadhaar Card, Passport are acceptable)\nEmployer Certificate/Self Certification (Issued Either by the Labour Inspector or the Employer or SDO/AEE of Works Department)\nBank Passbook of the worker\neShram ID card, if any\nAge proof of concerned building worker/applicant i.e. School certificate, Certificate from the Registrar of Birth and Deaths, Certificate from the Medical Officer not below the rank of an Assistant Surgeon in Government Service, Electoral Photo Identity Card\nNomination Form duly signed by the applicant\nSelf-declaration towards non-enrolment as a member of any other welfare fund/ board\nSC/ST Certificate (if applicable)\nAny other documents as required\nEnclosures required for application of Instrument Grant:\nMBOCWWB ID Card of the concerned worker\nInvoice Copy of Instruments Purchased\nBank account details/Bank Passbook\nAny other documents as required",
+      "references": "Official Website\n\nScheme Details\n\nOnline Application Portal\n\nApplication Form For Instrumental Loan\n\nRegistration Form\n\nNomination Form\n\nFamily Members Form\n\nSDO Certificate\n\nEmployer Certificate\n\nAmendment Notification"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000
+  ],
+  "official_links": [
+    {
+      "text": "https://megbocwwb.gov.in/bocw_services/login.htm",
+      "url": "https://megbocwwb.gov.in/bocw_services/login.htm"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://megbocwwb.gov.in/bocw_services/assets/files/user-manual-workers.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://megbocwwb.gov.in/enrollment"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://megbocwwb.gov.in/schemes_loans"
+    },
+    {
+      "text": "Application Form For Instrumental Loan",
+      "url": "https://megbocwwb.gov.in/forms/benefit/Instrumental%20Loan.pdf"
+    },
+    {
+      "text": "Registration Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/Registration%20Form.pdf"
+    },
+    {
+      "text": "Nomination Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/NominationForm.pdf"
+    },
+    {
+      "text": "Family Members Form",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/Familymembers.pdf"
+    },
+    {
+      "text": "SDO Certificate",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/SDOCertificate.pdf"
+    },
+    {
+      "text": "Employer Certificate",
+      "url": "https://megbocwwb.gov.in/forms/registration-form/EmployersCertificate.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ltmbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

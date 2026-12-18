@@ -1,0 +1,46 @@
+{
+  "id": "ms_cmksy",
+  "tier": "catalog",
+  "name": {
+    "en": "Chief Minister’s Krishi Samuh Yojana"
+  },
+  "level": "state",
+  "state": "Arunachal Pradesh",
+  "categories": [
+    "agriculture",
+    "employment",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Institutional architecture under \"Chief Minister’s Krishi Samuh Yojana\" is based on the fund flow and expenditure mechanism. It focuses on the Formation & Nurturing of Farmers' Producer's Organizations (FPO).\nObjective:\n       To empower the farmers through a cooperative approach by Institutionalisation of the Farmers’ Producers’ Organisation and infusing timely support of good agriculture practices and marketing interventions for better price realization and doubling the farmer’s income.\nImportant Features:\nState and district-level society for planning, administration, implementation, and monitoring\nA digital directory of farmers associated with this organization is to be created.\nParticipation of FPOs in buyers and sellers meet/Agri-Horti expo across the country\nEligible projects to be undertaken under CMKSY\n       a.  Organic Farming Activities\n       b.  Employment generation in Animal Husbandry Sector\n       c.   Employment generation in Fisheries Sector\n       d.  Activities under Agri-Horti Sector\n       e.  Other Innovative Projects",
+      "benefits": "1.\tUnder this scheme, ₹4.00 lakhs as a revolving fund to each FPOs, society, etc. is to be provided.\n2.\tFinancial Assistance of ₹2.50 lakhs per FPO will be provided as under:\n    a.\tMobilisation of FIG/ FPO – ₹1.00 lakh\n    b.\tTraining and Management of Governing body – ₹0.90 lakh\n    c.\tFPO Registration Cost – ₹0.20 lakh\n    d.\tFPO Office Set-up – ₹0.40 lakh",
+      "eligibility": "1.\tThe applicant should be a permanent resident of Arunachal Pradesh.\n2.\tAll categories of farmers (Marginal, Small, Medium, and Large farmers) are eligible to apply under the scheme.\n3.\t50 FPOs either as societies or companies in the State are eligible to apply under this scheme.\n4.\tFPO should be a registered body (Opened under Societies Act, Cooperative Society Act, or Company’s Act).\n5.\tFPOs should have an active bank account for a minimum of 6 months.\n6.\tResolution of the FPO board/ Governing Council to seek revolving fund\nNote: Revolving funds should be used only for the purpose for which the FPO was formed viz-a-viz production, growth, and marketing.",
+      "application_process": "Offline\nStep 01: The applicant may contact the nearest District Agricultural Officer/ Agriculture Development Officer/ Agriculture Field Assistant.\nStep 02: Application in the prescribed format can be received from the concerned District Agricultural Office.\nStep 03: The applicant must ensure that the filled information should be correct before submitting the application form to the concerned office/department.",
+      "documents": "Identity proof i.e. Aadhaar Card, Voter ID card etc.\nPermanent Resident Certificate.\nRegistration certificate of FPO under Opened under Societies Act, Cooperative Society Act, or Company’s Act)\nBank details of FPOs.\nFor, existing FPO, FPC, and registered farmer society, if formed prior to the scheme, having requisite members, they must submit one-year audited statement to be certified by a CA.\nBusiness Plan/ DPR against their revolving fund so sought may be submitted to DADS along with the requisition for revolving fund.\nEach page of the application form and accompanying documents shall be signed by a minimum of three board members of the society, FPC, FPOs etc.\nNote 01: FPOs should have an active bank account for a minimum of 6 months and be duly authenticated by the concerned Branch Manager.",
+      "references": "Scheme Details\n\nGuideline"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000,
+    40000,
+    90000,
+    100000,
+    250000,
+    400000
+  ],
+  "official_links": [
+    {
+      "text": "Scheme Details",
+      "url": "https://nitiforstates.gov.in/policy-viewer?id=SSSNAA000648"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://ahvdd.arunachal.gov.in/pdf/eBook/Government%20Scheme%20Handbook.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cmksy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

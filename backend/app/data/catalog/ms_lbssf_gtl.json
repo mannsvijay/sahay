@@ -1,0 +1,41 @@
+{
+  "id": "ms_lbssf_gtl",
+  "tier": "catalog",
+  "name": {
+    "en": "Loan Based Schemes For Safai Karamchari - General Term Loan (GTL)"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance",
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "A general term loan scheme by the Ministry of Social justice and Empowerment for Safai Karamchari, Manual Scavengers, and their dependents aged 18 years and above.\n\nTerm loan:\nUp to 90% of the unit cost with a maximum unit cost of Rs.15.00 lacs at an interest rate of 6%, for any viable income generating schemes including sanitation-related activities.\n\nNote:\nUnder this scheme, term loans are extended through State Channelising Agencies (SCA), Regional Rural Banks(RRBs), and Nationalised Banks to the target group.\nUnder this scheme assistance is provided for any viable income generating schemes including sanitation-related activities with a maximum project cost of Rs.15.00 lac.",
+      "benefits": "Term loan:\nUp to 90% of the unit cost with a maximum unit cost of Rs.15.00 lacs at an interest rate of 6%, for any viable income generating schemes including sanitation-related activities.\nRepayment period:\n Up to 10 years after an implementation period of 4 months and a moratorium of 6 months and from the date of loan disbursement depending on the viability/profitability and repaying capacity of the unit.\n\nA General Term loan can be provided up to a maximum of 90% of the unit cost. The remaining 10%  share is to be provided by the State Channelising Agencies in the form of loan, subsidy or promoter’s contribution, or any other available funds sources.\nPromoter’s contribution is not insisted upon for projects costing up to Rs.2.00 lac\nFor projects costing more than Rs.2.00 lac, the minimum promoter’s contribution insisted by NSKFDC from the beneficiaries is 5%.\nNote:\nLoans are extended through Channelizing Agencies (CAs) i.e. State Channelizing Agencies (SCAs), Regional Rural Banks (RRBs), and Public Sector Banks (PSBs) to the target group.",
+      "eligibility": "The following person(s)/entities shall be considered eligible for availing of financial assistance under the various schemes of NSKFDC:-\n Safai Karamcharis (including Wastepickers), identified Manual Scavengers and their dependents.\nRegistered co-operative societies of the target group.\n Legally constituted association/firm promoted by the target group, and\n Persons, who produce a certificate from local Revenue Officer/local Municipal Officer/Cantonment Executive Officer/ Railway Officer, Head of the Govt. Departments (i.e. Schools, Colleges, Forest, Health, Education, Animal Husbandry) having rank not less than Gazetted Officer, Elected Members of Municipal Body, Pradhan of Gram Panchayats and Regional Managers of Regional Rural Banks (RRBs)/Public Sector Banks (PSBs). However, under the MS Act, 2013, a person identified as Manual Scavenger in a survey, need not to provide any certificate once his/her name appeared in the final list of Manual Scavengers prepared by State Governments/Union Territory Administration (https://nskfdc.nic.in/en/content/home/ms-survey-2018, https://nskfdc.nic.in/en/node/79798  ).\nMukhia/ Sarpanch/ President or any other authority equivalent to Pradhan of Gram Panchayat for issue of Occupation Certificate to Safai Karamcharis/ dependants; and In case of Municipal Bodies without Gazetted Officers, the head of such Municipal Bodies, may be the Competent Authority.",
+      "application_process": "Offline\nOnline\nInterested eligible person shall contact nearest Channeling Agency\n (https://nskfdc.nic.in/en/content/home/list-channelizing-agencies)",
+      "documents": "Indicative Documents\nAadhaar Card (not mandatory)\nOccupation Certificate",
+      "references": "Scheme Guidelines\n\nAdditional Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    200000,
+    1500000
+  ],
+  "official_links": [
+    {
+      "text": "Scheme Guidelines",
+      "url": "https://nskfdc.nic.in/writereaddata/files/LPGBROCHURE.pdf"
+    },
+    {
+      "text": "Additional Guidelines",
+      "url": "https://nskfdc.nic.in/en/content/schemes-programmes/general-term-loan-tl"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/lbssf-gtl",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

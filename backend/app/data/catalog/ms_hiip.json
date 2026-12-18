@@ -1,0 +1,43 @@
+{
+  "id": "ms_hiip",
+  "tier": "catalog",
+  "name": {
+    "en": "Homes For Intellectually Impaired Persons"
+  },
+  "level": "state",
+  "state": "Maharashtra",
+  "categories": [
+    "women_child",
+    "housing",
+    "disability"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Homes for Intellectually Impaired Persons\" is a scheme by the Department of Social Justice & Special Assistance, Govt. of Maharashtra. In this scheme, Mentally Deficient Children who are in need of care and protection are admitted into shelter homes through the Child Welfare Committee of the district formed under the Juvenile Justice (Care & Protection of Children) Act 2000 and Amendment Act 2006. The numbers of MDC homes are 19 out of which 14 are granted and 5 are non-granted.",
+      "benefits": "The Mentally Deficient Children who are in need of care and protection are admitted into shelter homes.\nThere are free facilities of food, shelter, and care & protection are provided in these homes.",
+      "eligibility": "The applicant should be a citizen of India.\nThe applicant should be an orphan.\nThe applicant should be a permanent resident of Maharashtra State.\nThe applicant should be a Mentally Deficient Child (MDC) who is in need of care and protection.\nThe percentage of the disability should be 40% or above.",
+      "application_process": "Offline\nStep 1: Visit the Child Welfare Committee\n, and request a hard copy of the format of the application form for the scheme from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach all the (self-attested) mandatory documents.\nStep 3: Submit the duly filled and signed application form along with the documents at the office of the concerned Child Welfare Committee\n.\nStep 4: Acquire the receipt/acknowledgment of the successful submission of the application form from the office.",
+      "documents": "Aadhaar Card.\n2-Passport Sized Photograph (Signed Across).\nProof of Age (Birth Certificate, etc).\nResidential Certificate / Domicile Certificate of the State of Maharashtra.\nDisability Certificate.\nDetails of the Bank Account (Bank Name, Branch Name, Address, IFSC, etc).\nAny other document required by the Child Welfare Committee.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Child Welfare Committee",
+      "url": "https://jjis.maharashtra.gov.in/Site/ViewCWCList"
+    },
+    {
+      "text": "sjsa.maharashtra.gov.in",
+      "url": "https://sjsa.maharashtra.gov.in/en/contacts"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme-category/disability-welfare"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hiip",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

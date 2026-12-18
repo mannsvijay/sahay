@@ -1,0 +1,43 @@
+{
+  "id": "ms_giaspfammwshg",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant-in-Aid Scheme To Provide Financial Assistance To The Mahila Mandals/ Women’s Self-help Groups (SWAWLAMBHAN)"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "women_child",
+    "employment",
+    "education",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Grant-in-Aid Scheme to Provide Financial Assistance to the Mahila Mandals/ Women’s Self-help Groups (SWAWLAMBHAN)\" by the Directorate of Women And Child Development, Govt. of Goa, provides financial assistance to Mahila Mandals/Self-Help Groups for training/orientation for members of the Mahila Mandal/ Self Help Groups for generating their own activity for self-employment. This Scheme is applicable to all the Mahila Mandals/Women's Self-Help Groups duly registered before the competent authority within the territory of Goa.",
+      "benefits": "Financial Assistance: ₹ 20,000/- sanctioned as annual grants.\nPurpose: For successful functioning in the state of Goa.\n\nFinancial Assistance: ₹ 5,000/-.\nPurpose: For undertaking any gainful self-employment activity training orientation in the activities.\n\nFor the Master Trainers\nThe Directorate may provide resource persons/ Master Trainers/Instructors for each course of activity through CDPOs.\nA fixed honorarium of ₹ 5,000/- will be paid per course..\nActual Travel Allowance (TA) incurred shall be paid if travelling in the Taluka outside his/her jurisdiction.",
+      "eligibility": "The Mahila Mandals/Women’s Self-Help Groups should have valid registration with the Department of Women & Child Development, Panaji-Goa.\nThe Mahila Mandals/Women’s Self-Help Groups shall be operating successfully for their members within the State of Goa.\nThere shall be a minimum of 20 members for training/orientation.\nNOTE: The compulsion of 2 years of registration is deleted.",
+      "application_process": "Offline\nFor the Mahila Mandal/ Self Help Groups\nThe application in the prescribed format, along with copies of the required documents shall be submitted through the CDPO of the concerned block, Mukhya Sevika at the village level of the respective block, at the cost of ₹ 100/-.\n\nFor the Master Trainers/Instructors\nThe application in the prescribed format, along with copies of the required documents shall be submitted through the CDPO of the concerned block, Mukhya Sevika at the village level of the respective block.",
+      "documents": "Mahila Mandal/ Self Help Groups\nCopy of Registration Certificate.\nLast Two Years' Statement of Accounts.\nProject Report, Specifying the Activities/training.\nDetailed List of Prospective Beneficiaries With Educational Details.\n\nFor the Master Trainer/ Instructor\nBirth Certificate.\nEducation Qualification.\nMarriage Certificate.\nCertificate of Course attended\nDocument of ID Proof.\n\nNOTE: All documents submitted should be self-attested by the applicant.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "activities",
+      "url": "https://goaprintingpress.gov.in/downloads/2122/2122-39-SI-OG-0.pdf"
+    },
+    {
+      "text": "CDPO of the concerned block",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/08/DWCD-Citizen-Charter-1.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/giaspfammwshg",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

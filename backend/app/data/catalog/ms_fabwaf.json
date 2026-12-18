@@ -1,0 +1,57 @@
+{
+  "id": "ms_fabwaf",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance to Brackish Water Aquaculture Farms"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "“Financial Assistance to Brackish Water Aquaculture Farms” is a scheme by the Department of Fisheries, Government of Goa. Through this scheme, financial assistance is provided to eligible fishermen for the construction and renovation of the Farm, for the purchase of farming equipment, and for the purchase of feed. Only the farmers having a water spread area of 2 hectares or less can apply to this scheme. The applications are accepted only in offline mode.",
+      "benefits": "Financial Assistance for Construction & Renovation of Farm\n25% subsidy, limited to ₹2,00,000 per hectare.\nFinancial Assistance for Purchase of Farming Equipment\n50% subsidy, limited to ₹1,00,000 per hectare.\nFinancial Assistance for the Purchase of Feed\n25% subsidy of the cost of feed, limited to ₹30,000 per crop per hectare for 2 crops in a year.",
+      "eligibility": "The applicant should be a farmer having a water spread area of 2 hectares or less.\nThe farms owned by the applicant should be licensed by the Coastal Aquaculture Authority.",
+      "application_process": "Offline\nStep 1: The interested applicant should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority at the Department of Fisheries, Dayanand Bandodkar Marg, Patto Colony, Panaji Goa - 403 521, or to the official posted at BDO Office/ Sub-Offices of the Department of Fisheries.\n\nGrievance Redressal\nAny dissatisfaction or complaint about any service or its standards can be registered with the Department's Grievance Redressal Officer. The grievance can also be lodged on the link dir-fish.goa@nic.in. All complaints will be acknowledged by us and final action taken will be communicated within 30 days.",
+      "documents": "Joint Photograph of Applicant With Spouse.\nAadhaar Card/ration Card.\nCAA License Copy.\nMandate Form.\nCopy of Estimate of Work.\nWork Completion Certificate of the Farm.",
+      "references": "Guidelines\n\nCitizen's Charter\n\nApplication Form For Construction And Renovation Of Farm\n\nApplication Form For Purchase Of Feed\n\nApplication Form For Purchase Of Farming Equipment\n\nContact Us"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    100000,
+    200000
+  ],
+  "official_links": [
+    {
+      "text": "BDO Office/ Sub-Offices",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.goa.gov.in/schemes-services/"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2023/07/CitizenCharter-2.pdf"
+    },
+    {
+      "text": "Application Form For Construction And Renovation Of Farm",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/BW-Const-1.pdf"
+    },
+    {
+      "text": "Application Form For Purchase Of Feed",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/BW-Feed-1.pdf"
+    },
+    {
+      "text": "Application Form For Purchase Of Farming Equipment",
+      "url": "https://fisheries.goa.gov.in/wp-content/uploads/2020/08/BW-Equip-1.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fabwaf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

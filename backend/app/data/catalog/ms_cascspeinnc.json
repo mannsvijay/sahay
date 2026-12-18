@@ -1,0 +1,72 @@
+{
+  "id": "ms_cascspeinnc",
+  "tier": "catalog",
+  "name": {
+    "en": "Coaching Assistance to Scheduled Castes Students for Preparation of Examination Like IIM, NIFT, NLU, CEPT"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "education",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Coaching Assistance to Scheduled Castes Students for Preparation of Examination Like IIM, NIFT, NLU, CEPT” was launched by the Director Scheduled Caste Welfare, Department of Social Justice & Empowerment, Government of Gujarat. Under the scheme, financial assistance is provided to Students of the Scheduled Castes category who are preparing for examinations like IIM, NIFT, NLU, and CEPT.",
+      "benefits": "Under this scheme, ₹20,000/- or the actual coaching fee to be paid, whichever is less.",
+      "eligibility": "Eligibility Criteria for Student:\nThe students should belong to Scheduled Caste Category.\nA student should have secured 70% or more in Class 10th and studying in Class 12th (any stream) to get admission in CEPT, NIFT, or NLU.\nTo get admission in IIMs: Students should have secured 70% or more in Class 12th (any stream) and be in the third year of graduation (any stream) or should have secured 70% or more marks in graduation if completed graduation.\nThere is no income limit.\nEligibility Criteria for Institute:\nThe organization should have more than three years of experience.\nThe organization should have a GST Number/PAN card.\nInstitutions should have biometric (fingerprint) machines for student attendance.\nThe training institute should be registered under any one of the following Acts.\nMumbai Public Trust Act, 1950\nCompanies Act, 1956\nShop and Establishment Act, 1948 (Shops and Institutions Act, 1948)",
+      "application_process": "Online\nOffline\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc., and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10:  Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Passport-size Photograph\nAadhaar Card of the applicant\nCaste Certificate\nProof of Residence (Any one of Electricity Bill/Licence/Rent Agreement/Electoral Card/Ration Card)\nSSC Marksheets\nCertificate (Bonafide) regarding the school he/she is studying in Class-12\nCopy of the first page of Bank Passbook / Cancelled Check (in applicant's name)\nA photograph showing the board of the institution to which admission is sought\nRegular certificate from the institution in which you want to study\nAny other documents as required",
+      "references": "Official Website\n\nNotification-1\n\nNotification-2\n\nNotification-3\n\nE-Samaj Kalyan Portal\n\nScheme Details\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Certificate",
+      "url": "https://esamajkalyan.gujarat.gov.in/ApplicationDocuments/SC/IIMApplicationDocument.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/2221?lang=English"
+    },
+    {
+      "text": "Notification-1",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/7_11022022.pdf"
+    },
+    {
+      "text": "Notification-2",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/6_11022022.pdf"
+    },
+    {
+      "text": "Notification-3",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/5_11022022.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=xytI/Lr+FGeYOBuK3qKpIw=="
+    },
+    {
+      "text": "Application Form",
+      "url": "https://esamajkalyan.gujarat.gov.in/ApplicationForm/SJEDSC/IIMApplicantDetailReport.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cascspeinnc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

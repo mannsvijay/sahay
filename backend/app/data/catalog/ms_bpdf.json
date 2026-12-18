@@ -1,0 +1,57 @@
+{
+  "id": "ms_bpdf",
+  "tier": "catalog",
+  "name": {
+    "en": "Biotechnology Post-Doctoral Fellowship"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "agriculture"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Biotechnology Post-Doctoral Fellowship (BPDF)” programme is offered to young researchers who have completed their PhD in relevant areas of Biotechnology for promoting independent research mentored by eminent scientists/faculty in reputed institutions by providing fellowship.",
+      "benefits": "The Post-Doctoral Fellowship carries an amount of ₹32,000/- per month + HRA (10%) with an annual contingent grant of ₹50,000/-.\nCandidates who have submitted a thesis for a PhD and are awaiting the award of a PhD, will be paid only ₹22,000/- per month + 10% HRA.",
+      "eligibility": "The applicant should be a native of Kerala State.\nThe applicant should possess a first-class Master’s Degree in Life Sciences including Veterinary Science, Agriculture, Forestry, Fisheries or a Master’s Degree in Medicine followed by PhD in biotechnologically relevant aspects with quality publications in indexed (SCI) journals.\nThe candidates with the above qualifications who have submitted their PhD thesis and with quality publications in indexed (SCI) journals.\nThe Fellowship is open to candidates below 35 years, but relaxable up to a maximum of 5 years for SC/ST/Women and Physically handicapped candidates.\nApplicant should not be receiving any fellowship or grant from any other source.\nThose who have already availed of one Post-Doctoral Fellowship from KSCSTE or elsewhere are not eligible to apply for a second Post-Doctoral Fellowship.\nNote: Post-Doctoral fellows availing any other source of financial assistance/stipend from other state/central funding agencies will not be simultaneously eligible for the Kerala Biotechnology Commission (KBC) Post-Doctoral fellowship.",
+      "application_process": "Online\nApplications are invited twice every year during January and June and are to be submitted online when notified. (Application Form)\nScrutiny of the Application:\nThe project proposal will be acknowledged with a reference number and other instructions, if any. Post-Doctoral Fellows are selected by assessment of the PhD work carried out, merit of a new project proposal, and personal interview by an expert committee.\nPeer review:\nThe Post-Doctoral Fellow may be called for a presentation before an expert committee.\nPresentation before Expert Committee (whether RC or RAC):\nThe expert committee assesses the content and objectives of the proposed work. The decision of Kerala State Council for Science, Technology and Environment (KSCSTE) based on the recommendations of the expert committee on such proposals shall be final.\nDate of Start of the Project:\nThe Post-Doctoral Fellow should join a suitable institution under the Council or any R&D Institution/University other than his/her parent institution so as to get exposure to a new research environment. If the parent institution is selected, the same has to be justified in terms of the smooth implementation of the research work, with reasons thereof.\nContact Details:\nAdvisor, Kerala Biotechnology Commission Kerala State Council for Science, Technology and Environment (KSCSTE),\nSasthra Bhavan, Pattom, Thiruvananthapuram – 695 004\nTelephone: (0471) 2548406, 2548259\nE-mail: kbc.kscste@kerala.gov.in",
+      "documents": "1.\tIdentity proof of applicant\n2.\tProof of age\n3.\tPhD Certificate\n4.\tEducational certificates/P.G. Mark list and Certificate\n5.\tResidence proof /Proof of Kerala nativity\n6.\tBest 3 reprints\n7.\tExperience certificate\n8.\tDetails of the R&D Project\n9.\tDeclaration by the Applicant\n10.\tThe applicant should furnish an undertaking to the effect that he/she is not availing financial assistance stipend from any other source.\n11.\tConsent from Scientist Mentor\n12.\tEndorsement from the Head of Host Institution\n13.\tAny other document, if required",
+      "references": "Official Website\n\nGuideline\n\nApplication Form\n\nTerms & Conditions\n\nSE & UC Format\n\nFormat Of Annual Report"
+    }
+  },
+  "amounts_mentioned_inr": [
+    22000,
+    32000,
+    50000
+  ],
+  "official_links": [
+    {
+      "text": "Application Form",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/BioPDF_Application_21.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://kscste.kerala.gov.in/biotechnology-post-doctoral-fellowship-bpdf/"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/BioPDF_Guidelines_21.pdf"
+    },
+    {
+      "text": "Terms & Conditions",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/BioPDF_TC_21.pdf"
+    },
+    {
+      "text": "SE & UC Format",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/BPDF_SE_UC.pdf"
+    },
+    {
+      "text": "Format Of Annual Report",
+      "url": "https://kscste.kerala.gov.in/wp-content/uploads/2019/06/BPDF_annualreport_format.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bpdf",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

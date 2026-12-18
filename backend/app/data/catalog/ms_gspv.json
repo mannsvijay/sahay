@@ -1,0 +1,53 @@
+{
+  "id": "ms_gspv",
+  "tier": "catalog",
+  "name": {
+    "en": "Grant of Subsidy for Procurement of Vehicle"
+  },
+  "level": "state",
+  "state": "Puducherry",
+  "categories": [
+    "agriculture",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in 2010, the scheme \"Grant of Subsidy for Procurement of Vehicle\" is a Sub-Scheme under the Umbrella Scheme \"Puducherry Development of Shore Based Facilities, Ice Plants, Service Unit, Infrastructural Facilities and Quick Transport Facilities\" is a development scheme by the Department of Fisheries and Fishermen Welfare, Government of Puducherry. The scheme aims to facilitate the quick transportation of fish catches from landing centers to marketing places, thereby preventing/minimizing spoilage of fish. It provides a 50% subsidy for the procurement of specified vehicles.",
+      "benefits": "50% subsidy for the purchase of auto goods carrier up to 1-ton capacity (maximum subsidy of ₹75,000).\n50% subsidy for the purchase of a mini truck with 1-3 ton capacity (maximum subsidy of ₹1,50,000).\n50% subsidy for the purchase of a mini lorry with 3-5 ton capacity (maximum subsidy of ₹3,50,000).\n50% subsidy for the purchase of an insulated fish van with 5-10 ton capacity (maximum subsidy of ₹5,00,000).\n50% subsidy for the purchase of a moped with an insulated ice-box (maximum subsidy of ₹15,000).\n50% subsidy for the purchase of engine spares for boats (maximum subsidy of ₹2,000 per boat per annum).\n\nMode of Disbursement\nThe subsidy amount will be released to the bank and credited to the account of the beneficiary for whom the loan amount was sanctioned by the bank.",
+      "eligibility": "The applicant should belong to the fishermen's community and must be a resident of the Union Territory of Puducherry by domicile or birth.\nThe applicant's age should not be less than 18 years old or more than 50 years of age.\nThe applicant should not have availed the benefit of a loan/subsidy under the scheme earlier for the purpose for which the subsidy is sought.\nThe applicant should be a member of a Fishermen Cooperative Society and should not have any overdue with the society/department.\nThe applicant should possess a driving license issued by the Transport Authority for driving a moped/auto goods carrier or transport vehicle.\nThe applicant should not be employed in Government/Government undertakings/Societies either on a regular/part-time or temporary basis.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Office/ Sub-Office of the Department of Fisheries and Fishermen Welfare.\nStep 1: The interested applicant should request the hard copy of the prescribed format of the application form from the concerned authority.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned authority.\nStep 4: Request a receipt or acknowledgment from the concerned authority to whom the application has been submitted. Ensure that the receipt contains essential details such as the date and time of submission, and a unique identification number (if applicable).",
+      "documents": "Loan Sanction Order From the Bank.\nQuotation From the Dealer for the Vehicle.\nDriving License and Badge for Driving Moped/auto Goods Carrier or Transport Vehicle.\nPurchase Invoice Copies and Rc Book for Vehicle Verification.\nCopies of Mortgage Documents in Respect of the Beneficiary for Official Record.",
+      "references": "Guidelines\n\nApplication Form\n\nContact Us\n\nList Of Sub-Offices"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000,
+    15000,
+    75000,
+    150000,
+    350000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "Office/ Sub-Office",
+      "url": "https://fisheries.py.gov.in/sub-offices"
+    },
+    {
+      "text": "prescribed format",
+      "url": "https://fisheries.py.gov.in/sites/default/files/subsidies-application007.pdf"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://fisheries.py.gov.in/sites/default/files/shore-based-facilities.pdf"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://fisheries.goa.gov.in/contact-us-2/#"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gspv",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

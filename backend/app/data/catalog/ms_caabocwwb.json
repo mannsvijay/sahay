@@ -1,0 +1,51 @@
+{
+  "id": "ms_caabocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Cash Award (A.B.O.C.W.W.B)"
+  },
+  "level": "state",
+  "state": "Assam",
+  "categories": [
+    "education",
+    "employment",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Cash Award” scheme was started by the Assam Building and Other Construction Workers Welfare Board (A.B.O.C.W.W.B), Labour Welfare Department, Government of Assam. Under this scheme, cash awards shall be given to the three male & three female children of the registered construction workers in each district to those students who score 75% or above, 65% or less than 75%, and 55% or less than 65% mark in HSLC, AHM and H.S. examinations.",
+      "benefits": "The cash awards shall be given to the children of the beneficiaries who score 75% or above, 65% or less than 75%, and 55% or less than 65% mark @ ₹5,000/-, ₹4,000/- and ₹3,500/- respectively in HSLC, AHM, and H.S. examinations.\nThe Board offers cash awards to three male and three female children of the beneficiaries in each district.",
+      "eligibility": "The applicant student should be a permanent resident of Assam.\nThe applicant’s parent should be engaged in any building & other construction work.\nThe applicant’s parent should be registered with the Assam Building and Other Construction Workers Welfare Board.\nThe parent of the applicant should have an active membership with the Board.\nTo avail of the benefits of the scheme, students must have obtained a minimum of 55% or above in the HSLC, AHM, and H.S. examinations.",
+      "application_process": "Online\nOnline - Via CSCs\nApplication Process to apply under the scheme:\nStep 01: To avail the benefits of the scheme, the eligible applicant may apply through the Official Portal. https://abocwwb.assam.gov.in/\nStep 02: On the home page of the portal, click on ‘Login Now’ and enter the registered Mobile Number or User ID. OTP received on the registered mobile number should be entered to complete the login.\nStep 03: The individual console of the applicant gets opened with various functions such as detail updating, Fees due, and benefits eligible.\nStep 04: Click on ‘Benefit’ and select the applicable scheme (Cash Award Benefit) under the benefit and the portal redirects to an online application form specific to the scheme.\nStep 05: The applicant may fill up the application with all mandatory fields and upload the necessary documents.\nStep 06: The applicant submits the application form and a tracking/reference number is generated as a future reference for the applicant.\nPost-Application Process:\nStep 01: Successfully submitted applications pop up in the concerned Officers console. The officer may assign a subordinate to make verifications through the portal.\nStep 02: Subsequent to preliminary verification, the application is placed in the scrutiny committee for detailed checks.\nStep 03: Minutes of the Scrutiny Committee meeting get uploaded and Forwarded to the H.O.\nStep 04: Applications/ Pops up in the Officer’s Console of Head Office. Officer assigns to the Assistant concerned and allotted with the District concerned.\nStep 05: The assistant processes the application through PFMS. Account details get auto-verified in PFMS.\nStep 06: On successful PFMS verification, Print Advice is generated through PFMS.\nStep 07: Approving authority approves for disbursement of the benefit through PFMS.\n(User Manual)",
+      "documents": "1.\tABOCWWB ID Card\n2.\tApplicant's Photo\n3.\tSignature of the Parent\n4.\tSignature of the Applicant Student\n5.\tAttested Copy of the ID Card of the Father/Mother\n6.\tAttested Copy of the Pass Certificate from the Head of the Institution\n7.\tAttested Copy of the Mark sheet of the Exam\n8.\tCopy of Payslip of Account Paybook\n9.\tCaste Certificate (Other than General category)\n10.\tAny other relevant documents",
+      "references": "Official Website\n\nApplication Portal\n\nUser Manual"
+    }
+  },
+  "amounts_mentioned_inr": [
+    3500,
+    4000,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "https://abocwwb.assam.gov.in/",
+      "url": "https://abocwwb.assam.gov.in/"
+    },
+    {
+      "text": "Login Now",
+      "url": "https://abocwwb.assam.gov.in/index.php/Base/userLogin"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://labourcommissioner.assam.gov.in/sites/default/files/swf_utility_folder/departments/coi_labour_uneecopscloud_com_oid_14/portlet/level_2/sop_bocw_online_mode_for_uploading.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://labourcommissioner.assam.gov.in/portlet-innerpage/various-welfare-benefits-for-registered-construction-workers"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/caabocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

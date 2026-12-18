@@ -1,0 +1,76 @@
+{
+  "id": "ms_dpgsslamgsc",
+  "tier": "catalog",
+  "name": {
+    "en": "Dr. P. G. Solanki Scheme for Loan/Assistance to Medical Graduate Doctors of Scheduled Caste"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "finance_insurance",
+    "health",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Dr. P. G. Solanki Scheme for Loan/Assistance to Medical Graduate Doctors of Scheduled Caste” was launched by the Director Scheduled Caste Welfare, Department of Social Justice & Empowerment, Government of Gujarat. The scheme was launched in the year 1976. Under the scheme, loans/financial assistance is provided to the Scheduled Caste Medical Graduates possessing qualifications such as M.B.B.S, B.S.A.M, B.A.M.S, B.A.M (Ayurveda), B.D.S (Dental) Homeopathic Degree/ BHMS and DHMS in Diploma, and Homeopathic Degree/Diploma (BHMS and DHMS in Diploma) to start their independent profession.",
+      "benefits": "Loan/Assistance details under the scheme:\nSubsidy/assistance of ₹25,000/-.\nLoan upto ₹2,50,000/- at the rate of interest 4%.",
+      "eligibility": "The applicant should be a Medical Graduate Doctor possessing qualifications such as M.B.B.S, B.S.A.M, B.A.M.S, B.A.M (Ayurveda), B.D.S (Dental) Homeopathic Degree/ BHMS and DHMS in Diploma, and Homeopathic Degree/Diploma (BHMS and DHMS in Diploma).\nThe applicant should belong to the Scheduled Caste category.\nThe benefit of this scheme will be given only to natives of Gujarat state.\nThe annual income limit should not exceed ₹6,00,000/- for rural areas and ₹6,00,000/- for urban areas.\nThe applicant should not be employed in a government hospital or any private organization.\nThe benefit of this scheme will be available to one person in the family only once. If the involvement of another person is found, all loan assistance and other expenses will be recovered from the applicant.\nAfter sanctioning the loan to the applicant, repayment will be made in monthly installments of ₹5,000/- for 12 months.\nThe applicant will have to start the clinic in 3 months after receiving government assistance.\nHomeopathic doctors must practice only in pure homeopathy.",
+      "application_process": "Online\nOffline\nStep 01: The eligible applicant may visit the e-Samaj Kalyan Portal: https://esamajkalyan.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on New User ‘Please Register Here’.\nStep 03: Enter your Full Name as per Aadhaar Card, Gender, Date of Birth, Aadhaar Card Number, Email ID, Caste etc. and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, click on ‘User Profile’ to update your profile.\nStep 06: Fill in all the mandatory information and then click on ‘Update’.\nStep 07: After updating the profile successfully, select the scheme appearing on the home page; an application form will open.\nStep 08: Fill in all the mandatory details in the application form and upload all the relevant documents.\nStep 09: Now agree with the terms & conditions and click on ‘Save Application’.\nStep 10:  Submit the application form and take out the print of the application for future reference. The applicant can note down the application number to track the application status by logging into the portal using their User ID and Password.\nUser Manual",
+      "documents": "Passport Size Photograph\nAadhaar Card of the applicant\nCaste certificate\nProof of annual income of the family\nProof of Residence (Any one of Electricity Bill/Licence/Rent Agreement/Electoral Card/Ration Card)\nCopy of registration\nCertificate of Medical Graduate Degree\nProof of the age of the applicant/School leaving certificate (if any)\nCopy of first page of Bank Passbook/Cancelled Check (in applicant's name)\nSurety bond\nGuarantee Sheet\nEligibility for loan repayment\nAgreement\nAffidavit\nProperty of Guarantor-1\nProperty of Guarantor-2\nAny other documents as required\nApplication Attachments",
+      "references": "Official Website\n\nScheme Details (Page No. 86)\n\nScheme Details\n\nE-Samaj Kalyan Portal\n\nApplication Form\n\nNotification-1\n\nNotification-2"
+    }
+  },
+  "amounts_mentioned_inr": [
+    5000,
+    25000,
+    250000,
+    600000
+  ],
+  "official_links": [
+    {
+      "text": "https://esamajkalyan.gujarat.gov.in/",
+      "url": "https://esamajkalyan.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://esamajkalyan.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "User Manual",
+      "url": "https://esamajkalyan.gujarat.gov.in/HelpManual/Citizen-HelpManual.pdf"
+    },
+    {
+      "text": "Guarantee Sheet",
+      "url": "https://esamajkalyan.gujarat.gov.in/ApplicationDocuments//SC/DLApplicationDocument.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://sje.gujarat.gov.in/dscw/schemes/1556?lang=Gujarati"
+    },
+    {
+      "text": "Scheme Details (Page No. 86)",
+      "url": "https://sje.gujarat.gov.in/assets/downloads/SCSP_202021_09072021.pdf"
+    },
+    {
+      "text": "Scheme Details",
+      "url": "https://esamajkalyan.gujarat.gov.in/index.aspx?ServiceID=n7LXroqUbBXtUw6EqNoWug=="
+    },
+    {
+      "text": "Application Form",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/App_form_22122021.pdf"
+    },
+    {
+      "text": "Notification-1",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/tharav_10_22122021.pdf"
+    },
+    {
+      "text": "Notification-2",
+      "url": "https://sje.gujarat.gov.in/dscw/assets/downloads/tharav_9_22122021.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/dpgsslamgsc",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

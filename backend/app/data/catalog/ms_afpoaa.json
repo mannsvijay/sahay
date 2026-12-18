@@ -1,0 +1,50 @@
+{
+  "id": "ms_afpoaa",
+  "tier": "catalog",
+  "name": {
+    "en": "Assistance For Purchase of Aids/Appliances"
+  },
+  "level": "state",
+  "state": "Chandigarh",
+  "categories": [
+    "disability",
+    "health",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Assistance for Purchase of Aids/Appliances\" scheme under the Social Welfare, Women & Child Development Chandigarh financial assistance is being provided to physically handicapped persons for the purchase of aids/appliances to increase their mobility in their day-to-day working. The applicant should be a resident of UT, Chandigarh to avail of benefits under the scheme. By providing support for their purchase, the scheme empowers individuals to perform tasks and activities independently, thereby enhancing their self-esteem and overall well-being.",
+      "benefits": "100% cost on purchase of artificial limbs/ aids/ appliances subject to a maximum of ₹40,000/-",
+      "eligibility": "Annual income of the applicant from all sources should not exceed  ₹1,50,000/- per annum.\nApplicant must be resident of UT, Chandigarh for more than 3 years.\nApplicant's Disability should be to the extent of 40% and above.",
+      "application_process": "Online\nRegistration\nStep-1: Applicant have to visit the \"ServicesPlus\" website.\nStep-2: Click on \"Register\" on the homepage.\nStep-3: Fill out the registration form with your\n            - Full Name\n            - Email id\n            - Mobile number\n            - Password\n            - Select State\n            - Enter Captcha\nStep-4:  Review the details to ensure accuracy, and then submit registration.\nStep-5: After successful registration, you may receive a confirmation message on the website or via email, confirming that your registration was successful.\n\nApply\nStep-1: Applicant have to visit the \"ServicesPlus\" website and login\nStep-2: Apply for Services.\nStep-3: Select the services/Scheme name.\nStep-4: Provide the required details in the application form.\nStep-5: Submit.",
+      "documents": "Required Documents:- (Self-Attested Photocopy)\n\nTwo passport-size photographs.\nResidence Proof for the last three years duly attested (Voter Identity Card, Ration Card, Electricity Bill)\nCopy of Disability Certificate/Identity Card with 40% Disability.\nAffidavit regarding income as per specimen enclosed with the application form.\nRecommendations of Medical Authorities (General Hospital, PGIMER, GMCH, or any Govt. Dispensary) regarding aid/ appliance required by the applicant. Driving license in case apply for a vehicle with gear.",
+      "references": "Guidelines\n\nRegistration\n\nApply"
+    }
+  },
+  "amounts_mentioned_inr": [
+    40000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "ServicesPlus\"",
+      "url": "https://serviceonline.gov.in/"
+    },
+    {
+      "text": "\"Register\"",
+      "url": "https://serviceonline.gov.in/citizenRegistration.html"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://chdsw.gov.in/index.php/scheme/assistance-for-purchase-of-aids-appliances"
+    },
+    {
+      "text": "Apply",
+      "url": "https://serviceonline.gov.in/loginWindow.do"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/afpoaa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

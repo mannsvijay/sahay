@@ -1,0 +1,52 @@
+{
+  "id": "ms_akbhcy",
+  "tier": "catalog",
+  "name": {
+    "en": "Asangathit Karmakar Ke Bachcho Hetu Chhatravriti Yojana"
+  },
+  "level": "state",
+  "state": "Chhattisgarh",
+  "categories": [
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "Labor Department of Chhattisgarh State started this scheme \"Asangathit Karmakar Ke Bachcho Hetu Chhatravriti Yojana\" for unorganized worker on 10 April 2018. The main objective of the scheme to provide the financial assistance for the education of unorganized worker.",
+      "benefits": "Classes\tFor Boy Students (Annually)\tFor Girl Students (Annually)\nClass 1st to 5th\t₹ 500/-\t₹ 750/-\nClass 6th to 8th\t₹ 750/-\t₹ 1,000/-\nClass 9th to 12th\t₹ 1,000/-\t₹ 1,500/-\nGraduation Diploma ( B.A, B.Sc, B.Com etc)\t₹ 1,500/-\t₹ 2,000/-\nPost Graduation ( M.A, M.Sc., M.Com)\t₹ 2,500/-\t₹ 3,000/-\nOn Pursuing graduation level Professional Course\t₹ 3,000/-\t₹ 4,000/-\nStudy in professional examination at postgraduate level, Ph.D., M.Phil. etc\t₹ 4,000/-\t₹ 5,000/-",
+      "eligibility": "Parent must be registered unorganized worker in Social Security Board.\nScholarship only be provided to the first two sons/daughters of registered unorganized workers.\nContract workers, domestic female workers, porters, and sanitation workers are not eligible for the scholarship.\nStudents receiving scholarships must complete at least one year of their engineering or medical education course. If they drop out within one year, they must return the scholarship money.\nStudents can only receive one scholarship, even if they are eligible for multiple scholarships.",
+      "application_process": "Online\nUnregistered Applicant :\nAll the applicant have to visit the official website Chhattisgarh Labour Department.\nOn the home page click on \"Apply\" under \"Chhattisgarh Unorganized Workers State Social Security Board\".\nEnter the following details\nSelect Group Name : \"Asangathit Marmakaar Mandal\"\nSelect Service : \"Asangathit Shramik Panjikaran\"\nWhat do you want to do :  \"Aavedan\"\nClick next.\nCheck the eligibility criteria for registration in Chhattisgarh Unorganized Workers State Social Security Board and click next.\nFill out the online \"Registration form\".\nSubmit.\n\nAlready Registered Applicant :\nAll the applicant have to visit the official website Chhattisgarh Labour Department.\nOn the home page click on \"Apply\" under \"Chhattisgarh Unorganized Workers State Social Security Board\".\nEnter the following details\nSelect Group Name : \"Asangathit Marmakaar Mandal\"\nSelect Service : \"Yojana\"\nWhat do you want to do :  \"Aavedan\"\nClick next.\nSelect your district name and provide old/new registration number and click next.\nSelect the scheme name.\nFill out the online with required details.\nSubmit.",
+      "documents": "Aadhar card.\nPermanent Residence Certificate.\nRegistration Card Details.\nCopy of ration card.\nBank Account Details.\nSchool/Collage admission Details.",
+      "references": "Guideline\n\nOfficial Website"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500,
+    750,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000,
+    4000,
+    5000
+  ],
+  "official_links": [
+    {
+      "text": "website",
+      "url": "https://cglabour.nic.in/"
+    },
+    {
+      "text": "Apply",
+      "url": "https://cglabour.nic.in/Departments.aspx?id=4"
+    },
+    {
+      "text": "Guideline",
+      "url": "https://cglabour.nic.in/ShramAyuktNew/asangathit%20karmakaaron%20ke%20bachchon%20hetu%20chhaatravrtti%20yojana.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/akbhcy",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ms_fmtsfpwd",
+  "tier": "catalog",
+  "name": {
+    "en": "Free Motorized Tricycle Scheme for Persons with Disabilities"
+  },
+  "level": "state",
+  "state": "Uttar Pradesh",
+  "categories": [
+    "disability",
+    "education",
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "The \"Free Motorized Tricycle Scheme for Persons with Disabilities\" aims to empower individuals facing mobility challenges due to disabilities. Launched in 2020 by the Government of Uttar Pradesh, the program provides free motorized tricycles to those struggling to integrate into society due to physical limitations. This initiative seeks to facilitate their economic and social rehabilitation, granting them greater independence and participation in daily life.\n\nEligibility for the program is determined by several factors. Individuals suffering from conditions like muscular dystrophy, stroke, cerebral palsy, or hemophilia may qualify, provided they meet specific criteria. These include good eyesight, mental capacity, and sufficient upper body strength to operate the tricycle while seated. Additionally, the applicant must have a disability certified by the Chief Medical Officer of their district at a minimum of 80%.",
+      "benefits": "The maximum grant amount under this scheme is the motorized actual price of tricycles or ₹25,000/- whichever minimum per person with disabilities will be permissible.\nNote: If the cost of a motorized bicycle exceeds ₹25,000/-, the expenditure incurred in addition to the maximum grant amount of ₹25,000/- will be borne by the beneficiary himself.",
+      "eligibility": "Beneficiary should be resident of Uttar Pradesh.\nBeneficiary age should be 16 old or above.\nFamily annual income must not be exceed ₹1,50,000/- from all the sources.\nBeneficiary can get the benefits only at once.\nBeneficiary must not be previously benefited by a motorized tricycle from the Government of India/Local Bodies/Member of Legislative Assembly Fund/MPLADS or other Government or Government funded sources.\nApplicants must have disability of 80% or more and certified by the Chief Medical Officer of the district.",
+      "exclusions": "If any person with a disability obtains a motorized tricycle and any associated funds free of cost by providing false information, using fake records, or any other means, the motorized tricycle and funds will be recovered as arrears of land revenue under subsection (a) (11) of section 3 of the Public Money (Recovery of Dues) Act, 1965, and the facilities/grants provided by the department will be discontinued immediately.",
+      "application_process": "Online\nStep 01: Applicant must visit the official portal.\nStep 02: Click to \"Apply online\" option and give the consent after reading the instruction.\nStep 03: Provide the below details\n             - Basic Details.\n             - Address.\n             - Caste.\n             - Caste Certificate.\n             - Occupation.\n             - Caste certificate.\nStep 04: Upload the required documents\n             - Finality certificate.\n             - Address proof.\n             - Income certificate.\n             - Aadhaar Card/Other Certificate.\n             - Caste certificate.\n             - Certificate given by START organization.\nStep-05: Submit",
+      "documents": "Passport-size photograph\nDisability Certificate\nDomicile Certificate\nIncome Certificate\nAadhaar Card\nCaste Certificate\nEducational certificate (Mandatory only for Student)\nIf required attach other certificates",
+      "references": "Guidelines\n\nWebsite"
+    }
+  },
+  "amounts_mentioned_inr": [
+    25000,
+    150000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://hwd.uphq.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://hwd.uphq.in/Upkvib/images/MOTORIZED%20TRICYCLE%20SCHEME%20DETAILS.pdf"
+    },
+    {
+      "text": "Website",
+      "url": "https://uphwd.gov.in/en/page/state-government-schemes"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fmtsfpwd",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

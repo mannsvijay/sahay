@@ -1,0 +1,36 @@
+{
+  "id": "ms_bbsa",
+  "tier": "catalog",
+  "name": {
+    "en": "Bhima Bhoi Bhinnakshyama Samarthya Abhiyan"
+  },
+  "level": "state",
+  "state": "Odisha",
+  "categories": [
+    "disability",
+    "health",
+    "education",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Bhima Bhoi Bhinnakshyama Samarthya Abhiyan (BBSA)\" is a umbrella scheme under the Department of the Social Security and Empowerment of Persons with Disabilities (SSEPD) Department, Government of Odisha. The aim of the scheme is to promote inclusivity and empowerment among marginalized communities, particularly focusing on those with disabilities and other forms of social disadvantage. To ensure equitable justice for PwDs the BBSA scheme will focus on the following broad objectives:\nTo create an enabling environment to ensure equal opportunities, equity, social justice & empowerment of persons with disabilities with focus on grass root PwD population.\nTo encourage voluntary action and participation of all stake holders for ensuring effective implementation of the Rights of Persons with Disabilities Act, 2016.\nTo expand outreach activities for rehabilitation of PwDs and create facilities for providing high-tech rehabilitation services.\nTo promote individual and group initiatives by PwDs for employment, selfemployment and other socio-educational services.\nTo strengthen the existing implementation machinery and create facilities for coverage of all uncovered areas of the state for ensuring complete coverage of PwDs.\nThe scheme is designed to cater to the needs of the PwDs for providing rehabilitation support and social security.",
+      "benefits": "Persons with Disabilities covered under the new Act include the following categories:\nAcid Attack Victim,\nAutism Spectrum Disorder,\nBlindness,\nCerebral Palsy,\nChronic Neurological Conditions,\nDwarfism,\nHemophilia,\nHearing Impairment,\nIntellectual Disability,\nLeprosy Cured Person,\nLocomotor Disability,\nLow-Vision,\nMental Illness,\nMuscular Dystrophy,\nMultiple Sclerosis,\nParkinson’s Disease,\nSpecific Learning Disabilities,\nSpeech and Language Disability,\nThalassemia,\nSickle Cell Disease, and\nMultiple Disabilities",
+      "eligibility": "The applicants must be bona fide resident of Odisha.\nA Person with Disability (PWD) irrespective of age and category of disability may avail all or any of services as envisaged provided he/she has not availed the same previously.",
+      "application_process": "Offline\nThe registration of the candidates will be done as per the categories of the disabilities, such as, visually impaired, speech/hearing impaired, orthopedically handicapped, leprosy cured persons, mentally retarded and mentally ill, CP, Autism and Multiple Disabilities etc.\nThe application form for creating the Unique Disability ID is enclosed in Annexure-A in the detailed guidelines.\nThe registered beneficiary will move with prescribed application to the Assessment/ Distribution Counters for evaluation of disabilities and requirement of aids/appliances and other services by medical/ rehabilitation professionals.\nIf the Application is found to be suitable for certification (i.e. with 40% or above disabilities), it will be referred to photo counter, Medical Counter, ID card/Pass Book Counter successively.\nIn case of the registered PwD having prior valid disability certificate, they need not be moved to Medical Examination counter. But their cases may be evaluated for requirement of aids/appliance & other services, if any, in the Assessment Counter.",
+      "documents": "The Bhima Bhoi Bhinnakshyama Samarthya Abhiyan scheme, would require a set of documents for various types of applications, such as for educational grants, cultural programs, or community initiatives.\nFor Individuals or Community Groups:\nProof of Identity:\nAadhar Card\nVoter ID\nPassport\nDriving License\nProof of Address:\nUtility Bill (Electricity, Water, Gas)\nBank Statement\nRent Agreement\nApplication Form:\nEducational Documents (if applicable):\nCertificates or mark sheets related to educational achievements.\nProof of Social or Economic Status (if applicable):\nIncome Certificate\nCaste Certificate\nDisability Certificate (if applying for disability benefits)\nProject Proposal or Plan (for community projects or cultural events):",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Annexure-A",
+      "url": "https://ssepd.odisha.gov.in/sites/default/files/2024-04/GUIDELINES%20ON%20BHIMA%20BHOI%20BHINNAKSHYAMA%20SAMARTHYA%20ABHIYAN%20%28BBSA%29%20Revised%20as%20on%2001%2004%202018.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/bbsa",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

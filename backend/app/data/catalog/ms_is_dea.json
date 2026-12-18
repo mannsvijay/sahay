@@ -1,0 +1,46 @@
+{
+  "id": "ms_is_dea",
+  "tier": "catalog",
+  "name": {
+    "en": "Internship Scheme Of The Department Of Economic Affairs"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The Department of Economic Affairs of the Ministry of Finance manages the Internship Scheme for PhD or postgraduate students working on specific issues relating to macro-economic management, capital Markets, Economic Reforms, Exchange Management, Foreign Investment in India and India Investment abroad, Monetary Policy, Fiscal Policy, Inflation Management, Debt Market Operation and Debt Management (External & Domestic), Small Savings, Modernization of Budget Documents, Bilateral Investment Treaties, Infrastructure Financing, etc.\n\nObjective\nTo familiarize the selected candidates with the overall process of formulation of economic policies of the Government at a macro level.\nTo provide an opportunity to carry out brief research into a key and specific economic issue/problem faced by the country and offer solutions for the same.\n\nDuration\nThe duration of the Internship maybe 3 to 6 months.\nSince the time duration is very short, interns would be required to carry out a very intense study to ensure desirable outputs in a short time frame.\n\nSlots\nThe number of Internships will be limited to a maximum of 15 paid interns.\nTen additional unpaid interns may also be selected, out of those ranking on top but could not be selected for the paid internship.\n\nAttachment\nThe interns would be exclusively attached to a Joint Secretary / Director / Office of Chief Economic Adviser / Principal Economic Adviser.",
+      "benefits": "Remuneration\nToken remuneration of ₹10,000/- per month per intern for PG students, and of ₹20,000/- per month per intern for PhD students is payable on satisfactory completion of their internship and on submission of their Report/Paper/Feedback.\n\nLogistics Support\nInterns will be provided with the necessary logistics support, i.e. office space and computer with internet facility.\n\nCertificate\nThe Certificate of Internship shall be issued to the interns on satisfactory completion of their internship of not less than three months and on submission of their Report/Paper/Feedback/Attendance Certificate duly certified by the Divisional Head.",
+      "eligibility": "Outstanding Candidates pursuing Post Graduation or PhD in Economics/ Law/ Finance/ Management from Universities/ Institutions within the top 25 ranks as per the National Institutional Ranking Framework, by the Ministry of Human Resource Development or QS-ranked International Institutes.\n\nNOTE 1: The Department reserves all rights for offering an internship to any candidate.\nNOTE 2: An internship can be refused without assigning any reasons.\n\nPost-Selection Conditions\nInterns, whose performance is unsatisfactory, may be relieved prematurely.\nThe internship is neither a job nor any such assurance thereof in the Department of Economic Affairs.\nSubmission of Paper: The interns will have to present a Report/ Paper on the allotted subject to the concerned Divisional Head at the end of the internship. Simultaneously, they are required to give feedback on their experience of the Programme to the concerned Divisional Head.\nDeclaration of Secrecy: Interns are required to sign a Non-Disclosure Agreement before commencing work.",
+      "exclusions": "This program is not meant for graduate students.",
+      "application_process": "Online\nStep 1: The applicant needs to register on the MoF-DEA Internship Application Link of the Ministry of Finance.\nStep 2: In the online, application form, fill in all the mandatory fields: area of interest, duration of availability with dates and three Divisions of their interest, in order of preference on which they would like to work during their internship.\n\nNOTE 1: Details of business allocation to DEA and its Divisions are available on DEA's website.\nNOTE 2: Applications not received through the web portal will not be considered.\nNOTE 3: The only means of communication between the Department and candidates shall be by email.",
+      "documents": "Passport Sized Photograph\nProof of Identity\nProof of Address\nProof of the Latest Educational Qualification (Passing Certificate / Degree / Marksheet)\nIdentity Card / Proof of Enrolment into a Post Graduation or PhD Program in Economics/ Law/ Finance/ Management)\nLetter of Recommendation from the Institution\nDetails of the Bank Account",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    10000,
+    20000
+  ],
+  "official_links": [
+    {
+      "text": "MoF-DEA Internship Application Link",
+      "url": "https://dea.gov.in/index.php/career/invitation-application-internship-scheme-department-economic-affairs-year-2022-23-0"
+    },
+    {
+      "text": "DEA's website",
+      "url": "http://dea.gov.in/"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://dea.gov.in/files/career_documents/internship_ad_2022_23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/is-dea",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

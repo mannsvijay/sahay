@@ -1,0 +1,75 @@
+{
+  "id": "ms_hssgbocwwb",
+  "tier": "catalog",
+  "name": {
+    "en": "Housing Subsidy Scheme (GBOCWWB)"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "categories": [
+    "employment",
+    "housing",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Housing Subsidy Scheme” is implemented by the Gujarat Building and Other Construction Worker’s Welfare Board (GBOCWWB), Labour, Skill Development & Employment Department, Government of Gujarat. The main objective of this scheme is to provide financial assistance to construction workers registered with the Gujarat Building and Other Construction Worker’s Welfare Board to build their own houses.\n            In order to provide financial relief to the construction workers by giving subsidies for the houses purchased by them and to provide social stability to the construction workers, the  \"Housing Subsidy\" schemewasn started in the year 2021-22. It is planned to provide financial relief and social stability to construction workers through providing subsidies.",
+      "benefits": "Under the scheme, the assistance of ₹1,50,000/- will be provided to registered construction workers for a duration of 5 years, with ₹30,000/- disbursed annually subject to the terms of assistance.\nThe construction workers who have taken a loan up to a maximum of ₹15 lakhs to buy their house will be provided ₹30,000/- per year for the five years as per plan.",
+      "eligibility": "The construction workers registered with the Gujarat Building and Other Construction Worker’s Welfare Board will be eligible to get the benefit of this scheme.\nAt the time of applying for the benefits of this scheme, it will be mandatory to have at least the last 2 years of registration with the construction worker's board.\nTo avail the benefit of this scheme the construction worker should have documented the building after the date of resolution of the scheme (29/06/2020). The application has to be made within one year from the date of the document mentioned in the house purchase document.\nThe loan taken for a house purchased by a registered construction worker should not exceed ₹15 lakhs and the loan tenure should be 10 years or more.\nThe registered construction worker benefiting from this scheme should not own any house or property in the joint name of the worker or his wife or joint, which guarantee has to be given by the worker in an affidavit as per the prescribed format herein.\nThe registered construction worker has to submit the bank loan interest certificate/bank loan statement after the completion of the financial year to avail the assistance under the Housing Subsidy Scheme.\nThe registered construction worker receiving benefits under this scheme has to submit a written proposal every year at the district office of the concerned board to get the remaining four years of assistance after receiving the assistance for the first time along with a copy of the in-principle approval letter and the annual statement of interest.",
+      "application_process": "Online\nOffline\nApplication Process for ‘E-Nirman Card’ under the GBOCWWB:\nStep 01: The applicant may visit the e-Nirman Portal: https://enirmanbocw.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Login to Portal’, click on ‘Please Register Here’.\nStep 03: Enter all the mandatory information and then click on ‘Register’.\nStep 04: After successful registration, the applicants can login through their User ID and Password.\nStep 05: Now, update your profile by entering all the necessary details as required and click on ‘Update’.\nStep 06: Select the ‘Construction Works Form’ and fill out all the mandatory information in the form.\nStep 07: Upload all the relevant documents, agree with the terms & conditions, and submit the form.\nStep 08: Once the application has been submitted, an application Number is generated which can be kept for future reference.\nProcess to track Application Status:\nStep 01: The applicant may visit the e-Nirman Portal: https://enirmanbocw.gujarat.gov.in/\nStep 02: On the home page, click on ‘View Citizen Application Status’.\nStep 03: Enter the Application Number and Date of Birth.\nStep 04: Now click on ‘View Status’.\nApplication Process for Scheme Benefit:\nStep 01: The applicant may visit the Sanman Portal: https://sanman.gujarat.gov.in/\nStep 02: On the home page, under the tab ‘Citizen Login’, click on ‘Please Register Here’.\nStep 03: Enter your Aadhaar Card Number, select user type, and then enter your E-Nirman Card Number.\nStep 04: Now, click on ‘Fetch’ & submit the details.\nStep 05: After successful registration, the applicants can login through their User ID and Password.\nStep 06: Now, select the scheme and read the instructions carefully for the selected scheme.\nStep 07: Fill out the application form and upload all the relevant documents.\nStep 08: Agree with the Rules & Regulations and submit the application form. A confirmation email with the application Number will be sent to the registered email ID.",
+      "documents": "Documents required for ‘E-Nirman Card’ under the GBOCWWB:\nPhotograph of the worker\nAadhaar Card\nRation Card\nCaste Category certificate, if applicable\nProof of age (Birth certificate/Driving Licence/PAN Card/Voter ID Card)\nSelf-declaration certificate\nEmployer Certificate\nBank Passbook/cancelled Cheque\nAny other documents as required\nDocuments required for Scheme Benefit:\ne-Nirman Card of the worker\nCopy of Identity Card (Red Book) regarding enrollment in the Board\nCopy of Aadhaar Card\nCopy of building document\nProof of taking a loan (loan sanction letter)\nAnnual Loan Statement/Annual Interest Certificate\nCopy of Housing Loan Passbook/ Statement\nAny other documents as required",
+      "references": "Official Website\n\nGuidelines\n\nE-Nirman Portal\n\nSanman Portal\n\nScheme Details (Page No. 379)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    30000,
+    150000,
+    1500000
+  ],
+  "official_links": [
+    {
+      "text": "https://enirmanbocw.gujarat.gov.in/",
+      "url": "https://enirmanbocw.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://Registration: https://enirmanbocw.gujarat.gov.in/Registration.aspx"
+    },
+    {
+      "text": "https://sanman.gujarat.gov.in/",
+      "url": "https://sanman.gujarat.gov.in/"
+    },
+    {
+      "text": "Please Register Here",
+      "url": "https://sanman.gujarat.gov.in/Home/Registration"
+    },
+    {
+      "text": "Self-declaration",
+      "url": "https://enirmanbocw.gujarat.gov.in/ApplicationDocuments/SelfCertificateLatest.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "https://bocwwb.gujarat.gov.in/schemes.htm"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://bocwwb.gujarat.gov.in/Portal/Document/10_407_1_Housing_Subsidy_Scheme_27102023.pdf"
+    },
+    {
+      "text": "E-Nirman Portal",
+      "url": "https://enirmanbocw.gujarat.gov.in/Index.aspx"
+    },
+    {
+      "text": "Sanman Portal",
+      "url": "https://sanman.gujarat.gov.in/#"
+    },
+    {
+      "text": "Scheme Details (Page No. 379)",
+      "url": "https://planning.gujarat.gov.in/images/pdf/dp-eng-22-23.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/hssgbocwwb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

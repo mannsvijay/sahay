@@ -1,0 +1,46 @@
+{
+  "id": "ms_asd",
+  "tier": "catalog",
+  "name": {
+    "en": "Ashirwad"
+  },
+  "level": "state",
+  "state": "Punjab",
+  "categories": [
+    "women_child",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "There are many members of the economically disadvantaged part of society who are unable to plan their daughters’ weddings owing to their precarious financial situation. And they deal with several issues relating to this. The Punjab Ashirwad plan has been introduced by the Punjab government by keeping such a situation in mind. Girls from economically disadvantaged parts of society will get financial aid under this program. so that they won’t have to worry about any financial obligations when planning their daughter’s wedding. The scheme aims not only to help girls but also to encourage such families who are raising girls and want to marry them.",
+      "benefits": "Financial assistance of ₹51,000/-.",
+      "eligibility": "Girl should be 18 years old or above.\nAnnual income of the family from all sources does not exceed ₹32,790/-.\nParents/Guardians of the girl should be domiciled in Punjab State.\nThe application can be given before the fixed date of marriage or after the 30 days of the marriage by the applicant for getting financial assistance.\nThe amount of Ashirwad is limited up to two girls of the concerned family under the scheme.\nFinancial assistance is given to Scheduled Castes/Christian girls, Backward Classes/Castes, Economically weaker sections girls, daughters of widows of any caste at the time of their marriage, and Scheduled Castes widows/divorcees at the time of their re-marriage.",
+      "application_process": "Online\nApplicants have to visit the official portal.\nClick on Applicant Registration.\nOn the new page, the registration form will appear.\nApplicants have to provide the required details.\nSubmit.",
+      "documents": "Aadhar card of the applicant.\nProof of date of birth (D.O.B).\nIncome certificate.\nCast Certificate.",
+      "faq": "What is the Ashirwad scheme\n\nWhat are the benefits under the scheme ?\n\nWho can avail the benefits ?\n\nWhat is the financial eligibility criteria ?\n\nMay Other State Residents Apply For The Scheme?\n\nHow to apply for the scheme ?\n\nWhat documents are the required for the scheme ?\n\nMay Male/groom Also Apply for the scheme ?\n\nWhat is the minimum age as eligibility ?\n\nHow many girl child can get the benefits from the a family ?\n\nWhat is the official URL to apply ?",
+      "references": "Guidelines\n\nOfficial Web Portal\n\nApplication"
+    }
+  },
+  "amounts_mentioned_inr": [
+    32790,
+    51000
+  ],
+  "official_links": [
+    {
+      "text": "official portal",
+      "url": "https://ashirwad.punjab.gov.in/ashirwad/"
+    },
+    {
+      "text": "Registration",
+      "url": "https://ashirwad.punjab.gov.in/ashirwad/Public/ApplicantRegistration.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://ashirwad.punjab.gov.in/ashirwad/Public/pdf/Ashirwad_Shagun_Scheme.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/asd",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ms_affdf_serious_disease_treatment",
+  "tier": "catalog",
+  "name": {
+    "en": "AFFDF-Financial Assistance For Treatment Of Serious Diseases To Non Pensioner Ex-Servicemen (All Ranks)/Widows"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "health",
+    "women_child",
+    "pension"
+  ],
+  "sections": {
+    "en": {
+      "details": "A scheme to provide financial assistance to a non-pensioner Ex-Servicemen of all ranks and widows to meet medical expenses related to treatment of approved serious diseases like cancer, renal failure, knee replacement and heart surgery.\n\nExpenditure must be incurred at a approved govt hospital at the rates applicable under CGHS / ECHS.\n\nList of the serious diseases are covered under this scheme\n\nAngiography & Angioplasty\nCABG. (l) Dialysis\nOpen heart surgery\nValve replacement\nPacemaker Implant\nCerebral stroke\nProstrate surgery\nJoint replacement\nRenal failure\nCancer\n\nTreatment of other Diseases\nIn case the treatment of a serious disease which is not listed , such application will be referred to Director General Armed Forces Medical Services (DGAFMS) for comment/recommendation to consider it for financial assistance for treatment of that disease, to ESM under this scheme.",
+      "benefits": "Financial assistance for treatment of the approved serious diseases  to non-pensioner Ex-Servicemen of all ranks and widows subject to a maximum of Rs 1,25,000/- (One Time) and for treatment of cancer/dialysis subject to a maximum of Rs 75,000/- per annum as follows:-\nFor Non-Pensioner Officers/Widows. 75% of total expenditure incurred on medical treatment, hospitalization, medicines etc.\nFor Non-Pensioner other Ranks/Widows. 90% of total expenditure incurred per annum on medical treatment, hospitalization, medicine etc.\n\nNote\nExpenditure must be incurred at a approved govt hospital at the rates applicable under CGHS / ECHS.",
+      "eligibility": "The following criteria must be fulfilled:-\n\nApplicant must be a non-pensioner ESM or his widow.\nShould not be member of ECHS or availing AFMS facilities.\nShould be recommended by respective Zila Sainik Board (ZSB).\nExpenditure must be incurred at a approved govt hospital at the rates applicable under CGHS / ECHS.",
+      "application_process": "Online\nEligible Ex-servicemen / their widows can visit the official website of Kendriya Sainik Board Secretariat (KSBS) https://ksb.gov.in/\nClick on “Register” which is available on the homepage of the portal.\nNow, the registration form will be displayed, fill the form with necessary details.\nUpload the Photo\nSave the application by clicking on the “Save” button and the saved details and password will be forwarded to the registered mail id.\nClick the activation link which is sent to the mail id to login into the KSB portal.\nProvide user name, password and verification code and click on the “Login “ button.\nSelect the scheme name and start filling the new application form by entering the required details.\nCopies of the supporting documents duly attested by the respective Zila Sainik Welfare Officer (ZSWO) must be uploaded with the online application.\nOnce the online application is submitted, ZSWO will scrutinize the online applications and give appointment to the applicant for verification,\nAfter successful verification, ZWSO will recommend the online application and forward the harp copy as well soft copy to Kendriya Sainik Board (KSB) through Rajya Sainik Boards (RSBs) for further processing.\n\nProcessing at KSB Secretariat\nOnce the application reaches the Kendriya Sainik Board, the Section-in-charge verify the same and upload the printed list for the approval of JD (Welfare).\n\nPayment Procedure\nAfter approval of Secretary KSB, the application is processed for payment by Welfare Section.\nThe welfare section verifies the Ex-servicemen's service number, name, banker's IFS Code and bank account number & forward the list of approved cases to Accounts Section for payment.\nThe Accounts Section then processes the list for payment directly to beneficiaries via ECS to the beneficiaries as applicable.\n\nTrack Application Status\nApplicant has to revisit the same portal https://ksb.gov.in/index.htm\nClick on “Status of application” link on the homepage of the portal.\nNow enter your DAK ID and verification code. Click on the “Search” button.",
+      "documents": "Copies of the following documents duly attested by ZSWO must accompany the application:-\n\nComplete Service Discharge Book/Documents.\nPhotocopy of ESM / widow I Card.\nOriginal medical bills duly countersigned by attending doctor.\nHospital admission and discharge report duly countersigned by hospital authority.\nA certificate from applicant that he/she has not taken any money/grant from the State Govt or present employer in the form of reimbursement or medical allowance.\nDetails of Bank A/c No (in PNB/SBI only) and IFS Code.",
+      "references": "Scheme Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    75000,
+    125000
+  ],
+  "official_links": [
+    {
+      "text": "https://ksb.gov.in/",
+      "url": "https://ksb.gov.in/"
+    },
+    {
+      "text": "https://ksb.gov.in/index.htm",
+      "url": "https://ksb.gov.in/index.htm"
+    },
+    {
+      "text": "Scheme Guidelines",
+      "url": "https://ksb.gov.in/treatment-of-serious-diseases.htm"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/affdf-serious-disease-treatment",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

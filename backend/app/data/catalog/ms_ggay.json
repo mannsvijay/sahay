@@ -1,0 +1,41 @@
+{
+  "id": "ms_ggay",
+  "tier": "catalog",
+  "name": {
+    "en": "Ghar Ghar Aushodhi Yojana"
+  },
+  "level": "state",
+  "state": "Rajasthan",
+  "categories": [
+    "health"
+  ],
+  "sections": {
+    "en": {
+      "details": "Rajasthan government has planned a new scheme called Rajasthan Ghar Ghar Aushadhi Yojana to promote the use of Ayurvedic and medicinal herbs across the state. The state government is planning to implement the scheme to boost the immunity and defense system of the citizens of the state. Under this Rajasthan Ghar Ghar Aushadhi Yojana, medicinal plants like Tulsi, Ashwagandha, Giloy and Kalmegh will be distributed.",
+      "benefits": "The main objective of the Rajasthan Ghar Ghar Aushadhi Yojana is to provide medicinal plants like Tulsi, Ashwagandha, Giloy and Kalmegh to everyone.\nIt aims to promote medicinal plants and their use in daily life\nIt aims to help people to boost their immunity, lead a healthy and disease-free life\nEach family will be provided 24 saplings over a period of 5 years\nThis Rajasthan Ghar Ghar Aushadhi Yojana will help in boosting a strong defence system which will lead to a good health for all and thus overall development in the state.",
+      "eligibility": "Applicant must be a native of Rajasthan state.\nShould have Jan Aadhaar Card of Rajasthan Government.\nShould have enough space to plant.",
+      "application_process": "Offline\nApplicants have to contact Nagar Panchayat, Municipal Corporation and Municipality.\nPlants will be distributed through Nagar Panchayat, Municipal Corporation and Municipality. These medicinal plants will be given every year before the onset of monsoon.\nApplicants have to get a form and fill it out with the required details.\nApplicants must have the Jan Aadhaar details to get the benefits.\nSubmit the form with the required details and documents to the same department.",
+      "documents": "Jan-Aadhaar ID.\nPhotograph.\nLand Proof.",
+      "references": "Guidelines\n\nDetails-1\n\nDetails-2"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://jankalyanfile.rajasthan.gov.in//Content/UploadFolder/Scheme/FOR_/GGAY/BeneficiaryPdf_783_34d44cea-Be48-4fb8-8626-Edf6963f9ff9.Pdf"
+    },
+    {
+      "text": "Details-1",
+      "url": "https://jankalyanfile.rajasthan.gov.in//Content/UploadFolder/PhotoVideoGallery/2022/685b4c39-3f42-4fc7-bd46-2b0104e05470.pdf"
+    },
+    {
+      "text": "Details-2",
+      "url": "https://jankalyan.rajasthan.gov.in/#/scheme/detail/783"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ggay",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

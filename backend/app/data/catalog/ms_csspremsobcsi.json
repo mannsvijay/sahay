@@ -1,0 +1,60 @@
+{
+  "id": "ms_csspremsobcsi",
+  "tier": "catalog",
+  "name": {
+    "en": "Centrally Sponsored Scheme of Pre-matric Scholarship to Other Backward Classes (OBC) for Studies in India"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "education",
+    "social_welfare",
+    "women_child",
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Centrally Sponsored Scheme of Pre-matric Scholarship to Other Backward Classes (OBC) for Studies in India\" is a Scholarship Scheme by the Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment. The objective is to award scholarships to school-going children of poorer OBC parents whose annual income is below double the poverty line.\n\nDuration of Scholarship\nThe scholarships may be given to the students enrolled in class 1st or any subsequent class of the pre-matric stage in the case of day scholars, and class 3rd or any subsequent class of the pre-matric stage in the case of hostlers. The scholarship will terminate at the end of class 10th. The duration of the scholarship in an academic year will be 10 months.",
+      "benefits": "Scholarship\nHostellers: Class 3rd to 10th: ₹ 500/- per month for 10 months.\nDay Scholars: Class 1st to 10th: ₹ 100/- per month for 10 months.\nAd-Hoc Grant\nAn ad-hoc grant of ₹ 500/- per student per annum to all students i.e. hostlers as well as day scholars will also be given.\n\nThe scholarship amount will be payable from the date of joining to the date of leaving the school, excluding the period of vacation, which will be about 10 months in a year except in the cases where the students enter late or leave early in the midst of academic year.",
+      "eligibility": "The scholarship award will be sanctioned in the case of students whose parents/guardians' income from all sources does not exceed ₹ 2,50,000/- per annum.\nThe scholarship will be tenable only in such institutions and for such pre-matriculation courses, which have been duly recognized by the concerned State Government and Union Territory Administrations.\nRegular attendance records of not less than 60% in the previous year should be a pre-requisite for availing scholarship.\nThe scholar obtaining benefits under this scheme shall not be allowed to avail of benefits under any other pre-matric scholarship scheme.\n\nReservation/ Relaxation/ Preference/ Priority\n30% of the beneficiaries should be reserved for girl students.\nAt least 5% of students with disabilities should be covered by grants or scholarships.",
+      "application_process": "Online\nNew Registration:\nStep 1: Visit the New Registration page of the National Scholarships Portal.\nStep 2: Guidelines for Registration will appear. Scroll to the bottom. Read the undertaking carefully and Accept the Terms. Click “Next”.\nStep 3: In the next window, enter your mobile number and OTP. Then click “Verify”.\nStep 4: After successful verification, continue with e-KYC process (as applicable).\nStep 5: Once completed, your reference number will be generated and the same will be sent to your registered phone number.\nProcess for OTR ID Number Generation:\nStep 1: Download and install AadhaarFaceRD services in the android device.\nStep 2: Download and install the NSP OTR App from the Google Play Store.\nStep 3: After opening the mobile app Select the option “eKYC with FaceAuth” highlighted in red.\nStep 4: Enter the allotted reference number and click on “Send OTP” to receive OTP on your mobile no.\nStep 5: Enter the received OTP and captcha in the screen and click Next.\nStep 6: Click on “Proceed for Face Authentication” button highlighted in red.\nStep 7: UIDAI AadhaarFaceRD services will be invoked for face authentication. Ensure AadhaarFaceRD services are preinstalled on your device.\nStep 8: On Successful completion of face-authentication OTR no. will be generated and will also be sent on your registered mobile no.\nFresh Application:\nStep 1: Visit the applicant Login page of the National Scholarships Portal Enter your One Time Registration (OTR) number and password.\nStep 2: Type the Captcha and click “Login”.\nStep 3: On the next screen, provide the OTP received on your registered mobile number. You will be directed to the Password Reset screen. Create a new password and confirm.\nStep 4: Click “Submit”. You will be directed to the “Applicant’s Dashboard”.\nStep 5: On the left pane, click “Application Form”. The fields marked as * are compulsory. Fill in the details and upload the documents.\nStep 6: You can either click on “Save as Draft” to complete the application later. Else, click “Final Submit” to submit the application.\nTrack Payment Status:\nThe student can track their payment status from the template “Know Your Payment” in the Public Financial Management System (PFMS) Portal either by indicating their Aadhaar Number, Bank Account number or NSP Application ID.\nNOTE 1: The National Scholarships Portal will provide the timelines for opening & closing of the portal.\nNOTE 2: Online applications will be verified at two levels i.e. by the Institute, where the student is studying and thereafter by the concerned State Higher Education Department or any other Agency/ Official nominated by the State as State Nodal Agency (both for fresh and renewal applicants).\nNOTE 3: Students will not be permanently debarred for scholarships due to delay in renewal or verification. However, students will have to submit renewal applications within a cut-off date. Renewal for that year will not be allowed if an applicant misses this deadline.",
+      "documents": "Passport Sized Photograph\nAadhaar Number\nProof of Educational Qualification\nBonafide Certificate (issued by an institution duly recognized by the concerned State Government/ Union Territory Administration)\nOBC Caste Certificate\nIncome Certificate\nDetails of the Aadhaar-linked Bank Account.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100,
+    500,
+    250000
+  ],
+  "official_links": [
+    {
+      "text": "New Registration",
+      "url": "https://scholarships.gov.in/otrapplication/#/"
+    },
+    {
+      "text": "AadhaarFaceRD",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.uidai.facerd"
+    },
+    {
+      "text": "NSP OTR",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.scholarships.nspotr&pli=1"
+    },
+    {
+      "text": "Login",
+      "url": "https://scholarships.gov.in/otrapplication/#/login-page"
+    },
+    {
+      "text": "Public Financial Management System (PFMS) Portal",
+      "url": "https://pfms.nic.in/static/NewLayoutCommonContent.aspx?RequestPagename=static/TrackNSPpayments.aspx"
+    },
+    {
+      "text": "Guidelines",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/dadra_Pre-Matric%20Scholarship%20for%20OBC%20students.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/csspremsobcsi",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

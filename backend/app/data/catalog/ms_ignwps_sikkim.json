@@ -1,0 +1,37 @@
+{
+  "id": "ms_ignwps_sikkim",
+  "tier": "catalog",
+  "name": {
+    "en": "Indira Gandhi National Widow Pension Scheme - Sikkim"
+  },
+  "level": "state",
+  "state": "Sikkim",
+  "categories": [
+    "pension",
+    "women_child",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "Launched in the year 2014, the scheme “Indira Gandhi National Widow Pension Scheme (IGNWPS)” is a Centrally Sponsored Scheme by the Department of Women & Child Welfare, Govt. of Sikkim. Under this scheme, financial support is provided to the poor widows of the state of Sikkim. A widow whose household is below the poverty line is eligible to get the benefits of the pension scheme. The beneficiary receives a monthly pension of ₹ 2000/- and the pension amount consists of the Central and State governments' share.",
+      "benefits": "The beneficiary will get a monthly pension of ₹ 2000/-.",
+      "eligibility": "The applicant should be a domicile of the state of Sikkim.\nThe applicant should be from Below Poverty Line (BPL) family.\nThe applicant should have attained the age of 21 years and above.\nThe applicant should not have any source of income i.e. applicant should not be a recipient of salary / pension / family pension from Central Government / other State Governments.\nThe applicant should have opened the Bank Account under “Pradhan Mantri Jan Dhan Yojana”.\n\nNote 1: If the beneficiary remarried, the pension shall be ceased to be drawn from the date of her re-marriage.",
+      "application_process": "Offline\nOnline\nStep 01: The applicant has to approach their concerned Gram Panchayat /Municipality / Municipal Corporation office. Consult with the designated authority about the applying procedure and the local department office for this scheme. Collect the application form.\n\nStep 02: Fill in all the mandatory fields of the application form and attach all the (self-attested) mandatory documents and submit it to the designated receiving authority.\n\nPost-Application Processes:\n\nStep 01: On receipt of an application in the prescribed Form, the same shall be scrutinized by the Selection Committee. Thereafter, the approval shall be accorded by the Secretary.\n\nStep 02: A copy of the order for the grant and payment of pensions shall be endorsed to the District Collectors, Sub-Divisional Magistrates, Gram Vikash Adhikari and Panchayats where the applicant resides and the applicant himself/herself.\n\nStep 03: The pension shall be distributed through Direct Benefit Transfer System or any other system as may be decided by the Sanctioning / Competent Authority from time to time.",
+      "documents": "1)\tRecent passport size photographs – 3 Nos;\n2)\tAttested photocopy of Sikkim Subject Certificate / Certificate of Identification as the case may be i.e. Income certificate, Caste certificate.\n3)\tAttested photocopy of Below Poverty Line Certificate.\n4)\tBirth Certificate or Electoral photo Identity Card or any other valid document having recorded the date as proof of age.\n5)\tAttested copy of Aadhar Card.\n6)\tAttested photocopy of first page of Bank / Post Office Passbook along with the photocopy of latest updated account.\n7)\tDeath Certificate of Husband bearing name of legal wife/widow.\n8)\tNon-marriage Certificate.\n9)\tProof of occupation of deceased husband.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    2000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "http://sikkimsocialwelfare.gov.in/wp-content/uploads/2015/12/22.3.14-Rule-for-Sikkim-Social-Assistance-PEnsion-Scheme-2014.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/ignwps-sikkim",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

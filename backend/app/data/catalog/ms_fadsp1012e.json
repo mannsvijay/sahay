@@ -1,0 +1,50 @@
+{
+  "id": "ms_fadsp1012e",
+  "tier": "catalog",
+  "name": {
+    "en": "Financial Assistance To Disabled Students Pursuing (10th, 11th, 12th Equivalent Exams)"
+  },
+  "level": "state",
+  "state": "Kerala",
+  "categories": [
+    "education",
+    "disability",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme “Financial Assistance to Disabled Students Pursuing (10th, 11th, 12th Equivalent Exams)” was launched by the Department of Social Justice, Government of Kerala. Under the scheme, financial assistance will be provided to such school dropouts to pursue SSLC, +1, +2 equivalent courses implemented by State Literacy Mission.\n        A person becomes disabled by birth or because of an accident or disease. The differently-abled persons face many hurdles in their day-to-day life. About 90% of disabled persons may not have received even primary education. They are forced to give up studies due to various factors, such as difficulty in going to educational institutions and inadequate road facilities.",
+      "benefits": "Sl. No.\tClass/Course\tCourse Fee Assistance\tExam Fee Assistance\tRegistration Fee Assistance\tAdmission Fee Assistance\n1\tSSLC/10th Class\t₹1750/-\t₹500/-\t₹100/-\t--\n2\t11th Class\t₹1950/-\t₹700/-\t₹100/-\t₹200/-\n3\t12th Class\t₹1950/-\t--\t--\t--",
+      "eligibility": "The applicant should be a resident of Kerala State.\nThe differently abled students with 40% or more disability are eligible to apply under the scheme.\nFinancial assistance will be provided to students falling in Above Poverty Line (APL) as well as Below Poverty Line (BPL) categories.",
+      "application_process": "Offline\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit the nearest Anganwadi Centre or District Social Justice Office and collect the application form. The application form can also be downloaded from the official website of the Social Justice Department, Government of Kerala.\nStep 02: The applicant needs to fill out the application form completely\nStep 03: The application may be submitted to the District Social Justice Officers (DSJOs) or the concerned Anganwadi Centre.\nNote 01: The DSJOs have to make sure that the applicants have completed their courses and that the certificates issued by State Literacy Mission have been correctly distributed to the respective applicants in that academic year.\nNote 02: The list of beneficiaries will be prepared based on the applications collected through the Anganwadi workers and inquiries by the concerned Child Development Project Officers (CDPOs).",
+      "documents": "1.\tIdentity proof\n2.\tPassport-size photo\n3.\tEducational Certificates\n4.\tBelow Poverty Line (BPL) Card (If applicable)\n5.\tDisability Certificate\n6.\tIncome Certificate/Copy of Ration card (If applicable)\n7.\tBank account details",
+      "references": "Official Website\n\nApplication Form\n\nOrder/Notice"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100,
+    200,
+    500,
+    700,
+    1750,
+    1950
+  ],
+  "official_links": [
+    {
+      "text": "application form",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Downloadables/Application%20Forms/24910.pdf"
+    },
+    {
+      "text": "Official Website",
+      "url": "http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTE3c1Y4dXFSI3Z5"
+    },
+    {
+      "text": "Order/Notice",
+      "url": "http://sjd.kerala.gov.in/DOCUMENTS/Order_new/GOs/24907.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/fadsp1012e",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

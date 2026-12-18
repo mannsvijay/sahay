@@ -1,0 +1,40 @@
+{
+  "id": "ms_cdpnerec",
+  "tier": "catalog",
+  "name": {
+    "en": "Coffee Development Programme in North Eastern Region: Expansion of Coffee"
+  },
+  "level": "central",
+  "state": null,
+  "categories": [
+    "finance_insurance"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Coffee Development Programme in North Eastern Region: Expansion of Coffee\" is a Sub-Component of the Scheme \"Integrated Coffee Development Project During the Medium Term Framework (MTF) Period: Development Support to Stakeholders\" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry. This scheme aims to facilitate afforestation in the Jhum lands and help settle the tribals on a permanent footing.",
+      "benefits": "Unit Cost: ₹1,00,000/per hectare.\nScale of Subsidy: 50% of the Unit Cost, i.e., ₹50,000/per hectare.\n\nRelease of Subsidy: In two installments\n1st installment: 60% of the unit cost\n2nd installment: 40% of the unit cost\n\nProcedure for Payment of Subsidy to the Grower\nThe Joint Director (Extn.) / Deputy Director (Extn.) after confirming the admissibility of the claim will release the 1st and 2nd installments of the eligible subsidy amount, as the case may be, to the grower's bank account EFT/RTGS/NEFT.",
+      "eligibility": "The applicant should be a tribal grower.\nThe applicant's area should be suitable for coffee cultivation as per the opinion of the Coffee Board's officers.\nThe applicant should procure the seed material from the Coffee Board only.",
+      "application_process": "Offline\nClaiming 1st Installment\nStep 1: The interested grower should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned Extension Office of the Coffee Board after completion of planting.\nStep 4: The concerned SLO/JLO Office shall scrutinize the documents, carry out field inspection, furnish the inspection report, and forward the claim along with enclosures with recommendations either for sanction/rejection of the claim or justification for releasing the 1st installment.\n\nClaiming 2nd Installment\nStep 1: The interested grower should take print of the prescribed format of the application form.\nStep 2: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across, if required), and attach copies of all the mandatory documents (self-attest, if required).\nStep 3: Submit the duly filled and signed application form along with the documents to the concerned Extension Office of the Coffee Board during the 2nd year of planting, after filling the vacancies.\nStep 4: The concerned SLO/JLO Office will scrutinize the documents, carry out field inspection, furnish the inspection report, and forward the claim along with enclosures with recommendations either for sanction/rejection of the claim or justification for releasing the 2nd installment.",
+      "documents": "For Claiming 1st Installment\nApplication and Self-Declaration duly filled in and signed by the Applicant/s (in duplicate) in the prescribed format.\nProof of photo identity of the applicant/s such as a copy of Driving License, Ration Card, Election Photo Identity Card (EPIC) issued by the Election Commission, Aadhaar Card, Passport, or PAN Card, etc.\nProof of Land Ownership.\nBank Account details, including account number, bank name, and branch, and IFSC code.\nLand records/possession certificate duly certified by the Village Authority/ State Government Authority/ Competent Authority.\nNOTE: The land records shall be in the name of the beneficiary.\n\nFor Claiming 2nd Installment\nApplication and Self-Declaration duly filled in and signed by the Applicant/s (in duplicate) in the prescribed format.",
+      "references": "Guidelines, Application And Declaration Form\n\nGrower's Registration (UMANG)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    50000,
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "prescribed format",
+      "url": "https://coffeeboard.gov.in/Schemes/ICDP_388.pdf"
+    },
+    {
+      "text": "Grower's Registration (UMANG)",
+      "url": "https://web.umang.gov.in/web_new/department?url=coffee_board%2Fservice%2F1739&dept_id=371&dept_name=Grower%20Registration&transactionId=PFCXMNL5&source=myscheme"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/cdpnerec",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

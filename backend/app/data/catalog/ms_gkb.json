@@ -1,0 +1,52 @@
+{
+  "id": "ms_gkb",
+  "tier": "catalog",
+  "name": {
+    "en": "Gaon Ki Beti"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "categories": [
+    "education",
+    "women_child"
+  ],
+  "sections": {
+    "en": {
+      "details": "This scheme aims to provide financial assistance to talented girls from rural areas to encourage them to pursue higher education. It seeks to motivate young girls to continue their studies and build a bright future.",
+      "benefits": "Each year, girls who pass the 12th standard with first-class marks from a village will be eligible.\nSelected students will receive a scholarship of ₹500/- per month.\nThe scholarship will be provided for a maximum of 10 months per year.",
+      "eligibility": "The student must have secured 60% or more marks in the 12th standard.\nThe girl must reside in a rural area and possess a \"Gaon Ki Beti\" (Daughter of the Village) certificate.\nShe must be enrolled in a recognized institution for higher education.",
+      "application_process": "Online\nSC/ST/OBC/General girl students should register themselves on the portal.\nClick on New Registration for Gaon Ki Beti and fill out the required details.\nNow they can apply for the benefits of the scheme by logging in with the registration ID on the portal.",
+      "documents": "Class 12 marksheet.\nAge certificate.\nDomicile certificate.\nCaste certificate.\nIncome certificate of parents.\nVillage daughter certificate.\nSamagra ID.\nCurrent college code and branch code.\nMobile number and email id of the candidate.\nPassport-size photograph of the candidate.",
+      "references": "Guidelines-1\n\nGuideline-2\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    500
+  ],
+  "official_links": [
+    {
+      "text": "portal.",
+      "url": "http://www.scholarshipportal.mp.nic.in/Index.aspx"
+    },
+    {
+      "text": "portal",
+      "url": "http://www.scholarshipportal.mp.nic.in/sLogin.aspx"
+    },
+    {
+      "text": "Guidelines-1",
+      "url": "http://www.scholarshipportal.mp.nic.in/Public/OtherSchemes/GB.aspx?ID=Mw=="
+    },
+    {
+      "text": "Guideline-2",
+      "url": "https://highereducation.mp.gov.in/?page=EBqfv7FdkfDh3Br0aRCxjA%3D%3D&orgid=267"
+    },
+    {
+      "text": "Application Form",
+      "url": "http://mpcstvidisha.in/wp-content/uploads/2020/09/Gaon-ki-Beti-Yojna-Form.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gkb",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

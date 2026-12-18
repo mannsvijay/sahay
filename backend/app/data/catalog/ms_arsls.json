@@ -1,0 +1,34 @@
+{
+  "id": "ms_arsls",
+  "tier": "catalog",
+  "name": {
+    "en": "Agriculture Research Stations and Laboratories Scheme"
+  },
+  "level": "state",
+  "state": "Meghalaya",
+  "categories": [
+    "agriculture",
+    "employment"
+  ],
+  "sections": {
+    "en": {
+      "details": "The “Agriculture Research Stations and Laboratories Scheme” was launched by the Department of Agriculture & Farmers’ Welfare, Government of Meghalaya to conduct adaptive research trials on different crops in the Research Farms and in Farmers' Fields for adaptability and use of bio-pesticides/bio-agents.",
+      "benefits": "Pattern of Assistance:\nAdaptive research at farmers' field.\nType of Assistance And Entitlement (If Any):\nTraining on Soil management, Providing Soil Health Cards, Conducting soil surveys, etc.",
+      "eligibility": "The applicant should be a permanent resident of Meghalaya.\nThe applicant should be a bonafide farmer engaged in agriculture.",
+      "application_process": "Offline\nApplication Process:\nStep 01: The eligible bonafide farmer can apply/write an application on plain paper.\nStep 02: Along with the application, attach copies of all the mandatory documents (self-attest, if required).\nStep 03: Submit the duly filled and signed application along with the documents at the nearest office of the Agriculture Development Officer of a CD Block/ Agriculture Circle.\nMode of Selection of Beneficiary(s):\nThe bonafide farmers shall be selected on a first come first serve basis.\nWhom to Contact:\nDistrict Agriculture Officers of the concerned districts\nSub-Divisional Agricultural Officers of the concerned sub-divisions\nDistrict Training Officers, Tura/Shillong\nAgricultural Development Officers of the concerned Community and Rural Development Blocks",
+      "documents": "Passport-size photograph\nIdentity Proof\nDocuments proof of being a farmer\nAny other document as required",
+      "references": "Official Website"
+    }
+  },
+  "amounts_mentioned_inr": [],
+  "official_links": [
+    {
+      "text": "Official Website",
+      "url": "https://megagriculture.gov.in/PUBLIC/schemes_ShowSchemesA.aspx?schid=82"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/arsls",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

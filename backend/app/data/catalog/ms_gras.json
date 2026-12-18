@@ -1,0 +1,37 @@
+{
+  "id": "ms_gras",
+  "tier": "catalog",
+  "name": {
+    "en": "Gopal Ratna Award Scheme"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "agriculture",
+    "business"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Gopal Ratna Award Scheme\" by the Department of Animal Husbandry & Veterinary Services, Govt. of Goa. This scheme was introduced in order to honour the eminent personalities in the field of Dairy Farming. This scheme intends to appreciate the achievement of Dairy Farmers for the highest individual milk production by undertaking scientific Dairy Farming in the State of Goa and encouraging youth to take up the Dairy Business.\n\nObjectives\nTo honour the eminent personalities in the field of Dairy Farming.\nTo felicitate and appreciate the dairy farmers for achieving the highest milk production by undertaking scientific Dairy Farming in the State.\nTo encourage the dairy farmers to undertake Dairy activities as a Business.\nTo make the State self-sufficient in milk production.",
+      "benefits": "The selected dairy farmer shall be honoured with the “Gopal Ratna Award” constituting a Certificate of Appreciation, Memento and cash prize of ₹ 1,00,000/-.\nThe award will be conferred upon the selected beneficiary on Independence Day i.e. 15th August at the hands of the Honourable Chief Minister of the State.",
+      "eligibility": "The applicant should be a dairy farmer.\nThe applicant should have given extraordinary contributions in the field of dairy farming by achieving the highest milk production in the State.\nThe applicant should be a member of the Dairy Co-operative Society/Bachat Gat/Self Help Group, registered with the concerned Department.\nThe applicant has to register his dairy farm with the Department of Animal Husbandry and Veterinary Services through the respective Area Officers of Veterinary Dispensary/Hospital.\nThe applicant should be a bonafide resident of Goa for at least the preceding five years, owning a cattle shed with milch animals in the State of Goa.\nThe applicant shall produce and pour a minimum of 1,00,000 litres of milk in the preceding year (April to March) with a minimum average of 250 litres of milk per day, to the Dairy Co-operative Society/Bachat Gat/Self Help Group.",
+      "exclusions": "No Award shall be presented posthumously under this scheme. However, if the death of the applicant occurs after the submission\nof the application and if he/she qualifies for the award then the award may be considered for posthumous presentation to his/her legal\nheir.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Department of Animal Husbandry & Veterinary Services, Govt. of Goa, Pashusamvardhan Bhavan, MG Roa, Patto, Panaji, Goa 403001.\nStep 2: Take a print of the proforma of the application form, or request a hard copy from the Area Officer of the Department.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the Area Officer of the Department.",
+      "documents": "Evidence of Membership from a registered Dairy Co-operative Society/ Bachat Gat/ Self Help Groups.\nRecords showing details of the number of animals, stage of lactation of each animal, milk yield, date of calving, address of cattle shed etc.\nResidential Certificate.\nProof of registration of dairy farm with the Department of Animal Husbandry and Veterinary Services.",
+      "references": "Guidelines"
+    }
+  },
+  "amounts_mentioned_inr": [
+    100000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2020/11/Gopal-Ratna-Award-scheme.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gras",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

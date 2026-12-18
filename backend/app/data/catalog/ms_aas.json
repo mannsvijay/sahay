@@ -1,0 +1,44 @@
+{
+  "id": "ms_aas",
+  "tier": "catalog",
+  "name": {
+    "en": "Ashraya Adhar Scheme"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "finance_insurance",
+    "housing",
+    "social_welfare"
+  ],
+  "sections": {
+    "en": {
+      "details": "\"Ashraya Adhar Scheme\" is a Loan Scheme by the Goa State Scheduled Tribes Finance and Development Corporation Limited, Department of Tribal Welfare, Government of Goa. This scheme is introduced to provide financial assistance in the form of loans to the members of Scheduled Tribes for the purpose of repair, renovation/reconstruction of houses. The corporation has come up with the idea to help the Scheduled Tribe Community by providing financial assistance for the repair, and renovation/reconstruction of houses. There are many members of the ST Community who are willing to, but due to the higher rate of interest offered by banks, they cannot afford to avail of the bank loan for repairs, renovation or reconstruction of houses.",
+      "benefits": "₹ 5,00,000/- advanced as financial assistance in the form of a loan @ 2% per annum.\n\nMode of Advance\nThe loan amount shall be advanced in two instalments after the submission of the required documents is complete in all respect.\n₹ 3,75,000/- immediately after sanctioning the loan.\n₹ 1,25,000/- on utilization of the first instalment. The 2nd instalment is to be released on submission of utilization bills and on the basis of physical verification/inspection carried out by the officer of the Corporation.\n\nNOTE: Loanee shall commence the actual work within 03 months from the date of the sanctioned amount released.\n\nInsurance\nThe beneficiary shall be insured for life and property with the Insurance Agency identified by the Corporation and the premium of such policies shall be borne by the loanee (unless and otherwise decided by the Corporation).",
+      "eligibility": "Any person belonging to Scheduled Tribe Community and having his/her house (which shall also include a mundcarial house) either owned individually or jointly will be eligible for financial assistance under this scheme.\nIn case the house is owned jointly and there are different family units in the same house residing separately, each such unit will be eligible for financial support.\nThe age of the applicant should not be more than 55 years as of the date of the loan application. However, the age of the applicant is relaxed up to 58 years in case the applicant is an employee of the State/ Central Government/ Government Corporation/ Board or aided Institute.",
+      "application_process": "Offline\nStep 1: Visit the Office of the Goa State Scheduled Tribes Finance and Development Corporation Limited, 2nd floor, Smruti Building, Swami Vivekanand Rd, Altinho, Panaji, Goa 403001.\nStep 2: Request a hard copy of the proforma of the application form for the scheme from the Concerned Officer of the Corporation.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the Concerned Officer.\nStep 5: The loan application shall only be accepted after proper scrutiny. Acquire the receipt/acknowledgement of the successful submission of the application from the Concerned Officer.\n\nCheck Application Status\nThe District Social Welfare Officer (DSWO) can be contacted regarding the application status of the scheme.\n\nPost Application Processes\nThe list of eligible applicants will be prepared and physical verification/inspection will be carried out by the officer of the Corporation.\nThe application form along with documents and inspection report will be placed before the sanctioning authority for appraisal and approval.",
+      "documents": "1.   Scheduled Tribe Certificate (Self-attested).\n2.   Age proof of applicant (Birth Certificate / School Leaving Certificate / Driving License)(Self-attested).\n3.   Self Affidavit on ₹ 50/- Stamp Paper duly notarized.\n4.   The copy of the latest house tax receipt. (original/self-attested).\n5.   N.O.C from Co-owner (if any) on ₹ 50/- Stamp Paper duly notarized.\n6.   Income Proof of the applicant i.e. salary certificate/ Last 03 months' Pay slips along with Form 16 or last 06 months' Bank Statement.\nNOTE: In case the applicant is self-employed then the Last 3 years' I.T.R. along with the last 06 months' bank statement or income declaration cum affidavit on ₹50/- stamp paper duly notarized to be produced.\n7.   02 (Two) sureties with one passport photo of each surety, latest salary certificate or last three (03) months payslips along with last (06) months bank statement or Form 16, affidavit of surety on ₹ 50/- Stamp Paper duly notarized and ID proof of surety.\nNOTE: In case the applicant produces one surety working in the Government Department/ Corporation/ Board/Aided Institute, then 2nd Surety is not required. In case of the applicant is an employee of the State/ Central Government/Government Corporation/ Board or aided Institute no surety is required.\n8.   Estimated Cost of Repair/Renovation/Reconstruction of the house (as per format).\n9.   Photos of the house to be repaired/renovated/reconstructed.\n10.   Aadhar Card copy applicant (Self-attested).\n11.   Two passport-size photos of the applicant.\n12.   Bank Mandate Form.",
+      "faq": "What Is The Purpose Of The Moratorium Period In The Loan Repayment Process\n\nCan I Repay The Loan Before The End Of The Moratorium Period\n\nHow Is The Loan Repayment Period Determined For Applicants Above 50 Years Of Age\n\nWhat Happens If I'm Employed By A Government Entity And Plan To Retire During The Loan Repayment Period\n\nWhat Is The Penalty For Defaulting On An EMI Repayment\n\nCan I Transfer My Loan To Another Financial Institution For House Reconstruction During The Repayment Period\n\nWhat Happens If I'm Unable To Repay The Loan As Per The Schedule\n\nWho Has The Authority To Sanction Loans Under The Ashraya Adhar Scheme\n\nIs There A Provision To Modify The Scheme If Needed\n\nWhat If I Provide Incorrect Or Fraudulent Information To Avail Benefits Under The Scheme\n\nCan I Prepay A Portion Of My Loan During The Repayment Period\n\nWhat Happens If I Miss A Few EMIs Due To Unforeseen Circumstances\n\nCan I Change My Repayment Schedule After The Loan Is Sanctioned\n\nAre There Any Tax Benefits Associated With This Loan Repayment\n\nCan I Apply For A Loan Extension Beyond The Specified Tenure\n\nIs There A Penalty For Repaying The Loan Earlier Than The Scheduled Tenure",
+      "references": "Guidelines\n\nCitizen's Charter (2022)"
+    }
+  },
+  "amounts_mentioned_inr": [
+    125000,
+    375000,
+    500000
+  ],
+  "official_links": [
+    {
+      "text": "Guidelines",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2020/02/Schemes-of-the-ST-Corporation.pdf"
+    },
+    {
+      "text": "Citizen's Charter (2022)",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/05/Citizen-Charter-2022-tribal-welfare.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/aas",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}

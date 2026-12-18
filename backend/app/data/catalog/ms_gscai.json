@@ -1,0 +1,51 @@
+{
+  "id": "ms_gscai",
+  "tier": "catalog",
+  "name": {
+    "en": "Goa State Cultural Award for Institution"
+  },
+  "level": "state",
+  "state": "Goa",
+  "categories": [
+    "education"
+  ],
+  "sections": {
+    "en": {
+      "details": "The scheme \"Goa State Cultural Award for Institution\" by the Directorate of Art and Culture, Government of Goa is designed to recognize, promote and appreciate the contribution of the institution in the field of Art and culture. This will give a tremendous boost to cultural institutions in Goa, which in turn will give encouragement to new talents.\n\nObjectives\nTo recognize, promote and appreciate the institution par excellence as the best Cultural Institution of Goa.\nTo give a boost to the cultural institutions, which in turn will also encourage the other institutions in the State to promote and encourage cultural talents towards an extraordinary creative output.\nTo create and develop a cultural Environment in the state.\nTo felicitate the institution par excellence for its achievements.",
+      "benefits": "A Memento and a Financial Purse to the extent of ₹ 3,00,000.",
+      "eligibility": "The applicant should be a Goan institution (or institution working for Goan artists) working in the field of Art and culture.\nThe institution should have completed 15 years.\nThe institution should have given extraordinary contributions to the field of Art and culture.\nThe institution should have a properly constituted managing body with its powers and duties clearly defined in its constitution.\nThe institution should have a good reputation in the local community.\nThe cultural institutions that are financed by the Central Government Corporations, and Municipalities are also eligible.\n\nReservation / Preference / Priority\nPreference will be given to the institutions involved in Cultural Education i.e. imparting Training in Music, Dance, Drama, Fine Arts etc.",
+      "application_process": "Offline\nStep 1: The interested applicant should visit the Directorate Of Art & Culture, Government of Goa, 5th Floor, Shram Shakti Bhavan, Panaji, Patto, Panaji, Goa - 403001\nStep 2: Take a print of the proforma\no\nf\nthe application form of the respective scheme, or request a hard copy from the concerned authority.\nStep 3: In the application form, fill in all the mandatory fields, paste the passport-sized photograph (signed across), and attach copies of all the mandatory documents (self-attest if required).\nStep 4: Submit the duly filled and signed application form along with the documents to the ACO-III, Directorate of Art & Culture, Phone: 0832-2404606, E-mail: aco6-dac.goa@nic.in.\n\nApplication Deadline\nWithin 30 days* from the date of advertisement in the Newspaper.",
+      "documents": "Recommendation Letter From Institution/ Individual.\nRegistration Certificate of Institution.\nCertificates if Any.\nSouvenir\nBank Details – Passbook Copy.",
+      "references": "Citizen's Charter\n\nApplication Form"
+    }
+  },
+  "amounts_mentioned_inr": [
+    300000
+  ],
+  "official_links": [
+    {
+      "text": "proforma",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/State-Cultural-Institution-Award-Online-Form.pdf"
+    },
+    {
+      "text": "artandculture.goa.gov.in",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/Goa%20State%20Cultural%20Award%202023.pdf"
+    },
+    {
+      "text": "goa.gov.in",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Goan-Authors-and-Publishers-Form-22-23.pdf"
+    },
+    {
+      "text": "artandculture.goa.gov.in",
+      "url": "https://artandculture.goa.gov.in/sites/default/files/Application%20form%20SPECIAL%20FINANCIAL%20ASStt.%20(GRANTS)%20FOR%20ORGANIZING%20CULTURAL%20EVENTS.pdf"
+    },
+    {
+      "text": "Citizen's Charter",
+      "url": "https://www.goa.gov.in/wp-content/uploads/2022/06/Chitizen-Charter-2022-2023-art-and-culture.pdf"
+    }
+  ],
+  "source_url": "https://www.myscheme.gov.in/schemes/gscai",
+  "source": "myScheme (live page)",
+  "fetched_on": "2026-12-17",
+  "verified_by": null
+}
