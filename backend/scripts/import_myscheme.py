@@ -4,13 +4,14 @@
 Catalog schemes are NOT rule-checked. Sahay uses them for Q&A (RAG) and for a
 "more schemes to look at" list. Eligibility is still decided only for tier-1 schemes.
 
+  python scripts/import_myscheme.py crawl                     # everything (resumable)
   python scripts/import_myscheme.py crawl --limit 30          # small test run
-  python scripts/import_myscheme.py crawl --hindi --delay 2   # everything, English + Hindi
-  python scripts/import_myscheme.py crawl --slugs my_list.txt # your own list, one name per line
+  python scripts/import_myscheme.py crawl --slugs t.txt --no-hf --no-search   # only the schemes in t.txt
   python scripts/import_myscheme.py pdfs path/to/gov_myscheme # offline PDF snapshot
 
 A stopped crawl can be resumed by running the same command again: schemes
-already saved are skipped (use --refresh to fetch them again).
+already saved are skipped (use --refresh to fetch them again). The crawl stops
+by itself if myScheme starts refusing or returning blank pages.
 """
 from __future__ import annotations
 
@@ -32,9 +33,14 @@ BASE = "https://www.myscheme.gov.in"
 HF_DATASET = "shrijayan/gov_myscheme"
 UA = "SahayCatalogBot/1.0 (student project; contact: you@example.com)"  # put your email here
 MAX_SECTION = 6000
-MIN_MATCH = 8        # names shorter than this never count as duplicates
-MIN_OVERLAP = 0.5    # a matching name must cover at least half of the other name
-MIN_HINDI = 0.3      # share of Devanagari letters needed to keep text as Hindi
+MIN_MATCH = 8          # names shorter than this never count as duplicates
+MIN_OVERLAP = 0.5      # a matching name must cover at least half of the other name
+MIN_HINDI = 0.3        # share of Devanagari letters needed to keep text as Hindi
+MIN_BODY = 200         # a page with less text than this counts as a failed (blank) load
+RETRY_WAIT = 60        # seconds to wait before retrying a failed page
+MAX_FAILS_IN_ROW = 8   # stop the crawl after this many failed schemes in a row
+RECYCLE_EVERY = 100    # restart the browser every N schemes
+BLOCK_CODES = {403, 429, 503}
 SLUG_RE = re.compile(r"[A-Za-z0-9][\w-]*")
 
 # Links that are part of myScheme's own page frame, not the scheme's official sources.
@@ -320,7 +326,7 @@ def save(rec: dict) -> None:
 # ---------- where the list of scheme names comes from ----------
 
 def file_slugs(path: str) -> set[str]:
-    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    lines = Path(path).read_text(encoding="utf-8-sig").splitlines()
     return {l.strip() for l in lines if SLUG_RE.fullmatch(l.strip())}
 
 
@@ -403,9 +409,10 @@ def collect_slugs(args, page, robots) -> list[str]:
         s = file_slugs(args.slugs)
         print(f"  {len(s)} from {args.slugs}")
         slugs |= s
-    s = hf_slugs()
-    print(f"  {len(s)} from the gov_myscheme dataset file list")
-    slugs |= s
+    if not args.no_hf:
+        s = hf_slugs()
+        print(f"  {len(s)} from the gov_myscheme dataset file list")
+        slugs |= s
     if not args.no_search:
         pages = 3 if args.limit else args.search_pages
         s = harvest_slugs(page, robots, pages, args.delay)
@@ -416,6 +423,49 @@ def collect_slugs(args, page, robots) -> list[str]:
 
 # ---------- commands ----------
 
+class Blocked(Exception):
+    pass
+
+
+class Browser:
+    """One browser, with a fresh tab/context that can be restarted when it gets stuck."""
+
+    def __init__(self, playwright):
+        self.browser = playwright.chromium.launch()
+        self.context = None
+        self.page = None
+        self.restart()
+
+    def restart(self):
+        if self.context:
+            try:
+                self.context.close()
+            except Exception:
+                pass
+        self.context = self.browser.new_context(user_agent=UA)
+        self.page = self.context.new_page()
+
+    def close(self):
+        try:
+            self.context.close()
+        finally:
+            self.browser.close()
+
+
+def fetch_page(b: Browser, url: str, slug: str) -> tuple[str, str, list]:
+    """Load one page. Raises Blocked on 403/429/503 and RuntimeError on a blank page."""
+    resp = b.page.goto(url, wait_until="networkidle", timeout=60_000)
+    status = resp.status if resp else 0
+    if status in BLOCK_CODES:
+        raise Blocked(f"HTTP {status}")
+    title = page_title(b.page, slug)
+    main = b.page.locator("main")
+    body = main.first.inner_text() if main.count() else b.page.inner_text("body")
+    if len(body.strip()) < MIN_BODY:
+        raise RuntimeError(f"blank page (HTTP {status})")
+    return title, body, page_links(b.page)
+
+
 def crawl(args) -> None:
     from playwright.sync_api import sync_playwright
 
@@ -424,40 +474,59 @@ def crawl(args) -> None:
     names, t1_slugs = tier1_index()
     today = dt.date.today().isoformat()
     langs = ["en", "hi"] if args.hindi else ["en"]
-    done = skipped = not_scheme = 0
+    done = skipped = not_scheme = failed = 0
+    fails_in_row = fetched = 0
+    stop_reason = ""
     with sync_playwright() as p:
-        browser = p.chromium.launch()
-        page = browser.new_page(user_agent=UA)
+        b = Browser(p)
         print("Finding scheme names...")
-        slugs = collect_slugs(args, page, robots)
+        slugs = collect_slugs(args, b.page, robots)
         print(f"{len(slugs)} scheme names in total")
-        if not slugs:
-            browser.close()
-            return
         if args.limit:
             slugs = slugs[: args.limit]
         for i, slug in enumerate(slugs, 1):
             if slug in t1_slugs or (not args.refresh and (OUT / f"{scheme_id(slug)}.json").exists()):
                 skipped += 1
                 continue
+            if fetched and fetched % RECYCLE_EVERY == 0:
+                b.restart()
+            fetched += 1
             texts, links = {}, []
-            for lang in langs:
-                url = f"{BASE}/{'hi/' if lang == 'hi' else ''}schemes/{slug}"
-                if not robots.can_fetch(UA, url):
-                    continue
-                try:
-                    page.goto(url, wait_until="networkidle", timeout=60_000)
-                    title = page_title(page, slug)
-                    main = page.locator("main")
-                    body = main.first.inner_text() if main.count() else page.inner_text("body")
-                    texts[lang] = (title, body)
-                    if lang == "en":
-                        links = page_links(page)
-                except Exception as e:  # one bad page shouldn't stop the run
-                    print(f"  ! {slug} [{lang}] {e.__class__.__name__}", file=sys.stderr)
-                time.sleep(args.delay)
+            try:
+                for lang in langs:
+                    url = f"{BASE}/{'hi/' if lang == 'hi' else ''}schemes/{slug}"
+                    if not robots.can_fetch(UA, url):
+                        continue
+                    for attempt in (1, 2):
+                        try:
+                            title, body, page_links_ = fetch_page(b, url, slug)
+                            texts[lang] = (title, body)
+                            if lang == "en":
+                                links = page_links_
+                            break
+                        except Blocked:
+                            raise
+                        except Exception as e:
+                            if attempt == 1:
+                                print(f"  ! {slug} [{lang}] {e}; retrying in {RETRY_WAIT}s", file=sys.stderr)
+                                time.sleep(RETRY_WAIT)
+                                b.restart()
+                            else:
+                                print(f"  ! {slug} [{lang}] failed again: {e}", file=sys.stderr)
+                    time.sleep(args.delay)
+            except Blocked as e:
+                stop_reason = f"myScheme refused the request ({e})."
+                break
+
             if "en" not in texts:
+                failed += 1
+                fails_in_row += 1
+                if fails_in_row >= MAX_FAILS_IN_ROW:
+                    stop_reason = f"{MAX_FAILS_IN_ROW} schemes in a row failed to load."
+                    break
                 continue
+            fails_in_row = 0
+
             rec = build_record(slug, texts, "myScheme (live page)", today, links)
             is_scheme = bool({"benefits", "eligibility"} & rec["sections"]["en"].keys())
             if args.debug or not is_scheme:
@@ -475,9 +544,14 @@ def crawl(args) -> None:
             save(rec)
             done += 1
             if i % 25 == 0:
-                print(f"  {i}/{len(slugs)}  saved {done}  skipped {skipped}  not-scheme {not_scheme}")
-        browser.close()
-    print(f"saved {done}, skipped {skipped}, not-scheme {not_scheme} -> {OUT}")
+                print(f"  {i}/{len(slugs)}  saved {done}  skipped {skipped}  "
+                      f"not-scheme {not_scheme}  failed {failed}")
+        b.close()
+    print(f"saved {done}, skipped {skipped}, not-scheme {not_scheme}, failed {failed} -> {OUT}")
+    if stop_reason:
+        print(f"\nSTOPPED EARLY: {stop_reason}\n"
+              "myScheme may be limiting requests. Wait a few hours, then run the same command again;\n"
+              "it continues where it stopped. Consider a longer --delay (e.g. --delay 6).")
 
 
 def from_pdfs(args) -> None:
@@ -505,10 +579,11 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("crawl")
     c.add_argument("--limit", type=int, default=0, help="only fetch this many schemes (for testing)")
-    c.add_argument("--delay", type=float, default=2.0, help="seconds between page loads")
+    c.add_argument("--delay", type=float, default=4.0, help="seconds between page loads")
     c.add_argument("--hindi", action="store_true", help="also fetch the /hi/ page")
     c.add_argument("--refresh", action="store_true", help="re-fetch schemes already saved")
     c.add_argument("--slugs", help="text file with one myScheme scheme name per line")
+    c.add_argument("--no-hf", action="store_true", help="don't use the gov_myscheme dataset's list")
     c.add_argument("--no-search", action="store_true", help="don't read myScheme's search page")
     c.add_argument("--search-pages", type=int, default=300, help="max search result pages to read")
     c.add_argument("--debug", action="store_true", help="save every page's text in catalog_debug/")
